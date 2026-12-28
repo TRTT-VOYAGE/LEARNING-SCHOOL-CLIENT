@@ -3,80 +3,305 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Learning School — Home Screen Sample</title>
+  <meta name="theme-color" content="#c92332">
+  <meta name="description" content="Learning School clickable Demo v2 — sample data only.">
+  <title>Learning School — Clickable Demo v2</title>
   <style>
-    :root{--red:#c92332;--red-dark:#a71927;--ink:#171717;--muted:#6b7280;--line:#ececec;--paper:#fff;--soft:#f7f7f8;--radius:18px}
+    :root{--red:#c92332;--red-dark:#a71927;--ink:#171717;--muted:#707078;--line:#ececef;--paper:#fff;--soft:#f7f7f8;--pale:#fff1f2;--radius:18px;--shadow:0 10px 30px rgba(20,20,20,.055)}
     *{box-sizing:border-box}
-    body{margin:0;background:#f4f4f5;color:var(--ink);font-family:Inter,"Noto Sans Bengali",system-ui,-apple-system,sans-serif;line-height:1.5}
-    .app{max-width:1120px;margin:0 auto;min-height:100vh;background:var(--paper)}
-    header{display:flex;align-items:center;justify-content:space-between;padding:18px 5%;border-bottom:1px solid var(--line);gap:16px}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.08rem}
-    .logo{width:42px;height:42px;border-radius:13px;background:var(--red);color:white;display:grid;place-items:center;font-weight:900}
-    .brand small{display:block;color:var(--muted);font-size:.72rem;font-weight:500}
-    .avatar{width:40px;height:40px;border-radius:50%;background:#f2dadd;color:var(--red-dark);display:grid;place-items:center;font-weight:800}
-    main{padding:30px 5% 48px}
-    .welcome{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
-    h1{font-size:clamp(1.55rem,4vw,2.25rem);line-height:1.2;margin:0 0 8px}
-    .sub{color:var(--muted);margin:0}
-    .date{font-size:.85rem;color:var(--muted)}
-    .hero{background:var(--ink);color:#fff;border-radius:24px;padding:clamp(22px,4vw,36px);display:grid;grid-template-columns:1.5fr .8fr;gap:24px;align-items:center}
-    .eyebrow{color:#ffb8bf;font-weight:700;font-size:.8rem;letter-spacing:.04em}
-    .hero h2{font-size:clamp(1.5rem,3.8vw,2.3rem);line-height:1.25;margin:10px 0}
-    .hero p{color:#d1d5db;margin:0 0 20px;max-width:540px}
-    .primary{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:12px 18px;border-radius:12px;font-weight:750}
-    .hero-note{background:#292929;border:1px solid #444;border-radius:18px;padding:22px}
-    .hero-note strong{display:block;font-size:1.7rem;margin:5px 0}
-    .hero-note span{color:#d1d5db;font-size:.88rem}
-    .section-head{display:flex;align-items:center;justify-content:space-between;margin:30px 0 14px}
-    h3{margin:0;font-size:1.18rem}
-    .hint{color:var(--muted);font-size:.85rem}
-    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-    .card{border:1px solid var(--line);border-radius:var(--radius);padding:19px;background:#fff;min-height:142px}
-    .card .symbol{width:38px;height:38px;border-radius:12px;background:#fff0f1;color:var(--red);display:grid;place-items:center;font-size:1.1rem;font-weight:800;margin-bottom:14px}
-    .card h4{margin:0 0 5px;font-size:1rem}
-    .card p{margin:0;color:var(--muted);font-size:.86rem}
-    .progress{margin-top:24px;background:var(--soft);border:1px solid var(--line);border-radius:18px;padding:20px}
-    .progress-top{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}
-    .bar{height:8px;background:#e6e6e7;border-radius:99px;overflow:hidden}
-    .bar span{display:block;width:42%;height:100%;background:var(--red);border-radius:99px}
-    footer{text-align:center;color:var(--muted);font-size:.8rem;padding:24px;border-top:1px solid var(--line)}
-    @media(max-width:700px){header{padding:14px 5%}main{padding-top:24px}.welcome{align-items:start;flex-direction:column}.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.date{display:none}}
-    @media(max-width:430px){.grid{grid-template-columns:1fr}.card{min-height:auto}}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:#f1f1f3;color:var(--ink);font-family:Inter,"Noto Sans Bengali",system-ui,-apple-system,sans-serif;line-height:1.5}
+    button,input{font:inherit}
+    button{cursor:pointer}
+    .app{max-width:1120px;min-height:100vh;margin:0 auto;background:var(--paper);padding-bottom:94px}
+    .topbar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px clamp(16px,4vw,42px);background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:-.02em}
+    .logo{width:42px;height:42px;border-radius:14px;background:var(--red);color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:950;box-shadow:0 5px 14px rgba(201,35,50,.2)}
+    .brand small{display:block;color:var(--muted);font-size:.65rem;letter-spacing:.13em;font-weight:750}
+    .demo-pill{border:1px solid #f0c4c8;background:var(--pale);color:var(--red-dark);padding:7px 11px;border-radius:99px;font-size:.72rem;font-weight:800;white-space:nowrap}
+    main{padding:25px clamp(16px,4vw,42px) 30px}
+    .screen{display:none;animation:enter .22s ease}
+    .screen.active{display:block}
+    @keyframes enter{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:none}}
+    .welcome{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+    h1{font-size:clamp(1.55rem,4vw,2.1rem);line-height:1.2;margin:0 0 7px;letter-spacing:-.04em}
+    h2{font-size:1.28rem;margin:0}
+    h3{font-size:1.04rem;margin:0}
+    h4{margin:0;font-size:.98rem}
+    p{margin:0}
+    .muted,.sub{color:var(--muted)}
+    .sub{font-size:.92rem}
+    .section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:27px 0 13px}
+    .section-head small{color:var(--muted);font-size:.78rem}
+    .search{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:14px;padding:0 14px;background:#fff;margin:18px 0 22px;box-shadow:0 2px 8px rgba(0,0,0,.02)}
+    .search span{font-size:1.1rem;color:var(--muted)}
+    .search input{width:100%;border:0;outline:0;padding:14px 0;background:transparent;color:var(--ink)}
+    .hero{position:relative;overflow:hidden;background:var(--ink);color:#fff;border-radius:23px;padding:clamp(22px,4vw,34px);display:grid;grid-template-columns:1.45fr .75fr;gap:22px;align-items:center}
+    .hero:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #484848;border-radius:50%;right:-70px;top:-120px}
+    .eyebrow{font-size:.73rem;letter-spacing:.12em;font-weight:850;color:#ffb6bd}
+    .hero h2{font-size:clamp(1.55rem,4vw,2.35rem);line-height:1.22;margin:9px 0 10px;max-width:540px}
+    .hero p{color:#d5d5d8;font-size:.9rem;max-width:520px;margin-bottom:19px}
+    .hero-stat{position:relative;z-index:1;border:1px solid #444;background:#252525;border-radius:18px;padding:20px}
+    .hero-stat strong{display:block;font-size:1.65rem;margin:4px 0}
+    .hero-stat span{font-size:.8rem;color:#d0d0d0}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border:0;border-radius:12px;background:var(--red);color:#fff;padding:11px 16px;font-weight:800;text-decoration:none;transition:transform .15s,background .15s}
+    .btn:hover{background:var(--red-dark);transform:translateY(-1px)}
+    .btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+    .btn.outline{background:#fff;color:var(--red);border:1px solid #efc4c8}
+    .btn.full{width:100%}
+    .category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .category{display:flex;align-items:center;gap:12px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;min-height:76px;box-shadow:0 2px 9px rgba(0,0,0,.02);color:var(--ink)}
+    .category:hover,.subject:hover{border-color:#e4a0a7;background:#fffafa}
+    .cat-icon{width:40px;height:40px;flex:0 0 40px;border-radius:13px;background:var(--pale);color:var(--red);display:grid;place-items:center;font-weight:900}
+    .category strong{display:block;font-size:.92rem}
+    .category small{display:block;color:var(--muted);font-size:.72rem;margin-top:2px}
+    .feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+    .feature{border:1px solid var(--line);border-radius:16px;padding:17px;background:#fff}
+    .feature .symbol{font-size:1.25rem;color:var(--red);margin-bottom:9px}
+    .feature p{font-size:.78rem;color:var(--muted);margin-top:5px}
+    .live-card{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:19px;border:1px solid #f0c4c8;background:linear-gradient(110deg,#fff5f5,#fff);border-radius:18px}
+    .live-label{display:inline-flex;align-items:center;gap:6px;color:var(--red);font-size:.72rem;font-weight:900;letter-spacing:.04em}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--red);display:inline-block}
+    .live-card h3{margin:5px 0}
+    .live-card p{color:var(--muted);font-size:.8rem}
+    .time-box{background:#fff;border:1px solid #f0d7da;border-radius:13px;padding:9px 13px;text-align:center;min-width:94px}
+    .time-box strong{display:block;font-size:1.05rem}
+    .time-box small{font-size:.68rem;color:var(--muted)}
+    .package{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+    .package .price{font-size:1.35rem;font-weight:900;color:var(--red);white-space:nowrap}
+    .package p{font-size:.82rem;color:var(--muted);margin-top:5px}
+    .package ul{padding-left:18px;margin:12px 0 0;font-size:.8rem;color:#4e4e55}
+    .notice{margin:22px 0 0;padding:11px 14px;background:#f8f8f9;border:1px dashed #d8d8dc;border-radius:12px;color:#555;font-size:.76rem;text-align:center}
+    .page-title{margin-bottom:21px}
+    .page-title p{color:var(--muted);margin-top:6px;font-size:.9rem}
+    .subject-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .subject{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line);border-radius:16px;padding:17px;background:#fff;text-align:left;color:var(--ink)}
+    .subject-left{display:flex;align-items:center;gap:12px}
+    .subject .cat-icon{width:42px;height:42px}
+    .subject strong{display:block}
+    .subject small{display:block;color:var(--muted);font-size:.75rem;margin-top:3px}
+    .count{text-align:right;white-space:nowrap}
+    .count strong{font-size:1.05rem;color:var(--red)}
+    .count small{font-size:.68rem;color:var(--muted);display:block}
+    .exam-wrap{max-width:760px;margin:0 auto}
+    .exam-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+    .timer{display:flex;align-items:center;gap:8px;border:1px solid #f0c4c8;background:var(--pale);color:var(--red-dark);border-radius:12px;padding:9px 13px;font-weight:900;font-variant-numeric:tabular-nums}
+    .q-count{font-size:.85rem;color:var(--muted);font-weight:750}
+    .exam-progress{height:6px;background:#eee;border-radius:99px;overflow:hidden;margin-bottom:20px}
+    .exam-progress span{display:block;height:100%;width:4%;background:var(--red);transition:width .2s}
+    .question-card{border:1px solid var(--line);border-radius:20px;padding:clamp(18px,4vw,28px);box-shadow:var(--shadow)}
+    .question-tag{font-size:.75rem;color:var(--red);font-weight:850}
+    .question-card h2{font-size:clamp(1.15rem,3vw,1.45rem);line-height:1.55;margin:10px 0 20px}
+    .options{display:grid;gap:10px}
+    .option{display:flex;align-items:center;gap:12px;width:100%;border:1px solid var(--line);border-radius:13px;padding:13px 15px;text-align:left;background:#fff;color:var(--ink)}
+    .option .letter{width:30px;height:30px;border-radius:9px;background:#f3f3f4;display:grid;place-items:center;font-weight:850;color:#555;flex:0 0 30px}
+    .option.selected{border:1.5px solid var(--red);background:var(--pale)}
+    .option.selected .letter{background:var(--red);color:#fff}
+    .exam-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:20px}
+    .exam-actions small{color:var(--muted);font-size:.75rem}
+    .result-card{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,32px);box-shadow:var(--shadow)}
+    .result-head{text-align:center;padding:8px 0 24px}
+    .result-mark{width:76px;height:76px;border-radius:50%;background:var(--pale);color:var(--red);display:grid;place-items:center;font-size:1.9rem;margin:0 auto 13px}
+    .score{font-size:3rem;line-height:1;font-weight:950;color:var(--red);margin:10px 0 6px}
+    .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+    .stat{background:var(--soft);border-radius:14px;padding:16px;text-align:center}
+    .stat strong{display:block;font-size:1.35rem}
+    .stat small{color:var(--muted);font-size:.74rem}
+    .explanation{display:none;background:#fff8f8;border:1px solid #f0c4c8;border-radius:14px;padding:16px;margin-top:16px;font-size:.88rem}
+    .explanation.show{display:block}
+    .bottom-nav{position:fixed;z-index:30;bottom:0;left:50%;transform:translateX(-50%);width:min(1120px,100%);display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:9px 12px calc(9px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);backdrop-filter:blur(14px)}
+    .nav-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:0;border-radius:12px;background:transparent;color:#777;padding:7px 3px;font-size:.68rem;font-weight:800}
+    .nav-btn .nav-icon{font-size:1.2rem;line-height:1.2}
+    .nav-btn.active{background:var(--pale);color:var(--red)}
+    footer{text-align:center;color:#8a8a90;font-size:.72rem;padding:24px 16px 10px}
+    @media(max-width:680px){main{padding-top:21px}.hero{grid-template-columns:1fr}.hero-stat{display:none}.category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.feature-grid{grid-template-columns:1fr}.feature{display:flex;align-items:center;gap:13px;padding:13px}.feature .symbol{margin:0}.live-card{align-items:flex-start}.live-card .btn{padding:10px 12px}.package{grid-template-columns:1fr}.package .price{grid-row:1}.package .package-copy{grid-row:2}.package .btn{grid-row:3}.subject-list{grid-template-columns:1fr}}
+    @media(max-width:390px){.demo-pill{font-size:.65rem;padding:6px 8px}.category{padding:12px 10px;gap:9px}.cat-icon{width:35px;height:35px;flex-basis:35px}.category strong{font-size:.82rem}.live-card{flex-direction:column}.time-box{display:none}.stats{gap:7px}.stat{padding:12px 6px}.stat strong{font-size:1.15rem}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
   </style>
 </head>
 <body>
-  <div class="app">
-    <header>
-      <div class="brand"><div class="logo" aria-hidden="true">LS</div><div>Learning School<small>JOB PREPARATION</small></div></div>
-      <div class="avatar" aria-label="Profile placeholder">শি</div>
-    </header>
-    <main>
-      <section class="welcome">
-        <div><h1>শুভ সকাল, শিক্ষার্থী 👋</h1><p class="sub">আজকের প্রস্তুতিটা শুরু হোক আত্মবিশ্বাসের সাথে।</p></div>
-        <div class="date">হোম · ডেমো স্ক্রিন</div>
-      </section>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="logo" aria-hidden="true">LS</div><div>Learning School<small>LEARN · PRACTICE · SUCCEED</small></div></div>
+    <span class="demo-pill">DEMO V2 · SAMPLE DATA</span>
+  </header>
+
+  <main>
+    <section class="screen active" id="home-screen" aria-labelledby="home-title">
+      <div class="welcome"><div><h1 id="home-title">স্বাগতম, শিক্ষার্থী</h1><p class="sub">লক্ষ্যের পথে আজকের প্রস্তুতি শুরু হোক।</p></div></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="home-search" type="search" placeholder="পরীক্ষা, বিষয় বা প্রশ্ন খুঁজুন..." aria-label="Search demo content"><span aria-hidden="true">↵</span></label>
       <section class="hero">
-        <div>
-          <div class="eyebrow">YOUR NEXT STEP STARTS HERE</div>
-          <h2>লক্ষ্যের পথে<br>প্রতিদিন একটু এগিয়ে যাও।</h2>
-          <p>প্রস্তুতি, অনুশীলন এবং নিজের অগ্রগতি—সবকিছু এক জায়গায় রাখার জন্য একটি সহজ অভিজ্ঞতা।</p>
-          <a class="primary" href="#study">শেখা শুরু করো</a>
-        </div>
-        <div class="hero-note"><span>আজকের লক্ষ্য</span><strong>এক ধাপ এগিয়ে</strong><span>তোমার প্রস্তুতি নিয়মিত রাখো।</span></div>
+        <div><div class="eyebrow">YOUR PREPARATION, YOUR PACE</div><h2>প্রস্তুতিকে দাও<br>নতুন গতি।</h2><p>এক জায়গায় লক্ষ্যভিত্তিক প্রস্তুতি, বিষয়ভিত্তিক অনুশীলন এবং নিজের দক্ষতা যাচাই।</p><button class="btn" type="button" data-go="question-bank">প্রশ্ন অনুশীলন শুরু করুন <span aria-hidden="true">→</span></button></div>
+        <div class="hero-stat"><span>আজকের ফোকাস</span><strong>একটু একটু করে</strong><span>নিয়মিত অনুশীলনই এগিয়ে রাখে।</span></div>
       </section>
-      <div class="section-head" id="study"><h3>তোমার প্রস্তুতি</h3><span class="hint">নমুনা বিভাগ</span></div>
-      <section class="grid" aria-label="Sample study areas">
-        <article class="card"><div class="symbol" aria-hidden="true">ক</div><h4>প্রশ্নব্যাংক</h4><p>বিষয়ভিত্তিক অনুশীলনের জায়গা</p></article>
-        <article class="card"><div class="symbol" aria-hidden="true">✓</div><h4>মডেল পরীক্ষা</h4><p>পরীক্ষার প্রস্তুতি যাচাই</p></article>
-        <article class="card"><div class="symbol" aria-hidden="true">↗</div><h4>ফলাফল</h4><p>নিজের অগ্রগতি দেখো</p></article>
-      </section>
-      <section class="progress">
-        <div class="progress-top"><strong>তোমার অগ্রগতি</strong><span class="hint">ডেমো কনটেন্ট</span></div>
-        <div class="bar" role="img" aria-label="Illustrative progress, not real user data"><span></span></div>
-        <p class="hint">এই অংশটি নমুনা মাত্র; প্রকৃত তথ্য API সংযোগ ও অনুমোদিত ডেটা মডেল পাওয়ার পর যুক্ত হবে।</p>
-      </section>
-    </main>
-    <footer>Learning School · Home Screen UI Sample · Client review required</footer>
-  </div>
+
+      <div class="section-head"><h3>আপনার লক্ষ্য বেছে নিন</h3><small>৬টি প্রস্তুতি বিভাগ</small></div>
+      <div class="category-grid" id="category-grid">
+        <button class="category" type="button" data-go="question-bank" data-search="bcs"><span class="cat-icon">BCS</span><span><strong>বিসিএস</strong><small>প্রিলিমিনারি প্রস্তুতি</small></span></button>
+        <button class="category" type="button" data-go="question-bank" data-search="bank"><span class="cat-icon">৳</span><span><strong>Bank</strong><small>ব্যাংক নিয়োগ পরীক্ষা</small></span></button>
+        <button class="category" type="button" data-go="question-bank" data-search="ntrca"><span class="cat-icon">শি</span><span><strong>NTRCA</strong><small>শিক্ষক নিবন্ধন</small></span></button>
+        <button class="category" type="button" data-go="question-bank" data-search="primary"><span class="cat-icon">প্রা</span><span><strong>Primary</strong><small>প্রাথমিক শিক্ষক নিয়োগ</small></span></button>
+        <button class="category" type="button" data-go="question-bank" data-search="grade"><span class="cat-icon">১১–২০</span><span><strong>১১–২০তম গ্রেড</strong><small>সরকারি নিয়োগ প্রস্তুতি</small></span></button>
+        <button class="category" type="button" data-go="question-bank" data-search="university"><span class="cat-icon">ভর্তি</span><span><strong>বিশ্ববিদ্যালয় ভর্তি</strong><small>ভর্তি পরীক্ষার প্রস্তুতি</small></span></button>
+      </div>
+
+      <div class="section-head"><h3>লাইভ পরীক্ষা</h3><small>সময় নির্ধারিত · নমুনা</small></div>
+      <article class="live-card"><div><span class="live-label"><i class="dot"></i> DEMO LIVE EXAM</span><h3>সাপ্তাহিক প্রস্তুতি যাচাই</h3><p>২৫টি প্রশ্ন · ২০ মিনিট · সকল বিভাগ</p><button class="btn" style="margin-top:12px" type="button" data-go="exam">পরীক্ষায় অংশ নিন</button></div><div class="time-box"><strong>১৯:৩০</strong><small>নমুনা সময়</small></div></article>
+
+      <div class="section-head"><h3>শেখা ও অনুশীলন</h3><small>এক নজরে</small></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="symbol">▤</span><div><h4>Question Bank</h4><p>বিষয় ও টপিক ধরে অনুশীলন করুন।</p></div></article>
+        <article class="feature"><span class="symbol">◷</span><div><h4>Model Test</h4><p>সময় ধরে নিজের প্রস্তুতি যাচাই করুন।</p></div></article>
+        <article class="feature"><span class="symbol">▣</span><div><h4>বিগত সালের প্রশ্ন</h4><p>পূর্ববর্তী পরীক্ষার প্রশ্নের নমুনা দেখুন।</p></div></article>
+      </div>
+
+      <div class="section-head"><h3>আপনার প্রস্তুতির প্যাকেজ</h3><small>নমুনা অফার</small></div>
+      <article class="package"><div class="package-copy"><span class="live-label">LEARNING SCHOOL PLUS</span><h3 style="margin-top:6px">পূর্ণ প্রস্তুতি প্যাকেজ</h3><p>মডেল টেস্ট, বিষয়ভিত্তিক অনুশীলন ও অগ্রগতি পর্যালোচনা।</p><ul><li>সকল নমুনা বিষয়ভিত্তিক প্রশ্ন</li><li>সাপ্তাহিক মডেল টেস্ট</li><li>ফলাফল ও ব্যাখ্যা</li></ul></div><div class="price">৳ ৪৯৯ <small style="display:block;color:var(--muted);font-size:.7rem;font-weight:600">/ নমুনা মাস</small></div><button class="btn outline full" type="button" data-go="question-bank">প্যাকেজ দেখুন</button></article>
+      <div class="notice"><strong>Demo data, not real user data</strong><br>Reference structure only, original design.</div>
+    </section>
+
+    <section class="screen" id="question-bank-screen" aria-labelledby="qb-title">
+      <div class="page-title"><h1 id="qb-title">Question Bank</h1><p>বিষয় বেছে নিয়ে অনুশীলন শুরু করুন। নিচের সব সংখ্যা নমুনা।</p></div>
+      <label class="search"><span aria-hidden="true">⌕</span><input id="subject-search" type="search" placeholder="বিষয়ের নাম লিখে খুঁজুন..." aria-label="Search subjects"></label>
+      <div class="subject-list" id="subject-list">
+        <button class="subject" type="button" data-subject="বাংলা"><span class="subject-left"><span class="cat-icon">অ</span><span><strong>বাংলা</strong><small>ব্যাকরণ ও সাহিত্য</small></span></span><span class="count"><strong>১,২৫০</strong><small>প্রশ্ন · নমুনা ১২</small></span></button>
+        <button class="subject" type="button" data-subject="ইংরেজি"><span class="subject-left"><span class="cat-icon">A</span><span><strong>ইংরেজি</strong><small>Grammar & Vocabulary</small></span></span><span class="count"><strong>১,০৮০</strong><small>প্রশ্ন · নমুনা ১০</small></span></button>
+        <button class="subject" type="button" data-subject="গণিত"><span class="subject-left"><span class="cat-icon">∑</span><span><strong>গণিত</strong><small>পাটিগণিত ও বীজগণিত</small></span></span><span class="count"><strong>৯৬০</strong><small>প্রশ্ন · নমুনা ১০</small></span></button>
+        <button class="subject" type="button" data-subject="সাধারণ জ্ঞান"><span class="subject-left"><span class="cat-icon">◎</span><span><strong>সাধারণ জ্ঞান</strong><small>বাংলাদেশ ও আন্তর্জাতিক</small></span></span><span class="count"><strong>১,৫০০</strong><small>প্রশ্ন · নমুনা ১৫</small></span></button>
+        <button class="subject" type="button" data-subject="বিজ্ঞান"><span class="subject-left"><span class="cat-icon">⚛</span><span><strong>বিজ্ঞান</strong><small>সাধারণ বিজ্ঞান</small></span></span><span class="count"><strong>৭৮০</strong><small>প্রশ্ন · নমুনা ৮</small></span></button>
+        <button class="subject" type="button" data-subject="ICT"><span class="subject-left"><span class="cat-icon">01</span><span><strong>ICT</strong><small>তথ্য ও যোগাযোগ প্রযুক্তি</small></span></span><span class="count"><strong>৬৪০</strong><small>প্রশ্ন · নমুনা ৮</small></span></button>
+      </div>
+      <div class="notice">প্রশ্নের সংখ্যা ও নমুনা সংখ্যা সম্পূর্ণ কাল্পনিক Demo data, not real user data.</div>
+    </section>
+
+    <section class="screen" id="exam-screen" aria-labelledby="exam-title">
+      <div class="exam-wrap">
+        <div class="page-title"><h1 id="exam-title">নমুনা পরীক্ষা</h1><p>একটি উত্তর নির্বাচন করুন, তারপর পরের প্রশ্নে যান।</p></div>
+        <div class="exam-top"><div class="timer"><span aria-hidden="true">◷</span><span id="timer">২০:০০</span></div><span class="q-count">প্রশ্ন <strong id="q-number">১ / ২৫</strong></span></div>
+        <div class="exam-progress"><span id="progress-bar"></span></div>
+        <article class="question-card">
+          <div class="question-tag" id="question-subject">বাংলা · ব্যাকরণ</div>
+          <h2 id="question-text">বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?</h2>
+          <div class="options" id="options">
+            <button class="option" type="button" data-answer="0"><span class="letter">ক</span><span>৫টি</span></button>
+            <button class="option" type="button" data-answer="1"><span class="letter">খ</span><span>৭টি</span></button>
+            <button class="option" type="button" data-answer="2"><span class="letter">গ</span><span>৯টি</span></button>
+            <button class="option" type="button" data-answer="3"><span class="letter">ঘ</span><span>১১টি</span></button>
+          </div>
+          <div class="exam-actions"><small id="answer-hint">একটি উত্তর নির্বাচন করুন।</small><button class="btn" id="next-question" type="button">পরের প্রশ্ন <span aria-hidden="true">→</span></button></div>
+        </article>
+        <div class="notice">এটি ছোট interactive sample set; ২৫ প্রশ্নের কাউন্টারটি পূর্ণ পরীক্ষার demo flow বোঝাতে দেখানো হয়েছে।</div>
+      </div>
+    </section>
+
+    <section class="screen" id="result-screen" aria-labelledby="result-title">
+      <div class="result-card">
+        <div class="result-head"><div class="result-mark" aria-hidden="true">✓</div><h1 id="result-title">পরীক্ষা সম্পন্ন!</h1><p class="muted">নমুনা পরীক্ষার ফলাফল</p><div class="score" id="score">০ / ২৫</div><p class="muted">Demo score · বাস্তব ফলাফল নয়</p></div>
+        <div class="stats"><div class="stat"><strong id="correct-count">০</strong><small>সঠিক</small></div><div class="stat"><strong id="wrong-count">০</strong><small>ভুল / উত্তরহীন</small></div><div class="stat"><strong id="elapsed-time">০৮:৩২</strong><small>সময়</small></div></div>
+        <button class="btn full" style="margin-top:20px" id="show-explanation" type="button">ব্যাখ্যা দেখুন</button>
+        <div class="explanation" id="explanation"><strong>নমুনা ব্যাখ্যা</strong><p style="margin-top:7px">বাংলা ভাষায় মৌলিক স্বরধ্বনি ৭টি: অ, আ, ই, উ, এ, অ্যা ও ও। এই প্রশ্ন ও ব্যাখ্যা শুধু Demo interaction দেখানোর জন্য তৈরি।</p></div>
+        <button class="btn secondary full" style="margin-top:12px" type="button" data-go="home">হোমে ফিরে যান</button>
+        <div class="notice">Demo data, not real user data</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>Learning School · Clickable Demo v2 · Reference structure only, original design.</footer>
+</div>
+
+<nav class="bottom-nav" aria-label="Main navigation">
+  <button class="nav-btn active" type="button" data-screen="home"><span class="nav-icon">⌂</span><span>HOME</span></button>
+  <button class="nav-btn" type="button" data-screen="question-bank"><span class="nav-icon">▤</span><span>QUESTION BANK</span></button>
+  <button class="nav-btn" type="button" data-screen="exam"><span class="nav-icon">✓</span><span>EXAM</span></button>
+  <button class="nav-btn" type="button" data-screen="result"><span class="nav-icon">▥</span><span>RESULT</span></button>
+</nav>
+
+<script>
+(function(){
+  const screens = ['home','question-bank','exam','result'];
+  const navButtons = Array.from(document.querySelectorAll('.nav-btn'));
+  const questions = [
+    {subject:'বাংলা · ব্যাকরণ',text:'বাংলা ভাষায় মৌলিক স্বরধ্বনি কয়টি?',options:['৫টি','৭টি','৯টি','১১টি'],answer:1,explain:'বাংলা ভাষায় মৌলিক স্বরধ্বনি ৭টি: অ, আ, ই, উ, এ, অ্যা ও ও।'},
+    {subject:'ইংরেজি · Grammar',text:'Choose the correct plural form of “Child”.',options:['Childs','Childes','Children','Childrens'],answer:2,explain:'“Children” হলো “Child”-এর irregular plural form।'},
+    {subject:'গণিত · পাটিগণিত',text:'২০০-এর ১৫% কত?',options:['২০','২৫','৩০','৩৫'],answer:2,explain:'২০০ × ১৫ ÷ ১০০ = ৩০।'}
+  ];
+  let current = 0, selected = null, correct = 0, wrong = 0, remaining = 1200, timerId = null, startedAt = 0, elapsed = 0;
+  function showScreen(name){
+    if(!screens.includes(name)) return;
+    screens.forEach(s=>document.getElementById(s+'-screen').classList.toggle('active',s===name));
+    navButtons.forEach(b=>b.classList.toggle('active',b.dataset.screen===name));
+    window.scrollTo({top:0,behavior:'smooth'});
+    if(name==='exam' && !timerId) startTimer();
+  }
+  function startTimer(){
+    if(!startedAt) startedAt=Date.now();
+    timerId=setInterval(()=>{
+      remaining=Math.max(0,remaining-1);
+      const m=String(Math.floor(remaining/60)).padStart(2,'0');
+      const s=String(remaining%60).padStart(2,'0');
+      document.getElementById('timer').textContent=m+':'+s;
+      if(remaining===0) finishExam();
+    },1000);
+  }
+  function renderQuestion(){
+    const q=questions[current % questions.length];
+    selected=null;
+    document.getElementById('q-number').textContent=(current+1)+' / ২৫';
+    document.getElementById('question-subject').textContent=q.subject;
+    document.getElementById('question-text').textContent=q.text;
+    document.getElementById('progress-bar').style.width=((current+1)/25*100)+'%';
+    document.getElementById('answer-hint').textContent='একটি উত্তর নির্বাচন করুন।';
+    document.getElementById('options').innerHTML=q.options.map((o,i)=>'<button class="option" type="button" data-answer="'+i+'"><span class="letter">'+['ক','খ','গ','ঘ'][i]+'</span><span>'+o+'</span></button>').join('');
+    document.querySelectorAll('.option').forEach(btn=>btn.addEventListener('click',()=>{
+      selected=Number(btn.dataset.answer);
+      document.querySelectorAll('.option').forEach(x=>x.classList.toggle('selected',x===btn));
+      document.getElementById('answer-hint').textContent='উত্তর নির্বাচন করা হয়েছে।';
+    }));
+    document.getElementById('next-question').textContent=current===24?'ফলাফল দেখুন':'পরের প্রশ্ন →';
+  }
+  function finishExam(){
+    if(timerId){clearInterval(timerId);timerId=null;}
+    elapsed=startedAt?Math.floor((Date.now()-startedAt)/1000):0;
+    const attemptedCorrect=correct+(selected!==null && selected===questions[current%questions.length].answer?1:0);
+    const totalCorrect=Math.min(25,attemptedCorrect);
+    const mm=String(Math.floor(elapsed/60)).padStart(2,'0'), ss=String(elapsed%60).padStart(2,'0');
+    document.getElementById('score').textContent=totalCorrect+' / ২৫';
+    document.getElementById('correct-count').textContent=totalCorrect;
+    document.getElementById('wrong-count').textContent=25-totalCorrect;
+    document.getElementById('elapsed-time').textContent=mm+':'+ss;
+    document.getElementById('explanation').classList.remove('show');
+    showScreen('result');
+  }
+  navButtons.forEach(btn=>btn.addEventListener('click',()=>showScreen(btn.dataset.screen)));
+  document.querySelectorAll('[data-go]').forEach(btn=>btn.addEventListener('click',()=>showScreen(btn.dataset.go)));
+  document.getElementById('options').addEventListener('click',e=>{
+    const btn=e.target.closest('[data-answer]');
+    if(!btn) return;
+    selected=Number(btn.dataset.answer);
+    document.querySelectorAll('.option').forEach(x=>x.classList.toggle('selected',x===btn));
+    document.getElementById('answer-hint').textContent='উত্তর নির্বাচন করা হয়েছে।';
+  });
+  document.getElementById('next-question').addEventListener('click',()=>{
+    if(selected===null){document.getElementById('answer-hint').textContent='পরের প্রশ্নে যেতে একটি উত্তর নির্বাচন করুন।';return;}
+    if(selected===questions[current%questions.length].answer) correct++; else wrong++;
+    if(current===24){finishExam();return;}
+    current++;renderQuestion();
+  });
+  document.getElementById('show-explanation').addEventListener('click',()=>{
+    document.getElementById('explanation').classList.toggle('show');
+    document.getElementById('show-explanation').textContent=document.getElementById('explanation').classList.contains('show')?'ব্যাখ্যা লুকান':'ব্যাখ্যা দেখুন';
+  });
+  document.getElementById('subject-search').addEventListener('input',e=>{
+    const q=e.target.value.trim().toLowerCase();
+    document.querySelectorAll('#subject-list .subject').forEach(card=>card.hidden=!card.dataset.subject.toLowerCase().includes(q));
+  });
+  document.getElementById('home-search').addEventListener('input',e=>{
+    const q=e.target.value.trim().toLowerCase();
+    document.querySelectorAll('#category-grid .category').forEach(card=>card.hidden=!(card.textContent+' '+card.dataset.search).toLowerCase().includes(q));
+  });
+  document.querySelectorAll('#subject-list .subject').forEach(card=>card.addEventListener('click',()=>{current=0;correct=0;wrong=0;remaining=1200;startedAt=0;renderQuestion();showScreen('exam');}));
+  renderQuestion();
+})();
+</script>
 </body>
 </html>
