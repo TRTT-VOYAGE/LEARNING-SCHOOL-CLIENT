@@ -542,6 +542,8 @@ private fun ResultStatCard(
 
 @Composable
 private fun BookStoreScreen(modifier: Modifier = Modifier) {
+    var purchaseNotice by rememberSaveable { mutableStateOf<String?>(null) }
+
     Column(
         modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
@@ -600,8 +602,30 @@ private fun BookStoreScreen(modifier: Modifier = Modifier) {
                         Text(book.description, color = Color(0xFF5E6B7D), fontSize = 13.sp)
                         Text(book.demoPrice, color = BrandBlue, fontSize = 13.sp,
                             fontWeight = FontWeight.Bold)
+                        Button(
+                            onClick = {
+                                purchaseNotice = "${book.title}: এটি Demo App। এখনো অর্ডার বা পেমেন্ট চালু নেই।"
+                            },
+                            colors = ButtonDefaults.buttonColors(containerColor = BrandGreen)
+                        ) {
+                            Text("কিনুন")
+                        }
                     }
                 }
+            }
+        }
+        purchaseNotice?.let { notice ->
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFFE8F6EF))
+            ) {
+                Text(
+                    notice,
+                    modifier = Modifier.padding(14.dp),
+                    color = BrandGreen,
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.SemiBold
+                )
             }
         }
         Text(
