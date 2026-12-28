@@ -9,13 +9,15 @@ This Android project is isolated under `06-android-demo/`. The existing browser 
 
 ## Current milestone
 
-Step 1 provides:
+Step 1 and Step 2 provide:
 - Android Gradle project configuration.
 - Kotlin/Compose application entry point.
 - Home screen with today's free sample MCQ.
 - Live Exam and Book Store entry buttons.
 - Four-item bottom navigation (Home, Question, Exam, Book).
-- Placeholder destinations for the next implementation steps.
+- Working Question Bank with BCS, Bank and Primary category filters.
+- Three demo questions per category, with answer reveal and short explanations.
+- Placeholder destinations for the Exam and Book Store implementation steps.
 
 No network calls, credentials, WordPress endpoints, or WooCommerce integration are included.
 
@@ -48,7 +50,7 @@ Future Kotlin packages will be added under the same application namespace:
 - `data/model/` — typed demo/API models.
 - `data/repository/` — repository interfaces and demo implementations.
 - `navigation/` — app navigation.
-- `ui/screens/` — Home, Question Bank, Exam, Result and Book Store.
+- `ui/screens/` — Home, Question Bank, Exam, Result and Book Store (screens are being added incrementally).
 - `ui/theme/` — shared theme and design tokens.
 
 ## Open in Android Studio
