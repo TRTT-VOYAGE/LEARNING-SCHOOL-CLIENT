@@ -162,7 +162,7 @@ private fun HomeScreen(
                     OutlinedButton(onClick = { selectedAnswer = index },
                         modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {
                         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                            Text("\${index + 1}.", fontWeight = FontWeight.Bold)
+                            Text("${index + 1}.", fontWeight = FontWeight.Bold)
                             Spacer(Modifier.weight(1f))
                             Text(option, color = if (isSelected) BrandBlue else Ink,
                                 fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal)
@@ -217,7 +217,7 @@ private fun QuestionBankScreen(modifier: Modifier = Modifier) {
                     Text("$selectedCategory প্রস্তুতি", color = BrandBlue, fontSize = 17.sp, fontWeight = FontWeight.Bold)
                     Text("Demo অনুশীলনী প্রশ্ন", color = Color(0xFF5E6B7D), fontSize = 13.sp)
                 }
-                Text("\${visibleQuestions.size}টি", color = BrandGreen, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                Text("${visibleQuestions.size}টি", color = BrandGreen, fontSize = 18.sp, fontWeight = FontWeight.Bold)
             }
         }
         visibleQuestions.forEachIndexed { index, question -> QuestionCard(index + 1, question) }
@@ -239,7 +239,7 @@ private fun QuestionCard(number: Int, question: DemoQuestion) {
             Text(question.question, color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Bold)
             question.options.forEachIndexed { index, option ->
                 Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
-                    Text("\${'ক' + index}.", color = BrandBlue, fontWeight = FontWeight.Bold)
+                    Text("${'ক' + index}.", color = BrandBlue, fontWeight = FontWeight.Bold)
                     Text(option, color = Ink, modifier = Modifier.padding(start = 9.dp), fontSize = 14.sp)
                 }
             }
@@ -249,7 +249,7 @@ private fun QuestionCard(number: Int, question: DemoQuestion) {
             }
             if (answerVisible) Column(Modifier.fillMaxWidth().padding(10.dp),
                 verticalArrangement = Arrangement.spacedBy(5.dp)) {
-                Text("সঠিক উত্তর: \${question.options[question.answerIndex]}",
+                Text("সঠিক উত্তর: ${question.options[question.answerIndex]}",
                     color = BrandGreen, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                 Text(question.explanation, color = Color(0xFF5E6B7D), fontSize = 13.sp)
             }
