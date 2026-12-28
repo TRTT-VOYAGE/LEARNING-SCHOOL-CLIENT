@@ -69,3 +69,18 @@ The current Student/Admin login controls are demo navigation only. They do not a
 - [ ] Owner approves production deployment separately.
 
 **Status:** Architecture preparation only. No live API or production connection is present.
+
+
+## 7. Workflow and automation service seam
+
+The browser Workflow Studio currently stores local rules and simulation history in a separate localStorage namespace. For a live service, introduce a server-side Workflow API and worker boundary rather than running arbitrary actions in the browser.
+
+Conceptual contracts to confirm and version:
+- Workflow definition: tenant/workspace ID, name, trigger type, condition DSL version, allowlisted action, enabled state, creator and timestamps.
+- Event envelope: event ID, tenant/workspace ID, event type, schema version, occurred-at timestamp and validated minimal payload.
+- Execution: workflow ID/version, event ID, idempotency key, matched condition, action result, attempt count, status and timestamps.
+- Audit: actor/service identity, requested action, authorization decision, approval reference, before/after summary and correlation ID.
+
+Production requirements: authenticated event ingress, tenant isolation, schema validation, idempotent queue processing, retry/backoff, dead-letter queue, rate limits, per-action authorization, human approval for sensitive actions, immutable audit retention and operator kill switch. Do not execute arbitrary code or allow the client to choose privileged server actions.
+
+The current browser simulator is not connected to any of these services. It is an interaction prototype and a contract-design aid only.

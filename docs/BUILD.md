@@ -13,7 +13,7 @@ The Python builder validates the HTML shell, required assets, responsive metadat
 
 ## Continuous integration
 
-GitHub Actions checks JavaScript syntax with Node.js 22, runs the Python build, and uploads dist/ as a short-lived artifact. This is validation and packaging, not an automatic production deployment.
+GitHub Actions checks all browser JavaScript syntax with Node.js 22, runs the workflow-engine unit tests, runs the Python build, and uploads dist/ as a short-lived artifact. This is validation and packaging, not an automatic production deployment.
 
 ## Demo data and persistence
 
