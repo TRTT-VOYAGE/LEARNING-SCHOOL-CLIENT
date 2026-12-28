@@ -1,17 +1,17 @@
-# Home Screen UI Sample
+# Learning School — Student App & SaaS Boss Demo
 
-## Milestone
-This folder contains the first reviewable Home Screen sample only.
+Open the root GitHub Pages preview or this folder's index.html to inspect the browser demo.
 
-Open `index.html` in a browser to inspect the responsive static prototype.
+## Included
+- Student Home and six preparation categories.
+- Searchable subject/chapter Question Bank; clicking a chapter starts practice.
+- Live Practice, Model Test and Free Exam flows with timer, previous/next navigation, progress, automatic submission and calculated results with explanations.
+- Student progress, profile and fictional leaderboard.
+- SaaS Boss Admin: dashboard, searchable fictional student list, question authoring, exam/package creation, category/subject/chapter management, package assignment and subject performance report.
 
-## Status
-- Visual sample: prepared for client review.
-- Final design: pending client feedback.
-- Logo: pending client.
-- Category / feature list: pending client.
-- Backend, authentication and API: not implemented.
-- Production readiness: not claimed.
+Admin-created demo content is shared with the Student App through localStorage in the same browser profile. Use Reset Demo Data in Admin to restore the fictional seed records.
 
-## Notes
-The sample uses placeholder labels and illustrative counts only. Replace them after the client confirms the Home Screen category and feature list. No third-party product assets or copied UI source are included.
+## Important boundary
+This is a functional local browser demo, not a production SaaS app. Login is a role-navigation mock only. No secure authentication, API, WordPress integration, database service, payment system, real learner data or multi-device sync is present. See docs/LIVE-ARCHITECTURE.md before planning live integration.
+
+Every sample is labeled Demo data, not real user data. Original design by TRTT VOYAGE.
