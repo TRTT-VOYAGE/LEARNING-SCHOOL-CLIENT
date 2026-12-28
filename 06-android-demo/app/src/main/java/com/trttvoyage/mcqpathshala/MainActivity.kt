@@ -157,7 +157,7 @@ private fun HomeScreen(
     onOpenExam: () -> Unit,
     onOpenBooks: () -> Unit
 ) {
-    var selectedAnswer by remember { mutableStateOf<Int?>(null) }
+    var selectedAnswer by rememberSaveable { mutableStateOf<Int?>(null) }
     val options = listOf("শাপলা", "গোলাপ", "বেলি", "জবা")
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -297,7 +297,7 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
     var selectedOption by rememberSaveable { mutableIntStateOf(-1) }
     var remainingSeconds by rememberSaveable { mutableIntStateOf(600) }
     var isFinished by rememberSaveable { mutableStateOf(false) }
-    var answers by remember { mutableStateOf(List<Int?>(10) { null }) }
+    var answers by rememberSaveable { mutableStateOf(List<Int?>(10) { null }) }
 
     LaunchedEffect(isFinished) {
         while (!isFinished && remainingSeconds > 0) {
