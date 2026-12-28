@@ -20,7 +20,8 @@ Steps 1–5 provide:
 - Timed MCQ Exam with 10 questions, four options per question, a 10-minute countdown and Next navigation.
 - Detailed Result screen with score, percentage, correct/wrong/unanswered counts, elapsed time and per-question answer explanations.
 - Restart action to take the demo exam again.
-- Book Store with six illustrative demo book cards, categories, descriptions and clearly labelled sample prices.
+- Bottom-navigation state preservation so changing tabs does not discard the current screen's saveable selections and progress.
+- Book Store with six illustrative demo book cards, categories, descriptions, clearly labelled sample prices, and a “কিনুন” button that only explains demo ordering is inactive.
 - Book Store explicitly has no purchase, order, payment or backend functionality.
 
 No network calls, credentials, WordPress endpoints, or WooCommerce integration are included.
