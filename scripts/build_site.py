@@ -5,10 +5,12 @@ from __future__ import annotations
 from html.parser import HTMLParser
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "index.html"
+GOVERNANCE_SOURCE = ROOT / "workspace-governance.html"
 ASSETS = ROOT / "assets"
 OUTPUT = ROOT / "dist"
 
@@ -48,47 +50,81 @@ class SiteValidator(HTMLParser):
             self.ids.add(element_id)
 
 
-def main() -> int:
-    if not SOURCE.is_file():
-        print("FAIL: root index.html is missing", file=sys.stderr)
-        return 1
-    if not ASSETS.is_dir():
-        print("FAIL: assets directory is missing", file=sys.stderr)
-        return 1
-
-    source = SOURCE.read_text(encoding="utf-8")
+def validate_page(path: Path, label: str) -> bool:
+    if not path.is_file():
+        print(f"FAIL: {label} is missing", file=sys.stderr)
+        return False
     parser = SiteValidator()
     try:
-        parser.feed(source)
+        parser.feed(path.read_text(encoding="utf-8"))
         parser.close()
     except Exception as exc:
-        print(f"FAIL: HTML parsing error: {exc}", file=sys.stderr)
-        return 1
-
+        print(f"FAIL: {label} HTML parsing error: {exc}", file=sys.stderr)
+        return False
     checks = {
-        "document language": bool(parser.lang),
-        "page title": parser.title > 0,
-        "main heading": parser.h1 > 0,
-        "main landmark": parser.main > 0,
-        "responsive viewport": parser.viewport,
-        "no duplicate IDs": not parser.errors,
-        "all referenced assets exist": all((ROOT / ref).is_file() for ref in parser.references),
-        "application stylesheet exists": (ASSETS / "app.css").is_file(),
-        "application script exists": (ASSETS / "app.js").is_file(),
+        f"{label} document language": bool(parser.lang),
+        f"{label} page title": parser.title > 0,
+        f"{label} main heading": parser.h1 > 0,
+        f"{label} main landmark": parser.main > 0,
+        f"{label} responsive viewport": parser.viewport,
+        f"{label} no duplicate IDs": not parser.errors,
+        f"{label} referenced assets exist": all((ROOT / ref).is_file() for ref in parser.references),
     }
     for name, passed in checks.items():
         print(f'{"PASS" if passed else "FAIL"}: {name}')
     for error in parser.errors:
         print(f"ERROR: {error}", file=sys.stderr)
-    if not all(checks.values()):
-        return 1
+    return all(checks.values())
 
+
+def run_node_checks() -> bool:
+    commands = [
+        ["node", "--check", str(ASSETS / "app.js")],
+        ["node", "--check", str(ASSETS / "workspace-governance.js")],
+        ["node", "--check", str(ASSETS / "workspace-governance-ui.js")],
+        ["node", "--test", str(ROOT / "tests" / "workspace-governance.test.js")],
+    ]
+    for command in commands:
+        try:
+            result = subprocess.run(command, cwd=ROOT, check=False, text=True, capture_output=True)
+        except FileNotFoundError:
+            print("NOT TESTED: Node.js is unavailable; install Node.js 22 to run JavaScript checks")
+            return False
+        print(f"COMMAND: {' '.join(command)}")
+        if result.stdout:
+            print(result.stdout.rstrip())
+        if result.stderr:
+            print(result.stderr.rstrip(), file=sys.stderr)
+        if result.returncode != 0:
+            print(f"FAIL: command exited {result.returncode}", file=sys.stderr)
+            return False
+    print("PASS: JavaScript syntax and workspace governance tests")
+    return True
+
+
+def main() -> int:
+    if not ASSETS.is_dir():
+        print("FAIL: assets directory is missing", file=sys.stderr)
+        return 1
+    pages_ok = validate_page(SOURCE, "main site") and validate_page(GOVERNANCE_SOURCE, "workspace governance")
+    checks = {
+        "application stylesheet exists": (ASSETS / "app.css").is_file(),
+        "application script exists": (ASSETS / "app.js").is_file(),
+        "workspace governance stylesheet exists": (ASSETS / "workspace-governance.css").is_file(),
+        "workspace governance script exists": (ASSETS / "workspace-governance.js").is_file(),
+        "workspace governance UI script exists": (ASSETS / "workspace-governance-ui.js").is_file(),
+    }
+    for name, passed in checks.items():
+        print(f'{"PASS" if passed else "FAIL"}: {name}')
+    if not pages_ok or not all(checks.values()) or not run_node_checks():
+        return 1
     if OUTPUT.exists():
         shutil.rmtree(OUTPUT)
     OUTPUT.mkdir(parents=True)
     shutil.copy2(SOURCE, OUTPUT / "index.html")
+    shutil.copy2(GOVERNANCE_SOURCE, OUTPUT / "workspace-governance.html")
     shutil.copytree(ASSETS, OUTPUT / "assets")
-    print("PASS: built dist/index.html and dist/assets/")
+    print("PASS: built dist/index.html, dist/workspace-governance.html and dist/assets/")
     return 0
 
 
