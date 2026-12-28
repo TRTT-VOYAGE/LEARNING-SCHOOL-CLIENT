@@ -150,6 +150,6 @@ $('#assign-package-form').addEventListener('submit',e=>{e.preventDefault();const
 $('#reset-demo').addEventListener('click',()=>{if(confirm('সব demo পরিবর্তন মুছে নমুনা ডেটা আগের অবস্থায় ফেরাবেন?')){localStorage.removeItem(KEY);data=structuredClone(seed);save();renderAdmin();renderHome();renderBank();alert('Demo data reset হয়েছে।')}});
 $('#add-student').addEventListener('click',()=>{const name=prompt('নমুনা শিক্ষার্থীর নাম?');if(!name)return;const email=prompt('নমুনা email?','new.student@example.test')||'new.student@example.test';data.students.push({id:uid('u'),name,email,packageId:''});save();renderAdmin()});
 $('#student-login-link').addEventListener('click',()=>{role='student';showLogin()});$('#admin-login-link').addEventListener('click',()=>{role='admin';showLogin()});
-$('#home-category-search').addEventListener('click',()=>searchAll($('#home-search').value));
+
 renderHome();renderBank();renderExams();renderProgress();renderProfile();enter('student');
 })();
