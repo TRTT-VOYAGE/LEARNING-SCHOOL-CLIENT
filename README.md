@@ -1,85 +1,50 @@
-# TRTT Voyage — Repository Placeholder / Pending Classification
+# Learning School — Job Preparation App
 
+**Client project:** Learning School Job Preparation App  
+**Repository:** `TRTT-VOYAGE/LEARNING-SCHOOL-CLIENT`  
+**Human Owner:** ABU TAHER  
+**Status:** Initial Home Screen sample merged; client review and inputs pending.
 
+> BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
-> **DIAMOND KING ASSISTANT** — AI Collaborator in the TRTT Voyage ecosystem.
->
-> **Human Owner:** ABU TAHER · **AI Collaborator:** DIAMOND KING ASSISTANT
->
-> Human-led, AI-assisted, GitHub-verifiable. The Owner retains review and merge authority; repository changes must remain within authorized scope and supported by verifiable evidence.
->
-> [Collaboration charter](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE/pull/637)
-This repository currently contains three tracked documentation files: this README, `.github/TRTT-SOVEREIGN-CORE.md`, and `archive/README-original-2026-11-27.md`. The inspected default-branch tree contains no application source files, workflow definitions, or deployment configuration. The archived README is a preserved text record, not an application entry point. This inventory was checked on 21 December 2026.
+## Project goal
+Build a job-preparation learning app for Learning School. The initial product direction is simple, clean, professional and premium, using red, white and black. The experience should be accessible and comfortable for long study sessions.
 
-## Project Identity
+## First milestone
+The first milestone is a reviewable Home Screen UI sample only. The sample is available in [03-design-sample](03-design-sample/README.md). It is not a production app, and its placeholder labels and progress are not live student data.
 
-- **Owner:** Engr. Abu Taher
-- **Brand:** TRTT Voyage — From Vision to Global Brand! Explore Beyond. Discover Everything.
-- **Official website:** https://www.trttvoyage.com
-- **Canonical TRTT website/app source:** https://github.com/Cocvghuj/Cocvghuj-trtt-news-bot
+## Client's existing systems
+The client has reported:
+- An existing WordPress website.
+- An existing database and question bank.
+- An expectation that the app connects through an API.
+- A shared Admin Panel for the website and app.
 
-## Current Status
+No API endpoint, schema, authentication method, credential, or production connection has been supplied or implemented. See [04-api-notes](04-api-notes/README.md).
 
-- **Purpose:** NOT VERIFIED
-- **Application code:** NOT FOUND in the inspected repository contents
-- **Deployment URL:** NOT VERIFIED
-- **Relationship to the canonical TRTT website repository:** NOT VERIFIED
+## Project folders
+- [01-brief](01-brief/README.md) — full brief and scope.
+- [02-reference](02-reference/README.md) — reference products and UX review notes.
+- [03-design-sample](03-design-sample/README.md) — first Home Screen sample.
+- [04-api-notes](04-api-notes/README.md) — existing-system and API discovery notes.
+- [05-meeting-notes](05-meeting-notes/2026-12-28.md) — client update and pending inputs.
 
-Do not use this repository as the production source or as proof of a working deployment until its purpose and contents are confirmed.
+## Waiting from client
+- Logo.
+- Home Screen category list.
+- Home Screen feature list.
+- Sanitized API documentation for a later integration phase.
 
-## Next Safe Step
+## Working rules
+- Preserve the client's existing WordPress website and data; do not make unapproved production changes.
+- Never commit API keys, passwords, access tokens, database exports or real student records.
+- Do not invent API contracts or claim untested integration.
+- Keep work on feature branches and use pull requests.
+- Owner review and merge are required.
+- First product, then budget.
 
-Classify the repository before adding code or connecting it to a workflow. Keep production website development in the canonical repository linked above unless the Owner explicitly approves a different architecture.
+## Current evidence
+- Initial Home Screen sample and project brief: [PR #12](https://github.com/TRTT-VOYAGE/LEARNING-SCHOOL-CLIENT/pull/12), merged 28 December 2026.
+- Client review, final visual approval and API integration: pending.
 
-## Security
-
-Never commit API keys, access tokens, passwords, private contact details, or account recovery information.
-
----
-
-**TRTT Voyage · ONE TEAM. ONE VISION. ONE JOURNEY.**
-
----
-
-## TRTT Voyage Cosmic GitOps Crown
-
-<p align="center"><a href="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/TRTT%20Voyage_%20Cosmic%20GitOps%20Crown.png" alt="TRTT Voyage Cosmic GitOps Crown" width="720" /></a></p>
-
-**TRTT Voyage — Brotherhood • Vision • Innovation • Truth**  
 **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
-
-### Six Operational Hubs
-
-| Hub | Canonical repository | Responsibility |
-|---|---|---|
-| Governance | [TheRules](https://github.com/TRTT-VOYAGE/TheRules) | Owner authority, repository policy, privacy, security and evidence |
-| AI Factory / GitOps | [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS) | Repository orchestration, quality gates, tests and PR preparation |
-| CRM Product | [TRTT CLIENTFLOW](https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW) | Independent CRM product source, workflows and data boundaries |
-| Publishing | [TRTT Voyage Publishing Website](https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website) | Editorial, SEO and publishing workflow |
-| Blogger Theme | [TRTT Blogger Theme Design](https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER) | Blogger XML, visual system and publishing presentation |
-| Registry / Discovery | [GitHub SEO Spider Web](https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-) | Public repository catalogue and verified discovery links |
-
-These are portfolio navigation links only. They do not prove runtime integration, shared data, deployment or automated execution. This repository retains its own purpose, source history, licence, technical boundaries and maintenance status.
-
----
-
-## Six-Hub README Image Gallery
-
-Each image is the official visual asset used by that hub's own README. Select an image to open the corresponding repository README. These are README artwork previews, not full-page screenshots or proof of a technical integration.
-
-<div align="center">
-<table>
-<tr>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TheRules/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/TheRules/main/assets/brand/trtt-voyage-the-rules-banner.svg" alt="TheRules — Governance README" width="180"></a><br><sub>GOVERNANCE · TheRules</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/01-sovereign-ai-os.svg" alt="DR-DK Sovereign AI OS — Factory README" width="180"></a><br><sub>FACTORY · DR-DK SOVEREIGN AI OS</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-CLIENTFLOW/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/02-clientflow.svg" alt="TRTT ClientFlow — CRM Product README" width="180"></a><br><sub>CRM PRODUCT · TRTT-CLIENTFLOW</sub></td>
-</tr>
-<tr>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTT-Voyage-Publishing-Website/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/03-publishing.svg" alt="TRTT Voyage Publishing — Publishing README" width="180"></a><br><sub>PUBLISHING · TRTT Voyage Publishing</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/TRTTVOYAG-BLOG-THEME-DESIGH-TEST-AND-DAILY-UPDATE-CENTER/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/04-blogger-theme.svg" alt="Blogger Theme Design Center — Presentation README" width="180"></a><br><sub>BLOGGER THEME · DESIGN CENTER</sub></td>
-<td align="center"><a href="https://github.com/TRTT-VOYAGE/GitHub-SEO-Spider-Web-/blob/main/README.md"><img src="https://raw.githubusercontent.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS/main/assets/brand/hub-identities/05-github-seo-spider-web.svg" alt="GitHub SEO Spider Web — Discovery README" width="180"></a><br><sub>DISCOVERY · GITHUB SEO SPIDER WEB</sub></td>
-</tr>
-</table>
-</div>
-
-> **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
