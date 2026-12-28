@@ -44,24 +44,50 @@ private val BrandGreen = Color(0xFF159B65)
 private val PageBackground = Color(0xFFF4F7FB)
 private val Ink = Color(0xFF172235)
 
+private data class DemoQuestion(
+    val id: Int,
+    val category: String,
+    val subject: String,
+    val question: String,
+    val options: List<String>,
+    val answerIndex: Int,
+    val explanation: String
+)
+
+private val questionCategories = listOf("BCS", "Bank", "Primary")
+
+private val demoQuestions = listOf(
+    DemoQuestion(1, "BCS", "বাংলাদেশ বিষয়াবলি", "বাংলাদেশের জাতীয় ফুল কোনটি?",
+        listOf("গোলাপ", "শাপলা", "বেলি", "জবা"), 1, "শাপলা বাংলাদেশের জাতীয় ফুল।"),
+    DemoQuestion(2, "BCS", "বাংলা সাহিত্য", "‘বিষাদ-সিন্ধু’ গ্রন্থের রচয়িতা কে?",
+        listOf("মীর মশাররফ হোসেন", "বঙ্কিমচন্দ্র চট্টোপাধ্যায়", "কাজী নজরুল ইসলাম", "শরৎচন্দ্র চট্টোপাধ্যায়"), 0,
+        "‘বিষাদ-সিন্ধু’ মীর মশাররফ হোসেনের একটি বিখ্যাত উপন্যাস।"),
+    DemoQuestion(3, "BCS", "সাধারণ বিজ্ঞান", "পানির রাসায়নিক সংকেত কী?",
+        listOf("CO₂", "O₂", "H₂O", "NaCl"), 2, "পানির একটি অণুতে দুটি হাইড্রোজেন ও একটি অক্সিজেন পরমাণু থাকে।"),
+    DemoQuestion(4, "Bank", "গণিত", "২০০-এর ১৫% কত?",
+        listOf("১৫", "২০", "২৫", "৩০"), 3, "২০০ × ১৫ ÷ ১০০ = ৩০।"),
+    DemoQuestion(5, "Bank", "English", "Choose the correct plural form of “child”.",
+        listOf("Childs", "Childes", "Children", "Childrens"), 2, "The irregular plural of “child” is “children”."),
+    DemoQuestion(6, "Bank", "কম্পিউটার", "CPU-এর পূর্ণরূপ কী?",
+        listOf("Central Processing Unit", "Computer Personal Unit", "Central Program Utility", "Control Processing User"), 0,
+        "CPU-এর পূর্ণরূপ Central Processing Unit।"),
+    DemoQuestion(7, "Primary", "বাংলা", "বাংলা বর্ণমালায় স্বরবর্ণ কয়টি?",
+        listOf("৭টি", "৯টি", "১১টি", "১২টি"), 2, "প্রচলিত বাংলা বর্ণমালায় স্বরবর্ণ ১১টি।"),
+    DemoQuestion(8, "Primary", "গণিত", "৫ × ৬ = কত?",
+        listOf("২৫", "৩০", "৩৫", "৪০"), 1, "৫-এর ৬ গুণফল ৩০।"),
+    DemoQuestion(9, "Primary", "পরিবেশ", "গাছের খাদ্য তৈরির প্রক্রিয়ার নাম কী?",
+        listOf("শ্বসন", "বাষ্পীভবন", "সালোকসংশ্লেষণ", "পরাগায়ন"), 2,
+        "সূর্যালোকের সাহায্যে উদ্ভিদ খাদ্য তৈরি করে; এ প্রক্রিয়াকে সালোকসংশ্লেষণ বলে।")
+)
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
         setContent {
-            val colors = lightColorScheme(
-                primary = BrandBlue,
-                secondary = BrandGreen,
-                background = PageBackground,
-                surface = Color.White,
-                onPrimary = Color.White,
-                onBackground = Ink,
-                onSurface = Ink
-            )
-
-            MaterialTheme(colorScheme = colors) {
-                MCQPathshalaApp()
-            }
+            MaterialTheme(colorScheme = lightColorScheme(
+                primary = BrandBlue, secondary = BrandGreen, background = PageBackground,
+                surface = Color.White, onPrimary = Color.White, onBackground = Ink, onSurface = Ink
+            )) { MCQPathshalaApp() }
         }
     }
 }
@@ -69,50 +95,30 @@ class MainActivity : ComponentActivity() {
 @Composable
 private fun MCQPathshalaApp() {
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
-
     val tabLabels = listOf("Home", "Question", "Exam", "Book")
     val tabSymbols = listOf("⌂", "▤", "◷", "▣")
-
     Scaffold(
         containerColor = PageBackground,
         bottomBar = {
             NavigationBar(containerColor = Color.White) {
                 tabLabels.forEachIndexed { index, label ->
-                    NavigationBarItem(
-                        selected = selectedTab == index,
+                    NavigationBarItem(selected = selectedTab == index,
                         onClick = { selectedTab = index },
-                        icon = { Text(text = tabSymbols[index], fontSize = 20.sp) },
-                        label = { Text(text = label, fontSize = 12.sp) }
-                    )
+                        icon = { Text(tabSymbols[index], fontSize = 20.sp) },
+                        label = { Text(label, fontSize = 12.sp) })
                 }
             }
         }
     ) { innerPadding ->
         when (selectedTab) {
-            0 -> HomeScreen(
-                modifier = Modifier.padding(innerPadding),
+            0 -> HomeScreen(Modifier.padding(innerPadding),
                 onOpenQuestions = { selectedTab = 1 },
-                onOpenExam = { selectedTab = 2 },
-                onOpenBooks = { selectedTab = 3 }
-            )
-
-            1 -> ComingSoonScreen(
-                modifier = Modifier.padding(innerPadding),
-                title = "Question Bank",
-                description = "BCS, Bank ও Primary প্রশ্নের বিভাগ পরের ধাপে যোগ হবে।"
-            )
-
-            2 -> ComingSoonScreen(
-                modifier = Modifier.padding(innerPadding),
-                title = "MCQ Exam",
-                description = "১০টি Demo প্রশ্ন, চারটি Option ও Timer পরের ধাপে তৈরি হবে।"
-            )
-
-            else -> ComingSoonScreen(
-                modifier = Modifier.padding(innerPadding),
-                title = "Book Store",
-                description = "ছয়টি Demo বই, ছবি ও দাম পরের ধাপে যোগ হবে।"
-            )
+                onOpenExam = { selectedTab = 2 }, onOpenBooks = { selectedTab = 3 })
+            1 -> QuestionBankScreen(Modifier.padding(innerPadding))
+            2 -> ComingSoonScreen(Modifier.padding(innerPadding), "MCQ Exam",
+                "১০টি Demo প্রশ্ন, চারটি Option ও Timer পরের ধাপে তৈরি হবে।")
+            else -> ComingSoonScreen(Modifier.padding(innerPadding), "Book Store",
+                "ছয়টি Demo বই, ছবি ও দাম পরের ধাপে যোগ হবে।")
         }
     }
 }
@@ -126,193 +132,142 @@ private fun HomeScreen(
 ) {
     var selectedAnswer by remember { mutableStateOf<Int?>(null) }
     val options = listOf("শাপলা", "গোলাপ", "বেলি", "জবা")
-
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 18.dp, vertical = 20.dp),
-        verticalArrangement = Arrangement.spacedBy(16.dp)
-    ) {
+    Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
-            Text(
-                text = "MCQ PATHSHALA BD",
-                color = BrandBlue,
-                fontSize = 12.sp,
-                fontWeight = FontWeight.Bold,
-                letterSpacing = 1.5.sp
-            )
-            Text(
-                text = "স্বাগতম!",
-                color = Ink,
-                fontSize = 30.sp,
-                fontWeight = FontWeight.ExtraBold
-            )
-            Text(
-                text = "প্রতিদিন একটু একটু করে প্রস্তুতিকে এগিয়ে নিন।",
-                color = Color(0xFF5E6B7D),
-                fontSize = 16.sp
-            )
+            Text("MCQ PATHSHALA BD", color = BrandBlue, fontSize = 12.sp,
+                fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
+            Text("স্বাগতম!", color = Ink, fontSize = 30.sp, fontWeight = FontWeight.ExtraBold)
+            Text("প্রতিদিন একটু একটু করে প্রস্তুতিকে এগিয়ে নিন।",
+                color = Color(0xFF5E6B7D), fontSize = 16.sp)
         }
-
-        Card(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(22.dp),
-            colors = CardDefaults.cardColors(containerColor = BrandBlue)
-        ) {
-            Column(
-                modifier = Modifier.padding(20.dp),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                Text(
-                    text = "আপনার প্রস্তুতি, আপনার গতিতে",
-                    color = Color.White,
-                    fontSize = 21.sp,
-                    fontWeight = FontWeight.Bold
-                )
-                Text(
-                    text = "BCS, Bank ও Primary পরীক্ষার জন্য অনুশীলন করুন।",
-                    color = Color.White.copy(alpha = 0.9f),
-                    fontSize = 15.sp
-                )
-                Button(
-                    onClick = onOpenQuestions,
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = Color.White,
-                        contentColor = BrandBlue
-                    )
-                ) {
-                    Text("প্রশ্নব্যাংক দেখুন")
-                }
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(22.dp),
+            colors = CardDefaults.cardColors(containerColor = BrandBlue)) {
+            Column(Modifier.padding(20.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Text("আপনার প্রস্তুতি, আপনার গতিতে", color = Color.White,
+                    fontSize = 21.sp, fontWeight = FontWeight.Bold)
+                Text("BCS, Bank ও Primary পরীক্ষার জন্য অনুশীলন করুন।",
+                    color = Color.White.copy(alpha = 0.9f), fontSize = 15.sp)
+                Button(onClick = onOpenQuestions, colors = ButtonDefaults.buttonColors(
+                    containerColor = Color.White, contentColor = BrandBlue)) { Text("প্রশ্নব্যাংক দেখুন") }
             }
         }
-
-        Card(
-            modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(20.dp),
-            colors = CardDefaults.cardColors(containerColor = Color.White)
-        ) {
-            Column(
-                modifier = Modifier.padding(18.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
-            ) {
-                Text(
-                    text = "আজকের ফ্রি MCQ",
-                    color = BrandGreen,
-                    fontSize = 14.sp,
-                    fontWeight = FontWeight.Bold
-                )
-                Text(
-                    text = "বাংলাদেশের জাতীয় ফুল কোনটি?",
-                    color = Ink,
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold
-                )
-
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(20.dp),
+            colors = CardDefaults.cardColors(containerColor = Color.White)) {
+            Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text("আজকের ফ্রি MCQ", color = BrandGreen, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Text("বাংলাদেশের জাতীয় ফুল কোনটি?", color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Bold)
                 options.forEachIndexed { index, option ->
                     val isSelected = selectedAnswer == index
-                    OutlinedButton(
-                        onClick = { selectedAnswer = index },
-                        modifier = Modifier.fillMaxWidth(),
-                        shape = RoundedCornerShape(12.dp)
-                    ) {
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            verticalAlignment = Alignment.CenterVertically
-                        ) {
-                            Text(
-                                text = "${index + 1}.",
-                                fontWeight = FontWeight.Bold
-                            )
-                            Spacer(modifier = Modifier.weight(1f))
-                            Text(
-                                text = option,
-                                color = if (isSelected) BrandBlue else Ink,
-                                fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal
-                            )
+                    OutlinedButton(onClick = { selectedAnswer = index },
+                        modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(12.dp)) {
+                        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                            Text("\${index + 1}.", fontWeight = FontWeight.Bold)
+                            Spacer(Modifier.weight(1f))
+                            Text(option, color = if (isSelected) BrandBlue else Ink,
+                                fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal)
                         }
                     }
                 }
-
-                if (selectedAnswer != null) {
-                    Text(
-                        text = if (selectedAnswer == 0) {
-                            "সঠিক উত্তর! বাংলাদেশের জাতীয় ফুল শাপলা।"
-                        } else {
-                            "আবার চেষ্টা করুন। সঠিক উত্তর: শাপলা।"
-                        },
-                        color = if (selectedAnswer == 0) BrandGreen else Color(0xFFB54708),
-                        fontSize = 14.sp,
-                        fontWeight = FontWeight.SemiBold
-                    )
-                }
+                if (selectedAnswer != null) Text(
+                    if (selectedAnswer == 0) "সঠিক উত্তর! বাংলাদেশের জাতীয় ফুল শাপলা।"
+                    else "আবার চেষ্টা করুন। সঠিক উত্তর: শাপলা।",
+                    color = if (selectedAnswer == 0) BrandGreen else Color(0xFFB54708),
+                    fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
             }
         }
-
-        ActionCard(
-            title = "Live Exam",
-            description = "সময় ধরে MCQ পরীক্ষায় অংশ নিন।",
-            buttonText = "পরীক্ষা শুরু করুন",
-            buttonColor = BrandGreen,
-            onClick = onOpenExam
-        )
-
-        ActionCard(
-            title = "Book Store",
-            description = "প্রস্তুতির জন্য দরকারি বই দেখুন।",
-            buttonText = "বই দেখুন",
-            buttonColor = BrandBlue,
-            onClick = onOpenBooks
-        )
-
-        Text(
-            text = "এটি Demo App। সব প্রশ্ন ও তথ্য নমুনা; কোনো Backend সংযুক্ত নেই।",
-            color = Color(0xFF687588),
-            fontSize = 12.sp,
-            modifier = Modifier.padding(bottom = 8.dp)
-        )
+        ActionCard("Live Exam", "সময় ধরে MCQ পরীক্ষায় অংশ নিন।", "পরীক্ষা শুরু করুন", BrandGreen, onOpenExam)
+        ActionCard("Book Store", "প্রস্তুতির জন্য দরকারি বই দেখুন।", "বই দেখুন", BrandBlue, onOpenBooks)
+        Text("এটি Demo App। সব প্রশ্ন ও তথ্য নমুনা; কোনো Backend সংযুক্ত নেই।",
+            color = Color(0xFF687588), fontSize = 12.sp, modifier = Modifier.padding(bottom = 8.dp))
     }
 }
 
 @Composable
-private fun ActionCard(
-    title: String,
-    description: String,
-    buttonText: String,
-    buttonColor: Color,
-    onClick: () -> Unit
-) {
-    Card(
-        modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(18.dp),
-        colors = CardDefaults.cardColors(containerColor = Color.White)
-    ) {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(17.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically
-        ) {
-            Column(
-                modifier = Modifier.weight(1f),
-                verticalArrangement = Arrangement.spacedBy(5.dp)
-            ) {
-                Text(
-                    text = title,
-                    color = Ink,
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold
-                )
-                Text(
-                    text = description,
-                    color = Color(0xFF687588),
-                    fontSize = 14.sp
-                )
-                Button(
-                    onClick = onClick,
-                    colors = ButtonDefaults.buttonColors(containerColor = buttonColor)
-                ) {
+private fun QuestionBankScreen(modifier: Modifier = Modifier) {
+    var selectedCategory by rememberSaveable { mutableStateOf("BCS") }
+    val visibleQuestions = remember(selectedCategory) {
+        demoQuestions.filter { it.category == selectedCategory }
+    }
+    Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            Text("QUESTION BANK", color = BrandBlue, fontSize = 12.sp,
+                fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
+            Text("প্রশ্নব্যাংক", color = Ink, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold)
+            Text("আপনার পরীক্ষার বিভাগ বেছে নিয়ে অনুশীলন করুন।",
+                color = Color(0xFF5E6B7D), fontSize = 15.sp)
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+            questionCategories.forEach { category ->
+                val selected = selectedCategory == category
+                if (selected) Button(onClick = { selectedCategory = category },
+                    modifier = Modifier.weight(1f), contentPadding = androidx.compose.foundation.layout.PaddingValues(8.dp),
+                    shape = RoundedCornerShape(12.dp)) { Text(category, fontSize = 13.sp) }
+                else OutlinedButton(onClick = { selectedCategory = category },
+                    modifier = Modifier.weight(1f), contentPadding = androidx.compose.foundation.layout.PaddingValues(8.dp),
+                    shape = RoundedCornerShape(12.dp)) { Text(category, fontSize = 13.sp) }
+            }
+        }
+        Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(16.dp),
+            colors = CardDefaults.cardColors(containerColor = Color(0xFFEAF2FF))) {
+            Row(Modifier.fillMaxWidth().padding(16.dp), horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically) {
+                Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                    Text("$selectedCategory প্রস্তুতি", color = BrandBlue, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+                    Text("Demo অনুশীলনী প্রশ্ন", color = Color(0xFF5E6B7D), fontSize = 13.sp)
+                }
+                Text("\${visibleQuestions.size}টি", color = BrandGreen, fontSize = 18.sp, fontWeight = FontWeight.Bold)
+            }
+        }
+        visibleQuestions.forEachIndexed { index, question -> QuestionCard(index + 1, question) }
+        Text("এই প্রশ্নগুলো অনুশীলনের জন্য Demo content; পরীক্ষার অফিসিয়াল প্রশ্ন নয়।",
+            color = Color(0xFF687588), fontSize = 12.sp, modifier = Modifier.padding(bottom = 12.dp))
+    }
+}
+
+@Composable
+private fun QuestionCard(number: Int, question: DemoQuestion) {
+    var answerVisible by rememberSaveable(question.id) { mutableStateOf(false) }
+    Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White)) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
+                Text("প্রশ্ন $number", color = BrandBlue, fontWeight = FontWeight.Bold, fontSize = 13.sp)
+                Text(question.subject, color = BrandGreen, fontWeight = FontWeight.SemiBold, fontSize = 12.sp)
+            }
+            Text(question.question, color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+            question.options.forEachIndexed { index, option ->
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth()) {
+                    Text("\${'ক' + index}.", color = BrandBlue, fontWeight = FontWeight.Bold)
+                    Text(option, color = Ink, modifier = Modifier.padding(start = 9.dp), fontSize = 14.sp)
+                }
+            }
+            OutlinedButton(onClick = { answerVisible = !answerVisible },
+                modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(11.dp)) {
+                Text(if (answerVisible) "উত্তর লুকান" else "উত্তর ও ব্যাখ্যা দেখুন")
+            }
+            if (answerVisible) Column(Modifier.fillMaxWidth().padding(10.dp),
+                verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                Text("সঠিক উত্তর: \${question.options[question.answerIndex]}",
+                    color = BrandGreen, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                Text(question.explanation, color = Color(0xFF5E6B7D), fontSize = 13.sp)
+            }
+        }
+    }
+}
+
+@Composable
+private fun ActionCard(title: String, description: String, buttonText: String,
+    buttonColor: Color, onClick: () -> Unit) {
+    Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White)) {
+        Row(Modifier.fillMaxWidth().padding(17.dp), horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                Text(title, color = Ink, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                Text(description, color = Color(0xFF687588), fontSize = 14.sp)
+                Button(onClick = onClick, colors = ButtonDefaults.buttonColors(containerColor = buttonColor)) {
                     Text(buttonText)
                 }
             }
@@ -321,29 +276,11 @@ private fun ActionCard(
 }
 
 @Composable
-private fun ComingSoonScreen(
-    modifier: Modifier = Modifier,
-    title: String,
-    description: String
-) {
-    Column(
-        modifier = modifier
-            .fillMaxSize()
-            .padding(24.dp),
-        verticalArrangement = Arrangement.Center,
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Text(
-            text = title,
-            color = BrandBlue,
-            fontSize = 26.sp,
-            fontWeight = FontWeight.Bold
-        )
-        Spacer(modifier = Modifier.height(12.dp))
-        Text(
-            text = description,
-            color = Color(0xFF5E6B7D),
-            fontSize = 16.sp
-        )
+private fun ComingSoonScreen(modifier: Modifier = Modifier, title: String, description: String) {
+    Column(modifier.fillMaxSize().padding(24.dp), verticalArrangement = Arrangement.Center,
+        horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(title, color = BrandBlue, fontSize = 26.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(12.dp))
+        Text(description, color = Color(0xFF5E6B7D), fontSize = 16.sp)
     }
 }
