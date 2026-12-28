@@ -26,6 +26,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -38,6 +39,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
 
 private val BrandBlue = Color(0xFF1769D2)
 private val BrandGreen = Color(0xFF159B65)
@@ -115,8 +117,7 @@ private fun MCQPathshalaApp() {
                 onOpenQuestions = { selectedTab = 1 },
                 onOpenExam = { selectedTab = 2 }, onOpenBooks = { selectedTab = 3 })
             1 -> QuestionBankScreen(Modifier.padding(innerPadding))
-            2 -> ComingSoonScreen(Modifier.padding(innerPadding), "MCQ Exam",
-                "১০টি Demo প্রশ্ন, চারটি Option ও Timer পরের ধাপে তৈরি হবে।")
+            2 -> MCQExamScreen(Modifier.padding(innerPadding))
             else -> ComingSoonScreen(Modifier.padding(innerPadding), "Book Store",
                 "ছয়টি Demo বই, ছবি ও দাম পরের ধাপে যোগ হবে।")
         }
@@ -252,6 +253,143 @@ private fun QuestionCard(number: Int, question: DemoQuestion) {
                 Text("সঠিক উত্তর: ${question.options[question.answerIndex]}",
                     color = BrandGreen, fontWeight = FontWeight.Bold, fontSize = 14.sp)
                 Text(question.explanation, color = Color(0xFF5E6B7D), fontSize = 13.sp)
+            }
+        }
+    }
+}
+
+
+private val examQuestions = demoQuestions + DemoQuestion(
+    10, "BCS", "ভূগোল", "পৃথিবীর বৃহত্তম মহাসাগর কোনটি?",
+    listOf("আটলান্টিক", "ভারত", "প্রশান্ত", "আর্কটিক"), 2,
+    "প্রশান্ত মহাসাগর পৃথিবীর বৃহত্তম মহাসাগর।"
+)
+
+@Composable
+private fun MCQExamScreen(modifier: Modifier = Modifier) {
+    var questionIndex by rememberSaveable { mutableIntStateOf(0) }
+    var selectedOption by rememberSaveable { mutableIntStateOf(-1) }
+    var remainingSeconds by rememberSaveable { mutableIntStateOf(600) }
+    var isFinished by rememberSaveable { mutableStateOf(false) }
+    var answers by remember { mutableStateOf(List<Int?>(10) { null }) }
+
+    LaunchedEffect(isFinished) {
+        while (!isFinished && remainingSeconds > 0) {
+            delay(1_000L)
+            remainingSeconds -= 1
+        }
+        if (remainingSeconds == 0) isFinished = true
+    }
+
+    val score = examQuestions.indices.count { answers[it] == examQuestions[it].answerIndex }
+    val minutes = remainingSeconds / 60
+    val seconds = remainingSeconds % 60
+
+    if (isFinished) {
+        Column(
+            modifier = modifier.fillMaxSize().padding(24.dp),
+            verticalArrangement = Arrangement.Center,
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            Text("পরীক্ষা সম্পন্ন", color = BrandBlue, fontSize = 27.sp, fontWeight = FontWeight.ExtraBold)
+            Spacer(Modifier.height(12.dp))
+            Text("আপনার ফলাফল", color = Ink, fontSize = 18.sp)
+            Text("$score / 10", color = BrandGreen, fontSize = 42.sp, fontWeight = FontWeight.ExtraBold)
+            Text("সঠিক উত্তর: $scoreটি  •  ভুল/উত্তরহীন: ${10 - score}টি",
+                color = Color(0xFF5E6B7D), fontSize = 14.sp)
+            Spacer(Modifier.height(20.dp))
+            Button(onClick = {
+                questionIndex = 0
+                selectedOption = -1
+                remainingSeconds = 600
+                answers = List(10) { null }
+                isFinished = false
+            }) { Text("আবার পরীক্ষা দিন") }
+        }
+    } else {
+        val question = examQuestions[questionIndex]
+        Column(
+            modifier = modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                Text("MCQ EXAM", color = BrandBlue, fontSize = 12.sp,
+                    fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
+                Text("মডেল পরীক্ষা", color = Ink, fontSize = 27.sp, fontWeight = FontWeight.ExtraBold)
+                Text("১০টি প্রশ্ন • প্রতিটি প্রশ্নে একটি সঠিক উত্তর",
+                    color = Color(0xFF5E6B7D), fontSize = 14.sp)
+            }
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(15.dp),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFFEAF2FF))
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(16.dp),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text("প্রশ্ন ${questionIndex + 1} / 10",
+                        color = BrandBlue, fontWeight = FontWeight.Bold)
+                    Text(
+                        "সময় %02d:%02d".format(minutes, seconds),
+                        color = if (remainingSeconds < 60) Color(0xFFB54708) else BrandGreen,
+                        fontWeight = FontWeight.Bold
+                    )
+                }
+            }
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(18.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White)
+            ) {
+                Column(Modifier.padding(18.dp), verticalArrangement = Arrangement.spacedBy(13.dp)) {
+                    Text(question.subject, color = BrandGreen, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    Text(question.question, color = Ink, fontSize = 19.sp, fontWeight = FontWeight.Bold)
+                    question.options.forEachIndexed { index, option ->
+                        val isSelected = selectedOption == index
+                        OutlinedButton(
+                            onClick = {
+                                selectedOption = index
+                                answers = answers.toMutableList().also { it[questionIndex] = index }
+                            },
+                            modifier = Modifier.fillMaxWidth(),
+                            shape = RoundedCornerShape(12.dp),
+                            colors = ButtonDefaults.outlinedButtonColors(
+                                containerColor = if (isSelected) Color(0xFFEAF2FF) else Color.White,
+                                contentColor = if (isSelected) BrandBlue else Ink
+                            )
+                        ) {
+                            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                                Text("${'ক' + index}.", fontWeight = FontWeight.Bold)
+                                Spacer(Modifier.weight(1f))
+                                Text(option, fontWeight = if (isSelected) FontWeight.Bold else FontWeight.Normal)
+                            }
+                        }
+                    }
+                }
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text("${answers.count { it != null }}টি উত্তর দেওয়া হয়েছে",
+                    color = Color(0xFF5E6B7D), fontSize = 12.sp)
+                Button(
+                    onClick = {
+                        if (questionIndex == 9) {
+                            isFinished = true
+                        } else {
+                            questionIndex += 1
+                            selectedOption = answers[questionIndex] ?: -1
+                        }
+                    },
+                    enabled = selectedOption >= 0,
+                    colors = ButtonDefaults.buttonColors(containerColor = BrandBlue)
+                ) {
+                    Text(if (questionIndex == 9) "ফলাফল দেখুন" else "Next")
+                }
             }
         }
     }
