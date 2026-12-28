@@ -9,7 +9,7 @@ This Android project is isolated under `06-android-demo/`. The existing browser 
 
 ## Current milestone
 
-Steps 1–4 provide:
+Steps 1–5 provide:
 - Android Gradle project configuration.
 - Kotlin/Compose application entry point.
 - Home screen with today's free sample MCQ.
@@ -17,7 +17,9 @@ Steps 1–4 provide:
 - Four-item bottom navigation (Home, Question, Exam, Book).
 - Working Question Bank with BCS, Bank and Primary category filters.
 - Three demo questions per category, with answer reveal and short explanations.
-- Timed MCQ Exam with 10 questions, four options per question, a 10-minute countdown, Next navigation and a score summary.
+- Timed MCQ Exam with 10 questions, four options per question, a 10-minute countdown and Next navigation.
+- Detailed Result screen with score, percentage, correct/wrong/unanswered counts, elapsed time and per-question answer explanations.
+- Restart action to take the demo exam again.
 - Book Store with six illustrative demo book cards, categories, descriptions and clearly labelled sample prices.
 - Book Store explicitly has no purchase, order, payment or backend functionality.
 
