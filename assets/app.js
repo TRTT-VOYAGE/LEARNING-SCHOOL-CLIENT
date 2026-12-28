@@ -47,6 +47,7 @@ const exams=data.exams.map(e=>'<article class="card feature-card"><span class="b
 $('#home-categories').innerHTML=cats;$('#home-exams').innerHTML=exams;
 $('#home-stats').innerHTML='<div class="stat"><strong>'+data.subjects.length+'</strong><small>নমুনা বিষয়</small></div><div class="stat"><strong>'+data.questions.length+'</strong><small>নমুনা প্রশ্ন</small></div><div class="stat"><strong>'+data.exams.length+'</strong><small>পরীক্ষা</small></div>';
 $('#home-search').value=searchTerm;
+$('#home-packages').innerHTML=data.packages.map(p=>'<article class="card feature-card"><span class="badge">নমুনা প্যাকেজ</span><h3>'+esc(p.name)+'</h3><p>৳'+p.price+' · '+p.days+' দিন</p></article>').join('');
 }
 function renderBank(){
 const cats=data.categories.map(c=>'<option '+(activeCategory===c?'selected':'')+'>'+esc(c)+'</option>').join('');
@@ -93,7 +94,7 @@ $('#result-review').innerHTML=lastResult.items.map((it,i)=>'<article class="revi
 go('result');
 }
 function renderAdmin(){
-$('#admin-stats').innerHTML='<div class="stat"><strong>'+data.students.length+'</strong><small>মোট শিক্ষার্থী · নমুনা</small></div><div class="stat"><strong>'+data.results.length+'</strong><small>আজ/মোট পরীক্ষা · নমুনা</small></div><div class="stat"><strong>৳'+data.students.reduce((n,s)=>n+(data.packages.find(p=>p.id===s.packageId)?.price||0),0)+'</strong><small>আনুমানিক প্যাকেজ মূল্য · নমুনা</small></div><div class="stat"><strong>'+data.packages.length+'</strong><small>সক্রিয় প্যাকেজ · নমুনা</small></div>';
+$('#admin-stats').innerHTML='<div class="stat"><strong>'+data.students.length+'</strong><small>মোট শিক্ষার্থী · নমুনা</small></div><div class="stat"><strong>'+data.results.filter(r=>new Date(r.date).toDateString()===new Date().toDateString()).length+'</strong><small>আজকের পরীক্ষা · নমুনা</small></div><div class="stat"><strong>৳'+data.students.reduce((n,s)=>n+(data.packages.find(p=>p.id===s.packageId)?.price||0),0)+'</strong><small>আনুমানিক প্যাকেজ মূল্য · নমুনা</small></div><div class="stat"><strong>'+data.packages.length+'</strong><small>সক্রিয় প্যাকেজ · নমুনা</small></div>';
 renderStudents();renderAdminSelects();renderAdminPackages();renderWeakReport();
 }
 function renderStudents(){
@@ -103,6 +104,7 @@ $('#student-rows').innerHTML=data.students.filter(s=>(s.name+s.email).toLowerCas
 function renderAdminSelects(){
 $('#q-subject').innerHTML=data.subjects.map(s=>'<option value="'+s.id+'">'+esc(s.name)+' · '+esc(s.category)+'</option>').join('');
 $('#exam-category').innerHTML=data.categories.map(c=>'<option>'+esc(c)+'</option>').join('');
+$('#subject-category').innerHTML=data.categories.map(c=>'<option>'+esc(c)+'</option>').join('');
 $('#assign-student').innerHTML=data.students.map(s=>'<option value="'+s.id+'">'+esc(s.name)+'</option>').join('');
 $('#assign-package').innerHTML='<option value="">কোনো প্যাকেজ নয়</option>'+data.packages.map(p=>'<option value="'+p.id+'">'+esc(p.name)+'</option>').join('');
 }
@@ -139,7 +141,7 @@ $('#home-search').addEventListener('input',e=>{const term=e.target.value.toLower
 $('#home-search').addEventListener('keydown',e=>{if(e.key==='Enter')searchAll(e.target.value)});
 $('#bank-search').addEventListener('input',renderBank);$('#bank-category').addEventListener('change',e=>{activeCategory=e.target.value;renderBank()});
 $('#student-search').addEventListener('input',renderStudents);
-$('#add-question').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),s=data.subjects.find(x=>x.id===f.get('subject')),opts=[f.get('o1'),f.get('o2'),f.get('o3'),f.get('o4')];data.questions.push({id:uid('q'),subject:s.id,chapter:f.get('chapter'),category:s.category,text:f.get('text'),options:opts,answer:Number(f.get('answer')),explanation:f.get('explanation')});save();e.target.reset();renderAdmin();alert('নমুনা প্রশ্ন যোগ হয়েছে। Student App-এর Question Bank-এ এখনই দেখা যাবে।')});
+$('#add-question').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),s=data.subjects.find(x=>x.id===f.get('subject')),opts=[f.get('o1'),f.get('o2'),f.get('o3'),f.get('o4')];const chapter=f.get('chapter').trim();if(!s.chapters.includes(chapter))s.chapters.push(chapter);data.questions.push({id:uid('q'),subject:s.id,chapter,category:s.category,text:f.get('text'),options:opts,answer:Number(f.get('answer')),explanation:f.get('explanation')});save();e.target.reset();renderAdmin();alert('নমুনা প্রশ্ন যোগ হয়েছে। Student App-এর Question Bank-এ এখনই দেখা যাবে।')});
 $('#add-exam').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);data.exams.push({id:uid('e'),name:f.get('name'),category:f.get('category'),duration:Number(f.get('duration')),count:Number(f.get('count')),type:'Model Test'});save();e.target.reset();renderAdmin();renderHome();alert('নমুনা পরীক্ষা Student App-এ যোগ হয়েছে।')});
 $('#add-package').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);data.packages.push({id:uid('p'),name:f.get('name'),price:Number(f.get('price')),days:Number(f.get('days'))});save();e.target.reset();renderAdmin();renderHome();alert('নমুনা প্যাকেজ তৈরি হয়েছে।')});
 $('#add-category').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),name=f.get('name').trim();if(name&&!data.categories.includes(name))data.categories.push(name);save();e.target.reset();renderAdmin();renderHome();alert('ক্যাটাগরি যোগ হয়েছে।')});
