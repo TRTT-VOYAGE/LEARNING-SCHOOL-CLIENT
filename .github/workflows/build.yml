@@ -27,7 +27,12 @@ jobs:
         with:
           node-version: "22"
       - name: Check application JavaScript syntax
-        run: node --check assets/app.js
+        run: |
+          node --check assets/app.js
+          node --check assets/workflow-engine.js
+          node --check assets/workflow-studio.js
+      - name: Test workflow engine
+        run: node --test tests/workflow-engine.test.js
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
