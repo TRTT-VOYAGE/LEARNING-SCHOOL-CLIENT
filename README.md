@@ -1,50 +1,60 @@
-# Learning School — Job Preparation App
+# Learning School — Student App & SaaS Boss
 
-**Client project:** Learning School Job Preparation App  
-**Repository:** `TRTT-VOYAGE/LEARNING-SCHOOL-CLIENT`  
-**Human Owner:** ABU TAHER  
-**Status:** Initial Home Screen sample merged; client review and inputs pending.
+**Project:** Learning School Job Preparation App  
+**Repository:** TRTT-VOYAGE/LEARNING-SCHOOL-CLIENT  
+**Owner:** ABU TAHER
 
 > BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
-## Project goal
-Build a job-preparation learning app for Learning School. The initial product direction is simple, clean, professional and premium, using red, white and black. The experience should be accessible and comfortable for long study sessions.
+## Product direction
 
-## First milestone
-The first milestone is a reviewable Home Screen UI sample only. The sample is available in [03-design-sample](03-design-sample/README.md). It is not a production app, and its placeholder labels and progress are not live student data.
+An original, mobile-first Bangladesh job-preparation learning experience with two connected surfaces:
 
-## Client's existing systems
-The client has reported:
-- An existing WordPress website.
-- An existing database and question bank.
-- An expectation that the app connects through an API.
-- A shared Admin Panel for the website and app.
+- **Student App:** Home, six preparation categories, searchable subject/chapter Question Bank, chapter practice, Live Practice / Model Test / Free Exam, timer, progress, result explanations, package display, profile and illustrative leaderboard.
+- **SaaS Boss (Admin):** sample dashboard metrics, searchable student list, question authoring (four options, correct answer, explanation), exam creation, package creation, category/subject/chapter management, package assignment and subject-level performance reporting.
 
-No API endpoint, schema, authentication method, credential, or production connection has been supplied or implemented. See [04-api-notes](04-api-notes/README.md).
+The demo uses an original red, white and black visual system and a D monogram. It does not reuse competitor branding, layouts, copy, images or assets.
 
-## Project folders
-- [01-brief](01-brief/README.md) — full brief and scope.
-- [02-reference](02-reference/README.md) — reference products and UX review notes.
-- [03-design-sample](03-design-sample/README.md) — first Home Screen sample.
-- [04-api-notes](04-api-notes/README.md) — existing-system and API discovery notes.
-- [05-meeting-notes](05-meeting-notes/2026-12-28.md) — client update and pending inputs.
+## Current implementation boundary
 
-## Waiting from client
-- Logo.
-- Home Screen category list.
-- Home Screen feature list.
-- Sanitized API documentation for a later integration phase.
+The current branch is a **functional browser demo**, not a production SaaS release. Admin-created categories, subjects, chapters, questions, exams and packages flow into the Student App through a shared local data store in the same browser. Data persists in that browser's localStorage and can be reset from Admin.
 
-## Working rules
-- Preserve the client's existing WordPress website and data; do not make unapproved production changes.
-- Never commit API keys, passwords, access tokens, database exports or real student records.
-- Do not invent API contracts or claim untested integration.
-- Keep work on feature branches and use pull requests.
-- Owner review and merge are required.
-- First product, then budget.
+All names, email addresses, questions, results, mentor profiles, leaderboard scores, prices and dashboard metrics are illustrative. Every surface identifies **Demo data, not real user data** and **Original design by TRTT VOYAGE**.
 
-## Current evidence
-- Initial Home Screen sample and project brief: [PR #12](https://github.com/TRTT-VOYAGE/LEARNING-SCHOOL-CLIENT/pull/12), merged 28 December 2026.
-- Client review, final visual approval and API integration: pending.
+The separate Student/Admin login screens are navigation prototypes only. They do not authenticate users or enforce authorization. Never use them as a security boundary.
 
-**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+## Live architecture preparation
+
+The browser demo is deliberately separated into:
+- assets/app.js — UI workflows and local demo adapter.
+- assets/app.css — original responsive design system.
+- docs/LIVE-ARCHITECTURE.md — proposed API/data contracts and WordPress integration seam.
+- 04-api-notes/README.md — facts still needed from the existing WordPress system.
+
+The app is structured so a future backend adapter can replace localStorage without rewriting the student/admin screens. **No WordPress endpoint, authentication method, schema, API key, password, production data or real student record has been invented or connected.** Live integration requires sanitized API documentation, an approved staging environment, test accounts, a confirmed data model and explicit Owner authorization.
+
+## Build and preview
+
+    node --check assets/app.js
+    python scripts/build_site.py
+
+The build produces dist/index.html and dist/assets/. GitHub Actions checks JavaScript syntax and packages the static application. The existing GitHub Pages preview remains:
+
+https://trtt-voyage.github.io/LEARNING-SCHOOL-CLIENT/
+
+A PR preview reflects the merged Pages site only after Owner merges; a branch build is not automatically a published Pages deployment.
+
+## Project notes
+
+- Live architecture and API seam: docs/LIVE-ARCHITECTURE.md
+- Existing WordPress/API discovery notes: 04-api-notes/README.md
+- Build instructions: docs/BUILD.md
+- Original app source: 03-design-sample/README.md
+
+## Safety and approvals
+
+- No secrets, production credentials, real customer/student data, database dumps or production API calls.
+- No production WordPress or database changes.
+- No client message or outreach.
+- Mother #682 is untouched.
+- Changes are submitted through a feature branch and PR. **Owner merge only** for this delivery.
