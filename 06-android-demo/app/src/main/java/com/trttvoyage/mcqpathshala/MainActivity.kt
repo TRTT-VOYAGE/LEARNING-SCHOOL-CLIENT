@@ -297,30 +297,32 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
     }
 
     val score = examQuestions.indices.count { answers[it] == examQuestions[it].answerIndex }
+    val answeredCount = answers.count { it != null }
+    val incorrectCount = examQuestions.indices.count { answers[it] != null && answers[it] != examQuestions[it].answerIndex }
+    val unansweredCount = examQuestions.size - answeredCount
+    val percentage = (score * 100) / examQuestions.size
+    val elapsedSeconds = 600 - remainingSeconds
     val minutes = remainingSeconds / 60
     val seconds = remainingSeconds % 60
 
     if (isFinished) {
-        Column(
-            modifier = modifier.fillMaxSize().padding(24.dp),
-            verticalArrangement = Arrangement.Center,
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            Text("পরীক্ষা সম্পন্ন", color = BrandBlue, fontSize = 27.sp, fontWeight = FontWeight.ExtraBold)
-            Spacer(Modifier.height(12.dp))
-            Text("আপনার ফলাফল", color = Ink, fontSize = 18.sp)
-            Text("$score / 10", color = BrandGreen, fontSize = 42.sp, fontWeight = FontWeight.ExtraBold)
-            Text("সঠিক উত্তর: $scoreটি  •  ভুল/উত্তরহীন: ${10 - score}টি",
-                color = Color(0xFF5E6B7D), fontSize = 14.sp)
-            Spacer(Modifier.height(20.dp))
-            Button(onClick = {
+        ExamResultScreen(
+            modifier = modifier,
+            answers = answers,
+            score = score,
+            answeredCount = answeredCount,
+            incorrectCount = incorrectCount,
+            unansweredCount = unansweredCount,
+            percentage = percentage,
+            elapsedSeconds = elapsedSeconds,
+            onRestart = {
                 questionIndex = 0
                 selectedOption = -1
                 remainingSeconds = 600
                 answers = List(10) { null }
                 isFinished = false
-            }) { Text("আবার পরীক্ষা দিন") }
-        }
+            }
+        )
     } else {
         val question = examQuestions[questionIndex]
         Column(
@@ -406,6 +408,134 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
                     Text(if (questionIndex == 9) "ফলাফল দেখুন" else "Next")
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun ExamResultScreen(
+    modifier: Modifier = Modifier,
+    answers: List<Int?>,
+    score: Int,
+    answeredCount: Int,
+    incorrectCount: Int,
+    unansweredCount: Int,
+    percentage: Int,
+    elapsedSeconds: Int,
+    onRestart: () -> Unit
+) {
+    val usedMinutes = elapsedSeconds / 60
+    val usedSeconds = elapsedSeconds % 60
+
+    Column(
+        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            Text("EXAM RESULT", color = BrandBlue, fontSize = 12.sp,
+                fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
+            Text("পরীক্ষার ফলাফল", color = Ink, fontSize = 28.sp,
+                fontWeight = FontWeight.ExtraBold)
+            Text("আপনার অনুশীলনের সারসংক্ষেপ ও প্রতিটি উত্তরের ব্যাখ্যা দেখুন।",
+                color = Color(0xFF5E6B7D), fontSize = 14.sp)
+        }
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(20.dp),
+            colors = CardDefaults.cardColors(containerColor = BrandBlue)
+        ) {
+            Column(
+                modifier = Modifier.fillMaxWidth().padding(20.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Text("আপনার স্কোর", color = Color.White.copy(alpha = 0.9f), fontSize = 15.sp)
+                Text("$score / ${examQuestions.size}", color = Color.White,
+                    fontSize = 42.sp, fontWeight = FontWeight.ExtraBold)
+                Text("$percentage% সঠিক", color = Color.White,
+                    fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                Text("সময় লেগেছে %02d:%02d".format(usedMinutes, usedSeconds),
+                    color = Color.White.copy(alpha = 0.9f), fontSize = 13.sp)
+            }
+        }
+        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
+            ResultStatCard("সঠিক", score, BrandGreen, Modifier.weight(1f))
+            ResultStatCard("ভুল", incorrectCount, Color(0xFFB54708), Modifier.weight(1f))
+            ResultStatCard("বাকি", unansweredCount, Color(0xFF687588), Modifier.weight(1f))
+        }
+        Text("প্রশ্নভিত্তিক পর্যালোচনা", color = Ink, fontSize = 19.sp,
+            fontWeight = FontWeight.Bold)
+        examQuestions.forEachIndexed { index, question ->
+            val selectedIndex = answers[index]
+            val isCorrect = selectedIndex == question.answerIndex
+            val status = when {
+                selectedIndex == null -> "উত্তর দেওয়া হয়নি"
+                isCorrect -> "সঠিক উত্তর"
+                else -> "ভুল উত্তর"
+            }
+            val statusColor = when {
+                selectedIndex == null -> Color(0xFF687588)
+                isCorrect -> BrandGreen
+                else -> Color(0xFFB54708)
+            }
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(16.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White)
+            ) {
+                Column(Modifier.padding(15.dp), verticalArrangement = Arrangement.spacedBy(7.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Text("প্রশ্ন ${index + 1}", color = BrandBlue,
+                            fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                        Text(status, color = statusColor, fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold)
+                    }
+                    Text(question.question, color = Ink, fontSize = 15.sp,
+                        fontWeight = FontWeight.Bold)
+                    Text(
+                        "আপনার উত্তর: ${selectedIndex?.let { question.options[it] } ?: "উত্তর নেই"}",
+                        color = if (isCorrect) BrandGreen else Color(0xFFB54708),
+                        fontSize = 13.sp
+                    )
+                    Text("সঠিক উত্তর: ${question.options[question.answerIndex]}",
+                        color = BrandGreen, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                    Text(question.explanation, color = Color(0xFF5E6B7D), fontSize = 13.sp)
+                }
+            }
+        }
+        Button(onClick = onRestart, modifier = Modifier.fillMaxWidth()) {
+            Text("আবার পরীক্ষা দিন")
+        }
+        Text(
+            "এটি Demo ফলাফল; কোনো সার্ভারে সংরক্ষণ করা হয়নি।",
+            color = Color(0xFF687588), fontSize = 12.sp
+        )
+    }
+}
+
+@Composable
+private fun ResultStatCard(
+    label: String,
+    value: Int,
+    valueColor: Color,
+    modifier: Modifier = Modifier
+) {
+    Card(
+        modifier = modifier,
+        shape = RoundedCornerShape(14.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White)
+    ) {
+        Column(
+            modifier = Modifier.fillMaxWidth().padding(vertical = 13.dp, horizontal = 5.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            Text(value.toString(), color = valueColor, fontSize = 22.sp,
+                fontWeight = FontWeight.ExtraBold)
+            Text(label, color = Color(0xFF5E6B7D), fontSize = 12.sp)
         }
     }
 }
