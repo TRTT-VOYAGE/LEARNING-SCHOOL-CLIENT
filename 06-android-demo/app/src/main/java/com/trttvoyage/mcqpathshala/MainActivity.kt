@@ -58,6 +58,22 @@ private data class DemoQuestion(
 
 private val questionCategories = listOf("BCS", "Bank", "Primary")
 
+private data class DemoBook(
+    val title: String,
+    val category: String,
+    val description: String,
+    val demoPrice: String
+)
+
+private val demoBooks = listOf(
+    DemoBook("সহজ বাংলা ব্যাকরণ", "বাংলা", "ব্যাকরণ, বানান ও ভাষার নিয়ম অনুশীলন।", "ডেমো মূল্য: ৳১৮০"),
+    DemoBook("গণিত প্রস্তুতি", "গণিত", "মৌলিক গণিত ও দ্রুত সমাধানের অনুশীলন।", "ডেমো মূল্য: ৳২২০"),
+    DemoBook("English Grammar Guide", "English", "Grammar rules, vocabulary and practice.", "ডেমো মূল্য: ৳২৫০"),
+    DemoBook("বাংলাদেশ বিষয়াবলি", "সাধারণ জ্ঞান", "বাংলাদেশের ইতিহাস, ভূগোল ও সংস্কৃতি।", "ডেমো মূল্য: ৳২০০"),
+    DemoBook("সাধারণ বিজ্ঞান", "বিজ্ঞান", "প্রাথমিক বিজ্ঞান ধারণা ও নির্বাচিত MCQ।", "ডেমো মূল্য: ৳১৯০"),
+    DemoBook("BCS মডেল টেস্ট", "মডেল টেস্ট", "বিভিন্ন বিষয়ের নমুনা প্রশ্নের সংকলন।", "ডেমো মূল্য: ৳২৮০")
+)
+
 private val demoQuestions = listOf(
     DemoQuestion(1, "BCS", "বাংলাদেশ বিষয়াবলি", "বাংলাদেশের জাতীয় ফুল কোনটি?",
         listOf("গোলাপ", "শাপলা", "বেলি", "জবা"), 1, "শাপলা বাংলাদেশের জাতীয় ফুল।"),
@@ -118,8 +134,7 @@ private fun MCQPathshalaApp() {
                 onOpenExam = { selectedTab = 2 }, onOpenBooks = { selectedTab = 3 })
             1 -> QuestionBankScreen(Modifier.padding(innerPadding))
             2 -> MCQExamScreen(Modifier.padding(innerPadding))
-            else -> ComingSoonScreen(Modifier.padding(innerPadding), "Book Store",
-                "ছয়টি Demo বই, ছবি ও দাম পরের ধাপে যোগ হবে।")
+            else -> BookStoreScreen(Modifier.padding(innerPadding))
         }
     }
 }
@@ -392,6 +407,78 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
                 }
             }
         }
+    }
+}
+
+@Composable
+private fun BookStoreScreen(modifier: Modifier = Modifier) {
+    Column(
+        modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            Text("BOOK STORE", color = BrandBlue, fontSize = 12.sp,
+                fontWeight = FontWeight.Bold, letterSpacing = 1.5.sp)
+            Text("বইয়ের দোকান", color = Ink, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold)
+            Text("প্রস্তুতির জন্য নির্বাচিত নমুনা বই দেখুন।",
+                color = Color(0xFF5E6B7D), fontSize = 15.sp)
+        }
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            shape = RoundedCornerShape(15.dp),
+            colors = CardDefaults.cardColors(containerColor = Color(0xFFEAF2FF))
+        ) {
+            Text(
+                "এটি শুধু UI Demo। বই কেনা, অর্ডার বা পেমেন্ট চালু নেই; মূল্যগুলো নমুনা।",
+                modifier = Modifier.padding(15.dp),
+                color = BrandBlue,
+                fontSize = 13.sp,
+                fontWeight = FontWeight.SemiBold
+            )
+        }
+        demoBooks.forEach { book ->
+            Card(
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(17.dp),
+                colors = CardDefaults.cardColors(containerColor = Color.White)
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth().padding(15.dp),
+                    horizontalArrangement = Arrangement.spacedBy(13.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Card(
+                        shape = RoundedCornerShape(12.dp),
+                        colors = CardDefaults.cardColors(containerColor = Color(0xFFEAF2FF))
+                    ) {
+                        Text(
+                            "বই",
+                            modifier = Modifier.padding(horizontal = 17.dp, vertical = 23.dp),
+                            color = BrandBlue,
+                            fontSize = 20.sp,
+                            fontWeight = FontWeight.ExtraBold
+                        )
+                    }
+                    Column(
+                        modifier = Modifier.weight(1f),
+                        verticalArrangement = Arrangement.spacedBy(5.dp)
+                    ) {
+                        Text(book.category, color = BrandGreen, fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold)
+                        Text(book.title, color = Ink, fontSize = 17.sp,
+                            fontWeight = FontWeight.Bold)
+                        Text(book.description, color = Color(0xFF5E6B7D), fontSize = 13.sp)
+                        Text(book.demoPrice, color = BrandBlue, fontSize = 13.sp,
+                            fontWeight = FontWeight.Bold)
+                    }
+                }
+            }
+        }
+        Text(
+            "সব বইয়ের নাম, বিবরণ ও মূল্য পরীক্ষামূলক ডেটা; এগুলো বাস্তব পণ্যের অফার নয়।",
+            color = Color(0xFF687588), fontSize = 12.sp,
+            modifier = Modifier.padding(bottom = 12.dp)
+        )
     }
 }
 
