@@ -23,3 +23,12 @@
 
 ## Next technical discovery
 Request sanitized API documentation and a test/staging base URL from the client. Confirm whether the existing WordPress installation exposes the required data through supported APIs before selecting an app architecture.
+
+
+## Current demo boundary (28 December 2026)
+
+- The browser demo uses a localStorage-backed data adapter only.
+- Student and Admin screens share that local demo dataset in one browser profile.
+- Login controls are presentation-only; no real authentication or authorization is implemented.
+- The future WordPress adapter must be based on sanitized, client-approved API documentation and a staging environment. No route or authentication contract is assumed.
+- Never expose the answer key to an untrusted client in a production exam. Server-side scoring and authorization are required.
