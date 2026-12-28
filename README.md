@@ -58,3 +58,10 @@ A PR preview reflects the merged Pages site only after Owner merges; a branch bu
 - No client message or outreach.
 - Mother #682 is untouched.
 - Changes are submitted through a feature branch and PR. **Owner merge only** for this delivery.
+
+
+## Business Operating System — Workflow Studio
+
+The SaaS Boss now includes a local Workflow & Automation Studio. It models business processes as **Trigger → Condition → Action**, supports allowlisted event/condition/action types, starts new workflows paused, provides manual sample-event simulation, and records an inspectable local run history. The deterministic engine is separately testable with Node's built-in test runner (`node --test tests/workflow-engine.test.js`).
+
+This is a local rule designer and simulator, not a live workflow service: no scheduler, webhook receiver, queue, email/SMS, payment operation, external API or background worker is connected. See [Workflow Studio documentation](docs/WORKFLOW-STUDIO.md).
