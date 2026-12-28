@@ -1,23 +1,24 @@
-# Static Site Build
+# Learning School Static Build
 
-The Learning School first milestone is a static HTML/CSS Home Screen sample.
+The repository now contains a browser-functional Student App and SaaS Boss Admin demo. The site remains static and dependency-free at runtime.
 
-## Build locally
+## Local validation
 
-Requires Python 3.12 or newer; no third-party packages are needed.
+Requires Node.js 22+ and Python 3.12+.
 
-```bash
-python scripts/build_site.py
-```
+    node --check assets/app.js
+    python scripts/build_site.py
 
-The command validates the root `index.html` and creates `dist/index.html`.
+The Python builder validates the HTML shell, required assets, responsive metadata and duplicate IDs, then copies index.html plus assets/ into dist/.
 
 ## Continuous integration
 
-GitHub Actions runs the same build on pull requests targeting `main`, pushes to `main`, and manual workflow dispatch. A successful run uploads the static output as the `learning-school-static-site` artifact for seven days.
+GitHub Actions checks JavaScript syntax with Node.js 22, runs the Python build, and uploads dist/ as a short-lived artifact. This is validation and packaging, not an automatic production deployment.
 
-This workflow validates and packages the static sample only. It does not deploy, change GitHub Pages settings, call an API, access WordPress, or connect to a production database. The existing Pages publishing configuration remains unchanged.
+## Demo data and persistence
 
-## Quality boundary
+The browser app stores fictional demo records in localStorage. Admin changes appear in the Student App in the same browser profile. Clearing/resetting localStorage resets the demo. This does not provide multi-device sync, secure login, server-side scoring or production persistence.
 
-The validator checks document language, title, main heading, main landmark, responsive viewport metadata, and duplicate IDs. It is a lightweight structural check, not a full WCAG audit or browser compatibility test.
+## Production boundary
+
+No WordPress API, database, payment gateway, authentication provider or production service is connected. See LIVE-ARCHITECTURE.md for the future adapter seam and required approvals.
