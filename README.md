@@ -33,6 +33,21 @@ The longer-term vision is a modular platform that can grow through separately de
 
 ## Explore what is available now
 
+## TRTT ecosystem — public access directory
+
+Start here to discover the published TRTT project websites from one place. These are separate project sites; this directory links to them but does not combine their accounts, data, services or permissions.
+
+| Project | Open site | Directory description |
+|---|---|---|
+| DIAMOND AI Platform | [Open DIAMOND AI](https://trtt-voyage.github.io/TRTT-DIAMOND-AI-PLATFORM/) | Learning School demo and modular platform initiative |
+| LOOP BOSS CORE | [Open LOOP BOSS CORE](https://trtt-voyage.github.io/TRTT-LOOP-BOSS-CORE/) | Core project portal |
+| TheRules | [Open TheRules](https://trtt-voyage.github.io/TheRules/) | Rules and standards portal |
+| ABU TAHER | [Open ABU TAHER](https://trtt-voyage.github.io/ABU-TAHER/) | Owner / project hub |
+| LOOP BOSS CRM | [Open LOOP BOSS CRM](https://trtt-voyage.github.io/TRTT-LOOP-BOSS-CRM/) | CRM project portal |
+| OPEN SOURCE CONTINUATION | [Open continuation portal](https://trtt-voyage.github.io/TRTT-OPEN-SOURCE-CONTINUATION/) | Open-source continuation project portal |
+
+**Access and pricing note:** the links above are public website entry points supplied by the Owner. Visiting a public page is not the same as receiving every product feature for free. Each project may have its own availability, account requirements, usage limits, licence and terms. Confirm those details on the relevant site before relying on a feature. No shared login, cross-site data sync, unified billing or production integration is claimed.
+
 ### Learning School — browser prototype
 
 The repository includes a static browser prototype in `index.html` with supporting assets. The current demo demonstrates interface flows and local interactions, including:
