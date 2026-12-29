@@ -3,7 +3,7 @@
 import json
 import sys
 from pathlib import Path
-REQUIRED = ["command_id","emoji_sequence","canonical_name","meaning_en","meaning_bn","intent","action_contract","domain","permission_class","preconditions","safety_constraints","verification","source_status","bangla_translation_status","provenance","related_records"]
+REQUIRED = {"command_id","emoji_sequence","canonical_name","meaning_en","meaning_bn","intent","action_contract","domain","permission_class","preconditions","safety_constraints","verification","source_status","bangla_translation_status","provenance","related_records"}
 ALLOWED = {"INFORMATIONAL", "DRAFT-ONLY", "DELEGATED-ACTION", "OWNER-ONLY"}
 def validate(path: Path):
     data=json.loads(path.read_text(encoding="utf-8")); errors=[]; records=data.get("records")
