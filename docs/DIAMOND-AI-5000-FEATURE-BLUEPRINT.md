@@ -51,6 +51,115 @@ Each batch contains exactly 50 consecutive IDs. Each batch is independently disc
 
 Batch numbering is a stable planning index. Before a batch is committed, its 50 IDs must be mapped to actual distinct requirements or remain explicitly Unspecified. Do not silently renumber IDs when scope changes.
 
+### 2.2 Complete 100-batch catalogue
+
+The following catalogue names all 100 batches and defines their 50-slot coverage. The scope is a discovery boundary, not a fabricated list of 50 finished feature specifications. Within each range, individual IDs are assigned to distinct requirements only after capture and review; unused IDs remain **Unspecified**.
+
+| Batch | Product family | Batch name | Feature ID range | 50-slot coverage / discovery scope |
+|---|---|---|---|---|
+| B001 | Platform Core & SaaS | Identity & account foundation | DAI-0001–DAI-0050 | User identity lifecycle, profile basics, sign-in boundary, account recovery and session entry points. |
+| B002 | Platform Core & SaaS | Organization & tenant lifecycle | DAI-0051–DAI-0100 | Tenant creation, workspace setup, organizations, branches, invitations and tenant lifecycle states. |
+| B003 | Platform Core & SaaS | Roles & authorization | DAI-0101–DAI-0150 | Role catalogue, permission matrix, role assignment, access review and authorization UX. |
+| B004 | Platform Core & SaaS | Module catalogue & entitlements | DAI-0151–DAI-0200 | Product catalogue, module enablement, feature flags, entitlement checks and tenant module settings. |
+| B005 | Platform Core & SaaS | Plans & subscription lifecycle | DAI-0201–DAI-0250 | Plan definitions, trials, upgrades, downgrades, renewals, cancellations and subscription history. |
+| B006 | Platform Core & SaaS | Usage metering & limits | DAI-0251–DAI-0300 | Usage events, quotas, consumption views, limit warnings, overage policy hooks and metering reconciliation. |
+| B007 | Platform Core & SaaS | Platform notifications & preferences | DAI-0301–DAI-0350 | In-app notifications, notification preferences, templates, delivery status and user notification center. |
+| B008 | Platform Core & SaaS | Audit & platform activity | DAI-0351–DAI-0400 | Audit event catalogue, activity timeline, actor attribution, filters, export policy and retention hooks. |
+| B009 | Platform Core & SaaS | Localization & platform configuration | DAI-0401–DAI-0450 | Language preferences, locale resources, regional settings, configurable defaults and tenant-level settings. |
+| B010 | Platform Core & SaaS | Platform admin & support console | DAI-0451–DAI-0500 | Platform overview, tenant support tools, support cases, safe impersonation policy and admin activity. |
+| B011 | Education | Learner onboarding & access | DAI-0501–DAI-0550 | Student registration journey, onboarding checklist, age-appropriate consent flow and learner access states. |
+| B012 | Education | Learner profile & preferences | DAI-0551–DAI-0600 | Student profile, avatar, learning preferences, language, accessibility and account settings. |
+| B013 | Education | Guardian & family workspace | DAI-0601–DAI-0650 | Guardian linking, multiple learners, consent, family overview and guardian access boundaries. |
+| B014 | Education | School, class & academic structure | DAI-0651–DAI-0700 | School setup, academic years, classes, sections, subjects and enrollment relationships. |
+| B015 | Education | Curriculum & learning pathways | DAI-0701–DAI-0750 | Curriculum maps, chapters, topics, learning objectives, prerequisites and study pathways. |
+| B016 | Education | Lesson & learning content | DAI-0751–DAI-0800 | Lesson pages, learning objectives, content blocks, reading progress and lesson completion. |
+| B017 | Education | Question authoring workspace | DAI-0801–DAI-0850 | Question creation, editing, formats, metadata, difficulty and author drafts. |
+| B018 | Education | Question review & moderation | DAI-0851–DAI-0900 | Review queues, approval states, correction requests, content quality and moderation audit. |
+| B019 | Education | Question bank organization | DAI-0901–DAI-0950 | Question collections, tags, syllabus mapping, difficulty filters and reusable question sets. |
+| B020 | Education | Education search & discovery | DAI-0951–DAI-1000 | Search questions, lessons and resources; filters, suggestions, result ranking and saved searches. |
+| B021 | Education | Practice & study sessions | DAI-1001–DAI-1050 | Practice setup, adaptive session options, answer flow, pause/resume and session summaries. |
+| B022 | Education | Exam setup & scheduling | DAI-1051–DAI-1100 | Exam creation, timing, instructions, eligibility, scheduling and exam access rules. |
+| B023 | Education | Exam attempts & scoring | DAI-1101–DAI-1150 | Attempt lifecycle, answer capture, autosave, scoring rules, submission and result calculation. |
+| B024 | Education | Results & answer explanations | DAI-1151–DAI-1200 | Result summaries, right/wrong review, explanations, score breakdown and printable reports. |
+| B025 | Education | Mistake notebook, bookmarks & history | DAI-1201–DAI-1250 | Saved questions, wrong-answer collection, bookmarks, personal notes and exam history. |
+| B026 | Education | Progress & learning insights | DAI-1251–DAI-1300 | Topic mastery, progress charts, study streaks, weak-area signals and recommended next steps. |
+| B027 | Education | Teacher tools & assignments | DAI-1301–DAI-1350 | Teacher workspace, class assignments, question sharing, grading review and class progress. |
+| B028 | Education | Learning media, offline & engagement | DAI-1351–DAI-1400 | Video/PDF library, downloads, offline access, reminders, group exams, leaderboards and inclusive learning. |
+| B029 | CRM | CRM accounts & organizations | DAI-1401–DAI-1450 | Customer/company records, account hierarchy, ownership and account profiles. |
+| B030 | CRM | Contacts & relationship graph | DAI-1451–DAI-1500 | Contact profiles, roles, relationships, communication preferences and consent. |
+| B031 | CRM | Lead capture & qualification | DAI-1501–DAI-1550 | Lead intake, source attribution, deduplication, qualification fields and lead routing. |
+| B032 | CRM | Opportunity & pipeline management | DAI-1551–DAI-1600 | Deals, pipeline stages, probability, expected close, products and sales forecasting inputs. |
+| B033 | CRM | Activities, tasks & calendar | DAI-1601–DAI-1650 | Calls, meetings, tasks, reminders, calendar views and activity timelines. |
+| B034 | CRM | Customer communications | DAI-1651–DAI-1700 | Email/message logging boundaries, templates, communication history and opt-out controls. |
+| B035 | CRM | Customer service & case management | DAI-1701–DAI-1750 | Cases, queues, assignment, priorities, service-level tracking and resolution. |
+| B036 | CRM | CRM segmentation & customer portal | DAI-1751–DAI-1800 | Segments, lists, customer self-service views, preferences and account-level access. |
+| B037 | CRM | CRM reports & workflow links | DAI-1801–DAI-1850 | Sales/service dashboards, funnel metrics, exports and automation integration points. |
+| B038 | ERP & Operations | Product & service catalogue | DAI-1851–DAI-1900 | Items, services, variants, units, categories, price lists and catalogue governance. |
+| B039 | ERP & Operations | Inventory foundations | DAI-1901–DAI-1950 | Stock locations, warehouses, balances, stock status and inventory visibility. |
+| B040 | ERP & Operations | Stock movement & traceability | DAI-1951–DAI-2000 | Receipts, issues, transfers, adjustments, lots/serials and movement history. |
+| B041 | ERP & Operations | Supplier & procurement records | DAI-2001–DAI-2050 | Supplier profiles, purchasing contacts, terms, supplier documents and performance. |
+| B042 | ERP & Operations | Purchase requests & approvals | DAI-2051–DAI-2100 | Purchase requisitions, budgets, approval routes, purchase orders and change history. |
+| B043 | ERP & Operations | Sales orders & quotations | DAI-2101–DAI-2150 | Quotes, order capture, pricing rules, order approval and customer order status. |
+| B044 | ERP & Operations | Fulfilment, delivery & returns | DAI-2151–DAI-2200 | Picking, packing, shipment status, delivery confirmation, returns and reverse logistics. |
+| B045 | ERP & Operations | Assets & maintenance | DAI-2201–DAI-2250 | Asset register, assignment, maintenance schedules, service history and depreciation integration boundary. |
+| B046 | ERP & Operations | Branch & multi-location operations | DAI-2251–DAI-2300 | Branch setup, location-specific policies, stock visibility and inter-branch workflows. |
+| B047 | ERP & Operations | Operations projects & work orders | DAI-2301–DAI-2350 | Work orders, operational tasks, milestones, resource assignment and completion evidence. |
+| B048 | ERP & Operations | Vendor, contract & document control | DAI-2351–DAI-2400 | Vendor contracts, document versions, expiry reminders and controlled attachments. |
+| B049 | ERP & Operations | ERP approvals & operational controls | DAI-2401–DAI-2450 | Approval matrix, exception queues, segregation of duties and operational audit. |
+| B050 | ERP & Operations | ERP dashboards & external boundaries | DAI-2451–DAI-2500 | Operations KPIs, exports, accounting/logistics integration contracts and reconciliation views. |
+| B051 | EPM & Analytics | Strategy & objective management | DAI-2501–DAI-2550 | Strategic themes, objectives, ownership, alignment and objective lifecycle. |
+| B052 | EPM & Analytics | KPI catalogue & metric definitions | DAI-2551–DAI-2600 | Metric registry, formulas, owners, units, data sources and definition versioning. |
+| B053 | EPM & Analytics | Scorecards & performance reviews | DAI-2601–DAI-2650 | Scorecard views, target tracking, review cycles, commentary and sign-off. |
+| B054 | EPM & Analytics | Budget planning | DAI-2651–DAI-2700 | Budget versions, cost centers, allocations, submissions and approval workflow. |
+| B055 | EPM & Analytics | Forecasting & scenarios | DAI-2701–DAI-2750 | Forecast versions, assumptions, scenario comparison and forecast revisions. |
+| B056 | EPM & Analytics | Initiative & portfolio tracking | DAI-2751–DAI-2800 | Initiatives, milestones, dependencies, benefits and portfolio status. |
+| B057 | EPM & Analytics | Variance, dashboards & reporting | DAI-2801–DAI-2850 | Actual-versus-plan analysis, executive dashboards, scheduled reports and data lineage. |
+| B058 | Finance & Billing | Subscription invoices & credit notes | DAI-2851–DAI-2900 | Invoice generation boundary, invoice status, credit notes, numbering and customer history. |
+| B059 | Finance & Billing | Payment lifecycle & provider adapters | DAI-2901–DAI-2950 | Payment intents/status, provider references, webhook verification and safe provider abstraction. |
+| B060 | Finance & Billing | Refunds, disputes & reconciliation | DAI-2951–DAI-3000 | Refund requests, dispute tracking, settlement reconciliation and exception queues. |
+| B061 | Finance & Billing | Tax, currency & regional finance | DAI-3001–DAI-3050 | Currency configuration, tax rules boundary, rounding, locale formatting and effective dates. |
+| B062 | Finance & Billing | Receivables & collections | DAI-3051–DAI-3100 | Customer balances, due dates, reminders, collection status and aging reports. |
+| B063 | Finance & Billing | Payables & supplier expenses | DAI-3101–DAI-3150 | Supplier bills, expense claims, approvals, due dates and payment status. |
+| B064 | Finance & Billing | Financial ledger integration | DAI-3151–DAI-3200 | Chart-of-accounts mapping, journal export/import boundary and reconciliation controls. |
+| B065 | Finance & Billing | Financial reporting & close | DAI-3201–DAI-3250 | Revenue summaries, expense reports, period close checklist and audit-ready exports. |
+| B066 | Finance & Billing | Finance controls & audit | DAI-3251–DAI-3300 | Finance permissions, approval limits, immutable event history and exception reporting. |
+| B067 | HR & Team | Employee & team directory | DAI-3301–DAI-3350 | Employee profiles, teams, departments, reporting lines and directory visibility. |
+| B068 | HR & Team | Organization structure & role changes | DAI-3351–DAI-3400 | Org chart, position records, transfers, role changes and approval history. |
+| B069 | HR & Team | Hiring & onboarding | DAI-3401–DAI-3450 | Hiring pipeline boundary, offer checklist, onboarding tasks and access provisioning requests. |
+| B070 | HR & Team | Offboarding & access closure | DAI-3451–DAI-3500 | Exit checklist, asset return, account disablement request and retention workflow. |
+| B071 | HR & Team | Attendance, shifts & leave | DAI-3501–DAI-3550 | Attendance records, shift plans, leave requests, balances and approval. |
+| B072 | HR & Team | Goals, reviews & development | DAI-3551–DAI-3600 | Employee goals, review cycles, feedback, training plans and development records. |
+| B073 | HR & Team | HR requests, policy & reporting | DAI-3601–DAI-3650 | Internal HR cases, policy acknowledgements, HR dashboards and sensitive-data controls. |
+| B074 | AI & Automation | AI assistant experience | DAI-3651–DAI-3700 | Assistant entry points, conversation context controls, user feedback and safe handoff. |
+| B075 | AI & Automation | Knowledge retrieval & search | DAI-3701–DAI-3750 | Approved knowledge sources, indexing, retrieval filters, citations and freshness. |
+| B076 | AI & Automation | Model, prompt & evaluation governance | DAI-3751–DAI-3800 | Model configuration, prompt versions, evaluation datasets, quality scoring and cost budgets. |
+| B077 | AI & Automation | AI explanations & human review | DAI-3801–DAI-3850 | Explainability views, confidence/uncertainty cues, review queues and human override. |
+| B078 | AI & Automation | Workflow builder & versioning | DAI-3851–DAI-3900 | Visual workflow canvas, node catalogue, draft/published versions and validation. |
+| B079 | AI & Automation | Triggers, events & conditions | DAI-3901–DAI-3950 | Event schema, trigger catalogue, condition builder, schedules and event validation. |
+| B080 | AI & Automation | Action catalogue & approval gates | DAI-3951–DAI-4000 | Allowlisted actions, permission checks, approval steps, confirmation and cancellation. |
+| B081 | AI & Automation | Execution, retries & idempotency | DAI-4001–DAI-4050 | Execution records, retry policy, idempotency keys, dead-letter handling and replay controls. |
+| B082 | AI & Automation | Automation monitoring & observability | DAI-4051–DAI-4100 | Run history, logs, metrics, alerts, failure diagnosis and workflow health. |
+| B083 | AI & Automation | AI/automation analytics & cost controls | DAI-4101–DAI-4150 | Usage analytics, token/provider cost tracking, quotas and budget alerts. |
+| B084 | AI & Automation | Governance, safety & automation templates | DAI-4151–DAI-4200 | Risk tiers, policy templates, sandbox mode, emergency stop and reusable workflow templates. |
+| B085 | Security & Administration | Authentication & session security | DAI-4201–DAI-4250 | Identity provider boundary, MFA policy hooks, session expiry, device/session review and recovery. |
+| B086 | Security & Administration | Authorization & privileged access | DAI-4251–DAI-4300 | Least-privilege policies, privileged roles, just-in-time access and access review. |
+| B087 | Security & Administration | Tenant isolation & data boundaries | DAI-4301–DAI-4350 | Tenant-scoped access tests, cross-tenant denial, data partition rules and isolation monitoring. |
+| B088 | Security & Administration | Privacy, consent & data rights | DAI-4351–DAI-4400 | Privacy notices, consent records, data access requests and lawful-purpose metadata. |
+| B089 | Security & Administration | Retention, export & deletion | DAI-4401–DAI-4450 | Retention schedules, export approvals, deletion workflows, legal holds and evidence. |
+| B090 | Security & Administration | Secrets, configuration & secure operations | DAI-4451–DAI-4500 | Secret references, environment separation, configuration validation and secret redaction. |
+| B091 | Security & Administration | Threat detection, abuse & rate limits | DAI-4501–DAI-4550 | Abuse signals, rate limiting, anomaly review, suspicious activity and protective controls. |
+| B092 | Security & Administration | Backup, incident & governance administration | DAI-4551–DAI-4600 | Backup/restore evidence, incident workflows, security dashboards, policy attestations and governance reports. |
+| B093 | Integrations & Marketplace | Public API & developer portal | DAI-4601–DAI-4650 | API conventions, developer docs, API keys boundary, versioning and sandbox examples. |
+| B094 | Integrations & Marketplace | Webhook subscriptions & delivery | DAI-4651–DAI-4700 | Webhook registration, signature verification, retries, delivery logs and endpoint health. |
+| B095 | Integrations & Marketplace | Event subscriptions & messaging adapters | DAI-4701–DAI-4750 | Event catalogue, subscriptions, schema evolution and delivery guarantees. |
+| B096 | Integrations & Marketplace | Import, export & migration tools | DAI-4751–DAI-4800 | CSV/data import, validation previews, export controls, migration mapping and error reports. |
+| B097 | Integrations & Marketplace | Connector framework & provider adapters | DAI-4801–DAI-4850 | Connector SDK boundary, provider configuration, credential references and adapter lifecycle. |
+| B098 | Integrations & Marketplace | Marketplace catalogue & discovery | DAI-4851–DAI-4900 | App/module listings, categories, search, publisher profiles and compatibility metadata. |
+| B099 | Integrations & Marketplace | Module install, permissions & lifecycle | DAI-4901–DAI-4950 | Install/enable/disable flows, permission grants, version compatibility and uninstall safeguards. |
+| B100 | Integrations & Marketplace | Integration health, testing & observability | DAI-4951–DAI-5000 | Connector test harness, health checks, diagnostics, usage metrics and integration audit. |
+
+**Batch arithmetic check:** B001 starts at DAI-0001; each batch advances by exactly 50 IDs; B100 ends at DAI-5000. The catalogue contains exactly 100 batch rows.
+
 ## 3. What each product family covers
 
 ### Platform Core & SaaS — 500 slots
