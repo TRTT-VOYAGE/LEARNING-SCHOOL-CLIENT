@@ -29,5 +29,5 @@ def validate(path: Path):
 if __name__=="__main__":
     target=Path(sys.argv[1]) if len(sys.argv)>1 else Path("data/emoji-command-registry.json")
     problems=validate(target)
-    if problems: print("\\n".join("FAIL: "+p for p in problems)); raise SystemExit(1)
+    if problems: [print("FAIL: "+p) for p in problems]; raise SystemExit(1)
     print(f"PASS: {len(json.loads(target.read_text(encoding='utf-8'))['records'])} records; fields, uniqueness and governance invariants")
