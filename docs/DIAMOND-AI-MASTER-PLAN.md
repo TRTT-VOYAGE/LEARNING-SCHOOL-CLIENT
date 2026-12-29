@@ -237,3 +237,7 @@ Before any production or real-customer use:
 ---
 
 **Living document:** add new requirements and decisions through separate child PRs, then update this master ledger with links. Do not erase history; supersede decisions with dated entries and rationale.
+
+## 13. Child PR index update — 100K decomposition governance
+
+- [PR #54](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/54) — governed planning capacity of up to 100,000 work packages; 20-part decomposition checklist; feature registry, dependency graph, bounded execution waves and truth rules. This is capacity planning, not 100,000 PRs already opened.
