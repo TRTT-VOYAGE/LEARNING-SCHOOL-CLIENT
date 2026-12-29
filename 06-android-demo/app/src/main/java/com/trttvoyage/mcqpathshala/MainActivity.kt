@@ -1,7 +1,7 @@
 package com.trttvoyage.mcqpathshala
 
-import android.content.Context
 import android.content.Intent
+import android.content.Context
 import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -175,21 +175,25 @@ private fun HomeScreen(
     val searchPreferences = remember(context) {
         context.getSharedPreferences("mcq_search_preferences", Context.MODE_PRIVATE)
     }
-    var searchHistory by remember { mutableStateOf(searchPreferences.getString("search_history", null).orEmpty().split("\n").filter { it.isNotBlank() }.take(8)) }
+    var searchHistory by remember {
+        mutableStateOf(
+            searchPreferences.getString("search_history", null)
+                .orEmpty().split("\\n").filter { it.isNotBlank() }.take(8)
+        )
+    }
     val suggestions = remember(searchQuery) {
         buildSearchSuggestions(searchQuery, demoQuestions)
     }
-    var wikipediaLoading by remember { mutableStateOf(false) }
-    var wikipediaSummary by remember { mutableStateOf<WikipediaSummary?>(null) }
-    var wikipediaFailed by remember { mutableStateOf(false) }
-
     fun recordSearch(value: String) {
         val updated = addSearchHistory(searchHistory, value)
         if (updated != searchHistory) {
             searchHistory = updated
-            searchPreferences.edit().putString("search_history", updated.joinToString("\n")).apply()
+            searchPreferences.edit().putString("search_history", updated.joinToString("\\n")).apply()
         }
     }
+    var wikipediaLoading by remember { mutableStateOf(false) }
+    var wikipediaSummary by remember { mutableStateOf<WikipediaSummary?>(null) }
+    var wikipediaFailed by remember { mutableStateOf(false) }
 
     LaunchedEffect(searchQuery, searchResults.isEmpty()) {
         wikipediaSummary = null
