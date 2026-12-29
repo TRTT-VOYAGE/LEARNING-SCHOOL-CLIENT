@@ -178,7 +178,7 @@ private fun HomeScreen(
     var searchHistory by remember {
         mutableStateOf(
             searchPreferences.getString("search_history", null)
-                .orEmpty().split("\\n").filter { it.isNotBlank() }.take(8)
+                .orEmpty().split("\n").filter { it.isNotBlank() }.take(8)
         )
     }
     val suggestions = remember(searchQuery) {
@@ -188,7 +188,7 @@ private fun HomeScreen(
         val updated = addSearchHistory(searchHistory, value)
         if (updated != searchHistory) {
             searchHistory = updated
-            searchPreferences.edit().putString("search_history", updated.joinToString("\\n")).apply()
+            searchPreferences.edit().putString("search_history", updated.joinToString("\n")).apply()
         }
     }
     var wikipediaLoading by remember { mutableStateOf(false) }
