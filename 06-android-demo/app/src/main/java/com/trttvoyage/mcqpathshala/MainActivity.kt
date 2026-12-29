@@ -22,6 +22,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.lightColorScheme
@@ -48,7 +49,7 @@ private val BrandGreen = Color(0xFF159B65)
 private val PageBackground = Color(0xFFF4F7FB)
 private val Ink = Color(0xFF172235)
 
-private data class DemoQuestion(
+internal data class DemoQuestion(
     val id: Int,
     val category: String,
     val subject: String,
@@ -76,7 +77,7 @@ private val demoBooks = listOf(
     DemoBook("BCS মডেল টেস্ট", "মডেল টেস্ট", "বিভিন্ন বিষয়ের নমুনা প্রশ্নের সংকলন।", "ডেমো মূল্য: ৳২৮০")
 )
 
-private val demoQuestions = listOf(
+internal val demoQuestions = listOf(
     DemoQuestion(1, "BCS", "বাংলাদেশ বিষয়াবলি", "বাংলাদেশের জাতীয় ফুল কোনটি?",
         listOf("গোলাপ", "শাপলা", "বেলি", "জবা"), 1, "শাপলা বাংলাদেশের জাতীয় ফুল।"),
     DemoQuestion(2, "BCS", "বাংলা সাহিত্য", "‘বিষাদ-সিন্ধু’ গ্রন্থের রচয়িতা কে?",
@@ -159,6 +160,8 @@ private fun HomeScreen(
     onOpenBooks: () -> Unit
 ) {
     var selectedAnswer by rememberSaveable { mutableStateOf<Int?>(null) }
+    var searchQuery by rememberSaveable { mutableStateOf("") }
+    val searchResults = remember(searchQuery) { searchDemoQuestions(searchQuery, demoQuestions) }
     val options = listOf("শাপলা", "গোলাপ", "বেলি", "জবা")
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -168,6 +171,29 @@ private fun HomeScreen(
             Text("স্বাগতম!", color = Ink, fontSize = 30.sp, fontWeight = FontWeight.ExtraBold)
             Text("প্রতিদিন একটু একটু করে প্রস্তুতিকে এগিয়ে নিন।",
                 color = Color(0xFF5E6B7D), fontSize = 16.sp)
+        }
+        Text("কী জানতে চান? খুঁজে দেখুন", color = Ink, fontSize = 19.sp,
+            fontWeight = FontWeight.Bold)
+        OutlinedTextField(
+            value = searchQuery,
+            onValueChange = { searchQuery = it },
+            modifier = Modifier.fillMaxWidth(),
+            placeholder = { Text("যেমন: বাংলাদেশের জাতীয় ফুল") },
+            leadingIcon = { Text("⌕", color = BrandBlue, fontSize = 26.sp) },
+            singleLine = true,
+            shape = RoundedCornerShape(16.dp)
+        )
+        if (searchQuery.isNotBlank()) {
+            Text("প্রশ্নব্যাংকে " + searchResults.size + "টি ফলাফল",
+                color = BrandBlue, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+            if (searchResults.isEmpty()) {
+                Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White)) {
+                    Text("এই Demo প্রশ্নব্যাংকে মিল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।",
+                        modifier = Modifier.padding(16.dp), color = Color(0xFF5E6B7D), fontSize = 14.sp)
+                }
+            } else {
+                searchResults.forEach { question -> SearchResultCard(question) }
+            }
         }
         Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(22.dp),
             colors = CardDefaults.cardColors(containerColor = BrandBlue)) {
@@ -208,6 +234,24 @@ private fun HomeScreen(
         ActionCard("Book Store", "প্রস্তুতির জন্য দরকারি বই দেখুন।", "বই দেখুন", BrandBlue, onOpenBooks)
         Text("এটি Demo App। সব প্রশ্ন ও তথ্য নমুনা; কোনো Backend সংযুক্ত নেই।",
             color = Color(0xFF687588), fontSize = 12.sp, modifier = Modifier.padding(bottom = 8.dp))
+    }
+}
+
+@Composable
+private fun SearchResultCard(question: DemoQuestion) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(17.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White)
+    ) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(question.category + " • " + question.subject, color = BrandGreen,
+                fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Text(question.question, color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+            Text("সঠিক উত্তর: " + question.options[question.answerIndex],
+                color = BrandGreen, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+            Text("ব্যাখ্যা: " + question.explanation, color = Color(0xFF5E6B7D), fontSize = 13.sp)
+        }
     }
 }
 
