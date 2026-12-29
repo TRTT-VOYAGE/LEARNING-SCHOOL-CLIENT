@@ -21,6 +21,7 @@ Steps 1–5 provide:
 - Detailed Result screen with score, percentage, correct/wrong/unanswered counts, elapsed time and per-question answer explanations.
 - Restart action to take the demo exam again.
 - Bottom-navigation state preservation so changing tabs does not discard the current screen's saveable selections and progress.
+- Deadline-based exam countdown: time continues to elapse while the Exam tab is hidden and is recalculated when the user returns; the deadline is saveable across Activity recreation.
 - Book Store with six illustrative demo book cards, categories, descriptions, clearly labelled sample prices, and a “কিনুন” button that only explains demo ordering is inactive.
 - Book Store explicitly has no purchase, order, payment or backend functionality.
 
