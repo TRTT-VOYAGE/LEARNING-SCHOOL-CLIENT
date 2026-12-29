@@ -1,8 +1,11 @@
 package com.trttvoyage.mcqpathshala
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -39,9 +42,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 
 private val BrandBlue = Color(0xFF1769D2)
@@ -162,6 +167,32 @@ private fun HomeScreen(
     var selectedAnswer by rememberSaveable { mutableStateOf<Int?>(null) }
     var searchQuery by rememberSaveable { mutableStateOf("") }
     val searchResults = remember(searchQuery) { searchDemoQuestions(searchQuery, demoQuestions) }
+    var wikipediaLoading by remember { mutableStateOf(false) }
+    var wikipediaSummary by remember { mutableStateOf<WikipediaSummary?>(null) }
+    var wikipediaFailed by remember { mutableStateOf(false) }
+    val context = LocalContext.current
+
+    LaunchedEffect(searchQuery, searchResults.isEmpty()) {
+        wikipediaSummary = null
+        wikipediaFailed = false
+        if (searchQuery.isBlank() || searchResults.isNotEmpty()) {
+            wikipediaLoading = false
+            return@LaunchedEffect
+        }
+
+        delay(450L)
+        wikipediaLoading = true
+        try {
+            wikipediaSummary = fetchWikipediaSummary(searchQuery)
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (_: Exception) {
+            wikipediaFailed = true
+        } finally {
+            wikipediaLoading = false
+        }
+    }
+
     val options = listOf("শাপলা", "গোলাপ", "বেলি", "জবা")
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -187,9 +218,55 @@ private fun HomeScreen(
             Text("প্রশ্নব্যাংকে " + searchResults.size + "টি ফলাফল",
                 color = BrandBlue, fontSize = 14.sp, fontWeight = FontWeight.Bold)
             if (searchResults.isEmpty()) {
-                Card(Modifier.fillMaxWidth(), colors = CardDefaults.cardColors(containerColor = Color.White)) {
-                    Text("এই Demo প্রশ্নব্যাংকে মিল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।",
-                        modifier = Modifier.padding(16.dp), color = Color(0xFF5E6B7D), fontSize = 14.sp)
+                when {
+                    wikipediaLoading -> Card(
+                        Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = Color.White)
+                    ) {
+                        Text("বাংলা উইকিপিডিয়ায় খোঁজা হচ্ছে…",
+                            modifier = Modifier.padding(16.dp), color = Color(0xFF5E6B7D), fontSize = 14.sp)
+                    }
+                    wikipediaSummary != null -> {
+                        val summary = wikipediaSummary!!
+                        Card(
+                            Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(containerColor = Color.White)
+                        ) {
+                            Column(
+                                Modifier.padding(16.dp),
+                                verticalArrangement = Arrangement.spacedBy(9.dp)
+                            ) {
+                                Text("বাংলা উইকিপিডিয়া • ${summary.title}",
+                                    color = BrandGreen, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                Text(summary.extract, color = Ink, fontSize = 14.sp)
+                                Text(
+                                    "উৎস: বাংলা উইকিপিডিয়া থেকে পড়ুন ↗",
+                                    color = BrandBlue,
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    modifier = Modifier.clickable {
+                                        context.startActivity(
+                                            Intent(Intent.ACTION_VIEW, Uri.parse(summary.sourceUrl))
+                                        )
+                                    }
+                                )
+                            }
+                        }
+                    }
+                    wikipediaFailed -> Card(
+                        Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = Color.White)
+                    ) {
+                        Text("উইকিপিডিয়ার সঙ্গে সংযোগ করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+                            modifier = Modifier.padding(16.dp), color = Color(0xFFB54708), fontSize = 14.sp)
+                    }
+                    else -> Card(
+                        Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = Color.White)
+                    ) {
+                        Text("Demo প্রশ্নব্যাংক বা বাংলা উইকিপিডিয়ায় কোনো ফল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।",
+                            modifier = Modifier.padding(16.dp), color = Color(0xFF5E6B7D), fontSize = 14.sp)
+                    }
                 }
             } else {
                 searchResults.forEach { question -> SearchResultCard(question) }
