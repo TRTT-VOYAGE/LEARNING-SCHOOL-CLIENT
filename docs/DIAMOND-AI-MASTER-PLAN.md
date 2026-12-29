@@ -292,3 +292,70 @@ Before any production or real-customer use:
 3. **Independent requirement records:** #28–#52 currently target `main` according to the live open-PR snapshot. Their titles/descriptions are not proof of implementation.
 4. **Decomposition discipline:** do not force one current PR into a single Feature ID or Part ID when it spans multiple outcomes. Split or map only after inspecting its actual changed files, body, acceptance criteria and diff.
 5. **No merge action:** this registry is for traceability and planning. Mother #53 stays Draft/Open/Unmerged; no child PR is merged or retargeted by this update.
+
+
+## 15. Owner direction — 100-batch / 100,000-child-PR capacity and bridge loop
+
+**Scope lock:** all implementation work described by this plan is confined to this repository, TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM. No other repository is to be searched for implementation, modified, or integrated under this execution scope.
+
+### 15.1 Capacity arithmetic
+
+The planning model is now stated explicitly as:
+
+- 100 batches (B001–B100).
+- 50 feature slots per batch = 5,000 feature slots.
+- Up to 20 independently reviewable work packages per specified feature.
+- Up to 1,000 child-PR capacity slots per batch (50 × 20).
+- Up to 100,000 distinct child-PR capacity slots across the 100 batches (100 × 1,000).
+
+This is a **maximum planning capacity**, not 100,000 PRs already created, approved, implemented, tested or merged. A slot becomes a PR only when it represents a real, non-duplicate requirement with a bounded diff, acceptance criteria, dependencies and tests. Unspecified or unjustified slots stay empty. There is no quota to manufacture PRs.
+
+### 15.2 Batch-to-PR traceability
+
+Every eligible work package must carry:
+- Batch ID B001–B100.
+- Feature ID DAI-0001–DAI-5000.
+- Work-package ID (stable and unique within the feature).
+- One-sentence outcome and acceptance criteria.
+- Parent/bridge link and dependency list.
+- Target branch (normally main), changed-path boundary and test plan.
+- Exact-head check evidence, review status, merge authority and read-back result.
+
+One PR contains one coherent work package. A PR may reference other work, but must not silently combine unrelated packages. A failed package is repaired in place where practical; it is not multiplied into artificial follow-up PRs.
+
+### 15.3 Bridge → road → staircase → web → loop
+
+The intended sequence is:
+
+1. **Permanent Mother #53:** planning ledger only; remains Draft/Open/Unmerged forever.
+2. **First Bridge PR (future, only after the Owner says start):** extract and establish the approved 100-batch master blueprint on main as a standalone, reviewable documentation bridge. This is not opened now.
+3. **Batch roads:** each batch is broken into real feature records and dependency-aware work packages.
+4. **Staircase:** each work package advances through CONNECT → PLAN → BUILD → CHECK → VERIFY → OWNER/AUTHORIZED MERGE → READ BACK.
+5. **Spider web:** each accepted task may reveal justified child/grandchild tasks, with explicit Parent links and cross-links inside this repository.
+6. **Loop:** evidence and status return to the master ledger; the next bounded wave begins only after a fresh Owner instruction or a separately approved execution trigger.
+
+All future child PRs target main independently; none may use the permanently unmerged Mother branch as its base. The first Bridge PR and all later PR creation are **paused** until the Owner explicitly authorizes PR opening.
+
+### 15.4 Growth and merge authority
+
+- Compounding describes justified discovery of distinct follow-up work; it is not automatic exponential PR generation.
+- No new PRs are to be opened under the current instruction.
+- No PR is to be merged merely because it exists or because a batch has capacity.
+- The Owner may later grant explicit merge authority for eligible child PRs. That authority is not active until the Owner states it; the Mother PR remains excluded permanently.
+- Even after delegation, exact-head checks, required human reviews, repository policy, security, privacy, provenance and licence gates must pass. No bypass, self-approval or auto-merge of Mother #53.
+- Report planned, opened, tested, merged and live as separate states, with GitHub evidence.
+
+## 16. Owner direction — licensing policy
+
+The selected default direction for original DIAMOND AI materials is **proprietary / All Rights Reserved**, not a broad open-source grant. The intent is to reserve reuse, modification, redistribution, sublicensing and commercial exploitation except where the verified rights-holder grants written permission.
+
+The detailed policy and safeguards are recorded in [docs/LICENSING-POLICY.md](./LICENSING-POLICY.md).
+
+This is a policy direction, not an operative legal licence. Do not publish a root LICENSE or claim exclusive ownership of all repository contents until:
+- the exact legal rights-holder is confirmed;
+- contributor and commit provenance is reviewed;
+- imported code, fonts, icons, images, datasets and other third-party assets are inventoried;
+- required assignments/permissions and upstream notices are verified; and
+- qualified legal review and Human Owner approval are complete.
+
+Third-party materials remain under their own applicable licences. Public source cannot be made technically copy-proof by a notice. The final licence must clearly exclude or preserve third-party rights and notices.
