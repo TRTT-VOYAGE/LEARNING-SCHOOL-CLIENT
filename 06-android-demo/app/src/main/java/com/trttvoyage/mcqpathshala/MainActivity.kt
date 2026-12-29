@@ -319,11 +319,12 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
         }
     }
 
-    val score = examQuestions.indices.count { answers[it] == examQuestions[it].answerIndex }
-    val answeredCount = answers.count { it != null }
-    val incorrectCount = examQuestions.indices.count { answers[it] != null && answers[it] != examQuestions[it].answerIndex }
-    val unansweredCount = examQuestions.size - answeredCount
-    val percentage = (score * 100) / examQuestions.size
+    val scoreSummary = calculateExamScore(answers, examQuestions.map { it.answerIndex })
+    val score = scoreSummary.correctCount
+    val answeredCount = scoreSummary.answeredCount
+    val incorrectCount = scoreSummary.incorrectCount
+    val unansweredCount = scoreSummary.unansweredCount
+    val percentage = scoreSummary.percentage
     val elapsedSeconds = 600 - remainingSeconds
     val minutes = remainingSeconds / 60
     val seconds = remainingSeconds % 60
