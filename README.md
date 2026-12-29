@@ -171,6 +171,8 @@ The current prototype is suitable for interface exploration and controlled demon
 |---|---|
 | [Live Architecture](docs/LIVE-ARCHITECTURE.md) | Current demo boundaries, target architecture and go-live checklist |
 | [Build Guide](docs/BUILD.md) | Build and validation instructions |
+| [5,000-Feature Master Blueprint](docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md) | 100-batch catalogue, feature IDs, localization and quality standards |
+| [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
 | [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md) | Batch, feature and work-package capacity rules |
 | [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) | PR lifecycle, merge gates and audit evidence |
 | [Workflow Studio](docs/WORKFLOW-STUDIO.md) | Workflow prototype and design notes |
