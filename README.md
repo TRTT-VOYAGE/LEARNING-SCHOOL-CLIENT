@@ -24,6 +24,30 @@ In development / launching.
 - Secondary language: English.
 - Bangla first, always. English second.
 
+## Technology Stack
+
+### Current — verified in the repository
+- **Kotlin** — Android application source (Jetpack Compose).
+- **XML** — Android application manifest and Android resource/configuration files.
+- **Gradle Kotlin DSL** — build configuration files (`*.gradle.kts`); this is build scripting, not a claim that the backend is written in Kotlin.
+- **Java 17 compatibility** — configured as the Android compile target; no Java application source is claimed by this entry.
+
+### Planned / to be confirmed during implementation
+- **PHP** — candidate language for WordPress-side customization or extensions.
+- **JavaScript / TypeScript** — candidate languages for web interfaces and integrations.
+- **HTML / CSS** — web presentation technologies.
+- **SQL** — relational data/query language, subject to the selected backend and database design.
+
+These planned items are architectural candidates, not evidence of code already present, deployed, or connected. The WordPress, REST API and WooCommerce architecture is a target design; implementation and production integration must be verified separately.
+
+### Platform technologies
+- **Android** — student application demo.
+- **Jetpack Compose** — Android UI toolkit used by the current demo.
+- **Gradle** — Android build system.
+- **WordPress + REST API + WooCommerce** — planned content, integration and commerce architecture; not claimed as live.
+
+**Evidence rule:** This section distinguishes source languages, build configuration, platform technologies and planned options. Update the Current list only when the corresponding source/configuration is present and verified in the repository.
+
 ---
 
 # DIAMOND KING AI — Spider Web, Loop & Growth Blueprint
