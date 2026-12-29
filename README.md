@@ -6,6 +6,15 @@
 
 ![DIAMOND KING AI Platform — International Launch Poster](diamond-king-ai-platform-international-launch-poster/diamond-king-ai-platform-international-launch-poster.jpeg)
 
+## DIAMOND KING — Permanent Constitution
+
+> **The operating foundation of DIAMOND KING AI:** Human ownership, clear responsibilities, connected and reviewable work, evidence-based decisions, safe execution, and a permanent record of changes.
+
+![DIAMOND KING Permanent Compounding Execution Constitution](assets/DIAMOND-KING-PERMANENT-CONSTITUTION-v1png.jpeg)
+
+Read the full document: [DIAMOND KING Permanent Compounding Execution Constitution](DIAMOND-KING-PERMANENT-CONSTITUTION-v1.md).
+
+---
 
 [Repository](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM) · [Source code](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/tree/main) · [Documentation](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/tree/main/docs)
 
