@@ -49,7 +49,7 @@ Every child PR must:
 - Include security, privacy, accessibility and tenant-isolation considerations where relevant.
 - Target `main` independently; never depend on the permanently unmerged Mother PR branch.
 - Link back to Mother PR #53 and be indexed there when opened.
-- Remain unmerged until the Owner explicitly approves the merge.
+- Remain unmerged unless the current repository merge-authority ledger permits delegated execution and every exact-head, required-check, human-review, scope, security, privacy, provenance and licence gate passes. Actual GitHub protections and permissions always control.
 
 Reject or consolidate a proposed PR when it has no distinct outcome, duplicates another item, has no independently reviewable diff, or exists only to inflate the count.
 
