@@ -79,9 +79,11 @@ The wave size is selected from repository health, CI capacity, review bandwidth 
 ## 6. Integration and authority
 
 - Mother PR #53 remains Draft, Open and permanently Unmerged.
-- Child PRs are independent and target `main`.
-- Once the Owner declares the requirement set complete and asks to run the loop, review the child PR set, resolve dependency order and prepare a separate integration PR.
-- Never merge a child or integration PR without explicit Owner approval.
+- Child PRs are independent and target `main`; never use the Mother branch as a base.
+- BRIDGE-001 publishes the 100-batch blueprint and execution framework. **LIC-001 is the first separate follow-up child PR after BRIDGE-001**, focused only on DIAMOND AI licensing policy, contribution/provenance controls, third-party exclusions and release gates.
+- Batch waves begin only after real requirements, dependencies, duplicate checks and risk gates are understood.
+- Use `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md` for current delegated merge eligibility. A non-Mother PR may be merged only after exact-head verification, all required checks and human reviews, scope/security/privacy/provenance/licence review, and actual GitHub policy/permission gates pass. Never self-approve or bypass controls.
+- Never merge, close, mark ready, auto-merge or retarget Mother #53.
 - Never modify production systems, secrets, account/security settings, DNS or deployment state under this planning policy.
 
 ## 7. Truth and success measures
