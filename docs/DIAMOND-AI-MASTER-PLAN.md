@@ -5,6 +5,7 @@
 > **Owner:** ABU TAHER  
 > **AI execution role:** DIAMOND KING  
 > **Repository:** TRTT-VOYAGE/DIAMOND-AI-PLATFORM  
+> **Permanent Mother PR:** [#53 — Draft / Open / Unmerged](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53)  
 > **Motto:** BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
 ## 1. Product vision
@@ -139,35 +140,35 @@ This master PR is the **permanent planning ledger** and must remain **Draft / Op
 ### Existing linked work (inventory as of 2026-12-29)
 
 **Education/search work**
-- PR #22 — local and Bengali Wikipedia search.
-- PRs #23–#27 — existing follow-on search work; inspect each PR's actual diff and dependency before integrating.
+- [PR #22](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/22) — local and Bengali Wikipedia search.
+- [PR #23](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/23), [#24](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/24), [#25](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/25), [#26](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/26), [#27](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/27) — existing follow-on search work; inspect each PR's actual diff and dependency before integrating.
 
 **Independent education requirement records**
-- #28 — student account/login requirement.
-- #29 — class/subject/chapter question organization.
-- #30 — question bank, answers and explanations.
-- #31 — timed MCQ examination.
-- #32 — results and answer review.
-- #33 — answer-first search.
-- #34 — book store.
-- #35 — mistake notebook.
-- #36 — question bookmarks.
-- #37 — exam history.
-- #38 — offline study.
-- #39 — daily reminders.
-- #40 — previous-year questions.
-- #41 — live group examination.
-- #42 — leaderboard.
-- #43 — weak-topic insights.
-- #44 — video classes and PDF notes.
-- #45 — teacher panel and submitted questions.
-- #46 — bKash payment requirement.
-- #47 — low-cost Android performance.
-- #48 — Bangla AI tutor.
-- #49 — camera question capture / page scanning.
-- #50 — parent/guardian progress reports.
-- #51 — school-branded white-label apps.
-- #52 — unified multi-source search.
+- [PR #28](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/28) — student account/login requirement.
+- [PR #29](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/29) — class/subject/chapter question organization.
+- [PR #30](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/30) — question bank, answers and explanations.
+- [PR #31](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/31) — timed MCQ examination.
+- [PR #32](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/32) — results and answer review.
+- [PR #33](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/33) — answer-first search.
+- [PR #34](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/34) — book store.
+- [PR #35](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/35) — mistake notebook.
+- [PR #36](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/36) — question bookmarks.
+- [PR #37](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/37) — exam history.
+- [PR #38](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/38) — offline study.
+- [PR #39](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/39) — daily reminders.
+- [PR #40](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/40) — previous-year questions.
+- [PR #41](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/41) — live group examination.
+- [PR #42](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/42) — leaderboard.
+- [PR #43](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/43) — weak-topic insights.
+- [PR #44](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/44) — video classes and PDF notes.
+- [PR #45](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/45) — teacher panel and submitted questions.
+- [PR #46](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/46) — bKash payment requirement.
+- [PR #47](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/47) — low-cost Android performance.
+- [PR #48](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/48) — Bangla AI tutor.
+- [PR #49](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/49) — camera question capture / page scanning.
+- [PR #50](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/50) — parent/guardian progress reports.
+- [PR #51](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/51) — school-branded white-label apps.
+- [PR #52](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/52) — unified multi-source search.
 
 These links are a working inventory, not an assertion that the PRs are merged, fully reviewed or production-ready. Verify each PR's current state and diff before integration.
 
