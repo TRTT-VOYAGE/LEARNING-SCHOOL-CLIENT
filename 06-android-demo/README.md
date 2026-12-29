@@ -13,6 +13,8 @@ Steps 1–5 provide:
 - Android Gradle project configuration.
 - Kotlin/Compose application entry point.
 - Home screen with today's free sample MCQ and a large live-search field for the bundled demo question bank; matching questions display their correct answer and explanation.
+- Local search suggestions derived only from the bundled Demo question bank; selecting a suggestion fills the Home search field.
+- Search history stored locally on the device (up to 8 recent entries), with duplicate suppression and a clear-history action. A query is saved only when submitted or selected.
 - Live Exam and Book Store entry buttons.
 - Four-item bottom navigation (Home, Question, Exam, Book).
 - Working Question Bank with BCS, Bank and Primary category filters.
