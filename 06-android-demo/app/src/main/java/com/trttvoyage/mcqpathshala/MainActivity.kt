@@ -29,6 +29,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -298,13 +299,24 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
     var remainingSeconds by rememberSaveable { mutableIntStateOf(600) }
     var isFinished by rememberSaveable { mutableStateOf(false) }
     var answers by rememberSaveable { mutableStateOf(List<Int?>(10) { null }) }
+    // Persist an absolute deadline so the exam clock keeps its true elapsed time
+    // while this tab is off-screen and after Activity recreation.
+    var deadlineMillis by rememberSaveable {
+        mutableLongStateOf(System.currentTimeMillis() + 600_000L)
+    }
 
-    LaunchedEffect(isFinished) {
-        while (!isFinished && remainingSeconds > 0) {
-            delay(1_000L)
-            remainingSeconds -= 1
+    LaunchedEffect(isFinished, deadlineMillis) {
+        while (!isFinished) {
+            val secondsLeft = ((deadlineMillis - System.currentTimeMillis() + 999L) / 1_000L)
+                .coerceAtLeast(0L)
+                .toInt()
+            remainingSeconds = secondsLeft
+            if (secondsLeft == 0) {
+                isFinished = true
+                break
+            }
+            delay(250L)
         }
-        if (remainingSeconds == 0) isFinished = true
     }
 
     val score = examQuestions.indices.count { answers[it] == examQuestions[it].answerIndex }
@@ -330,6 +342,7 @@ private fun MCQExamScreen(modifier: Modifier = Modifier) {
                 questionIndex = 0
                 selectedOption = -1
                 remainingSeconds = 600
+                deadlineMillis = System.currentTimeMillis() + 600_000L
                 answers = List(10) { null }
                 isFinished = false
             }
