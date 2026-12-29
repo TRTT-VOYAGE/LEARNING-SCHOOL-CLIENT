@@ -19,6 +19,7 @@ Steps 1–5 provide:
 - Three demo questions per category, with answer reveal and short explanations.
 - Timed MCQ Exam with 10 questions, four options per question, a 10-minute countdown and Next navigation.
 - Detailed Result screen with score, percentage, correct/wrong/unanswered counts, elapsed time and per-question answer explanations.
+- Pure Kotlin exam-scoring helper with JVM unit tests for full score, mixed/correct/incorrect/unanswered answers, empty exams and mismatched input validation.
 - Restart action to take the demo exam again.
 - Bottom-navigation state preservation so changing tabs does not discard the current screen's saveable selections and progress.
 - Deadline-based exam countdown: time continues to elapse while the Exam tab is hidden and is recalculated when the user returns; the deadline is saveable across Activity recreation.
