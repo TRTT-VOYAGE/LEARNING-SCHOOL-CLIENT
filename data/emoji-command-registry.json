@@ -306,10 +306,11 @@
       "permission_class": "প্রযোজ্য policy ও jurisdiction",
       "preconditions": "আইন বা policy উপেক্ষা নয়।",
       "safety_constraints": "সিদ্ধান্তের ভিত্তি নথিভুক্ত।",
-      "verification": "PUBLISHED_REFERENCE",
-      "source_status": "PROPOSED_TRANSLATION",
-      "bangla_translation_status": "Imported from published main:EMOJI-COMMAND-DICTIONARY.md; registry metadata drafted 2026-12-29.",
-      "provenance": []
+      "verification": "সিদ্ধান্তের ভিত্তি ও প্রযোজ্য নিয়ম যাচাই।",
+      "source_status": "PUBLISHED_REFERENCE",
+      "bangla_translation_status": "PROPOSED_TRANSLATION",
+      "provenance": "Imported from published main:EMOJI-COMMAND-DICTIONARY.md; registry metadata drafted 2026-12-29.",
+      "related_records": []
     },
     {
       "command_id": "EC-0000017",
@@ -323,10 +324,11 @@
       "permission_class": "যোগাযোগের প্রসঙ্গ",
       "preconditions": "ভুল তথ্য বা অযাচিত ব্যক্তিগত অনুমান নয়।",
       "safety_constraints": "বার্তা সম্মানজনক ও সত্যনিষ্ঠ।",
-      "verification": "PUBLISHED_REFERENCE",
-      "source_status": "PROPOSED_TRANSLATION",
-      "bangla_translation_status": "Imported from published main:EMOJI-COMMAND-DICTIONARY.md; registry metadata drafted 2026-12-29.",
-      "provenance": []
+      "verification": "বার্তা সম্মানজনক ও সত্যনিষ্ঠ কি না যাচাই।",
+      "source_status": "PUBLISHED_REFERENCE",
+      "bangla_translation_status": "PROPOSED_TRANSLATION",
+      "provenance": "Imported from published main:EMOJI-COMMAND-DICTIONARY.md; registry metadata drafted 2026-12-29.",
+      "related_records": []
     }
   ]
 }
