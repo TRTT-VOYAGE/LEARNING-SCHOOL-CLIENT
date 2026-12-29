@@ -13,6 +13,7 @@ on:
       - "feat/search-suggestions-history"
       - "feat/search-source-audit"
       - "feat/search-source-verification"
+      - "docs/expanded-learning-source-discovery"
     paths:
       - "06-android-demo/**"
       - ".github/workflows/android-demo-build.yml"
