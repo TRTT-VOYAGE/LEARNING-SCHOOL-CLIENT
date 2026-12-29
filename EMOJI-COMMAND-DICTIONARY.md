@@ -66,7 +66,7 @@ The commands below are symbolic shortcuts. Their use does not grant permissions,
 | 🔒🚫 | Mother PR Protection | Protect Mother PRs | Preserve permanent Mother PR state and never merge or alter it. |
 | 🟢📦 | Merge Readiness | Prepare eligible changes for merge | Consider merge only after every required gate passes. |
 | 📚🧾 | Merge Ledger | Update the merge ledger | Record decisions and verified merge evidence append-only. |
-| 💎🔬 | Craft Review | Inspect workmanship and consistency | Review clarity, maintainability and consistency beyond basic test execution. |
+| 💎🔬 | Quality Verification | Verify quality against acceptance criteria | Check the deliverable against its defined quality and acceptance criteria. |
 | 🧪⚙️ | Controlled Experiment | Run a bounded experiment | Test a limited hypothesis in a safe, isolated and reversible scope. |
 | 🟢✅ | PASS | The check passed | Use only when the stated check actually succeeded. |
 | 🔴❌ | FAIL | The check failed | Record the failure and relevant evidence accurately. |
