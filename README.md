@@ -175,6 +175,9 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
 | [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md) | Batch, feature and work-package capacity rules |
 | [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) | PR lifecycle, merge gates and audit evidence |
+| [Licensing Policy](docs/LICENSING-POLICY.md) | Proposed rights direction, third-party exclusions and legal release gates |
+| [Licensing Review Checklist](docs/LICENSING-REVIEW-CHECKLIST.md) | Evidence-backed rights, provenance and release review |
+| [Contributor Guide](CONTRIBUTING.md) | Contribution, source and provenance requirements |
 | [Workflow Studio](docs/WORKFLOW-STUDIO.md) | Workflow prototype and design notes |
 | [Workspace Governance](docs/WORKSPACE-GOVERNANCE.md) | Workspace operating boundaries |
 
