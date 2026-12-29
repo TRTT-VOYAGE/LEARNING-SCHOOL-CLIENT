@@ -1,5 +1,6 @@
 package com.trttvoyage.mcqpathshala
 
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -16,6 +17,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -44,6 +47,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.CancellationException
@@ -167,10 +171,25 @@ private fun HomeScreen(
     var selectedAnswer by rememberSaveable { mutableStateOf<Int?>(null) }
     var searchQuery by rememberSaveable { mutableStateOf("") }
     val searchResults = remember(searchQuery) { searchDemoQuestions(searchQuery, demoQuestions) }
+    val context = LocalContext.current
+    val searchPreferences = remember(context) {
+        context.getSharedPreferences("mcq_search_preferences", Context.MODE_PRIVATE)
+    }
+    var searchHistory by remember { mutableStateOf(readSearchHistory(searchPreferences)) }
+    val suggestions = remember(searchQuery) {
+        buildSearchSuggestions(searchQuery, demoQuestions)
+    }
     var wikipediaLoading by remember { mutableStateOf(false) }
     var wikipediaSummary by remember { mutableStateOf<WikipediaSummary?>(null) }
     var wikipediaFailed by remember { mutableStateOf(false) }
-    val context = LocalContext.current
+
+    fun recordSearch(value: String) {
+        val updated = addSearchHistory(searchHistory, value)
+        if (updated != searchHistory) {
+            searchHistory = updated
+            searchPreferences.edit().putString("search_history", updated.joinToString("\n")).apply()
+        }
+    }
 
     LaunchedEffect(searchQuery, searchResults.isEmpty()) {
         wikipediaSummary = null
@@ -212,9 +231,50 @@ private fun HomeScreen(
             placeholder = { Text("যেমন: বাংলাদেশের জাতীয় ফুল") },
             leadingIcon = { Text("⌕", color = BrandBlue, fontSize = 26.sp) },
             singleLine = true,
-            shape = RoundedCornerShape(16.dp)
+            shape = RoundedCornerShape(16.dp),
+            keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+            keyboardActions = KeyboardActions(onSearch = { recordSearch(searchQuery) })
         )
+        if (searchQuery.isBlank() && searchHistory.isNotEmpty()) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text("সাম্প্রতিক সার্চ", color = Ink, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                Text("ইতিহাস মুছুন", color = BrandBlue, fontSize = 12.sp,
+                    modifier = Modifier.clickable {
+                        searchHistory = emptyList()
+                        searchPreferences.edit().remove("search_history").apply()
+                    })
+            }
+            searchHistory.forEach { item ->
+                Text(
+                    "↺  $item",
+                    color = Color(0xFF5E6B7D),
+                    fontSize = 14.sp,
+                    modifier = Modifier.fillMaxWidth().clickable {
+                        searchQuery = item
+                        recordSearch(item)
+                    }.padding(vertical = 5.dp)
+                )
+            }
+        }
         if (searchQuery.isNotBlank()) {
+            if (suggestions.isNotEmpty()) {
+                Text("সার্চ সাজেশন", color = Ink, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+                suggestions.forEach { suggestion ->
+                    Text(
+                        "⌕  $suggestion",
+                        color = BrandBlue,
+                        fontSize = 14.sp,
+                        modifier = Modifier.fillMaxWidth().clickable {
+                            searchQuery = suggestion
+                            recordSearch(suggestion)
+                        }.padding(vertical = 4.dp)
+                    )
+                }
+            }
             Text("প্রশ্নব্যাংকে " + searchResults.size + "টি ফলাফল",
                 color = BrandBlue, fontSize = 14.sp, fontWeight = FontWeight.Bold)
             if (searchResults.isEmpty()) {
