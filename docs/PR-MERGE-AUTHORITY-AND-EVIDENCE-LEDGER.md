@@ -72,6 +72,29 @@ A completed task may reveal distinct follow-up work. Each follow-up must have it
 
 DIAMOND AI remains an independent product. This document governs only this repository. A future cross-repository License Registry and centralized ownership/third-party audit system are outside this repository's current scope and belong to the separate LOOP BOSS CORE governance workstream. This document does not authorize changes to CORE or any other repository.
 
+
+## Operating seal on every PR and merge
+
+The exact operating seal **🔥🦅👑💎🤖🦅🔥** is a required project marker:
+- Put it visibly at the top of every new or materially updated PR description in this repository.
+- Include it in the PR's review/decision summary or an accompanying PR conversation update.
+- When an eligible PR is merged, include the seal in the merge commit message/body and in the post-merge evidence-ledger entry.
+- Keep the seal in relevant governance and handover records.
+- Do not alter the permanent protected status of Mother PR #53 to satisfy this convention.
+
+The seal is an identifying project convention; it does not replace substantive review, approvals, checks, or audit evidence.
+
+## Owner review guidance for GOV-001
+
+The Owner may submit an **APPROVE** review only after personally confirming the delegation and boundaries below:
+- Delegation covers eligible non-Mother PRs in this repository only.
+- Mother PR #53 remains permanently OPEN / DRAFT / UNMERGED.
+- Actual GitHub permissions, required reviews/checks, branch protections and organization rules remain controlling.
+- The AI must not merge a PR whose exact head SHA, checks, review state, diff risks or merge eligibility have not been verified.
+- Any blocked operation must be reported with the exact GitHub blocker; no bypass is authorized.
+
+An Owner approval records the Owner's policy decision. It does not itself grant GitHub permissions or waive repository protections.
+
 ---
 
 **🔥🦅👑💎🤖🦅🔥**  
