@@ -12,6 +12,7 @@ on:
       - "feat/search-engine"
       - "feat/search-suggestions-history"
       - "feat/search-source-audit"
+      - "feat/search-source-verification"
     paths:
       - "06-android-demo/**"
       - ".github/workflows/android-demo-build.yml"
