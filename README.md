@@ -1,3 +1,5 @@
+🔥🦅👑💎🤖🦅🔥
+
 # TRTT DIAMOND KING AI PLATFORM
 
 Bangla-first AI education platform by Abu Taher, Founder of TRTT VOYAGE.
