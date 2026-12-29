@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TRTT VOYAGE Emoji Command Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "registry_status",
+    "namespace",
+    "source",
+    "governance",
+    "counts",
+    "records"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "registry_status": {
+      "enum": [
+        "STARTER_SET",
+        "IN_REVIEW",
+        "APPROVED",
+        "PUBLISHED"
+      ]
+    },
+    "namespace": {
+      "type": "object",
+      "required": [
+        "prefix",
+        "first_id",
+        "capacity_last_id",
+        "capacity_is_not_population"
+      ],
+      "properties": {
+        "prefix": {
+          "const": "EC-"
+        },
+        "first_id": {
+          "type": "string"
+        },
+        "capacity_last_id": {
+          "type": "string"
+        },
+        "capacity_is_not_population": {
+          "const": true
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "path",
+        "ref",
+        "source_sha"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "ref": {
+          "type": "string"
+        },
+        "source_sha": {
+          "type": "string"
+        }
+      }
+    },
+    "governance": {
+      "type": "object",
+      "required": [
+        "boss_rule",
+        "boss_rule_is_command",
+        "emoji_grants_authority",
+        "mother_pr_53_must_remain_open_draft_unmerged"
+      ],
+      "properties": {
+        "boss_rule": {
+          "type": "string"
+        },
+        "boss_rule_is_command": {
+          "const": false
+        },
+        "emoji_grants_authority": {
+          "const": false
+        },
+        "mother_pr_53_must_remain_open_draft_unmerged": {
+          "const": true
+        }
+      }
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "records_in_this_file",
+        "translated_bn_proposed",
+        "owner_approved_registry_records"
+      ],
+      "properties": {
+        "records_in_this_file": {
+          "type": "integer"
+        },
+        "translated_bn_proposed": {
+          "type": "integer"
+        },
+        "owner_approved_registry_records": {
+          "type": "integer"
+        }
+      }
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "command_id",
+          "emoji_sequence",
+          "canonical_name",
+          "meaning_en",
+          "meaning_bn",
+          "intent",
+          "action_contract",
+          "domain",
+          "permission_class",
+          "preconditions",
+          "safety_constraints",
+          "verification",
+          "source_status",
+          "bangla_translation_status",
+          "provenance",
+          "related_records"
+        ],
+        "properties": {
+          "command_id": {
+            "type": "string",
+            "pattern": "^EC-[0-9]{7}$"
+          },
+          "emoji_sequence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "canonical_name": {
+            "type": "string"
+          },
+          "meaning_en": {
+            "type": "string"
+          },
+          "meaning_bn": {
+            "type": "string"
+          },
+          "intent": {
+            "type": "string"
+          },
+          "action_contract": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string"
+          },
+          "permission_class": {
+            "enum": [
+              "INFORMATIONAL",
+              "DRAFT-ONLY",
+              "DELEGATED-ACTION",
+              "OWNER-ONLY"
+            ]
+          },
+          "preconditions": {
+            "type": "string"
+          },
+          "safety_constraints": {
+            "type": "string"
+          },
+          "verification": {
+            "type": "string"
+          },
+          "source_status": {
+            "type": "string"
+          },
+          "bangla_translation_status": {
+            "enum": [
+              "PROPOSED_TRANSLATION",
+              "OWNER-APPROVED"
+            ]
+          },
+          "provenance": {
+            "type": "string"
+          },
+          "related_records": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": false
+}
