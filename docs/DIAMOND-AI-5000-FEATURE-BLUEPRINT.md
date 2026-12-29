@@ -364,14 +364,14 @@ A test result must identify command/workflow, commit SHA, outcome and known limi
 
 ## 11. First execution order
 
-1. Confirm this 5,000-slot allocation and the first priority batches.
-2. Reconcile existing Education PRs #22–#52 with canonical feature IDs; do not assume their status or mergeability.
-3. Establish the feature registry format and seed it with already documented requirements.
-4. Complete Platform Core discovery before building dependent production modules.
-5. Continue one bounded child PR at a time, keeping each distinct requirement reviewable.
-6. Start Android implementation only in approved, scoped child PRs under `06-android-demo/`.
-7. Run the batch loop and regression checks continuously; defer unresolved or untestable items visibly.
-8. After BRIDGE-001, open **LIC-001 as the first follow-up child PR**. Keep it separate from product implementation; document DIAMOND AI's rights policy, contributor/provenance controls and third-party exclusions. Do not publish an operative root `LICENSE` until the rights-holder, chain of title, third-party inventory, qualified legal review and Human Owner approval are complete.
+1. After BRIDGE-001, open **LIC-001 as the first follow-up child PR**. Keep it separate from product implementation; document DIAMOND AI's rights policy, contributor/provenance controls and third-party exclusions. Do not publish an operative root `LICENSE` until the rights-holder, chain of title, third-party inventory, qualified legal review and Human Owner approval are complete.
+2. Confirm this 5,000-slot allocation and the first priority batches.
+3. Reconcile existing Education PRs #22–#52 with canonical feature IDs; do not assume their status or mergeability.
+4. Establish the feature registry format and seed it with already documented requirements.
+5. Complete Platform Core discovery before building dependent production modules.
+6. Continue one bounded child PR at a time, keeping each distinct requirement reviewable.
+7. Start Android implementation only in approved, scoped child PRs under `06-android-demo/`.
+8. Run the batch loop and regression checks continuously; defer unresolved or untestable items visibly.
 
 ## 12. Decision log
 
