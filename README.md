@@ -6,6 +6,16 @@
 
 ![DIAMOND KING AI Platform — International Launch Poster](diamond-king-ai-platform-international-launch-poster/diamond-king-ai-platform-international-launch-poster.jpeg)
 
+### DIAMOND KING — Permanent Compounding Execution Constitution
+
+The visual below presents the project's permanent operating constitution: **Owner-led governance, evidence-first execution, connected Child PR growth, and safe, reviewable delivery.**
+
+![DIAMOND KING Permanent Compounding Execution Constitution](assets/DIAMOND-KING-PERMANENT-CONSTITUTION-v1png.jpeg)
+
+<sub>Permanent Constitution · Owner: Abu Taher · Operations identity: DIAMOND KING</sub>
+
+
+
 ## DIAMOND KING — Permanent Constitution
 
 ![DIAMOND KING Permanent Constitution](assets/DIAMOND-KING-PERMANENT-CONSTITUTION-v1png.jpeg)
