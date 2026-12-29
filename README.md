@@ -207,6 +207,32 @@ These are product-generation directions, not separate repositories already creat
 
 1. **Generation 0 — Product foundation:** Bangla-first identity, navigation, shared UI and safe architecture.
 2. **Generation 1 — Education:** student experience, question bank, MCQ exams, results, teacher and guardian workflows.
+### Permanent integration architecture: WordPress + WooCommerce
+
+DIAMOND's Education Platform is designed around the following permanent backend, integration and commerce architecture. These components are part of the target product design; each connection must still be implemented, tested and deployed before it can be described as live.
+
+1. **WordPress — Content & Admin Backend**
+   - Manage courses, lessons, questions and learning content from the Admin Panel.
+   - Publish new courses and questions without requiring an Android app update.
+
+2. **WordPress REST API — Integration Layer**
+   - Provide secure data exchange between the Android app and WordPress.
+   - Supply courses, lessons, questions, results and other authorized content to the app.
+
+3. **WooCommerce — Commerce & Payment Backend**
+   - Manage course pricing, purchases, orders and payment status.
+   - Integrate an appropriate payment gateway.
+   - Verify purchases and manage access to purchased courses.
+
+4. **Android App — Student Experience**
+   - Browse courses and access learning content.
+   - Take MCQ examinations and view results, correct answers and explanations.
+   - Access courses according to verified purchase and entitlement status.
+
+**Architecture commitment:** These four layers form the permanent target architecture for DIAMOND Education. Demo approval, implementation, integration testing and production deployment are separate delivery stages.
+
+**Truth rule:** Planned, In Development, Tested and Live are distinct statuses. A component is marked Live only after its production integration and operation are verified.
+
 3. **Generation 2 — SaaS platform:** tenant workspaces, roles, module catalogue, plans, usage and administration.
 4. **Generation 3 — Business products:** CRM, ERP/operations and EPM/analytics modules.
 5. **Generation 4 — AI and workflow:** Bangla AI tutor, governed assistants, task automation and approved connectors.
