@@ -14,6 +14,7 @@ on:
       - "feat/search-source-audit"
       - "feat/search-source-verification"
       - "docs/expanded-learning-source-discovery"
+      - "docs/system-design-primer-review"
     paths:
       - "06-android-demo/**"
       - ".github/workflows/android-demo-build.yml"
