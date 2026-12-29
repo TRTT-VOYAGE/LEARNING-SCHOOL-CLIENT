@@ -25,7 +25,7 @@ internal fun searchDemoQuestions(
         ).joinToString(" ")
 
         val matchedTerms = terms.count { term -> searchableText.contains(term) }
-        if (matchedTerms == 0) return@mapNotNull null
+        if (matchedTerms != terms.size) return@mapNotNull null
 
         val score = matchedTerms * 2 +
             (if (normalizedQuestion.contains(normalizedQuery)) 8 else 0) +
