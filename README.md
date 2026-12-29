@@ -4,6 +4,9 @@
 
 **A Bangla-first learning product and modular platform initiative by TRTT VOYAGE.**
 
+![DIAMOND KING AI Platform — International Launch Poster](diamond-king-ai-platform-international-launch-poster/diamond-king-ai-platform-international-launch-poster.jpeg)
+
+
 [Repository](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM) · [Source code](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/tree/main) · [Documentation](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/tree/main/docs)
 
 > **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
