@@ -1,8 +1,11 @@
 package com.trttvoyage.mcqpathshala
 
+import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -22,6 +25,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.lightColorScheme
@@ -38,9 +42,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 
 private val BrandBlue = Color(0xFF1769D2)
@@ -48,7 +54,7 @@ private val BrandGreen = Color(0xFF159B65)
 private val PageBackground = Color(0xFFF4F7FB)
 private val Ink = Color(0xFF172235)
 
-private data class DemoQuestion(
+internal data class DemoQuestion(
     val id: Int,
     val category: String,
     val subject: String,
@@ -76,7 +82,7 @@ private val demoBooks = listOf(
     DemoBook("BCS মডেল টেস্ট", "মডেল টেস্ট", "বিভিন্ন বিষয়ের নমুনা প্রশ্নের সংকলন।", "ডেমো মূল্য: ৳২৮০")
 )
 
-private val demoQuestions = listOf(
+internal val demoQuestions = listOf(
     DemoQuestion(1, "BCS", "বাংলাদেশ বিষয়াবলি", "বাংলাদেশের জাতীয় ফুল কোনটি?",
         listOf("গোলাপ", "শাপলা", "বেলি", "জবা"), 1, "শাপলা বাংলাদেশের জাতীয় ফুল।"),
     DemoQuestion(2, "BCS", "বাংলা সাহিত্য", "‘বিষাদ-সিন্ধু’ গ্রন্থের রচয়িতা কে?",
@@ -159,6 +165,34 @@ private fun HomeScreen(
     onOpenBooks: () -> Unit
 ) {
     var selectedAnswer by rememberSaveable { mutableStateOf<Int?>(null) }
+    var searchQuery by rememberSaveable { mutableStateOf("") }
+    val searchResults = remember(searchQuery) { searchDemoQuestions(searchQuery, demoQuestions) }
+    var wikipediaLoading by remember { mutableStateOf(false) }
+    var wikipediaSummary by remember { mutableStateOf<WikipediaSummary?>(null) }
+    var wikipediaFailed by remember { mutableStateOf(false) }
+    val context = LocalContext.current
+
+    LaunchedEffect(searchQuery, searchResults.isEmpty()) {
+        wikipediaSummary = null
+        wikipediaFailed = false
+        if (searchQuery.isBlank() || searchResults.isNotEmpty()) {
+            wikipediaLoading = false
+            return@LaunchedEffect
+        }
+
+        delay(450L)
+        wikipediaLoading = true
+        try {
+            wikipediaSummary = fetchWikipediaSummary(searchQuery)
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (_: Exception) {
+            wikipediaFailed = true
+        } finally {
+            wikipediaLoading = false
+        }
+    }
+
     val options = listOf("শাপলা", "গোলাপ", "বেলি", "জবা")
     Column(modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(18.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)) {
@@ -168,6 +202,75 @@ private fun HomeScreen(
             Text("স্বাগতম!", color = Ink, fontSize = 30.sp, fontWeight = FontWeight.ExtraBold)
             Text("প্রতিদিন একটু একটু করে প্রস্তুতিকে এগিয়ে নিন।",
                 color = Color(0xFF5E6B7D), fontSize = 16.sp)
+        }
+        Text("কী জানতে চান? খুঁজে দেখুন", color = Ink, fontSize = 19.sp,
+            fontWeight = FontWeight.Bold)
+        OutlinedTextField(
+            value = searchQuery,
+            onValueChange = { searchQuery = it },
+            modifier = Modifier.fillMaxWidth(),
+            placeholder = { Text("যেমন: বাংলাদেশের জাতীয় ফুল") },
+            leadingIcon = { Text("⌕", color = BrandBlue, fontSize = 26.sp) },
+            singleLine = true,
+            shape = RoundedCornerShape(16.dp)
+        )
+        if (searchQuery.isNotBlank()) {
+            Text("প্রশ্নব্যাংকে " + searchResults.size + "টি ফলাফল",
+                color = BrandBlue, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+            if (searchResults.isEmpty()) {
+                when {
+                    wikipediaLoading -> Card(
+                        Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = Color.White)
+                    ) {
+                        Text("বাংলা উইকিপিডিয়ায় খোঁজা হচ্ছে…",
+                            modifier = Modifier.padding(16.dp), color = Color(0xFF5E6B7D), fontSize = 14.sp)
+                    }
+                    wikipediaSummary != null -> {
+                        val summary = wikipediaSummary!!
+                        Card(
+                            Modifier.fillMaxWidth(),
+                            colors = CardDefaults.cardColors(containerColor = Color.White)
+                        ) {
+                            Column(
+                                Modifier.padding(16.dp),
+                                verticalArrangement = Arrangement.spacedBy(9.dp)
+                            ) {
+                                Text("বাংলা উইকিপিডিয়া • ${summary.title}",
+                                    color = BrandGreen, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                                Text(summary.extract, color = Ink, fontSize = 14.sp)
+                                Text(
+                                    "উৎস: বাংলা উইকিপিডিয়া থেকে পড়ুন ↗",
+                                    color = BrandBlue,
+                                    fontSize = 13.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    modifier = Modifier.clickable {
+                                        context.startActivity(
+                                            Intent(Intent.ACTION_VIEW, Uri.parse(summary.sourceUrl))
+                                        )
+                                    }
+                                )
+                            }
+                        }
+                    }
+                    wikipediaFailed -> Card(
+                        Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = Color.White)
+                    ) {
+                        Text("উইকিপিডিয়ার সঙ্গে সংযোগ করা যায়নি। ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+                            modifier = Modifier.padding(16.dp), color = Color(0xFFB54708), fontSize = 14.sp)
+                    }
+                    else -> Card(
+                        Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(containerColor = Color.White)
+                    ) {
+                        Text("Demo প্রশ্নব্যাংক বা বাংলা উইকিপিডিয়ায় কোনো ফল পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজুন।",
+                            modifier = Modifier.padding(16.dp), color = Color(0xFF5E6B7D), fontSize = 14.sp)
+                    }
+                }
+            } else {
+                searchResults.forEach { question -> SearchResultCard(question) }
+            }
         }
         Card(Modifier.fillMaxWidth(), shape = RoundedCornerShape(22.dp),
             colors = CardDefaults.cardColors(containerColor = BrandBlue)) {
@@ -208,6 +311,24 @@ private fun HomeScreen(
         ActionCard("Book Store", "প্রস্তুতির জন্য দরকারি বই দেখুন।", "বই দেখুন", BrandBlue, onOpenBooks)
         Text("এটি Demo App। সব প্রশ্ন ও তথ্য নমুনা; কোনো Backend সংযুক্ত নেই।",
             color = Color(0xFF687588), fontSize = 12.sp, modifier = Modifier.padding(bottom = 8.dp))
+    }
+}
+
+@Composable
+private fun SearchResultCard(question: DemoQuestion) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(17.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White)
+    ) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(question.category + " • " + question.subject, color = BrandGreen,
+                fontSize = 12.sp, fontWeight = FontWeight.Bold)
+            Text(question.question, color = Ink, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+            Text("সঠিক উত্তর: " + question.options[question.answerIndex],
+                color = BrandGreen, fontSize = 14.sp, fontWeight = FontWeight.Bold)
+            Text("ব্যাখ্যা: " + question.explanation, color = Color(0xFF5E6B7D), fontSize = 13.sp)
+        }
     }
 }
 

@@ -12,7 +12,7 @@ This Android project is isolated under `06-android-demo/`. The existing browser 
 Steps 1–5 provide:
 - Android Gradle project configuration.
 - Kotlin/Compose application entry point.
-- Home screen with today's free sample MCQ.
+- Home screen with today's free sample MCQ and a large live-search field for the bundled demo question bank; matching questions display their correct answer and explanation.
 - Live Exam and Book Store entry buttons.
 - Four-item bottom navigation (Home, Question, Exam, Book).
 - Working Question Bank with BCS, Bank and Primary category filters.
