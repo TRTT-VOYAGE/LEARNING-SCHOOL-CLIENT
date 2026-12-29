@@ -1,0 +1,234 @@
+# DIAMOND AI — Master Plan & Design Ledger
+
+> **Status:** Living master plan. This document is the planning/design source of truth for the DIAMOND AI platform proposal; it is not an implementation specification until the Owner approves the relevant child PRs.
+>
+> **Owner:** ABU TAHER  
+> **AI execution role:** DIAMOND KING  
+> **Repository:** TRTT-VOYAGE/DIAMOND-AI-PLATFORM  
+> **Motto:** BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
+
+## 1. Product vision
+
+Build **DIAMOND AI** as an original, modular, multi-tenant business platform: one shared foundation that can host multiple products and business workflows without forcing every customer to use every module.
+
+**Positioning:** One Platform. Infinite Possibilities.
+
+Planned product families:
+- Education SaaS: student learning, question banks, exams, teachers, guardians and school operations.
+- CRM: leads, contacts, pipelines, communication history and customer service.
+- ERP / operations: inventory, purchasing, sales, accounting integrations and operational workflows.
+- EPM: goals, budgets, forecasts, performance indicators and management reporting.
+- SaaS control plane: tenant onboarding, plans, subscriptions, entitlements, usage, billing records and administration.
+- Workflow automation: governed triggers, conditions, approvals and allowlisted actions.
+
+These are product directions, not claims that these capabilities are already implemented.
+
+## 2. Product principles
+
+1. **One core, modular products:** shared identity, tenancy, permissions, billing/entitlements, audit, notifications and design foundations; business modules remain independently deployable/enabled.
+2. **Education first, platform-ready:** preserve the existing Learning School demo and use education as the first vertical. Do not rewrite or discard working features merely to rebrand the repository.
+3. **Low-friction adoption:** responsive web first, Android experience where justified, Bangla/English readiness, low-bandwidth and low-cost-device performance.
+4. **Tenant isolation by design:** every tenant-owned record and operation must be scoped and authorized server-side.
+5. **API-first boundaries:** UI talks to typed application services/repositories; adapters isolate storage and external providers.
+6. **Security and privacy before live data:** least privilege, server-side authorization, auditability, data minimization, backups and retention rules.
+7. **Human approval for sensitive actions:** payment, account/security, data export/deletion, production deployment and privileged automation require explicit policy and, where appropriate, human approval.
+8. **Evidence over claims:** each child PR states scope, tests, limitations and evidence. Never call a demo a production service.
+
+## 3. Current baseline and constraints
+
+The current repository contains a functional browser demo and an Android demo. The browser demo currently uses local browser storage and illustrative data; its Student/Admin login screens are navigation prototypes, not real authentication. The Workflow Studio is a local rule designer/simulator, not a live scheduler, queue, webhook, messaging or payment service.
+
+The existing architecture notes describe future adapter seams, not confirmed production API contracts. No WordPress route, production credential, customer record, database schema or live payment integration may be invented.
+
+Preservation constraints:
+- Keep existing Learning School product behavior and history intact while platform architecture is planned.
+- Kotlin/Jetpack Compose source stays inside `06-android-demo/`; do not move Android files to the repository root.
+- Do not connect production WordPress, databases, payment providers, AI services or external APIs without supplied technical documentation and explicit Owner approval.
+- Never commit secrets, credentials, private student/customer data or database exports.
+- Do not modify third-party repositories or upstream projects.
+- No production deployment or destructive migration in this planning phase.
+
+## 4. Target architecture (conceptual)
+
+### 4.1 Experience layer
+- Responsive web application with role-aware navigation.
+- Android client for the education experience, with shared API contracts.
+- Admin / operator workspace for tenant, product and platform administration.
+- Accessible design system with reusable tokens, components, forms, tables, dashboards and navigation.
+
+### 4.2 Platform core
+- Identity and session management.
+- Tenant / workspace registry and isolation.
+- Role-based permissions and policy checks.
+- Product/module registry and feature entitlements.
+- Plans, subscriptions, invoices/payment state and usage metering.
+- Audit events, notifications and support tooling.
+- Configuration, localization and observability.
+
+### 4.3 Domain modules
+- Education: catalog, questions, exams, attempts, results, learning progress, teacher workflows and guardian reporting.
+- CRM: accounts, contacts, leads, opportunities, activities and service cases.
+- ERP: products, stock, vendors, purchasing, orders and finance integration boundaries.
+- EPM: objectives, KPIs, budgets, forecasts, initiatives and reporting.
+- Workflow: versioned workflow definitions, validated event envelopes, allowlisted actions, approvals, retries and audit trail.
+
+### 4.4 Service and data boundaries
+- Define domain-owned APIs and schemas before implementation.
+- Use tenant-scoped identifiers and enforce tenant authorization on every server-side read/write.
+- Keep payment-card data out of platform storage; use a compliant provider boundary.
+- Separate operational transactions from analytics/reporting workloads when scale requires it.
+- Define migration, backup, restore, retention and deletion behavior before live customer onboarding.
+
+This is a target design, not a claim that a backend, database or production deployment exists.
+
+## 5. Delivery roadmap
+
+### Phase 0 — Governance and discovery
+- Confirm product name, repository role, owner approvals and scope.
+- Inventory current web, Android, workflow and documentation surfaces.
+- Catalogue requirements and unresolved questions.
+- Establish architecture decision records, threat model and release gates.
+
+### Phase 1 — Platform foundation
+- Define tenant model, identity provider boundary, authorization matrix and API conventions.
+- Define shared design system and navigation shell.
+- Define module registry, plan/entitlement model and audit event format.
+- Build automated quality gates and environment configuration without production secrets.
+
+### Phase 2 — Education vertical
+- Reconcile the existing education requirements and search work.
+- Implement account/session behavior only after backend and security contracts are approved.
+- Deliver question bank, practice/exam lifecycle, results, progress and content-authoring workflows in independently reviewable slices.
+- Add teacher, guardian, offline and low-cost-device improvements in separate child PRs.
+
+### Phase 3 — SaaS administration and monetization
+- Tenant onboarding, plans, subscriptions, entitlements, usage and billing ledger.
+- Integrate a payment provider only after provider, country, currency, webhook and reconciliation requirements are approved.
+- Add tenant-level admin, support and audit views.
+
+### Phase 4 — CRM
+- Deliver contact/account model, lead pipeline, activities, search and reporting.
+- Reuse shared identity, tenancy, permissions, audit and workflow services.
+
+### Phase 5 — ERP / EPM
+- Start with bounded modules selected by customer demand.
+- Establish accounting, inventory and external-system integration contracts before connecting live systems.
+- Add KPI, budget, forecast and executive reporting with traceable definitions.
+
+### Phase 6 — Scale and ecosystem
+- Add integrations, marketplace/module packaging, localization, observability, performance and disaster recovery.
+- Validate operational cost and support burden before broad rollout.
+
+**Sequencing rule:** do not build all product families at once. Each phase must have measurable acceptance criteria, a cost/risk review and Owner approval.
+
+## 6. PR growth and integration protocol
+
+This master PR is the **permanent planning ledger** and must remain **Draft / Open / Unmerged**. It is not a merge target and must never be merged.
+
+### Child PR rules
+1. Every distinct requirement, architecture decision or implementation slice gets its own branch and its own PR.
+2. Child PRs target `main` independently unless the Owner explicitly approves another dependency strategy. This avoids making child PRs unmergeable behind a permanently unmerged draft mother PR.
+3. Every child PR links back to this master PR and identifies its requirement/phase, dependencies, changed paths, tests and acceptance criteria.
+4. The master PR body and this document maintain an index of child PRs. Update the index as each child PR is opened or materially changed.
+5. Keep PRs small, reviewable and additive. Do not collapse distinct work into one large PR.
+6. No child PR is merged without explicit Owner approval.
+7. When the Owner says the requirement set is complete and asks to run the loop, review all child PRs together, map dependencies, resolve conflicts and prepare a separate **integration PR** from `main`. The permanent master PR remains draft and unmerged.
+8. The integration PR must list exactly which child PRs/commits it contains, what was excluded, test evidence, unresolved risks and rollback notes.
+9. Never report a PR as merged, a check as passed or a feature as live unless GitHub evidence confirms it.
+
+### Existing linked work (inventory as of 2026-12-29)
+
+**Education/search work**
+- PR #22 — local and Bengali Wikipedia search.
+- PRs #23–#27 — existing follow-on search work; inspect each PR's actual diff and dependency before integrating.
+
+**Independent education requirement records**
+- #28 — student account/login requirement.
+- #29 — class/subject/chapter question organization.
+- #30 — question bank, answers and explanations.
+- #31 — timed MCQ examination.
+- #32 — results and answer review.
+- #33 — answer-first search.
+- #34 — book store.
+- #35 — mistake notebook.
+- #36 — question bookmarks.
+- #37 — exam history.
+- #38 — offline study.
+- #39 — daily reminders.
+- #40 — previous-year questions.
+- #41 — live group examination.
+- #42 — leaderboard.
+- #43 — weak-topic insights.
+- #44 — video classes and PDF notes.
+- #45 — teacher panel and submitted questions.
+- #46 — bKash payment requirement.
+- #47 — low-cost Android performance.
+- #48 — Bangla AI tutor.
+- #49 — camera question capture / page scanning.
+- #50 — parent/guardian progress reports.
+- #51 — school-branded white-label apps.
+- #52 — unified multi-source search.
+
+These links are a working inventory, not an assertion that the PRs are merged, fully reviewed or production-ready. Verify each PR's current state and diff before integration.
+
+## 7. Design system direction
+
+- Visual language: clean, premium, calm and information-dense without clutter.
+- Brand: DIAMOND AI; retain existing Learning School identity within the Education product until the Owner approves a customer-facing rebrand.
+- Responsive layout: mobile-first, tablet and desktop support.
+- Accessibility: semantic controls, keyboard navigation, visible focus, contrast, scalable type and clear validation.
+- Localization: Bangla and English content/layout support; avoid hard-coded text in components.
+- Components: navigation, cards, data tables, search/filter, forms, dialogs, status indicators, charts, empty/loading/error states.
+- Design tokens: color, typography, spacing, radius, elevation, motion and breakpoints.
+- Do not copy competitors' protected UI, code, copy, assets or branding.
+
+## 8. Security, privacy and operational gates
+
+Before any production or real-customer use:
+- Approved architecture, data-flow diagram and threat model.
+- Confirmed identity provider, role/permission matrix and tenant-isolation tests.
+- Input validation, rate limits, secure session handling and audit logging.
+- Secrets stored only in an approved secret manager.
+- Data classification, minimization, retention, deletion and backup/restore plan.
+- Payment provider compliance, signed webhook verification and reconciliation.
+- Workflow action allowlist, idempotency, retry/dead-letter behavior and kill switch.
+- Accessibility, performance, compatibility, security and recovery tests.
+- Explicit Owner go-live approval.
+
+## 9. Definition of done for every child PR
+
+- One clearly bounded purpose and a separate branch/PR.
+- Acceptance criteria linked to the requirement.
+- No unrelated edits or accidental scope expansion.
+- Automated checks and relevant tests run; results recorded accurately.
+- Security, privacy, tenant-isolation and accessibility implications considered.
+- Screenshots or reproducible steps for UI changes.
+- Documentation updated where behavior or contracts change.
+- Dependencies and follow-up PRs linked.
+- Owner review requested; no merge without approval.
+
+## 10. Open decisions (do not guess)
+
+- Final legal/commercial entity and customer-facing brand architecture.
+- First paying customer segment and initial market.
+- Backend/runtime/database and hosting choices.
+- Identity provider and tenant hierarchy.
+- Pricing, billing model, currencies, taxes and payment providers.
+- Data residency, privacy obligations and retention periods.
+- Which ERP/EPM capabilities are first priority.
+- Support model, service-level objectives and operating budget.
+
+## 11. Decision log
+
+| ID | Decision / rule | Status |
+|---|---|---|
+| DAI-001 | DIAMOND AI is the proposed platform name | Owner confirmed in conversation |
+| DAI-002 | This master PR stays Draft/Open/Unmerged permanently | Owner requested |
+| DAI-003 | Distinct work is tracked in separate child PRs | Owner requested |
+| DAI-004 | Child PRs target main; master PR is a ledger, not a dependency base | Proposed workflow to preserve mergeability |
+| DAI-005 | Integration happens in a separate integration PR after Owner says the requirement set is complete | Proposed workflow |
+| DAI-006 | No PR merges without explicit Owner approval | Governance rule |
+
+---
+
+**Living document:** add new requirements and decisions through separate child PRs, then update this master ledger with links. Do not erase history; supersede decisions with dated entries and rationale.
