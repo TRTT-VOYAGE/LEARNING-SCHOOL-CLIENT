@@ -241,3 +241,54 @@ Before any production or real-customer use:
 ## 13. Child PR index update — 100K decomposition governance
 
 - [PR #54](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/54) — governed planning capacity of up to 100,000 work packages; 20-part decomposition checklist; feature registry, dependency graph, bounded execution waves and truth rules. This is capacity planning, not 100,000 PRs already opened.
+
+
+## 14. Live child-PR registry — provisional batch mapping (2026-12-29)
+
+**Snapshot rule:** this registry reflects the live open-PR listing inspected on 2026-12-29. It excludes permanent Mother PR #53. It includes PRs #22–#52 (31 PRs), #54, and #56: **33 open child/work PRs** at this snapshot. Recheck live status before any future action.
+
+**Classification rule:** batch assignments below are provisional coverage mappings based on PR titles and available descriptions. They are not final feature-ID assignments. Exact DAI feature IDs and 20-part work-package IDs remain **Unassigned / Pending** until the actual scope and acceptance criteria are reconciled. One existing PR may cover more than one batch. Do not invent IDs merely to fill the registry.
+
+| PR | Current scope (short) | Provisional batch mapping | Feature ID | Part ID | Dependency / handling |
+|---:|---|---|---|---|---|
+| [#22](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/22) | Local + Bengali Wikipedia search | B020 | Pending | Pending | Base `main`; inspect diff/tests before integration |
+| [#23](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/23) | Search suggestions + local history | B020 | Pending | Pending | Currently based on #22 head branch; nested dependency |
+| [#24](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/24) | GitHub learning-source audit | B093/B097 | Pending | Pending | Currently based on #23 head branch; nested dependency |
+| [#25](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/25) | Source metadata + licence boundaries | B093/B097 | Pending | Pending | Currently based on #24 head branch; nested dependency |
+| [#26](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/26) | Expanded learning-source discovery/licence triage | B093/B097 | Pending | Pending | Currently based on #25 head branch; nested dependency |
+| [#27](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/27) | System Design Primer source-boundary review | B093/B097 | Pending | Pending | Currently based on #26 head branch; nested dependency |
+| [#28](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/28) | Student account/login requirement | B011 | Pending | Pending | Base `main`; requirements record |
+| [#29](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/29) | Class/subject/chapter structure | B014/B015 | Pending | Pending | Base `main`; requirements record |
+| [#30](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/30) | Question bank, answers, explanations | B017/B019 | Pending | Pending | Base `main`; requirements record |
+| [#31](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/31) | Timed MCQ examination | B022/B023 | Pending | Pending | Base `main`; requirements record |
+| [#32](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/32) | Exam results + answer review | B024 | Pending | Pending | Base `main`; requirements record |
+| [#33](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/33) | Answer-first search | B020 | Pending | Pending | Base `main`; requirements record |
+| [#34](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/34) | Book store | B028 (provisional) | Pending | Pending | Base `main`; validate whether this belongs in Education content or a future commerce batch |
+| [#35](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/35) | Mistake notebook | B025 | Pending | Pending | Base `main`; requirements record |
+| [#36](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/36) | Question bookmarks | B025 | Pending | Pending | Base `main`; requirements record |
+| [#37](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/37) | Exam history | B025 | Pending | Pending | Base `main`; requirements record |
+| [#38](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/38) | Offline study | B028 | Pending | Pending | Base `main`; requirements record |
+| [#39](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/39) | Daily reminders | B028 | Pending | Pending | Base `main`; requirements record |
+| [#40](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/40) | Previous-year questions | B015/B019 | Pending | Pending | Base `main`; requirements record |
+| [#41](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/41) | Live group examination | B028 (provisional) | Pending | Pending | Base `main`; reconcile with exam lifecycle batches |
+| [#42](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/42) | Leaderboard/rankings | B028 (provisional) | Pending | Pending | Base `main`; reconcile with progress/engagement scope |
+| [#43](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/43) | Weak-topic insights | B026 | Pending | Pending | Base `main`; requirements record |
+| [#44](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/44) | Video classes + PDF notes | B028 | Pending | Pending | Base `main`; requirements record |
+| [#45](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/45) | Teacher panel/question authoring | B027/B017 | Pending | Pending | Base `main`; reconcile teacher workflow vs authoring |
+| [#46](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/46) | bKash payment requirement | B058–B066 | Pending | Pending | Base `main`; Finance & Billing; provider/security review required |
+| [#47](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/47) | Low-cost Android performance | B028 + cross-cutting quality | Pending | Pending | Base `main`; performance requirement spans batches |
+| [#48](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/48) | Bangla AI tutor/explanations | B074–B084 (provisional) | Pending | Pending | Base `main`; AI & Automation; safety/cost/privacy decisions needed |
+| [#49](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/49) | Camera question capture/page scan | B017/B020 | Pending | Pending | Base `main`; OCR/privacy/source-rights requirements to clarify |
+| [#50](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/50) | Parent/guardian progress reports | B013/B026 | Pending | Pending | Base `main`; guardian access and child-data safeguards |
+| [#51](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/51) | School-branded white-label apps | B002/B004/B009 | Pending | Pending | Base `main`; tenant/module/localization boundaries |
+| [#52](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/52) | Unified multi-source search | B020/B028 | Pending | Pending | Base `main`; reconcile with #22–#27 and source-rights work |
+| [#54](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/54) | 100K work-package decomposition governance | Cross-cutting / B001–B010 governance | N/A | Defines capacity only | Base `main`; planning policy, not a product feature |
+| [#56](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/56) | README + LICENSE protection blueprint | Cross-cutting repository governance / B085–B092 reference only | N/A | N/A | Base `main`; blueprint only; Owner/legal gate before operative licence |
+
+### Registry findings and next steps
+
+1. **Count correction:** this live snapshot has 33 open child/work PRs in this repository: #22–#52 (31), #54 (1), and #56 (1). Mother #53 is separate and excluded. Do not keep calling this 32 after #56 was opened.
+2. **Nested search chain:** #23 is based on #22's branch; #24 on #23; #25 on #24; #26 on #25; and #27 on #26. These six PRs are not six independent `main`-based branches. Do not retarget or merge them blindly. First compare each diff against its parent and plan a safe rebase/stack-to-main sequence or a separately reviewed consolidation plan with the Owner.
+3. **Independent requirement records:** #28–#52 currently target `main` according to the live open-PR snapshot. Their titles/descriptions are not proof of implementation.
+4. **Decomposition discipline:** do not force one current PR into a single Feature ID or Part ID when it spans multiple outcomes. Split or map only after inspecting its actual changed files, body, acceptance criteria and diff.
+5. **No merge action:** this registry is for traceability and planning. Mother #53 stays Draft/Open/Unmerged; no child PR is merged or retargeted by this update.
