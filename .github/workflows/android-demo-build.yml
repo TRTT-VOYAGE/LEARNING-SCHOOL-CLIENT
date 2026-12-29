@@ -47,11 +47,13 @@ jobs:
       # GitHub-hosted Ubuntu runners already include Android command-line tools.
       # Avoid setup-android's legacy "sdkmanager tools" request, which fails on
       # current command-line-tools releases because that package is obsolete.
-      - name: Verify Android SDK tools
+      - name: Locate Android SDK tools
         run: |
           echo "ANDROID_HOME=$ANDROID_HOME"
-          command -v sdkmanager
-          sdkmanager --version
+          SDKMANAGER="$(find "$ANDROID_HOME/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)"
+          test -n "$SDKMANAGER"
+          echo "$(dirname "$SDKMANAGER")" >> "$GITHUB_PATH"
+          "$SDKMANAGER" --version
 
       - name: Install Android SDK packages
         run: |
