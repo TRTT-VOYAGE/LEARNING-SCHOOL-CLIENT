@@ -10,6 +10,7 @@ on:
       - main
       - "feat/android-mcq-pathshala-step-01-20261228"
       - "feat/search-engine"
+      - "feat/search-suggestions-history"
     paths:
       - "06-android-demo/**"
       - ".github/workflows/android-demo-build.yml"
