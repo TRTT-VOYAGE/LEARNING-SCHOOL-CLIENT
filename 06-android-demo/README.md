@@ -69,7 +69,7 @@ Future Kotlin packages will be added under the same application namespace:
 
 The project uses Gradle 8.9 and Android Gradle Plugin 8.7.3. If Android Studio asks to install Android SDK Platform 35, approve the SDK installation.
 
-This source milestone does not include the Gradle wrapper binary. The repository-level GitHub Actions workflow `.github/workflows/android-demo-build.yml` installs Gradle 8.9 and Android SDK Platform 35, then runs `assembleDebug` and `testDebugUnitTest` for this project. The workflow uploads the debug APK as a 14-day artifact when the build succeeds. In Android Studio, use its configured Gradle installation or install Gradle 8.9.
+This source milestone does not include the Gradle wrapper binary. The repository-level GitHub Actions workflow `.github/workflows/android-demo-build.yml` installs Gradle 8.9, uses the Ubuntu runner's Android command-line tools to install Android SDK Platform 35, then runs `assembleDebug` and `testDebugUnitTest` for this project. The workflow uploads the debug APK as a 14-day artifact when the build succeeds. In Android Studio, use its configured Gradle installation or install Gradle 8.9.
 
 ## Demo boundary and future API seam
 
