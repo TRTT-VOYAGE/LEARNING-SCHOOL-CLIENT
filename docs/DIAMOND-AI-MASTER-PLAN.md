@@ -172,7 +172,11 @@ This master PR is the **permanent planning ledger** and must remain **Draft / Op
 
 These links are a working inventory, not an assertion that the PRs are merged, fully reviewed or production-ready. Verify each PR's current state and diff before integration.
 
-## 7. Design system direction
+## 7. 5,000-feature master blueprint
+
+The detailed feature-allocation, 100-batch register, Kotlin/Jetpack Compose teaching standard, bilingual UI/theme rules and loop-verification contract live in [`docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md`](./DIAMOND-AI-5000-FEATURE-BLUEPRINT.md). This is a 5,000-slot planning capacity, not a claim that 5,000 distinct requirements have already been specified or implemented. Unspecified slots remain visible until real requirements are captured.
+
+## 8. Design system direction
 
 - Visual language: clean, premium, calm and information-dense without clutter.
 - Brand: DIAMOND AI; retain existing Learning School identity within the Education product until the Owner approves a customer-facing rebrand.
@@ -183,7 +187,7 @@ These links are a working inventory, not an assertion that the PRs are merged, f
 - Design tokens: color, typography, spacing, radius, elevation, motion and breakpoints.
 - Do not copy competitors' protected UI, code, copy, assets or branding.
 
-## 8. Security, privacy and operational gates
+## 9. Security, privacy and operational gates
 
 Before any production or real-customer use:
 - Approved architecture, data-flow diagram and threat model.
@@ -196,7 +200,7 @@ Before any production or real-customer use:
 - Accessibility, performance, compatibility, security and recovery tests.
 - Explicit Owner go-live approval.
 
-## 9. Definition of done for every child PR
+## 10. Definition of done for every child PR
 
 - One clearly bounded purpose and a separate branch/PR.
 - Acceptance criteria linked to the requirement.
@@ -208,7 +212,7 @@ Before any production or real-customer use:
 - Dependencies and follow-up PRs linked.
 - Owner review requested; no merge without approval.
 
-## 10. Open decisions (do not guess)
+## 11. Open decisions (do not guess)
 
 - Final legal/commercial entity and customer-facing brand architecture.
 - First paying customer segment and initial market.
@@ -219,7 +223,7 @@ Before any production or real-customer use:
 - Which ERP/EPM capabilities are first priority.
 - Support model, service-level objectives and operating budget.
 
-## 11. Decision log
+## 12. Decision log
 
 | ID | Decision / rule | Status |
 |---|---|---|
