@@ -175,7 +175,7 @@ private fun HomeScreen(
     val searchPreferences = remember(context) {
         context.getSharedPreferences("mcq_search_preferences", Context.MODE_PRIVATE)
     }
-    var searchHistory by remember { mutableStateOf(searchPreferences.getString("search_history", null).orEmpty().split("\\n").filter { it.isNotBlank() }.take(8)) }
+    var searchHistory by remember { mutableStateOf(searchPreferences.getString("search_history", null).orEmpty().split("\n").filter { it.isNotBlank() }.take(8)) }
     val suggestions = remember(searchQuery) {
         buildSearchSuggestions(searchQuery, demoQuestions)
     }
