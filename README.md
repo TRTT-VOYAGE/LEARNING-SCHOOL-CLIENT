@@ -431,12 +431,10 @@ Read the [Permanent Commit Identity & Contribution Attribution Policy](docs/PERM
 
 ---
 
-**♾️👑🔒🕸️👶➡️👶👶🔁📈**
-
 **ONE TEAM. ONE MISSION. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMILITY BEFORE ALLAH.**
 
-**🔥🦅👑💎🤖🦅🔥**
-
 © 2026–2027 Abu Taher / TRTT VOYAGE. Rights in original materials are subject to verified ownership, contributor provenance and applicable third-party licences.
+
+**♾️👑🔒🕸️👶➡️👶👶🔁📈**
