@@ -6,7 +6,7 @@
 **Permanent planning parent:** [Mother PR #53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53) — OPEN / DRAFT / UNMERGED.  
 **Current verified main base at import:** `20955aabfbed61a6b29104ed560a230c62fbfbd2`  
 **Checkpoint date:** 2026-12-30  
-**Checkpoint status:** DOCUMENTATION IMPORT PR PREPARED; this checkpoint is a read-back snapshot and must be refreshed before the next work cycle.
+**Checkpoint status:** GOVERNANCE IMPORT + DELEGATED-MERGE RECONCILIATION PREPARED in Child PR #107; this is a branch checkpoint, not a merged/default-branch policy. Refresh all PR heads, reviews and checks before the next cycle.
 
 ## 1. Local authority and scope
 - This is the DIAMOND AI checkpoint. The historical CORE records below are preserved for reference only; they do not control DIAMOND AI.
@@ -23,6 +23,14 @@
 - Merge only after exact-head checks, required GitHub-enforced human reviews/conversations, permissions, branch protections, scope, security, privacy, provenance and licence gates all pass.
 - Never self-approve, bypass a gate, or merge Mother #53. Mother #53 stays OPEN / DRAFT / UNMERGED.
 - One PROMOTE/CONTINUE starts one finite cycle. Reconcile this checkpoint with live GitHub state; then update this file and append evidence to Mother #53 after the cycle. No background/infinite execution is implied.
+
+### 1B. Governance PR reconciliation snapshot — 2026-12-30
+
+- **PR #107 — GOV-002:** operating-law and continuity-document import/update. Read its live head and exact-head CI from GitHub before each transition; this state file is itself part of that PR, so its head changes when this checkpoint changes.
+- **PR #110 — BRIDGE-003:** delegated five-step Staircase policy. Last verified head `18e5bf102ced5c6d73ac9425357f6861bd775102`; exact-head workflow run #52687786594 SUCCESS; submitted reviews: none; review gate pending.
+- **PR #111 — BRIDGE-004:** local Bridge / Spider Web / LOOP contract. Last verified head `4423cd45351035e3380b1c88840756e791064a79`; exact-head workflow run #52687813627 SUCCESS; submitted reviews: none; review gate pending.
+- All three are governance Child PRs under local Mother #53, not a parent chain. They remain OPEN / UNMERGED at this snapshot. CI success alone does not pass the review gate or establish merge eligibility.
+- The standing Owner delegation is active for eligible non-Mother PRs in this repository; no separate per-PR Owner approval is required. Actual required human reviews, checks, permissions and protections remain mandatory.
 
 ## 2. Current repository checkpoint
 
