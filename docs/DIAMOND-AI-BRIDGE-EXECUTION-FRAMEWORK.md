@@ -68,6 +68,10 @@ Each execution cycle is finite: **Plan → Arrange → Build → Test → Fix �
 4. **Batch work:** begin with real, prioritized requirements; reconcile existing PRs and dependencies before opening overlapping work. Each package gets its own justified PR.
 5. **Compounding follow-ups:** a completed task may reveal a genuinely distinct child or grandchild task. Open it only with its own ID, outcome, acceptance criteria, parent/dependency links, bounded diff and test plan.
 
+### One Bridge construct
+
+For this repository, **Bridge = সেতু**: one crossing relationship with one structure, not two parallel systems. Its three required parts are (1) the external parent pillar, CORE Mother #682, (2) explicit Parent → Child → Grandchild PR lineage, and (3) both outbound and return links between the repositories. The local permanent ledger remains Mother #53. A missing reciprocal link means the Bridge is PARTIAL, not complete. Follow [Single Bridge Contract](./SINGLE-BRIDGE-CONTRACT.md) for the exact link, evidence and completion rules. This contract does not authorize edits to another repository or imply runtime integration.
+
 LIC-001 is a documentation and rights-governance step, **not** an automatic grant of exclusive ownership and not an operative legal licence. Do not add a blanket root `LICENSE` until the exact rights-holder, contributor/commit provenance, third-party code/assets, required permissions, qualified legal review and Human Owner approval are complete. Third-party materials retain their own licences. A public repository cannot be made technically copy-proof by a notice.
 
 The cross-repository License Registry and ownership/provenance audit for the wider 106-repository portfolio remain outside this repository's scope.
