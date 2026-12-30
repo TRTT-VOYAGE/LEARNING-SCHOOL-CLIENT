@@ -576,3 +576,21 @@ This correction supersedes the immediately preceding live-inventory statement on
 - No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
 
 **Truth boundary:** #128 MERGED; exact-head CI SUCCESS; four product/test/docs files and both checkpoint files read back from main; no ordinary Child PR remains open; Mother #53 remains protected.
+
+## Append-only reconciliation update — 2026-12-30 (DAI-3901-WP03 event validation)
+
+### PR #130 — DAI-3901-WP03
+- **PR:** [#130 — Fail-closed workflow event payload validation](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/130) — MERGED.
+- **Batch / Feature / Work package:** B079 / DAI-3901 / DAI-3901-WP03.
+- **Parent:** Mother #53; related feature implementation #128.
+- **Branch:** feat/dai-3901-wp03-validate-workflow-events.
+- **Final head:** 44391e3e58ec0155e28bffa6f543456556f5e46f.
+- **Changed paths:** assets/workflow-engine.js, tests/workflow-engine.test.js, docs/WORKFLOW-STUDIO.md.
+- **CI:** GitHub Actions run [#52762701278](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/52762701278), check “Validate and build static site” — SUCCESS on the exact final head. Workflow job read-back: syntax, workflow-engine tests, static build and artifact packaging all completed successfully.
+- **Review:** technical COMMENT review #6561096789 on the exact final head; it is not an APPROVED human review. Review threads: none. Main branch metadata reported protected=false; rulesets endpoint returned an empty list. Repository permission for the connected TRTT-VOYAGE account: admin. No required human-review gate was reported by the available repository metadata.
+- **Merge:** squash merged by the connected repository admin under the standing Owner delegation; merge commit 1628efb2e8331bffde13a58f9ab2701fcd1de231.
+- **Read-back:** main tip is the merge commit. Read-back confirmed the exported validateEvent(event) and fail-closed checks in engine blob 1368529e75df483c15fd7d7aab3e665d779ca04d; regression tests in blob 8964ab0c2ce897bfb073ddd829d16ff80626f666; documentation in blob 230769e80623ce8010830d930ecfbd86b7cb270c.
+- **Safety boundary:** local deterministic simulation only. No external API, payment, messaging, customer-data, deployment, release, publication or runtime activation.
+- **Current open inventory after merge:** Mother #53 only. Mother #53 remains OPEN / DRAFT / UNMERGED and unchanged.
+
+**Truth boundary:** PR #130 MERGED and read-back verified; exact-head CI SUCCESS; technical review COMMENTED (not human APPROVED); no required human review was exposed by current branch metadata; no deployment or live integration.
