@@ -27,8 +27,8 @@
 ### 1B. Governance PR reconciliation snapshot — 2026-12-30
 
 - **PR #107 — GOV-002:** operating-law and continuity-document import/update. Read its live head and exact-head CI from GitHub before each transition; this state file is itself part of that PR, so its head changes when this checkpoint changes.
-- **PR #110 — BRIDGE-003:** delegated five-step Staircase policy. Last verified head `18e5bf102ced5c6d73ac9425357f6861bd775102`; exact-head workflow run #52687786594 SUCCESS; submitted reviews: none; review gate pending.
-- **PR #111 — BRIDGE-004:** local Bridge / Spider Web / LOOP contract. Last verified head `4423cd45351035e3380b1c88840756e791064a79`; exact-head workflow run #52687813627 SUCCESS; submitted reviews: none; review gate pending.
+- **PR #110 — BRIDGE-003:** delegated five-step Staircase policy. Last verified head `d13a6315ff3f5b9ad76f0d0ad7c50dcc3e60b07f`; exact-head workflow run #52688296208 SUCCESS; submitted reviews: none; review gate pending.
+- **PR #111 — BRIDGE-004:** local Bridge / Spider Web / LOOP contract. Last verified head `b9b401e4ee05900ab574d066a0b4d516dc1c514a`; exact-head workflow run #52688391474 SUCCESS; submitted reviews: none; review gate pending.
 - All three are governance Child PRs under local Mother #53, not a parent chain. They remain OPEN / UNMERGED at this snapshot. CI success alone does not pass the review gate or establish merge eligibility.
 - The standing Owner delegation is active for eligible non-Mother PRs in this repository; no separate per-PR Owner approval is required. Actual required human reviews, checks, permissions and protections remain mandatory.
 
