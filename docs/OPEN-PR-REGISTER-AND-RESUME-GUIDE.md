@@ -557,3 +557,22 @@ This correction supersedes the immediately preceding live-inventory statement on
 - No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
 
 **Truth boundary:** #126/#127 are merged and read back; #128 is the only ordinary open PR at this checkpoint and must pass exact-head review/test before merge.
+
+
+## Append-only correction — 2026-12-30 (DAI-3901-WP01 / PR #128 merged)
+
+- [PR #128 — DAI-3901-WP01: Add configurable workflow priority matching](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/128) is **MERGED by DIAMOND KING**.
+- Exact PR head: `08c4a96a14f5c2e4814d089c45bff8bbfb87cff3`.
+- Exact-head GitHub Actions run [#52760508390](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/52760508390) completed **SUCCESS**, including JavaScript syntax, workflow-engine unit tests, Python static build and artifact packaging.
+- Technical review was COMMENT review `6560903591`, not an APPROVED human review.
+- Merge commit: `051a1dfea0acb5330735fc73e175defa90f63b29`.
+- Main read-back verified:
+  - `assets/workflow-engine.js`, blob `468b55bad2301c4e38078b6aaee0e87c14ad7cb1`.
+  - `assets/workflow-studio.js`, blob `3af80683f0177c53e353ac608381900956c2fa26`.
+  - `tests/workflow-engine.test.js`, blob `4cb59b47ed7aac04227f07059b13fe50db909fcb`.
+  - `docs/WORKFLOW-STUDIO.md`, blob `ffea503b5bfb130a4634e0282685a9d9741dd75a`.
+- Existing workflows without a stored priority retain the High default. All actions remain local simulations; no live integration was added.
+- Fresh open-PR search returned **Mother #53 only**. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
+
+**Truth boundary:** #128 MERGED; exact-head CI SUCCESS; four product/test/docs files and both checkpoint files read back from main; no ordinary Child PR remains open; Mother #53 remains protected.
