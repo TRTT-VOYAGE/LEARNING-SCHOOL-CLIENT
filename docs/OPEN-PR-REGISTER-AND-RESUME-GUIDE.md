@@ -408,3 +408,8 @@ All 18 ordinary open PR heads were individually fetched from the live open-PR li
 - Mother #53 remains OPEN / DRAFT / UNMERGED.
 
 **Truth boundary:** 18 open Child PRs; 18/18 exact-head CI SUCCESS; 0 APPROVED reviews; 0 additional Child merges; #109 closed as superseded; #118 and #119 merged; Mother #53 protected. This is a dated snapshot and must be refreshed before the next cycle.
+
+
+## Append-only correction — 2026-12-30 (exact-head check ID in latest table)
+
+The latest live-reconciliation table above contains a transcription error in the #99 row. The correct exact-head check-run ID for PR #99 is **162993364665** (SUCCESS). Check-run **163002939388** belongs to PR #106 (SUCCESS). All other rows in that table remain as recorded. This correction supersedes only the #99 check-run ID entry; it does not change the 18/18 SUCCESS result.
