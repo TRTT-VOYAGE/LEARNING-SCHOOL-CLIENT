@@ -13,8 +13,16 @@
 - Read `OWNER-LAW.md`, `AGENTS.md`, the target-specific architecture and the current [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) before acting.
 - DIAMOND AI's permanent Mother is #53. It must remain OPEN / DRAFT / UNMERGED.
 - All work is confined to `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`. Child PRs target `main` independently.
-- Eligible non-Mother merge delegation is governed by the current target repository merge-authority ledger and actual GitHub gates. No self-approval or bypass.
+- **Standing delegated merge authority is ACTIVE for eligible non-Mother PRs in this repository.** The Owner's handover recorded in Mother #53 (2026-12-29) delegates day-to-day execution including eligible merges; the Owner reaffirmed the existing Child-PR merge permission on 2026-12-30. No new per-PR Owner approval is needed when every local policy and GitHub gate passes. No self-approval or bypass.
 - No production deployment, release, database, authentication, payments, customer-data, WordPress, secret, account/security/DNS or runtime activation without separate authorization.
+
+### 1A. Active delegation and cycle continuity
+
+- Scope: `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` only; no other repository may be inspected or modified under this workstream.
+- Eligible non-Mother Child/Grandchild PR merge execution is delegated to DIAMOND KING. This is standing permission, not a request for fresh approval on every PR.
+- Merge only after exact-head checks, required GitHub-enforced human reviews/conversations, permissions, branch protections, scope, security, privacy, provenance and licence gates all pass.
+- Never self-approve, bypass a gate, or merge Mother #53. Mother #53 stays OPEN / DRAFT / UNMERGED.
+- One PROMOTE/CONTINUE starts one finite cycle. Reconcile this checkpoint with live GitHub state; then update this file and append evidence to Mother #53 after the cycle. No background/infinite execution is implied.
 
 ## 2. Current repository checkpoint
 
