@@ -9,7 +9,7 @@
 
 ## 1. Purpose and scope lock
 
-This framework turns the 100-batch / 5,000-feature / up-to-100,000-work-package plan into a controlled engineering system. It defines how work is captured, decomposed, linked, tested, reviewed, presented for Owner approval, merged only by Owner decision, read back and recorded.
+This framework turns the 100-batch / 5,000-feature / up-to-100,000-work-package plan into a controlled engineering system. It defines how work is captured, decomposed, linked, tested, reviewed, reviewed and merged by DIAMOND KING when eligible under the standing Owner delegation, read back and recorded.
 
 **Current execution scope is this repository only.** References to Spider Web, LOOP BOSS CORE, the 106-repository portfolio and fork repositories are future architecture context—not permission to search, modify, synchronize, license or integrate those repositories. DIAMOND AI remains an independent product.
 
@@ -59,9 +59,9 @@ The repository uses one coordinated system named **DIAMOND AI Bridge–Staircase
 
 The mandatory PR sequence is:
 
-`1. PR OPEN → 2. REVIEW → 3. TEST → 4. ELIGIBLE FOR OWNER APPROVAL → 5. OWNER APPROVAL → MERGE`
+`1. PR OPEN → 2. REVIEW → 3. TEST → 4. ELIGIBLE FOR DELEGATED MERGE → 5. DELEGATED MERGE → READ-BACK`
 
-No step may be skipped. REVIEW must pass before the ordered TEST gate; TEST must pass on the exact current head SHA before Step 4. Step 4 means waiting for the Human Owner, not automatic permission to merge. **Only the Human Owner controls Step 5.**
+No step may be skipped. REVIEW must pass before the ordered TEST gate; TEST must pass on the exact current head SHA before Step 4. The Owner's standing delegation covers routine eligible non-Mother PR merges in this repository, so no additional per-PR Owner approval is required. Step 5 may be executed by DIAMOND KING only after the local merge ledger and all actual GitHub-enforced reviews, checks, permissions and protections pass. Mother #53 remains excluded permanently.
 
 If review or test fails, mark REWORK REQUIRED, repair the change and repeat the affected review/test gates. Changed heads invalidate stale evidence. The append-only Mother #53 ledger records every step, outcome, actor, timestamp, exact SHA, checks, review findings, Owner decision and merge/read-back evidence.
 
@@ -69,11 +69,11 @@ The complete gate definitions, failure/rework rules, status vocabulary and initi
 
 Work-package planning states remain:
 
-`UNSPECIFIED → CAPTURED → REFINED → APPROVED-FOR-PLANNING → IN-PROGRESS → PR-OPEN → STAIRCASE-STEP-1 → STEP-2-REVIEW-PASS → STEP-3-TEST-PASS → STEP-4-ELIGIBLE-FOR-OWNER-APPROVAL → STEP-5-OWNER-APPROVED → MERGED → READ-BACK-VERIFIED`
+`UNSPECIFIED → CAPTURED → REFINED → APPROVED-FOR-PLANNING → IN-PROGRESS → PR-OPEN → STAIRCASE-STEP-1 → STEP-2-REVIEW-PASS → STEP-3-TEST-PASS → STEP-4-ELIGIBLE-FOR-DELEGATED-MERGE → STEP-5-DELEGATED-MERGE → MERGED → READ-BACK-VERIFIED`
 
 Alternative states include `BLOCKED`, `CHANGES-REQUESTED`, `REWORK-REQUIRED`, `DEFERRED`, `REJECTED`, `SUPERSEDED` and `CLOSED-UNMERGED`. Every state change needs a reason and evidence. An open PR is not an implemented feature; a merged PR is not automatically a deployed or live feature.
 
-Each execution cycle is finite: **Plan → Arrange → Build → Review → Test → Fix → Re-review → Re-test → Owner handoff → Record**. Stop and record the exact blocker when a mandatory authorization, permission, security, privacy, provenance, legal or platform gate prevents safe continuation; never bypass it.
+Each execution cycle is finite: **Plan → Arrange → Build → Review → Test → Fix → Re-review → Re-test → Exact-head eligibility → Delegated merge when eligible → Read-back → Record**. Stop and record the exact blocker when a mandatory authorization, permission, security, privacy, provenance, legal or platform gate prevents safe continuation; never bypass it.
 
 ## 5. PR sequence and first follow-up
 
@@ -130,12 +130,12 @@ A child PR is ready to be presented at Step 4 only when:
 8. Required human reviews, conversations, GitHub protections and repository policy are satisfied.
 9. Documentation, migration notes, screenshots or reproducible steps are supplied where relevant.
 10. The PR links to Mother #53 and the append-only evidence ledger is updated.
-11. Step 4 is explicitly recorded as ELIGIBLE FOR OWNER APPROVAL, then work stops for Owner decision.
-12. Step 5 occurs only after explicit Owner approval; post-merge read-back verifies actual `main` contents before the work is called complete.
+11. Step 4 is explicitly recorded as ELIGIBLE FOR DELEGATED MERGE only after every required review, check, scope and safety gate passes.
+12. Step 5 may be executed under the standing Owner delegation for an eligible non-Mother PR; post-merge read-back verifies actual `main` contents before the work is called complete.
 
 ## 9. Merge authority and permanent boundaries
 
-Use [PR Merge Authority & Evidence Ledger](./PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) and [Bridge–Staircase Governance](./BRIDGE-STAIRCASE-GOVERNANCE.md) as the operational gates. The AI may prepare a recommendation and perform all permitted pre-merge verification, but **must stop at Step 4**. Only the Human Owner may approve and decide to merge at Step 5. Actual GitHub permissions, required reviews, checks and protections remain controlling. Never self-approve, bypass, weaken or disable a required control.
+Use [PR Merge Authority & Evidence Ledger](./PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) and [Bridge–Staircase Governance](./BRIDGE-STAIRCASE-GOVERNANCE.md) as the operational gates. The Owner's standing delegation authorizes DIAMOND KING to merge eligible non-Mother PRs in this repository without separate per-PR Owner approval. Actual GitHub permissions, required human reviews, checks and protections remain controlling. Never self-approve, bypass, weaken or disable a required control.
 
 Mother #53 must remain OPEN / DRAFT / UNMERGED permanently. Never merge, close, mark ready, enable auto-merge or retarget it. All child PRs target `main` independently unless the Owner explicitly approves a different safe dependency strategy.
 
