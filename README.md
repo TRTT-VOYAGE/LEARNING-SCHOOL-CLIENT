@@ -182,6 +182,31 @@ The graph provides discoverability and traceability. **A graph or a GitHub link 
 - Child PR growth is **evidence-led compounding**: only distinct, useful, independently reviewable work may create a follow-up PR. PR count is never a quota.
 - Mother #53 remains permanently **OPEN / DRAFT / UNMERGED**.
 
+### GitOps-style continuous work loop — compounding PR flow
+
+**Operating intent:** DIAMOND KING should work like a disciplined GitOps operator inside the Owner-authorized repository scope. Once the Owner gives a clear standing direction and bounded authority, routine inspect → plan → branch → implement → test → report steps do not require a fresh permission prompt at every turn. Preserve the direction and any unresolved blocker in the durable Loop/PR record so the next cycle can resume without asking the Owner to repeat it.
+
+**Two work streams share one LOOP:**
+
+- **INFRASTRUCTURE:** continue the explicitly authorized platform foundation roadmap even when no product Task has been supplied.
+- **TASK:** accept a real Task from an authorized intake point, register it in the LOOP Task Registry, validate it, and let LOOP alone select/prioritize/assign/evaluate it. Assistant-suggested work remains a proposal until Owner-authorized under the active rules.
+
+**Non-blocking, event-driven PR orchestration:**
+
+1. Maintain a live inventory of open Child PRs, exact head SHAs, dependencies, checks, reviews and blockers.
+2. Start or continue independent eligible work while another PR's CI/checks are pending; do not synchronously idle when safe independent work exists.
+3. Use GitHub Actions/check-run events or scheduled/polled status reconciliation to notice completion, then validate the exact current head SHA before acting on results.
+4. Route a failed check to a bounded repair/retest cycle; route a passing check to review and Merge Gate evaluation. A green CI result alone never authorizes merge.
+5. Respect dependency edges: work blocked by a dependency waits, while unrelated work may proceed. Record retries, stale heads, cancellations, rate limits and delivery failures rather than silently looping.
+6. After each meaningful result, update LOOP state and the evidence ledger; resume from the last verified checkpoint on the next Owner trigger or configured automation event.
+7. Generate follow-up Child PRs only from distinct, useful, testable work packages. A parent may reveal multiple valid descendants, but no PR quota, artificial split, duplicate change or guaranteed exponential count is permitted.
+
+**Execution and permission boundary:** This is a target operating model, not a claim that background agents, webhook listeners, queues or parallel CI orchestration are already deployed. It becomes continuously event-driven only after repository workflows, event subscriptions, credentials, routing, concurrency controls, retry/dead-letter handling and end-to-end tests are implemented. A ChatGPT session cannot promise autonomous execution while it is closed or indefinitely keep working between user turns unless an actual configured external automation performs that work. Until verified, each Owner trigger runs a finite resumable cycle; pending CI does not prevent independent work within that cycle.
+
+**No repeated routine approval prompts:** Continue within the standing Owner direction, repository scope and documented risk limits. Pause only for a genuinely new scope, destructive or externally consequential action, missing authority/credentials, unresolved high-risk decision, or a required human review/approval imposed by GitHub or repository law. Never bypass a required gate. The existing delegation for eligible non-Mother Child PR merges applies only as recorded in this repository's current Owner Law and merge policy.
+
+**Scope lock:** All work under this operating model stays inside `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`. Mother #53 remains permanently OPEN / DRAFT / UNMERGED. No other repository is included unless the Owner explicitly changes the scope.
+
 ### Mandatory work cycle
 
 All bounded work follows the required sequence: **কথা → পরিকল্পনা → ফাইল → Commit → PR → CI → Review → Merge → Read-back → Permanent Record**. A task is complete only after safe merge, GitHub read-back and an append-only evidence record in Mother PR [#53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53). Pending or unverifiable gates block merge; they are never bypassed.
