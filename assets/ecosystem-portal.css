@@ -1,0 +1,19 @@
+.ecosystem-portal{margin:0 0 25px;padding:clamp(18px,3vw,28px);border:1px solid #e7e7eb;border-radius:22px;background:linear-gradient(135deg,#17171b 0%,#29232a 62%,#451b27 100%);color:#fff}.ecosystem-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:18px}.ecosystem-kicker{font-size:.67rem;font-weight:950;letter-spacing:.15em;color:#ffb6bf}.ecosystem-heading h1{margin:7px 0;font-size:clamp(1.45rem,3vw,2.1rem)}.ecosystem-heading p{max-width:760px;color:#ded9dd;font-size:.88rem}.ecosystem-access{flex:0 0 auto;padding:7px 10px;border:1px solid #76515c;border-radius:99px;color:#ffdce1;font-size:.64rem;font-weight:900;letter-spacing:.08em}.ecosystem-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.ecosystem-link{display:flex;min-width:0;min-height:145px;flex-direction:column;align-items:flex-start;padding:15px;border:1px solid #51464c;border-radius:15px;background:#ffffff0b;color:#fff;text-decoration:none;transition:transform .16s ease,border-color .16s ease,background .16s ease}.ecosystem-link:hover{transform:translateY(-2px);border-color:#e8a4af;background:#ffffff15}.ecosystem-link:focus-visible{outline:3px solid #ffb6bf;outline-offset:3px}.ecosystem-link strong{margin:10px 0 3px;font-size:.88rem;line-height:1.35}.ecosystem-link small{color:#d2cbd0;font-size:.75rem}.ecosystem-number{font-size:.65rem;font-weight:950;color:#ffb6bf;letter-spacing:.1em}.ecosystem-open{margin-top:auto;padding-top:13px;color:#ffd0d7;font-size:.75rem;font-weight:850}.ecosystem-featured{border-color:#b65b6b;background:#ffffff14}.ecosystem-disclaimer{margin:14px 0 0;padding:11px 13px;border-radius:11px;background:#ffffff0d;color:#e5dce1;font-size:.73rem}.ecosystem-disclaimer b{color:#fff}@media(max-width:900px){.ecosystem-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.ecosystem-portal{padding:16px;border-radius:17px}.ecosystem-heading{display:block}.ecosystem-access{display:inline-block;margin-top:12px}.ecosystem-grid{grid-template-columns:1fr}.ecosystem-link{min-height:122px}}@media(prefers-reduced-motion:reduce){.ecosystem-link{transition:none}}
+
+/* TRTT ecosystem directory lives inside the persistent top navigation. */
+.ecosystem-menu{position:relative;z-index:30}
+.ecosystem-menu>summary{list-style:none;display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:1px solid #e8b6bd;border-radius:11px;padding:8px 11px;background:#fff;color:var(--red-dark,#8f1728);font-size:.82rem;font-weight:900;white-space:nowrap}
+.ecosystem-menu>summary::-webkit-details-marker{display:none}
+.ecosystem-menu>summary::marker{content:""}
+.ecosystem-menu>summary:focus-visible{outline:3px solid #b51f32;outline-offset:3px}
+.ecosystem-menu[open]>summary{background:#fff0f2}
+.ecosystem-menu-panel{position:absolute;top:calc(100% + 10px);right:0;width:min(360px,calc(100vw - 28px));max-height:min(70vh,520px);overflow:auto;display:grid;gap:6px;padding:9px;border:1px solid #e7e7eb;border-radius:15px;background:#fff;box-shadow:0 16px 42px #17171b24}
+.ecosystem-menu-panel a{display:grid;gap:3px;padding:11px 12px;border:1px solid transparent;border-radius:10px;color:#17171b;text-decoration:none}
+.ecosystem-menu-panel a:hover{border-color:#efc3c9;background:#fff7f8}
+.ecosystem-menu-panel a:focus-visible{outline:3px solid #b51f32;outline-offset:2px}
+.ecosystem-menu-panel strong{font-size:.78rem;line-height:1.35}
+.ecosystem-menu-panel small{color:#707078;font-size:.72rem}
+@media(max-width:620px){
+  .ecosystem-menu>summary{padding:7px 8px;font-size:.75rem}
+  .ecosystem-menu-panel{right:-95px;width:min(340px,calc(100vw - 20px))}
+}

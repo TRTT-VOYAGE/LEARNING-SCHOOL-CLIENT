@@ -12,6 +12,45 @@ The current blueprint contains 5,000 planning slots across 100 batches. A ceilin
 - 100 batches × up to 1,000 work packages = up to 100,000.
 - This is a maximum decomposition capacity, not a commitment to create 100,000 PRs. Unspecified feature slots generate no PRs.
 
+## 100-batch → 5,000-feature → 100,000-work-package → 1,000,000-ID hierarchy
+
+The planning tree is:
+
+```text
+DIAMOND AI planning root
+└── 100 batches (B001–B100)
+    └── up to 50 feature slots per batch
+        = 5,000 feature slots total (DAI-0001–DAI-5000)
+        └── up to 20 distinct work-package slots per specified feature
+            = up to 100,000 work-package slots total
+                └── work packages are decomposed into real, bounded tasks;
+                    each task receives its own stable work ID when approved
+
+Separate namespace:
+└── 1,000,000 logical trigger IDs
+    └── reserved for bounded, Owner-invoked execution sessions;
+        IDs are not features, work packages, PRs or completed work.
+```
+
+### Capacity arithmetic and wording
+
+- 100 batches × 50 feature slots per batch = 5,000 feature slots.
+- 5,000 feature slots × up to 20 work-package slots per specified feature = up to 100,000 work-package slots.
+- The “20” means **work packages per feature**, not 20 work items inside each work package. A work package may be decomposed into smaller implementation tasks as needed, but no fixed task count or extra multiplier is implied.
+- The 1,000,000 logical trigger IDs form a separate planning namespace. They are not calculated by multiplying the batch, feature or work-package capacities, and do not imply one million executions.
+- All figures are ceilings/capacities. Unspecified slots remain Unspecified; no quota requires filling them.
+
+### Canonical ID pattern
+
+- Batch: `B001`–`B100`.
+- Feature: `DAI-0001`–`DAI-5000`, mapped to exactly one batch.
+- Work package: assign a stable package ID linked to one canonical feature (for example `DAI-0001-WP01`); use only as many as justified, up to 20 per feature.
+- Trigger: assign a unique planned trigger ID from the reserved one-million-ID namespace only when an Owner-invoked bounded session is scheduled. A trigger records an execution invocation, not a deliverable.
+
+### Execution and truth controls
+
+The hierarchy is a catalogue and traceability structure, not an instruction to create PRs for every slot. A PR is opened only for a distinct, independently reviewable outcome. Track planned capacity, specified features, approved work packages, actual tasks, opened PRs, merged PRs and verified outcomes separately. Do not equate any of these counts.
+
 ## 2. Twenty-part decomposition catalogue
 
 Use the following catalogue as a checklist, not a mandatory 20-PR template. Create a separate PR only when a part is a real, independently reviewable change with its own acceptance criteria.
@@ -49,7 +88,7 @@ Every child PR must:
 - Include security, privacy, accessibility and tenant-isolation considerations where relevant.
 - Target `main` independently; never depend on the permanently unmerged Mother PR branch.
 - Link back to Mother PR #53 and be indexed there when opened.
-- Remain unmerged until the Owner explicitly approves the merge.
+- Remain unmerged unless the current repository merge-authority ledger permits delegated execution and every exact-head, required-check, human-review, scope, security, privacy, provenance and licence gate passes. Actual GitHub protections and permissions always control.
 
 Reject or consolidate a proposed PR when it has no distinct outcome, duplicates another item, has no independently reviewable diff, or exists only to inflate the count.
 
@@ -79,9 +118,11 @@ The wave size is selected from repository health, CI capacity, review bandwidth 
 ## 6. Integration and authority
 
 - Mother PR #53 remains Draft, Open and permanently Unmerged.
-- Child PRs are independent and target `main`.
-- Once the Owner declares the requirement set complete and asks to run the loop, review the child PR set, resolve dependency order and prepare a separate integration PR.
-- Never merge a child or integration PR without explicit Owner approval.
+- Child PRs are independent and target `main`; never use the Mother branch as a base.
+- BRIDGE-001 publishes the 100-batch blueprint and execution framework. **LIC-001 is the first separate follow-up child PR after BRIDGE-001**, focused only on DIAMOND AI licensing policy, contribution/provenance controls, third-party exclusions and release gates.
+- Batch waves begin only after real requirements, dependencies, duplicate checks and risk gates are understood.
+- Use `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md` for current delegated merge eligibility. A non-Mother PR may be merged only after exact-head verification, all required checks and human reviews, scope/security/privacy/provenance/licence review, and actual GitHub policy/permission gates pass. Never self-approve or bypass controls.
+- Never merge, close, mark ready, auto-merge or retarget Mother #53.
 - Never modify production systems, secrets, account/security settings, DNS or deployment state under this planning policy.
 
 ## 7. Truth and success measures
