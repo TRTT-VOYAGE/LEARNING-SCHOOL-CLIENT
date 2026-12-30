@@ -9,7 +9,7 @@
 
 ## 1. Purpose and scope lock
 
-This framework turns the 100-batch / 5,000-feature / up-to-100,000-work-package plan into a controlled engineering system. It defines how work is captured, decomposed, linked, tested, reviewed, reviewed and merged by DIAMOND KING when eligible under the standing Owner delegation, read back and recorded.
+This framework turns the 100-batch / 5,000-feature / up-to-100,000-work-package plan into a controlled engineering system. It defines how work is captured, decomposed, linked, tested, reviewed and merged by DIAMOND KING when eligible under the standing Owner delegation, read back and recorded.
 
 **Current execution scope is this repository only.** References to Spider Web, LOOP BOSS CORE, the 106-repository portfolio and fork repositories are future architecture context—not permission to search, modify, synchronize, license or integrate those repositories. DIAMOND AI remains an independent product.
 
@@ -158,7 +158,7 @@ Do not set arbitrary targets before collecting a baseline. Increase wave size on
 
 ## 11. Evidence and recovery
 
-The append-only ledger is the durable record; chat memory is not the source of truth. Record the exact PR URL, branch, base, head SHA, changed files, parent/dependencies, current Staircase step, checks, reviews, blockers, Owner approval, merge actor/time/method/SHA and post-merge read-back. Corrections are new entries, not silent edits.
+The append-only ledger is the durable record; chat memory is not the source of truth. Record the exact PR URL, branch, base, head SHA, changed files, parent/dependencies, current Staircase step, checks, reviews, blockers, standing delegation basis, merge actor/time/method/SHA and post-merge read-back. Corrections are new entries, not silent edits.
 
 Before resuming a wave, reconcile the ledger against live GitHub state. If they disagree, record and resolve the discrepancy before relying on the stale entry.
 
