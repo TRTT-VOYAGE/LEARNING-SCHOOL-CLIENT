@@ -35,6 +35,10 @@ Submitting a PR does not, by itself, prove ownership, transfer copyright or esta
 
 The Human Owner controls repository acceptance and project direction. All merges remain subject to the repository's current PR merge-authority policy, exact-head checks, required reviews, CI, security/privacy checks and provenance/licensing gates.
 
+## Commit identity and contribution attribution
+
+Follow the [Permanent Commit Identity & Contribution Attribution Policy](docs/PERMANENT-COMMIT-IDENTITY-AND-CONTRIBUTION-ATTRIBUTION.md). Record actual authorship truthfully; use an Owner-associated verified email only when legitimately applicable and supported by the commit tool; inspect returned GitHub author/committer metadata. Never impersonate the Owner or manufacture contribution activity.
+
 ## Related policy
 
 - [DIAMOND AI Licensing Policy](docs/LICENSING-POLICY.md)
