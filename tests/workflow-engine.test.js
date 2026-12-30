@@ -34,7 +34,13 @@ test("priority condition matches only the configured priority", () => {
   assert.equal(engine.evaluate(low, { type: "support.ticket.created", priority: "high" }).matched, false);
   const high = workflow({ trigger: "support.ticket.created", condition: "priority_is", priority: "high" });
   assert.equal(engine.evaluate(high, { type: "support.ticket.created", priority: "high" }).matched, true);
+  assert.equal(engine.evaluate(high, { type: "support.ticket.created", priority: "HIGH" }).matched, true);
   assert.equal(engine.evaluate(high, { type: "support.ticket.created", priority: "normal" }).matched, false);
+});
+test("legacy priority workflows without a saved level retain the High default", () => {
+  const legacy = { ...workflow({ condition: "priority_is" }), priority: undefined };
+  assert.equal(engine.evaluate(legacy, { type: "exam.completed", priority: "high" }).matched, true);
+  assert.equal(engine.evaluate(legacy, { type: "exam.completed", priority: "low" }).matched, false);
 });
 test("sample events validate and preserve the selected priority", () => {
   assert.equal(engine.sampleEvent("support.ticket.created", "normal").priority, "normal");
