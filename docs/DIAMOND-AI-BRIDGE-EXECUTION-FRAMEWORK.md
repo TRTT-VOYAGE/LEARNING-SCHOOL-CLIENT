@@ -65,7 +65,7 @@ No step may be skipped. REVIEW must pass before the ordered TEST gate; TEST must
 
 If review or test fails, mark REWORK REQUIRED, repair the change and repeat the affected review/test gates. Changed heads invalidate stale evidence. The append-only Mother #53 ledger records every step, outcome, actor, timestamp, exact SHA, checks, review findings, Owner decision and merge/read-back evidence.
 
-The complete gate definitions, failure/rework rules, status vocabulary and initial PR reconciliation are in [DIAMOND AI Bridge–Staircase Governance](./BRIDGE-STAIRCASE-GOVERNANCE.md). The Bridge relationship, pillar, lineage and reciprocal-link rules remain in the [Single Bridge Contract](./SINGLE-BRIDGE-CONTRACT.md).
+The complete gate definitions, failure/rework rules, status vocabulary and initial PR reconciliation are in [DIAMOND AI Bridge–Staircase Governance](./BRIDGE-STAIRCASE-GOVERNANCE.md). The Bridge relationship, pillar, lineage and reciprocal-link rules remain in the [Single Bridge Contract (PR #109)](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/109).
 
 Work-package planning states remain:
 
