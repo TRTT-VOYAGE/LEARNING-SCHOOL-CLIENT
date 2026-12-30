@@ -101,6 +101,18 @@ This entry supersedes the imported main/PR snapshot in Sections 1B and 2 for cur
 
 **Current truth boundary:** no ordinary Child PR remains open; Mother #53 remains the permanent protected ledger.
 
+## 7. Append-only local checkpoint — 2026-12-30 (DAI-3901-WP01 opened)
+
+- Latest main commit at cycle start: `0a3de93a0d1abf1d70b515370a8d6a8e5fa8d044`.
+- DAI-0451-WP01 / PR #126 is MERGED at `1bf2440545f330a5119da0aeaf7f21bba3062a0d`; exact-head CI #52759824104 SUCCESS.
+- DAI-0451-WP02 / PR #127 is MERGED at `0a3de93a0d1abf1d70b515370a8d6a8e5fa8d044`; exact-head CI #52760019962 SUCCESS.
+- Fresh open inventory: Mother #53 plus Child #128 only. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- PR #128 [DAI-3901-WP01](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/128) addresses the configurable priority condition in the local Workflow Studio. It is OPEN; exact head, CI, review and mergeability must be re-fetched after the register/LOOP-STATE update.
+- The bug/feature boundary is local demo only: no external messages, payments, APIs, queues or production actions.
+- Historical source LOOP-STATE content below remains preserved as imported provenance and is not current DIAMOND AI state.
+
+**Current truth boundary:** #128 is OPEN / pending final exact-head validation; Mother #53 remains OPEN / DRAFT / UNMERGED.
+
 ---
 
 ## Imported historical source LOOP-STATE snapshot
