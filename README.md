@@ -67,6 +67,7 @@ These are two different scores by design. A strong README cannot raise the runti
 
 - README fetched from the feature branch at blob SHA `2f9763baa82bb34cc1889150b7417e3de22311ea` before this scorecard was added.
 - GitHub Actions workflow **Build and Validate Static Site**, run **#315 / 52798786850**, completed with conclusion **SUCCESS** for the then-current README branch head `ff1aa7270c3fac2cb1fb00acc24ed42fee5d1d3b`. A new README commit requires its own exact-head CI result.
+- Follow-up live verification: workflow **Build and Validate Static Site**, run **#316 / 52800109541**, completed with conclusion **SUCCESS** on the scorecard commit itself, exact head `c9e869ded2d6e6f45b4265403caabc85ba251e8d`; job **Validate and build static site** also completed **SUCCESS**. This confirms the scorecard commit passes that static-site workflow, not production deployment or every product path.
 - PR #132 was **OPEN / DRAFT / UNMERGED** at audit time. Its visible review submission was **COMMENTED**, not an independent approval. The PR branch is not the default `main` branch until merged.
 - Repository governance files `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md`, `LOOP-BODY.md`, the mandatory work-cycle guide, merge-authority ledger and live-architecture guide were present on `main` when checked.
 - The repository's own status table says production backend/authentication/database are not connected, WordPress/WooCommerce are planned, payments/customer accounts are not live, and GitHub Pages deployment is not verified.
