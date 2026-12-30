@@ -83,6 +83,7 @@ class TRTTParserTests(unittest.TestCase):
                 parse(tampered, require_signature=True)
 
     def test_malformed_hmac_signature_is_rejected(self):
+        malformed = signed_program()
         malformed = malformed.replace(next(part for part in malformed.split('"') if len(part) == 64), "z" * 64)
         with patch.dict(os.environ, {"TRTT_HMAC_KEY": "test-secret"}):
             with self.assertRaisesRegex(TRTTError, "malformed signature"):
