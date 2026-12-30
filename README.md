@@ -113,6 +113,75 @@ See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 - **Clear delivery states:** Planned, In Development, Tested and Live are different states.
 - **No artificial growth:** follow-up work and child PRs are created only when a distinct, useful task is justified.
 
+
+## DIAMOND KING operating architecture — task-free foundation
+
+**Current phase: FOUNDATION DESIGN. No Tasks have been supplied, selected, assigned or dispatched.** This phase defines the infrastructure and decision boundaries first. It does not create placeholder Tasks or pretend that soldiers are already connected.
+
+### The governing separation
+
+| Layer | Owns | Must not do |
+|---|---|---|
+| **LOOP — Task Palace / Task Registry** | The single source of truth for Tasks; intake, validation, prioritization, selection, assignment, progress, testing, evaluation, repair/retest and completion decisions. | Delegate Task selection or evaluation to the Spider Web. |
+| **SPIDER WEB — connection and communication graph** | The map of soldiers, components, PRs and their verified relationships; message/event routing, delivery status and acknowledgements when configured. | Create, select, rank, assign or evaluate Tasks. |
+| **BRIDGE** | Traceable two-way links between each Child PR and permanent Mother ledger #53, including exact evidence. | Become a Task-selection engine or a merge bypass. |
+| **ROADS** | Group related components and work packages into understandable delivery paths, with explicit dependencies. | Turn a roadmap into an automatic Task assignment. |
+| **STAIRCASE / MERGE GATE** | Ordered PR review, exact-head tests, policy checks, merge eligibility and post-merge read-back. | Treat an open PR or green test alone as merge approval. |
+| **SOLDIERS / WORKERS** | Execute a bounded assignment from LOOP using declared capabilities and permissions; return evidence and status. | Self-assign work outside LOOP or approve their own changes. |
+
+**Absolute rule:** LOOP is the only place where Tasks are selected, prioritized, assigned and evaluated. SPIDER WEB carries connections and communication; it never decides what work should be done.
+
+### LOOP — the only Task control centre
+
+The Task Palace is a logical part of LOOP, not a second task system. Its future registry will hold real Owner-provided Tasks and their stable IDs, outcomes, acceptance criteria, dependencies, priority, assignee/capability, status, test evidence, review state and completion record.
+
+When Tasks are supplied, LOOP will run this finite cycle:
+
+1. **READ & RECONCILE** — recover Owner instructions, Task Registry state, PR inventory, dependencies and exact GitHub evidence.
+2. **VALIDATE** — check each supplied Task for scope, uniqueness, authority, acceptance criteria, risk and testability.
+3. **SELECT & PRIORITIZE** — choose the next eligible Task set inside LOOP only.
+4. **ASSIGN** — route each selected Task to a suitable soldier/worker based on declared capability, availability and permission.
+5. **EXECUTE & REPORT** — workers return branch/PR links, changed paths, commit SHA, tests, findings and blockers through the communication network.
+6. **TEST & EVALUATE** — LOOP checks exact-head results, review outcomes, dependencies and acceptance criteria; failed work returns for repair and re-test.
+7. **MERGE GATE & RECORD** — merge only when all repository gates pass; read back GitHub and append evidence to Mother #53.
+8. **RESELECT** — LOOP may select the next real eligible Task on the next finite Owner-invoked cycle.
+
+If no valid Task exists, LOOP records **WAITING_FOR_OWNER_TASKS** and works only on explicitly authorized, independent foundation/reconciliation work. It must not invent Tasks to keep the cycle moving. Each Owner signal starts a finite cycle; no infinite background execution is implied.
+
+### SPIDER WEB — connection and communication only
+
+The Spider Web is a repository-local graph. Its nodes may represent workers/soldiers, platform components, work packages, PRs, checks and evidence records. Its edges describe verified relationships, for example:
+
+- **COMMUNICATES_WITH** — a configured communication route between workers/components.
+- **REPORTS_TO** — where a worker returns status and evidence.
+- **CONNECTS_TO / BRIDGES_TO** — a verified component or PR connection.
+- **PARENT_OF / CHILD_OF** — actual work lineage.
+- **DEPENDS_ON / BLOCKED_BY** — a real dependency.
+- **RELATED_TO** — related but independently deliverable work.
+- **EVIDENCED_BY** — a commit, check, review, test or read-back record.
+
+The graph provides discoverability and traceability. **A graph or a GitHub link alone does not send a message.** Automatic communication requires configured and tested event sources, routing rules, authenticated permissions, recipient identity/capability mapping, delivery/acknowledgement records and failure handling. GitHub PR events, comments, issues, checks and Actions may be used as transport where the repository has explicitly configured them. Until those mechanisms exist and pass tests, communication is **DESIGNED / NOT YET AUTOMATED**—never claim that every soldier is already connected or automatically contacted.
+
+### Foundation build order — before Task dispatch
+
+1. **Define the contracts** — Task record, worker identity/capability, graph node/edge, message/event envelope, acknowledgement and evidence formats.
+2. **Prepare the empty Loop Registry** — establish schema, lifecycle and audit rules without inventing or assigning Tasks.
+3. **Build the Spider Web directory** — map only verified in-repository workers, components, PRs and communication endpoints.
+4. **Establish the Bridge and Roads** — connect each genuine work PR to Mother #53 and document component/dependency paths.
+5. **Implement communication routing** — configure event triggers, delivery, acknowledgement, retries and dead-letter/blocker reporting; test each route.
+6. **Enforce the Staircase and Merge Gate** — exact-head review/test evidence, permissions and safe merge/read-back rules.
+7. **Connect LOOP orchestration** — prove that LOOP alone selects and evaluates Tasks, and that workers only execute assigned work.
+8. **Run an end-to-end simulation** — use synthetic Tasks and worker identities; prove routing, failure isolation, return evidence and audit history before real Task intake.
+
+### Current operating boundary
+
+- No Task has been created, selected, assigned or dispatched in this foundation phase.
+- No worker/soldier is claimed to be automatically connected until a real communication route is configured and verified.
+- All work remains inside TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM; no other repository is included.
+- No production service, external messaging provider, secret, account permission, deployment or runtime integration is activated by this design.
+- Child PR growth is **evidence-led compounding**: only distinct, useful, independently reviewable work may create a follow-up PR. PR count is never a quota.
+- Mother #53 remains permanently **OPEN / DRAFT / UNMERGED**.
+
 ### Mandatory work cycle
 
 All bounded work follows the required sequence: **কথা → পরিকল্পনা → ফাইল → Commit → PR → CI → Review → Merge → Read-back → Permanent Record**. A task is complete only after safe merge, GitHub read-back and an append-only evidence record in Mother PR [#53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53). Pending or unverifiable gates block merge; they are never bypassed.
