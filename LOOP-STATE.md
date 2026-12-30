@@ -1242,3 +1242,18 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **Safety boundary:** no product/runtime code, task automation, workflow, deployment, release, cross-repository action, secret, database, production setting or runtime activation.
 
 **Truth boundary:** PR #136 MERGED; exact-head CI SUCCESS; both map files read back from main; Mother #53 remains protected; no ordinary Child PR remains open at this checkpoint.
+
+
+## Append-only checkpoint — 2026-12-31 (B010 / DAI-0451-WP06 — Conditional Merge Permission)
+
+- **PR:** [#139 — GOV-005: Record conditional Child PR merge permission](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/139).
+- **Identity:** B010 / DAI-0451 / DAI-0451-WP06. Permanent Parent / evidence ledger: Mother #53.
+- **Branch:** `docs/conditional-merge-permission` → `main`.
+- **Changed paths:** `AGENTS.md`, `README.md`, `LOOP-STATE.md`, `docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md`.
+- **Policy:** eligible ordinary Child/Grandchild PRs may be merged by DIAMOND KING without per-PR Owner permission only if every GitHub check passes on the exact current head and every other applicable gate is satisfied. No failed/pending/unknown checks, bypass, self-approval or approval impersonation. Required human reviews/protections and security, privacy, dependency, provenance and licensing gates remain mandatory. Mother #53 remains OPEN / DRAFT / UNMERGED and excluded.
+- **Initial two-file documentation head:** `631ff98d5b186670420c1b3f68370d0589620132`; exact-head Actions run #341 / `52863526177` SUCCESS, all listed job steps SUCCESS. Technical review comment #6567939091 on that exact head: no blocking content defect; COMMENTED, not an APPROVED human review.
+- **Branch protection read-back:** main branch metadata reports `protected=false`, protection disabled, required status checks enforcement off; repository rulesets endpoint returned an empty list. Separate branch-protection detail endpoint returned 403; no extra settings inferred from that endpoint.
+- **Current state:** documentation PR remains open while this append-only checkpoint is added; final branch head, checks, review, merge and main read-back must be recorded after this commit. No merge is claimed by this checkpoint.
+- **No side effects:** no workflow dispatch, deployment, release, publication, secret/settings change, production activation or cross-repository action.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
