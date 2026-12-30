@@ -7,6 +7,7 @@
   const TRIGGERS = Object.freeze(["student.enrolled", "exam.completed", "payment.recorded", "support.ticket.created", "content.review.requested"]);
   const CONDITIONS = Object.freeze(["always", "score_below", "package_missing", "amount_at_least", "priority_is"]);
   const ACTIONS = Object.freeze(["create_task", "notify_student", "assign_owner", "flag_review", "create_followup"]);
+  const PRIORITIES = Object.freeze(["low", "normal", "high"]);
   const LABELS = Object.freeze({
     "student.enrolled":"Student enrolled", "exam.completed":"Exam completed",
     "payment.recorded":"Payment recorded", "support.ticket.created":"Support ticket created",
@@ -27,10 +28,12 @@
     assertChoice(input.action, ACTIONS, "action");
     const threshold = Number(input.threshold ?? 0);
     if (!Number.isFinite(threshold) || threshold < 0 || threshold > 100000000) throw new TypeError("Threshold must be a non-negative finite number");
+    const priority = String(input.priority || "high").trim().toLowerCase();
+    assertChoice(priority, PRIORITIES, "priority");
     return {
       id: String(input.id || "wf-" + Date.now().toString(36)),
       name, trigger: input.trigger, condition: input.condition,
-      threshold, action: input.action, active: Boolean(input.active),
+      threshold, priority, action: input.action, active: Boolean(input.active),
       createdAt: input.createdAt || new Date().toISOString()
     };
   }
@@ -40,7 +43,7 @@
       case "score_below": return Number(event.score) < workflow.threshold;
       case "package_missing": return !event.packageId;
       case "amount_at_least": return Number(event.amount) >= workflow.threshold;
-      case "priority_is": return String(event.priority || "").toLowerCase() === String(workflow.priority || "high").toLowerCase() || String(event.priority || "").toLowerCase() === "high";
+      case "priority_is": return String(event.priority || "").trim().toLowerCase() === String(workflow.priority || "high").trim().toLowerCase();
       default: return false;
     }
   }
@@ -64,13 +67,15 @@
     };
     return { workflowId: workflow.id, workflowName: workflow.name, eventType: event.type, matched: true, reason: verdict.reason, actions: [action], timestamp };
   }
-  function sampleEvent(type) {
+  function sampleEvent(type, priority) {
     assertChoice(type, TRIGGERS, "trigger");
-    const base = { type, studentName: "নমুনা শিক্ষার্থী", packageId: "", score: 42, amount: 500, priority: "high", subject: "Demo content" };
+    const eventPriority = String(priority || "high").trim().toLowerCase();
+    assertChoice(eventPriority, PRIORITIES, "priority");
+    const base = { type, studentName: "নমুনা শিক্ষার্থী", packageId: "", score: 42, amount: 500, priority: eventPriority, subject: "Demo content" };
     if (type === "payment.recorded") base.amount = 750;
     if (type === "exam.completed") base.score = 42;
     if (type === "student.enrolled") base.packageId = "";
     return base;
   }
-  return Object.freeze({ TRIGGERS, CONDITIONS, ACTIONS, LABELS, createWorkflow, evaluate, runWorkflow, sampleEvent });
+  return Object.freeze({ TRIGGERS, CONDITIONS, ACTIONS, PRIORITIES, LABELS, createWorkflow, evaluate, runWorkflow, sampleEvent });
 });
