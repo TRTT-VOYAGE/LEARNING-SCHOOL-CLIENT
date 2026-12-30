@@ -112,6 +112,12 @@ See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 - **Clear delivery states:** Planned, In Development, Tested and Live are different states.
 - **No artificial growth:** follow-up work and child PRs are created only when a distinct, useful task is justified.
 
+### Mandatory work cycle
+
+All bounded work follows the required sequence: **কথা → পরিকল্পনা → ফাইল → Commit → PR → CI → Review → Merge → Read-back → Permanent Record**. A task is complete only after safe merge, GitHub read-back and an append-only evidence record in Mother PR [#53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53). Pending or unverifiable gates block merge; they are never bypassed.
+
+Read the full [Mandatory GitHub Work Cycle](docs/DIAMOND-AI-MANDATORY-WORK-CYCLE.md).
+
 ### Delivery loop
 
 ```mermaid
@@ -132,6 +138,20 @@ flowchart TD
     L --> M[Update evidence ledger]
 ```
 
+## Operating continuity and merge authority
+
+The repository's operating rules and recovery path are documented here:
+
+- [AGENTS.md](AGENTS.md) — mandatory repository instructions and scope.
+- [OWNER-LAW.md](OWNER-LAW.md) — Owner authority, active delegated merge scope and safety gates.
+- [LOOP-STATE.md](LOOP-STATE.md) — persistent resume checkpoint; reconcile with live GitHub before each cycle.
+- [LOOP-BODY.md](LOOP-BODY.md) — finite execution sequence for each Owner PROMOTE/CONTINUE.
+- [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) — exact-head, review, test, merge and read-back conditions.
+- [Bridge–Staircase Governance](docs/BRIDGE-STAIRCASE-GOVERNANCE.md) — ordered per-PR quality gates.
+- [Local Bridge / Spider Web / LOOP Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) — Parent → Child → Grandchild lineage and bounded compounding rules.
+
+The Owner has delegated eligible non-Mother Child/Grandchild PR merges to DIAMOND KING within this repository. No separate Owner approval is required for each otherwise-eligible PR. Required GitHub-enforced human reviews, exact-head checks, permissions, branch protections, security, privacy, provenance and licensing gates remain mandatory. Mother #53 is permanently OPEN / DRAFT / UNMERGED and excluded from AI merge authority.
+
 ## 100-batch planning model
 
 The long-range planning framework uses three separate capacity dimensions:
@@ -144,6 +164,21 @@ The long-range planning framework uses three separate capacity dimensions:
 | Logical trigger namespace | 1,000,000 planned IDs | A long-range namespace for bounded, Owner-invoked sessions |
 
 These figures describe **planning capacity only**. They are not counts of completed features, executed triggers, open PRs, merged changes, customers or production workloads. No conversion ratio between triggers, features, work packages and PRs is claimed.
+
+### Capacity hierarchy at a glance
+
+```text
+100 batches (B001–B100)
+  × 50 feature slots per batch
+  = 5,000 feature slots
+  × up to 20 work-package slots per specified feature
+  = up to 100,000 work-package slots
+
+Separate: 1,000,000 planned logical trigger IDs
+(for bounded, Owner-invoked sessions; not a deliverable count)
+```
+
+The “20” is **per feature**, not per work package. The one-million trigger namespace is independent of the feature/work-package arithmetic. These are planning ceilings, not required quotas or completed-work claims. See [100K Work-Package Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md).
 
 See [100K Work-Package Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md).
 
@@ -182,12 +217,14 @@ The current prototype is suitable for interface exploration and controlled demon
 
 | Document | Purpose |
 |---|---|
+| [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md) | Read-first handoff index: current PR ideas, lineage, and session-resume procedure |
 | [Live Architecture](docs/LIVE-ARCHITECTURE.md) | Current demo boundaries, target architecture and go-live checklist |
 | [Build Guide](docs/BUILD.md) | Build and validation instructions |
 | [5,000-Feature Master Blueprint](docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md) | 100-batch catalogue, feature IDs, localization and quality standards |
 | [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
 | [Compounding Execution Engine](docs/DIAMOND-AI-COMPOUNDING-EXECUTION-ENGINE.md) | Owner-triggered 1→2→4→16→36→64 wave design, Bridge, Staircase, Road, Spider Web and Loop |
 | [GitHub Pages 30-Day Build Roadmap](docs/GITHUB-PAGES-30-DAY-BUILD-ROADMAP.md) | Static build, Pages artifact, deployment gates and one-month delivery plan |
+| [Local Bridge, Spider Web, LOOP & GPU Batch Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) | Mother #53 two-way PR Bridge, Parent/Child/Grandchild web, five-stage Staircase, finite LOOP and interleaved batches |
 | [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md) | Batch, feature and work-package capacity rules |
 | [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) | PR lifecycle, merge gates and audit evidence |
 | [Licensing Policy](docs/LICENSING-POLICY.md) | Proposed rights direction, third-party exclusions and legal release gates |
@@ -195,6 +232,7 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Contributor Guide](CONTRIBUTING.md) | Contribution, source and provenance requirements |
 | [Workflow Studio](docs/WORKFLOW-STUDIO.md) | Workflow prototype and design notes |
 | [Workspace Governance](docs/WORKSPACE-GOVERNANCE.md) | Workspace operating boundaries |
+| [Glossary & Document Structure](docs/GLOSSARY-AND-DOCUMENT-STRUCTURE.md) | Shared terminology, including Appendix (পরিশিষ্ট), and guidance for supplementary documentation |
 
 ## Repository map
 
@@ -216,6 +254,10 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000` in your browser. This serves the static prototype locally; it does not provision a backend or production service.
+
+## Commit identity and contribution attribution
+
+Read the [Permanent Commit Identity & Contribution Attribution Policy](docs/PERMANENT-COMMIT-IDENTITY-AND-CONTRIBUTION-ATTRIBUTION.md) for truthful author/committer handling, Owner-associated verified email use, per-commit read-back and GitHub contribution eligibility. The policy prohibits impersonation, fabricated authorship and contribution-count manipulation.
 
 ## Governance and project boundaries
 
