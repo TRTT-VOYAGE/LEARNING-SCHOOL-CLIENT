@@ -67,7 +67,7 @@ The workflow should fail if required files or tests fail. A Pages deployment is 
 
 ## 5. Work-package decomposition
 
-The 30-day plan is not a 30-PR quota. Decompose a roadmap item into separate PRs only when the pieces have distinct outcomes and acceptance criteria. Each package follows the Bridge, six-stage Staircase, Road, Spider Web and Loop rules in the Compounding Execution Engine.
+The 30-day plan is not a 30-PR quota. Decompose a roadmap item into separate PRs only when the pieces have distinct outcomes and acceptance criteria. Each package follows the Bridge, five-step Staircase, Road, Spider Web and Loop rules in the Compounding Execution Engine and the controlling `docs/BRIDGE-STAIRCASE-GOVERNANCE.md` document.
 
 The wave schedule `1 → 2 → 4 → 16 → 36 → 64 → adaptive` is a maximum candidate envelope. Use smaller waves when the existing open-PR queue, review capacity, CI duration, dependency graph or risk requires it.
 

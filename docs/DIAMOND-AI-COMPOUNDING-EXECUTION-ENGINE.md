@@ -1,6 +1,6 @@
 # DIAMOND AI — Compounding Execution Engine
 
-> **Status:** proposed operating design, implemented only after this PR is reviewed and merged.
+> **Status:** active repository operating design, merged to `main` through ORCH-001 / PR #112; this document remains subordinate to the current five-step Bridge–Staircase governance and mandatory work-cycle procedure.
 > **Repository scope:** `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` only.
 > **Permanent ledger:** [Mother PR #53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53) — always OPEN / DRAFT / UNMERGED.
 > **Operating seal:** ♾️👑🔒🕸️👶➡️👶👶🔁📈➕🚫🗑️💎
@@ -57,14 +57,13 @@ A parent may reveal multiple children only when each child has a separate user/b
 
 Every Child PR links to Mother #53 and its parent/related work. Mother #53 receives a reciprocal append-only ledger entry with the exact PR URL, work ID, branch, head SHA and current state. Verify both directions; a link in only one place is a PARTIAL bridge.
 
-### 🪜 Staircase — six ordered gates
+### 🪜 Staircase — five ordered gates
 
-1. **SCOPE & OPEN:** stable ID, distinct outcome, scope, parent/dependencies, acceptance criteria and PR diff.
-2. **REVIEW:** inspect the complete diff, provenance, licences, security/privacy risks and all review conversations. Required human reviews must come from an authorized human; AI never self-approves.
+1. **PR OPEN:** record the stable ID, distinct outcome, bounded scope, Parent/dependency links, acceptance criteria, branch/base and exact current head.
+2. **REVIEW:** inspect the complete diff, provenance, licences, security/privacy risks and review conversations. Required human reviews must come from authorized humans; AI never self-approves.
 3. **TEST:** run applicable tests and CI against the exact current head SHA. Pending, skipped, cancelled, stale or failed checks are not PASS.
-4. **ELIGIBILITY:** verify scope, review completion, test completion, branch protection, required status checks, permissions and absence of unresolved blockers.
-5. **DELEGATED MERGE:** merge only eligible non-Mother PRs, within the Owner's standing delegation and the merge method allowed by GitHub. No separate per-PR Owner approval is needed where the active delegation applies; this never waives a required human review or GitHub protection.
-6. **READ-BACK:** fetch the merged PR, merge commit and target-branch content; verify the intended change landed, then append the evidence to Mother #53.
+4. **ELIGIBLE FOR DELEGATED MERGE:** verify Steps 1–3 passed in order, required checks and human reviews are satisfied, permissions and protections are understood, and no unresolved blocker remains.
+5. **DELEGATED MERGE → READ-BACK:** merge only eligible non-Mother PRs under the Owner's standing delegation and GitHub's permitted method; then fetch the merge commit and target-branch content, verify the intended change, and append evidence to Mother #53.
 
 No stage may be skipped. If the connector cannot read a required protection or review condition, record **NOT VERIFIED** and stop that merge.
 
@@ -95,7 +94,7 @@ A failed task is isolated and recorded; independent safe work may continue. Do n
 At the start of every Owner-triggered cycle:
 
 1. Read the default-branch README and Permanent Constitution.
-2. Read current local Owner law, agent instructions and Loop State when present. At the time this design is authored, the root `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md` and `LOOP-BODY.md` are proposed in [GOV-002 PR #107](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/107), not yet on `main`. Until merged, read their live PR branch and do not claim they are default-branch policy.
+2. Read current local Owner law, agent instructions and Loop State when present. The root `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md` and `LOOP-BODY.md` were added by [GOV-002 PR #107](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/107) and are now on `main`; read the current default-branch versions rather than the historical proposal branch.
 3. Read Mother #53's latest body/comments and reconcile every relevant open Child PR, branch, head SHA, review, check and merge state.
 4. Read the current build workflow, website source, Pages configuration/deployment evidence and recent CI results.
 5. Find duplicates and unresolved parent/dependency work before proposing a new package.
