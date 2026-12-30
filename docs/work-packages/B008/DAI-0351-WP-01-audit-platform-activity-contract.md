@@ -3,7 +3,7 @@
 > **Status:** Proposal for Owner review; documentation-only.
 > **Parent ledger:** Permanent Mother PR #53 (must remain OPEN / DRAFT / UNMERGED).
 > **Blueprint:** B008 — Audit & platform activity (DAI-0351–DAI-0400).
-> **Baseline:** B001–B007 platform contracts and existing repository governance. B007 PR #84 remains OPEN / unmerged; its notification proposal is not a prerequisite for this audit contract.
+> **Baseline:** B001–B007 platform contracts and existing repository governance. B007 notification contract PR #84 has merged; its event/policy vocabulary is a related platform baseline, not a prerequisite for this audit contract.
 
 ## 1. Purpose and bounded outcome
 
