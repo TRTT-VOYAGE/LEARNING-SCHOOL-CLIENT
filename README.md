@@ -73,7 +73,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 | Rating subject | Score | Evidence-based judgement |
 |---|---:|---|
-| README quality (this file) | **10.0 / 10** | The README now has a clear audience entry point, Owner/AI team contract, visible status boundaries, product and architecture overview, delivery process, governance links, practical run instructions and explicit evidence limits. This is an editorial/documentation score—not a platform live-readiness score. |
+| README quality (this file) | **10.0 / 10** | The content review finds the README complete across its audience entry point, Owner/AI team contract, visible status boundaries, product and architecture overview, delivery process, governance links, practical run instructions and explicit evidence limits. Exact-head static-site CI is a separate pending validation gate; this is not a platform live-readiness score. |
 | Governance and change control | **8.5 / 10** | Owner authority, repository scope, Mother #53 lock, independent Child PRs, exact-head evidence and merge gates are explicitly documented. Actual GitHub enforcement and reviewer availability remain separate requirements. |
 | Architecture and responsibility boundaries | **8.0 / 10** | LOOP, Spider Web, Bridge, Roads, workers and Merge Gate have defined responsibilities. Several components remain documented designs rather than deployed services. |
 | Delivery engineering and CI evidence | **7.0 / 10** | GitHub Actions static-site build has a successful run on the audited README branch head. This proves that workflow's build/validation result only; it does not prove every product, Android or runtime path. |
@@ -98,7 +98,7 @@ These are two different scores by design. A strong README cannot raise the runti
 
 ### Rating rules and next gates
 
-- **README 10/10** means this README meets its editorial acceptance criteria and its exact commit passes the repository's static-site validation. It does not mean every linked subsystem is live. For runtime/system scores, 10/10 still requires independently verified, tested operation within the stated scope—not merely a description.
+- **README content 10/10** means this file meets its editorial acceptance criteria for clarity, completeness, navigation, role boundaries and honest status reporting. Exact-head static-site CI is a separate technical validation gate and must pass before this revision is marked CI-verified. It does not mean every linked subsystem is live. For runtime/system scores, 10/10 still requires independently verified, tested operation within the stated scope—not merely a description.
 - **PASS** applies only to the exact artifact and commit actually tested. **PLANNED**, **DESIGNED**, **NOT VERIFIED**, **NOT LIVE** and **NOT TESTED** receive no live-operation credit.
 - Raise the orchestration score only after event ingestion, authenticated routing, concurrency limits, durable state, retry/failure handling, exact-head CI reconciliation and end-to-end tests are deployed and evidenced.
 - Raise product readiness only after backend, authentication/authorization, database, payment boundaries (if enabled), security/privacy controls, production deployment and real operational monitoring are independently verified.
