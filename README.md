@@ -214,6 +214,10 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000` in your browser. This serves the static prototype locally; it does not provision a backend or production service.
 
+## Commit identity and contribution attribution
+
+Read the [Permanent Commit Identity & Contribution Attribution Policy](docs/PERMANENT-COMMIT-IDENTITY-AND-CONTRIBUTION-ATTRIBUTION.md) for truthful author/committer handling, Owner-associated verified email use, per-commit read-back and GitHub contribution eligibility. The policy prohibits impersonation, fabricated authorship and contribution-count manipulation.
+
 ## Governance and project boundaries
 
 - DIAMOND KING AI is an independent product and repository.
