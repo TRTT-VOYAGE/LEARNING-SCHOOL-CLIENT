@@ -111,6 +111,12 @@ See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 - **Clear delivery states:** Planned, In Development, Tested and Live are different states.
 - **No artificial growth:** follow-up work and child PRs are created only when a distinct, useful task is justified.
 
+### Visual system map
+
+The platform structure, 100-batch planning hierarchy, recursive PR lineage and evidence loop are shown in the [DIAMOND AI Visual System Map](docs/DIAMOND-AI-SYSTEM-MAP.md). The page contains GitHub-rendered Mermaid source and a standalone SVG vector diagram.
+
+![DIAMOND AI system map](assets/diamond-ai-system-map.svg)
+
 ### Delivery loop
 
 ```mermaid
