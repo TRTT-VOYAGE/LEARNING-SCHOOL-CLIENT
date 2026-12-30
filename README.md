@@ -45,6 +45,8 @@ The visual statement of the project's guiding principles: **BISMILLAH FIRST. TRU
 
 Open the [visual system map and editable Mermaid source](docs/DIAMOND-AI-SYSTEM-MAP.md). It is an architecture guide, not proof that every designed component is deployed.
 
+**How the map becomes working software:** follow the [Start with the System Map — Complete Execution Plan](docs/START-WITH-THE-SYSTEM-MAP-EXECUTION-PLAN.md). It explains the ownership boundaries, finite LOOP cycle, work selection, Bridge lineage, five-step PR Staircase, testing/evidence, phased roadmap, compounding rules and stop conditions. Each phase is a plan until its own bounded work package is implemented and verified.
+
 **The King's rule:** a perfect implementation of the wrong specification is worthless. No implementation starts from an unspoken assumption.
 
 ## One team. One mission. Two complementary roles.
