@@ -612,3 +612,20 @@ This correction supersedes the immediately preceding live-inventory statement on
 - **No side effects:** no product/runtime code, task automation, workflow, deployment, release, cross-repository action, secret, database, production setting or runtime activation.
 
 **Truth boundary:** #136 MERGED and read-back verified; exact-head CI SUCCESS; no ordinary Child PR remains open; Mother #53 remains protected.
+
+
+## Append-only live reconciliation — 2026-12-31 (GOV-005 / PR #139)
+
+### New Child PR
+- [#139 — GOV-005: Record conditional Child PR merge permission](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/139) is OPEN, non-Draft, unmerged, targeting `main`.
+- **Identity:** B010 / DAI-0451 / DAI-0451-WP06. Parent / permanent ledger: Mother #53.
+- **Branch:** `docs/conditional-merge-permission`.
+- **Initial exact head:** `631ff98d5b186670420c1b3f68370d0589620132`.
+- **Purpose:** make conditional merge delegation explicit in AGENTS.md and README: merge eligible Child/Grandchild PRs without per-PR Owner permission only when every GitHub check is PASS on exact current head and all other applicable gates are satisfied; otherwise do not merge.
+- **Initial changed paths:** `AGENTS.md`, `README.md`; a focused checkpoint update also records this PR in LOOP-STATE and this register.
+- **Exact-head Actions at initial head:** run #341 / `52863526177` SUCCESS; all listed steps SUCCESS. Combined status endpoint returned no status entries. Technical review comment #6567939091: PASS for content, COMMENTED (not an APPROVED human review).
+- **Branch controls:** main metadata reported `protected=false`, protection disabled and required-status-check enforcement off; repository rulesets list returned empty. Detailed branch-protection endpoint returned 403, so no further configuration is inferred.
+- **Merge rule:** no merge unless final exact head has every check PASS, review and all other applicable gates are satisfied. Refresh all evidence after checkpoint commits.
+- **Mother #53:** remains OPEN / DRAFT / UNMERGED.
+
+**Truth boundary:** PR #139 is opened; the initial head passed its configured Actions workflow, but later checkpoint commits invalidate that initial-head result. Verify the final head afresh before any merge.
