@@ -53,14 +53,17 @@ flowchart LR
     K --> A
 ```
 
-## 3. Six merge gates (Staircase)
+## 3. Five-step PR Staircase
 
-1. Scope and repository boundary verified.
-2. Diff and provenance reviewed.
-3. Required tests pass on the exact current head.
-4. Dependencies, conflicts and merge eligibility checked.
-5. Required human review and repository protections satisfied; delegated merge only when permitted.
-6. Merge outcome read back and evidence recorded.
+The canonical per-PR progression is the same five-step sequence defined in [Bridge–Staircase Governance](BRIDGE-STAIRCASE-GOVERNANCE.md) and the [PR Merge Authority & Evidence Ledger](PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md):
+
+1. **PR OPEN** — record the stable work ID, bounded scope, Parent/dependency links, branch, base and exact head SHA.
+2. **REVIEW** — inspect the complete diff, correctness, security, privacy, provenance and licensing; record findings against the reviewed SHA and satisfy required independent human reviews.
+3. **TEST** — run required CI and relevant tests against the exact current head SHA.
+4. **ELIGIBLE FOR DELEGATED MERGE** — only after Steps 1–3 pass in order and all required reviews, checks, protections, permissions, dependencies and safety gates are satisfied.
+5. **DELEGATED MERGE → READ-BACK** — merge only an eligible non-Mother PR under the standing Owner delegation, then verify the merge commit and target-branch files and append evidence to Mother #53.
+
+A green check, open PR or mergeable flag alone never establishes eligibility. Mother #53 remains OPEN / DRAFT / UNMERGED and is never merged by DIAMOND KING.
 
 ## 4. Compounding PR growth
 
