@@ -1,6 +1,42 @@
 
 **🔥🦅👑💎🤖🦅🔥**
 
+# TRTT DIAMOND KING AI PLATFORM
+
+## README First: The King's Rule
+
+> "Write your Readme first. First. As in, before you write any code or tests or behaviors or stories or ANYTHING."
+>
+> — Tom Preston-Werner, *Readme Driven Development*, 23 August 2010, San Francisco  
+> Source: [Readme Driven Development](https://tom.preston-werner.com/2010/08/23/readme-driven-development.html)
+
+> "A perfect implementation of the wrong specification is worthless."
+
+**TRTT VOYAGE applies this principle at repository scale: map the battlefield first, then build.**
+
+**README first. Specification second. Code third. Tests fourth. Evidence always.**
+
+The README is the project's front door and shared map. It states the purpose, audience, boundaries, architecture, expected behavior, delivery path and links to deeper specifications. A detailed feature contract may live in its own document, but it must be discoverable from this README before implementation begins.
+
+**Before code starts:** define expected behavior, non-goals, acceptance criteria, risks and the test plan in the README or its linked specification. **After code exists:** execute those tests against the exact commit, update the documentation to match verified behavior, and never describe an untested feature as verified.
+
+### The README-first build sequence
+
+1. **MAP** — explain the problem, users, goal, scope and non-goals.
+2. **SPECIFY** — document behavior, architecture, diagram, acceptance criteria, risks and test plan.
+3. **IMPLEMENT** — write only the bounded change described by the specification.
+4. **TEST** — run relevant checks against the exact current commit; repair and re-test failures.
+5. **REVIEW & PROVE** — inspect the complete diff, satisfy required reviews and gates, then record GitHub evidence.
+6. **KEEP TRUE** — update README/specification when implementation changes; distinguish Planned, Implemented, Tested and Verified.
+
+### Start with the system map
+
+![DIAMOND AI Platform system map](assets/diamond-ai-system-map.svg)
+
+Open the [visual system map and editable Mermaid source](docs/DIAMOND-AI-SYSTEM-MAP.md). It is an architecture guide, not proof that every designed component is deployed.
+
+**The King's rule:** a perfect implementation of the wrong specification is worthless. No implementation starts from an unspoken assumption.
+
 ## One team. One mission. Two complementary roles.
 
 **Human Owner — Abu Taher (outside):** sets the vision, chooses priorities, makes real-world decisions, supplies context and authorization, and represents the project to people and the world.
@@ -24,8 +60,6 @@
 - **Want to understand delivery?** Read [Engineering principles](#engineering-principles), [Mandatory work cycle](#mandatory-work-cycle), and [Delivery loop](#delivery-loop).
 - **Want the rules and current state?** Read [Operating continuity and merge authority](#operating-continuity-and-merge-authority), then the [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md).
 - **Want to contribute or run the demo?** See [Run the static prototype locally](#run-the-static-prototype-locally) and [Contributor Guide](CONTRIBUTING.md).
-
-# TRTT DIAMOND KING AI PLATFORM
 
 **A Bangla-first learning product and modular platform initiative by TRTT VOYAGE.**
 
@@ -76,7 +110,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | README quality (this file) | **10.0 / 10** | The content review finds the README complete across its audience entry point, Owner/AI team contract, visible status boundaries, product and architecture overview, delivery process, governance links, practical run instructions and explicit evidence limits. Exact-head static-site CI is a separate pending validation gate; this is not a platform live-readiness score. |
 | Governance and change control | **8.5 / 10** | Owner authority, repository scope, Mother #53 lock, independent Child PRs, exact-head evidence and merge gates are explicitly documented. Actual GitHub enforcement and reviewer availability remain separate requirements. |
 | Architecture and responsibility boundaries | **8.0 / 10** | LOOP, Spider Web, Bridge, Roads, workers and Merge Gate have defined responsibilities. Several components remain documented designs rather than deployed services. |
-| Delivery engineering and CI evidence | **7.0 / 10** | GitHub Actions static-site build has a successful run on the audited README branch head. This proves that workflow's build/validation result only; it does not prove every product, Android or runtime path. |
+| Delivery engineering and CI evidence | **7.0 / 10** | The configured GitHub Actions static-site pipeline passed on the previously audited exact README branch head (run #321). This proves only the checks in that workflow; each new PR head must pass its own exact-head run. It does not prove every product, Android or runtime path. |
 | GitOps orchestration operating live | **3.0 / 10** | The resumable, dependency-aware, non-blocking PR operating model is documented. Always-on event listeners, durable queue/workers, webhook delivery, retry/dead-letter handling and end-to-end automation are not yet evidenced as deployed. |
 | Product production readiness | **2.5 / 10** | The browser experience is a prototype. Production backend, authentication, database, payments and verified production deployment are not connected/evidenced. Android release readiness is not established by this audit. |
 | Security and privacy readiness for real users | **3.0 / 10** | The README correctly lists required controls, but production identity, authorization, tenant isolation, protected exam data, payment security and operational privacy controls are not demonstrated as live. |
@@ -89,16 +123,14 @@ These are two different scores by design. A strong README cannot raise the runti
 
 ### What was verified for this snapshot
 
-- Previous audited README blob: `ed8f2670938c7bd90ab1f8d1eea7b28aa4f7ea15`; this update supersedes that content and requires a fresh exact-head CI run.
-- GitHub Actions workflow **Build and Validate Static Site**, run **#315 / 52798786850**, completed with conclusion **SUCCESS** for the then-current README branch head `ff1aa7270c3fac2cb1fb00acc24ed42fee5d1d3b`. A new README commit requires its own exact-head CI result.
-- Latest pre-edit evidence: workflow **Build and Validate Static Site**, run **#317 / 52801612964**, completed **SUCCESS** on exact head `96fbdce5621b60ab71405491cf47ffae423c4b1f`. This validates that previous head only. The new README commit must receive its own exact-head run before this update is called CI-verified.
-- PR #132 was **OPEN / DRAFT / UNMERGED** at audit time. Its visible review submission was **COMMENTED**, not an independent approval. The PR branch is not the default `main` branch until merged.
+- The previously audited README branch head `90803bcf64591ecc649b099850eef00c275e4d82` passed GitHub Actions workflow **Build and Validate Static Site**, run **#321 / 52802977934**, with conclusion **SUCCESS**. The job completed JavaScript syntax checks, workflow-engine tests, the Python static-site build, build-artifact upload and GitHub Pages artifact packaging.
+- Run #321 validates only that exact previous head. This README-first revision must pass a fresh exact-head check on its own PR head before it can be called CI-verified. The PR's live Checks tab is the source of truth for the current revision; the README does not pre-claim a result for a commit that has not yet been tested.
+- PR #132 was **OPEN / DRAFT / UNMERGED** at this snapshot. Its recorded review was **COMMENTED**, not an APPROVED review. The feature branch is not the default `main` branch until a permitted merge occurs.
 - Repository governance files `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md`, `LOOP-BODY.md`, the mandatory work-cycle guide, merge-authority ledger and live-architecture guide were present on `main` when checked.
 - The repository's own status table says production backend/authentication/database are not connected, WordPress/WooCommerce are planned, payments/customer accounts are not live, and GitHub Pages deployment is not verified.
-
 ### Rating rules and next gates
 
-- **README content 10/10** means this file meets its editorial acceptance criteria for clarity, completeness, navigation, role boundaries and honest status reporting. Exact-head static-site CI is a separate technical validation gate and must pass before this revision is marked CI-verified. It does not mean every linked subsystem is live. For runtime/system scores, 10/10 still requires independently verified, tested operation within the stated scope—not merely a description.
+- **README content 10/10** is an editorial target, not a CI result or platform-readiness claim. It is earned only when this README's quality gate is complete: clear purpose/audience/scope, architecture diagram and links, behavior/specification boundaries, acceptance criteria and test plan, run/contribution guidance, honest status labels, and no known broken in-repository links. Exact-head static-site CI is a separate technical validation gate and must pass before this revision is marked CI-verified. It does not mean every linked subsystem is live. For runtime/system scores, 10/10 still requires independently verified, tested operation within the stated scope—not merely a description.
 - **PASS** applies only to the exact artifact and commit actually tested. **PLANNED**, **DESIGNED**, **NOT VERIFIED**, **NOT LIVE** and **NOT TESTED** receive no live-operation credit.
 - Raise the orchestration score only after event ingestion, authenticated routing, concurrency limits, durable state, retry/failure handling, exact-head CI reconciliation and end-to-end tests are deployed and evidenced.
 - Raise product readiness only after backend, authentication/authorization, database, payment boundaries (if enabled), security/privacy controls, production deployment and real operational monitoring are independently verified.
@@ -168,8 +200,26 @@ This is the target architecture. The current browser demo is not connected to a 
 
 See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 
+## README-first quality gate
+
+Before a feature or infrastructure change is implemented, its README section or linked specification must answer:
+
+- **Why:** the problem, intended users and measurable outcome.
+- **What:** in-scope behavior, explicit non-goals and observable user journeys.
+- **Where:** affected components, dependencies and architecture diagram.
+- **How:** intended flow, interfaces, constraints and failure behavior.
+- **Acceptance:** testable acceptance criteria and a test plan written before implementation.
+- **Safety:** authority, repository scope, security, privacy, licensing and operational boundaries.
+- **Delivery:** how to run, validate, review and verify the change, plus links to relevant source documents.
+- **Truth:** current state labelled accurately as Planned, Implemented, Tested or Verified, with known limitations visible.
+
+Keep the README readable. Put detailed contracts in focused documents under `docs/` and link them here; do not duplicate large specifications or let the README contradict them. When implementation changes, update the README/specification in the same delivery path. A feature is **Verified** only when its required tests and review evidence pass on the exact current commit.
+
+**Stop condition:** if expected behavior, scope or acceptance criteria cannot be understood before coding, clarify the README/specification first. Do not code against an unspoken assumption.
+
 ## Engineering principles
 
+- **README first:** map the goal, scope, behavior, architecture, acceptance criteria and test plan before implementation.
 - **Human ownership:** the Human Owner controls product direction and repository authority.
 - **Small, reviewable changes:** one coherent task per pull request.
 - **Evidence before claims:** record the exact commit, tests, reviews and outcome.
