@@ -20,7 +20,7 @@ Supported conditions:
 - Exam score below a threshold
 - Student has no package
 - Recorded amount at least a threshold
-- High priority
+- Priority matches a selected level (Low, Normal or High)
 
 Supported simulated actions:
 - Create internal task
@@ -33,12 +33,13 @@ Supported simulated actions:
 
 1. Open SaaS Boss → Workflow Studio.
 2. Create a workflow. New rules are paused by default.
-3. Activate a rule after reviewing its trigger, condition and action.
-4. Choose a sample event and run the test.
-5. Inspect the audit trail and matched rules.
-6. Pause, reactivate or delete rules.
+3. For a priority condition, select the priority level the workflow should match.
+4. Activate a rule only after reviewing its trigger, condition, priority and action.
+5. Choose a sample event and its priority, then run the test.
+6. Inspect the audit trail and matched rules.
+7. Pause, reactivate or delete rules.
 
-The engine validates trigger, condition and action names against explicit allowlists. It does not evaluate arbitrary JavaScript or execute user-supplied code.
+The engine validates trigger, condition, action and priority values against explicit allowlists. A `priority_is` condition matches only the selected Low, Normal or High event priority; older saved workflows without a priority value default to High. It does not evaluate arbitrary JavaScript or execute user-supplied code.
 
 ## Current execution boundary
 

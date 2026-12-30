@@ -539,3 +539,21 @@ This correction supersedes the immediately preceding live-inventory statement on
 - No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
 
 **Truth boundary:** #126 MERGED; exact-head CI SUCCESS; two map files and both checkpoint files read back from main; no ordinary Child PR remains open; Mother #53 remains protected.
+
+
+## Append-only live reconciliation — 2026-12-30 (DAI-3901-WP01 opened)
+
+### Completed prior work
+- DAI-0451-WP01 / [#126](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/126) MERGED at `1bf2440545f330a5119da0aeaf7f21bba3062a0d`; exact-head CI #52759824104 SUCCESS.
+- DAI-0451-WP02 / [#127](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/127) MERGED at `0a3de93a0d1abf1d70b515370a8d6a8e5fa8d044`; exact-head CI #52760019962 SUCCESS.
+
+### New Child PR #128
+- [#128 — DAI-3901-WP01: Add configurable workflow priority matching](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/128) is OPEN, non-Draft, targeting `main`.
+- **Batch:** B079 — Triggers, events & conditions; **Feature:** DAI-3901 — Workflow condition builder and event validation; **Work package:** DAI-3901-WP01.
+- Inspection found `priority_is` had a redundant hard-coded High fallback, the workflow model did not persist a chosen priority, and the local test form could emit only High-priority sample events.
+- The PR adds validated Low/Normal/High priority selection, exact priority matching, sample-event priority selection, regression tests and updated local-demo documentation. It does not add external actions or live integrations.
+- Initial PR head: `23c9efedcfbadc919e2697abaf4deb8114576191`. Re-fetch after any branch update; this is not necessarily the final head.
+- Open inventory at this checkpoint: Mother #53 plus Child #128. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
+
+**Truth boundary:** #126/#127 are merged and read back; #128 is the only ordinary open PR at this checkpoint and must pass exact-head review/test before merge.

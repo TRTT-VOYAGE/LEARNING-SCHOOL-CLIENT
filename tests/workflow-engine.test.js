@@ -23,6 +23,29 @@ test("rejects invalid names and non-finite thresholds", () => {
   assert.throws(() => workflow({ name: "x" }), /Workflow name/);
   assert.throws(() => workflow({ threshold: Infinity }), /Threshold/);
 });
+test("normalizes and validates configured priority", () => {
+  assert.equal(workflow({ priority: " LOW " }).priority, "low");
+  assert.equal(workflow().priority, "high");
+  assert.throws(() => workflow({ priority: "urgent" }), /Unsupported priority/);
+});
+test("priority condition matches only the configured priority", () => {
+  const low = workflow({ trigger: "support.ticket.created", condition: "priority_is", priority: "low" });
+  assert.equal(engine.evaluate(low, { type: "support.ticket.created", priority: "low" }).matched, true);
+  assert.equal(engine.evaluate(low, { type: "support.ticket.created", priority: "high" }).matched, false);
+  const high = workflow({ trigger: "support.ticket.created", condition: "priority_is", priority: "high" });
+  assert.equal(engine.evaluate(high, { type: "support.ticket.created", priority: "high" }).matched, true);
+  assert.equal(engine.evaluate(high, { type: "support.ticket.created", priority: "HIGH" }).matched, true);
+  assert.equal(engine.evaluate(high, { type: "support.ticket.created", priority: "normal" }).matched, false);
+});
+test("legacy priority workflows without a saved level retain the High default", () => {
+  const legacy = { ...workflow({ condition: "priority_is" }), priority: undefined };
+  assert.equal(engine.evaluate(legacy, { type: "exam.completed", priority: "high" }).matched, true);
+  assert.equal(engine.evaluate(legacy, { type: "exam.completed", priority: "low" }).matched, false);
+});
+test("sample events validate and preserve the selected priority", () => {
+  assert.equal(engine.sampleEvent("support.ticket.created", "normal").priority, "normal");
+  assert.throws(() => engine.sampleEvent("support.ticket.created", "urgent"), /Unsupported priority/);
+});
 test("matches low exam score and rejects score above threshold", () => {
   const w = workflow();
   assert.equal(engine.evaluate(w, { type: "exam.completed", score: 42 }).matched, true);
