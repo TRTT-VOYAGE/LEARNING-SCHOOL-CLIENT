@@ -19,6 +19,32 @@
   function assertChoice(value, choices, field) {
     if (!choices.includes(value)) throw new TypeError("Unsupported " + field + ": " + value);
   }
+  function validateEvent(event) {
+    const errors = [];
+    if (!event || typeof event !== "object" || Array.isArray(event)) {
+      return { valid: false, errors: ["Event must be an object"] };
+    }
+    if (typeof event.type !== "string" || !TRIGGERS.includes(event.type)) {
+      errors.push("Event type is not supported");
+    }
+    if (event.score !== undefined && (typeof event.score !== "number" || !Number.isFinite(event.score) || event.score < 0 || event.score > 100)) {
+      errors.push("Score must be a finite number from 0 to 100");
+    }
+    if (event.amount !== undefined && (typeof event.amount !== "number" || !Number.isFinite(event.amount) || event.amount < 0)) {
+      errors.push("Amount must be a finite non-negative number");
+    }
+    if (event.priority !== undefined && (typeof event.priority !== "string" || !PRIORITIES.includes(event.priority.trim().toLowerCase()))) {
+      errors.push("Priority must be Low, Normal or High");
+    }
+    if (event.packageId !== undefined && typeof event.packageId !== "string") {
+      errors.push("Package ID must be a string when supplied");
+    }
+    if (errors.length) return { valid: false, errors };
+    const normalized = { ...event };
+    if (typeof normalized.priority === "string") normalized.priority = normalized.priority.trim().toLowerCase();
+    if (typeof normalized.packageId === "string") normalized.packageId = normalized.packageId.trim();
+    return { valid: true, errors: [], event: normalized };
+  }
   function createWorkflow(input) {
     if (!input || typeof input !== "object") throw new TypeError("Workflow input is required");
     const name = String(input.name || "").trim();
@@ -40,23 +66,34 @@
   function matchesCondition(workflow, event) {
     switch (workflow.condition) {
       case "always": return true;
-      case "score_below": return Number(event.score) < workflow.threshold;
+      case "score_below": return event.score < workflow.threshold;
       case "package_missing": return !event.packageId;
-      case "amount_at_least": return Number(event.amount) >= workflow.threshold;
-      case "priority_is": return String(event.priority || "").trim().toLowerCase() === String(workflow.priority || "high").trim().toLowerCase();
+      case "amount_at_least": return event.amount >= workflow.threshold;
+      case "priority_is": return event.priority === String(workflow.priority || "high").trim().toLowerCase();
       default: return false;
     }
   }
   function evaluate(workflow, event) {
     if (!workflow || !event || !workflow.active) return { matched: false, reason: "Workflow is inactive or input is missing" };
-    if (workflow.trigger !== event.type) return { matched: false, reason: "Trigger does not match" };
-    const matched = matchesCondition(workflow, event);
+    const validation = validateEvent(event);
+    if (!validation.valid) return { matched: false, reason: "Invalid event: " + validation.errors.join("; "), errors: validation.errors };
+    const normalizedEvent = validation.event;
+    if (workflow.trigger !== normalizedEvent.type) return { matched: false, reason: "Trigger does not match" };
+    const requiredField = {
+      score_below: ["score", "A valid score from 0 to 100 is required"],
+      amount_at_least: ["amount", "A valid non-negative amount is required"],
+      priority_is: ["priority", "A valid priority is required"]
+    }[workflow.condition];
+    if (requiredField && normalizedEvent[requiredField[0]] === undefined) {
+      return { matched: false, reason: "Invalid event: " + requiredField[1], errors: [requiredField[1]] };
+    }
+    const matched = matchesCondition(workflow, normalizedEvent);
     return { matched, reason: matched ? "Trigger and condition matched" : "Condition did not match" };
   }
   function runWorkflow(workflow, event, now) {
     const verdict = evaluate(workflow, event);
     const timestamp = (now || new Date()).toISOString();
-    if (!verdict.matched) return { workflowId: workflow?.id || null, eventType: event?.type || null, matched: false, reason: verdict.reason, actions: [], timestamp };
+    if (!verdict.matched) return { workflowId: workflow?.id || null, eventType: event?.type || null, matched: false, reason: verdict.reason, errors: verdict.errors || [], actions: [], timestamp };
     const subject = String(event.studentName || event.subject || "Demo record").slice(0, 100);
     const action = {
       type: workflow.action,
@@ -65,7 +102,7 @@
       outcome: "simulated",
       note: "No external message, payment, account change or background job was executed."
     };
-    return { workflowId: workflow.id, workflowName: workflow.name, eventType: event.type, matched: true, reason: verdict.reason, actions: [action], timestamp };
+    return { workflowId: workflow.id, workflowName: workflow.name, eventType: event.type, matched: true, reason: verdict.reason, errors: [], actions: [action], timestamp };
   }
   function sampleEvent(type, priority) {
     assertChoice(type, TRIGGERS, "trigger");
@@ -77,5 +114,5 @@
     if (type === "student.enrolled") base.packageId = "";
     return base;
   }
-  return Object.freeze({ TRIGGERS, CONDITIONS, ACTIONS, PRIORITIES, LABELS, createWorkflow, evaluate, runWorkflow, sampleEvent });
+  return Object.freeze({ TRIGGERS, CONDITIONS, ACTIONS, PRIORITIES, LABELS, validateEvent, createWorkflow, evaluate, runWorkflow, sampleEvent });
 });

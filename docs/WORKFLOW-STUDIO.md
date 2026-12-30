@@ -39,7 +39,17 @@ Supported simulated actions:
 6. Inspect the audit trail and matched rules.
 7. Pause, reactivate or delete rules.
 
-The engine validates trigger, condition, action and priority values against explicit allowlists. A `priority_is` condition matches only the selected Low, Normal or High event priority; older saved workflows without a priority value default to High. It does not evaluate arbitrary JavaScript or execute user-supplied code.
+## Event validation
+
+The engine exposes `validateEvent(event)` and validates event objects before evaluating a workflow:
+- Event type must be one of the supported trigger allowlist values.
+- Optional score values must be finite numbers from 0 to 100.
+- Optional amount values must be finite, non-negative numbers.
+- Optional priority values must be Low, Normal or High; accepted values are normalized to lowercase.
+- A supplied package ID must be a string and is trimmed before condition matching.
+- Conditions that need a score, amount or priority fail closed when that value is missing or invalid. Invalid events do not match and return a reason plus validation errors.
+
+The engine validates workflow trigger, condition, action and priority values against explicit allowlists. A `priority_is` condition matches only the selected Low, Normal or High event priority; older saved workflows without a priority value default to High. It does not evaluate arbitrary JavaScript or execute user-supplied code.
 
 ## Current execution boundary
 
