@@ -124,7 +124,8 @@ def main() -> int:
     shutil.copy2(SOURCE, OUTPUT / "index.html")
     shutil.copy2(GOVERNANCE_SOURCE, OUTPUT / "workspace-governance.html")
     shutil.copytree(ASSETS, OUTPUT / "assets")
-    print("PASS: built dist/index.html, dist/workspace-governance.html and dist/assets/")
+    (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")
+    print("PASS: built dist/index.html, dist/workspace-governance.html, dist/assets/ and dist/.nojekyll")
     return 0
 
 
