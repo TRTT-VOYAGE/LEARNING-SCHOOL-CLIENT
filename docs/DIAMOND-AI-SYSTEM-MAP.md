@@ -29,13 +29,17 @@ flowchart TB
     WEB --> ROUTE["Verified graph and configured communication routes"]
     ROUTE -. "status / evidence only" .-> LOOP
 
-    LOOP --> BRIDGE["Bridge — Parent / Child lineage + evidence return"]
-    BRIDGE --> MOTHER["Permanent Mother PR #53"]
-    MOTHER --> CHILD["Independent Child PRs"]
+    LOOP --> WORK["Selected Task / bounded work package"]
+    WORK --> CHILD["Independent Child PRs"]
+    MOTHER["Permanent Mother PR #53 — OPEN / DRAFT / UNMERGED"]
     CHILD --> GRAND["Grandchild PRs"]
+    CHILD --> BRIDGE["Bridge — lineage + reciprocal evidence return"]
+    GRAND --> BRIDGE
+    BRIDGE --> MOTHER
     CHILD --> STAIR["Five-step PR Staircase"]
     GRAND --> STAIR
     STAIR --> EVID
+    EVID -. "exact-head evidence return" .-> LOOP
 ```
 
 ### Responsibility boundaries
