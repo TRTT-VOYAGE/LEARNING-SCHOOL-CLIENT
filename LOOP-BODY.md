@@ -44,7 +44,7 @@ RUN CHECKS
 REVIEW REAL GITHUB EVIDENCE
   │
   ▼
-UPDATE MOTHER #682 + APPENDIX
+UPDATE MOTHER #53 + APPENDIX
   │
   ▼
 UPDATE LOOP STATE
@@ -118,7 +118,7 @@ NEXT LOOP ♾️
 - Permanent evidence ledger: [Mother #53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53)
 - Golden Child Appendix: [APPENDIX-LOOP-RULE.md](spider-web/golden-child/APPENDIX-LOOP-RULE.md)
 
-The loop is a finite, evidence-led operating procedure. It does not claim background execution, automatic PR creation, runtime integration, deployment or permission to bypass a blocker. Mother #53 remains OPEN / DRAFT / UNMERGED; merge remains Owner-only for this work.
+The loop is a finite, evidence-led operating procedure. Each Owner PROMOTE/CONTINUE starts one bounded cycle; it does not claim background or infinite execution. Eligible non-Mother PR merges are covered by the Owner's standing delegation recorded in Mother #53 and the local merge-authority ledger; no per-PR Owner re-approval is required when every gate passes. Mother #53 itself remains OPEN / DRAFT / UNMERGED and Owner-only. No bypass, self-approval, deployment, release or runtime activation is authorized.
 
 ---
 
