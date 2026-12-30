@@ -88,7 +88,18 @@ This entry supersedes the imported main/PR snapshot in Sections 1B and 2 for cur
 - #126 [DAI-0451-WP01](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/126) is the active Child PR for aligning the system map Markdown and SVG with the canonical five-step Staircase. Its final head, checks and review must be re-fetched before any merge.
 - No deployment, release, publication, workflow dispatch, secret/settings change or production activation occurred in this cycle checkpoint.
 
-**Current truth boundary:** #126 is OPEN and pending its exact-head CI/review gate; Mother #53 remains OPEN / DRAFT / UNMERGED. Historical CORE text below is preserved as imported provenance only and does not authorize or describe current CORE work.
+**Current truth boundary at this checkpoint:** #126 is OPEN and pending its exact-head CI/review gate; Mother #53 remains OPEN / DRAFT / UNMERGED. This state is superseded by the append-only post-merge checkpoint below. Historical CORE text below is preserved as imported provenance only and does not authorize or describe current CORE work.
+
+## 6. Append-only local checkpoint — 2026-12-30 (DAI-0451-WP01 merged)
+
+- PR #126 is MERGED at `1bf2440545f330a5119da0aeaf7f21bba3062a0d`; final PR head `850ab4056d212b473dd7e60610075b457f74a632`; exact-head CI run #52759824104 SUCCESS.
+- Main read-back: Markdown system map blob `9feb5502a99fc11244f80591f60d01b1a16f43a5`; SVG map blob `8d41efb9a1f57d146b79a1fad0bf16e67f2db76c`. Both now describe the canonical five-step PR Staircase.
+- Technical review #6560849148 was COMMENTED, not an APPROVED human review.
+- Fresh open-PR search returned Mother #53 only. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- Main merge tip at this checkpoint: `1bf2440545f330a5119da0aeaf7f21bba3062a0d`.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation occurred.
+
+**Current truth boundary:** no ordinary Child PR remains open; Mother #53 remains the permanent protected ledger.
 
 ---
 
