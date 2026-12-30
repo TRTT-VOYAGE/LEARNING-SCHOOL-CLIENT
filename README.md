@@ -179,10 +179,9 @@ The current prototype is suitable for interface exploration and controlled demon
 
 ## Documentation
 
-| [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md) | Read-first handoff index: current PR ideas, lineage, and session-resume procedure |
-
 | Document | Purpose |
 |---|---|
+| [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md) | Read-first handoff index: current PR ideas, lineage, and session-resume procedure |
 | [Live Architecture](docs/LIVE-ARCHITECTURE.md) | Current demo boundaries, target architecture and go-live checklist |
 | [Build Guide](docs/BUILD.md) | Build and validation instructions |
 | [5,000-Feature Master Blueprint](docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md) | 100-batch catalogue, feature IDs, localization and quality standards |
