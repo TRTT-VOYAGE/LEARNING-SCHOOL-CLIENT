@@ -72,3 +72,33 @@ test("supports package-missing and amount-threshold conditions", () => {
   const payment = workflow({ trigger: "payment.recorded", condition: "amount_at_least", threshold: 500 });
   assert.equal(engine.evaluate(payment, { type: "payment.recorded", amount: 750 }).matched, true);
 });
+test("validates event payload types and normalizes optional fields", () => {
+  const result = engine.validateEvent({ type: "support.ticket.created", priority: " HIGH ", packageId: "  pkg-1  " });
+  assert.equal(result.valid, true);
+  assert.equal(result.event.priority, "high");
+  assert.equal(result.event.packageId, "pkg-1");
+});
+test("rejects malformed event types, scores, amounts, priorities and package IDs", () => {
+  assert.equal(engine.validateEvent(null).valid, false);
+  assert.equal(engine.validateEvent({ type: "unknown.event" }).valid, false);
+  assert.equal(engine.validateEvent({ type: "exam.completed", score: "42" }).valid, false);
+  assert.equal(engine.validateEvent({ type: "exam.completed", score: 101 }).valid, false);
+  assert.equal(engine.validateEvent({ type: "payment.recorded", amount: -1 }).valid, false);
+  assert.equal(engine.validateEvent({ type: "support.ticket.created", priority: "urgent" }).valid, false);
+  assert.equal(engine.validateEvent({ type: "student.enrolled", packageId: 7 }).valid, false);
+});
+test("fails closed when a condition's required event value is missing", () => {
+  const score = engine.evaluate(workflow(), { type: "exam.completed" });
+  assert.equal(score.matched, false);
+  assert.match(score.reason, /valid score/);
+  const amount = engine.evaluate(workflow({ trigger: "payment.recorded", condition: "amount_at_least" }), { type: "payment.recorded" });
+  assert.equal(amount.matched, false);
+  assert.match(amount.reason, /valid non-negative amount/);
+  const priority = engine.evaluate(workflow({ trigger: "support.ticket.created", condition: "priority_is" }), { type: "support.ticket.created" });
+  assert.equal(priority.matched, false);
+  assert.match(priority.reason, /valid priority/);
+});
+test("treats whitespace-only package IDs as missing", () => {
+  const missing = workflow({ trigger: "student.enrolled", condition: "package_missing" });
+  assert.equal(engine.evaluate(missing, { type: "student.enrolled", packageId: "   " }).matched, true);
+});
