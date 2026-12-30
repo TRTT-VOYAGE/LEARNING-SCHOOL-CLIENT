@@ -95,7 +95,7 @@ Use only evidence-backed labels:
 - `STEP-3-TEST-PENDING`, `STEP-3-TEST-PASS`, `STEP-3-TEST-FAIL`
 - `STEP-4-ELIGIBLE-FOR-OWNER-APPROVAL`
 - `STEP-5-OWNER-APPROVED`, `MERGED`, `READ-BACK-VERIFIED`
-- `REWORK-REQUIRED`, `BLOCKED`, `OWNER-DECISION-PENDING`, `CLOSED-UNMERGED)
+- `REWORK-REQUIRED`, `BLOCKED`, `OWNER-DECISION-PENDING`, `CLOSED-UNMERGED`
 
 **Never write ELIGIBLE** when Step 2 or Step 3 is incomplete, failed, stale or unverified. A test PASS alone does not skip the Review gate. A PR being open, non-Draft or mergeable does not establish any later step.
 
