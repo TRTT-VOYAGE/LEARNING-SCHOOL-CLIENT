@@ -40,7 +40,7 @@ root.innerHTML=`
 <form id="ops-test-form" class="ops-form">
 <label>Sample event<select name="event">${optionList(triggerLabels,'exam.completed')}</select></label>
 <label>Event priority<select name="priority">${optionList(priorityLabels,'high')}</select></label>
-<div class="ops-event-preview"><b>নমুনা payload</b><span>Student: Demo Student · Score: 42 · Amount: ৳750 · Priority: High</span></div>
+<div class="ops-event-preview"><b>নমুনা payload</b><span>Student: Demo Student · Score: 42 · Amount: ৳750 · Priority: selected above</span></div>
 <button class="btn dark" type="submit">সব সক্রিয় workflow পরীক্ষা করুন</button>
 <p class="ops-help">এটি শুধু local simulation। কোনো email, payment, SMS বা external API call হয় না।</p>
 </form><div id="ops-last-run" class="ops-last-run"></div></section>
