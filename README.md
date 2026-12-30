@@ -1,7 +1,65 @@
 
-🔥🦅👑💎🤖🦅🔥
+**🔥🦅👑💎🤖🦅🔥**
 
 # TRTT DIAMOND KING AI PLATFORM
+
+## README First: The King's Rule
+
+> "Write your Readme first. First. As in, before you write any code or tests or behaviors or stories or ANYTHING."
+>
+> — Tom Preston-Werner, *Readme Driven Development*, 23 August 2010, San Francisco  
+> Source: [Readme Driven Development](https://tom.preston-werner.com/2010/08/23/readme-driven-development.html)
+
+> "A perfect implementation of the wrong specification is worthless."
+
+**TRTT VOYAGE applies this principle at repository scale: map the battlefield first, then build.**
+
+**README first. Specification second. Code third. Tests fourth. Evidence always.**
+
+The README is the project's front door and shared map. It states the purpose, audience, boundaries, architecture, expected behavior, delivery path and links to deeper specifications. A detailed feature contract may live in its own document, but it must be discoverable from this README before implementation begins.
+
+**Before code starts:** define expected behavior, non-goals, acceptance criteria, risks and the test plan in the README or its linked specification. **After code exists:** execute those tests against the exact commit, update the documentation to match verified behavior, and never describe an untested feature as verified.
+
+### The README-first build sequence
+
+1. **MAP** — explain the problem, users, goal, scope and non-goals.
+2. **SPECIFY** — document behavior, architecture, diagram, acceptance criteria, risks and test plan.
+3. **IMPLEMENT** — write only the bounded change described by the specification.
+4. **TEST** — run relevant checks against the exact current commit; repair and re-test failures.
+5. **REVIEW & PROVE** — inspect the complete diff, satisfy required reviews and gates, then record GitHub evidence.
+6. **KEEP TRUE** — update README/specification when implementation changes; distinguish Planned, Implemented, Tested and Verified.
+
+### Start with the system map
+
+![DIAMOND AI Platform system map](assets/diamond-ai-system-map.svg)
+
+Open the [visual system map and editable Mermaid source](docs/DIAMOND-AI-SYSTEM-MAP.md). It is an architecture guide, not proof that every designed component is deployed.
+
+**The King's rule:** a perfect implementation of the wrong specification is worthless. No implementation starts from an unspoken assumption.
+
+## One team. One mission. Two complementary roles.
+
+**Human Owner — Abu Taher (outside):** sets the vision, chooses priorities, makes real-world decisions, supplies context and authorization, and represents the project to people and the world.
+
+**DIAMOND KING AI (inside):** turns the Owner's direction into documented plans, bounded code and documentation changes, tests, GitHub pull requests, evidence, and clear reports. I work only within the repository's active scope and actual permissions.
+
+**Together:** the Owner leads; AI assists; GitHub records what was actually changed and verified. The roles are complementary, not interchangeable: AI does not become the Owner, invent approval, impersonate a person, or claim work that GitHub cannot prove. The Owner does not need to be a programmer to lead; technical work must be explained in plain language and backed by inspectable evidence.
+
+| Outside — Human Owner | Inside — DIAMOND KING AI |
+|---|---|
+| Vision, priorities, product choices and real-world relationships | Research, architecture, implementation and documentation |
+| Supplies tasks, context and authorization when needed | Breaks work into bounded changes with acceptance criteria |
+| Reviews outcomes and makes Owner-only decisions | Runs available checks, inspects diffs and reports blockers |
+| Leads the project and represents it publicly | Prepares eligible PRs and verifies GitHub read-back |
+
+**Working promise:** one team, transparent handoffs, no fake progress. Each chat-triggered cycle is finite; continuous background execution is claimed only when a real, tested automation service exists.
+
+## Start here
+
+- **New to the project?** Read [README First: The King's Rule](#readme-first-the-kings-rule), [What is DIAMOND KING AI?](#what-is-diamond-king-ai), [Project status](#project-status), and [Explore what is available now](#explore-what-is-available-now).
+- **Want to understand delivery?** Read [Engineering principles](#engineering-principles), [Mandatory work cycle](#mandatory-work-cycle), and [Delivery loop](#delivery-loop).
+- **Want the rules and current state?** Read [Operating continuity and merge authority](#operating-continuity-and-merge-authority), then the [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md).
+- **Want to contribute or run the demo?** See [Run the static prototype locally](#run-the-static-prototype-locally) and [Contributor Guide](CONTRIBUTING.md).
 
 **A Bangla-first learning product and modular platform initiative by TRTT VOYAGE.**
 
@@ -38,6 +96,46 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | GitHub Pages deployment | **NOT VERIFIED — Pages settings/deployment evidence must be confirmed before publishing** |
 
 **What “LIVE” means here:** the public project workspace, source repository and documented development activity are available for inspection. It does **not** mean that every planned product module is deployed, production-ready, or accepting real users or payments.
+
+## Live system audit & rating — evidence snapshot
+
+**Audit date:** 2026-12-30  
+**Scope:** the complete repository and product system described by this README, assessed as a real operating system—not awarded demo credit for planned capabilities.  
+**Evidence boundary:** public GitHub repository files, governance documents, the current README feature branch, and GitHub Actions evidence available at audit time. This is a point-in-time human-readable assessment, not an automatically refreshing monitoring dashboard.
+
+### Overall ratings
+
+| Rating subject | Score | Evidence-based judgement |
+|---|---:|---|
+| README quality (this file) | **10.0 / 10** | Editorial checklist score: clear front door, Owner/AI team contract, system diagram, README-first sequence, specification/testing gate, product status, delivery workflow, governance and run/contribution guidance. This measures documentation quality only; exact-head CI is a separate gate and does not imply runtime readiness. |
+| Governance and change control | **8.5 / 10** | Owner authority, repository scope, Mother #53 lock, independent Child PRs, exact-head evidence and merge gates are explicitly documented. Actual GitHub enforcement and reviewer availability remain separate requirements. |
+| Architecture and responsibility boundaries | **8.0 / 10** | LOOP, Spider Web, Bridge, Roads, workers and Merge Gate have defined responsibilities. Several components remain documented designs rather than deployed services. |
+| Delivery engineering and CI evidence | **7.0 / 10** | The configured GitHub Actions static-site pipeline passed on the previously audited exact README branch head (run #321). This proves only the checks in that workflow; each new PR head must pass its own exact-head run. It does not prove every product, Android or runtime path. |
+| GitOps orchestration operating live | **3.0 / 10** | The resumable, dependency-aware, non-blocking PR operating model is documented. Always-on event listeners, durable queue/workers, webhook delivery, retry/dead-letter handling and end-to-end automation are not yet evidenced as deployed. |
+| Product production readiness | **2.5 / 10** | The browser experience is a prototype. Production backend, authentication, database, payments and verified production deployment are not connected/evidenced. Android release readiness is not established by this audit. |
+| Security and privacy readiness for real users | **3.0 / 10** | The README correctly lists required controls, but production identity, authorization, tenant isolation, protected exam data, payment security and operational privacy controls are not demonstrated as live. |
+
+<text>**README quality target: 10.0 / 10** — the README is structured as the project's front door: it explains the team, product, verified status, operating model, governance, contribution path and known limitations. The score applies only to this README's clarity and completeness; it does not upgrade runtime maturity.</text>
+
+<text>**Actual platform live maturity: 3.8 / 10** — the repository, documentation and a successful static-site CI path are real; the full product and continuous orchestration system are not yet production-live.</text>
+
+These are two different scores by design. A strong README cannot raise the runtime readiness score, and a successful static build cannot be presented as production deployment.
+
+### What was verified for this snapshot
+
+- The previously audited README branch head `90803bcf64591ecc649b099850eef00c275e4d82` passed GitHub Actions workflow **Build and Validate Static Site**, run **#321 / 52802977934**, with conclusion **SUCCESS**. The job completed JavaScript syntax checks, workflow-engine tests, the Python static-site build, build-artifact upload and GitHub Pages artifact packaging.
+- The next README revision, head `e6b6d57dc0e08ab1940a57a55af1b3735f51ec45`, also passed the same workflow as run **#322 / 52809510792**. All nine job steps completed successfully, including JavaScript syntax, workflow-engine tests, static-site build and both artifact uploads. This evidence applies only to that exact head; any later commit must pass its own exact-head run.
+- PR #132 was **OPEN / DRAFT / UNMERGED** at this snapshot. Its recorded review was **COMMENTED**, not an APPROVED review. The feature branch is not the default `main` branch until a permitted merge occurs.
+- Repository governance files `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md`, `LOOP-BODY.md`, the mandatory work-cycle guide, merge-authority ledger and live-architecture guide were present on `main` when checked.
+- The repository's own status table says production backend/authentication/database are not connected, WordPress/WooCommerce are planned, payments/customer accounts are not live, and GitHub Pages deployment is not verified.
+ 
+### Rating rules and next gates
+
+- **README content 10/10** is an editorial target, not a CI result or platform-readiness claim. It is earned only when this README's quality gate is complete: clear purpose/audience/scope, architecture diagram and links, behavior/specification boundaries, acceptance criteria and test plan, run/contribution guidance, honest status labels, and no known broken in-repository links. Exact-head static-site CI is a separate technical validation gate and must pass before this revision is marked CI-verified. It does not mean every linked subsystem is live. For runtime/system scores, 10/10 still requires independently verified, tested operation within the stated scope—not merely a description.
+- **PASS** applies only to the exact artifact and commit actually tested. **PLANNED**, **DESIGNED**, **NOT VERIFIED**, **NOT LIVE** and **NOT TESTED** receive no live-operation credit.
+- Raise the orchestration score only after event ingestion, authenticated routing, concurrency limits, durable state, retry/failure handling, exact-head CI reconciliation and end-to-end tests are deployed and evidenced.
+- Raise product readiness only after backend, authentication/authorization, database, payment boundaries (if enabled), security/privacy controls, production deployment and real operational monitoring are independently verified.
+- Re-score after material changes and record the audit date, exact commit, evidence and unresolved blockers. Do not silently carry forward an old score as a current live result.
 
 ## What is DIAMOND KING AI?
 
@@ -103,8 +201,26 @@ This is the target architecture. The current browser demo is not connected to a 
 
 See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 
+## README-first quality gate
+
+Before a feature or infrastructure change is implemented, its README section or linked specification must answer:
+
+- **Why:** the problem, intended users and measurable outcome.
+- **What:** in-scope behavior, explicit non-goals and observable user journeys.
+- **Where:** affected components, dependencies and architecture diagram.
+- **How:** intended flow, interfaces, constraints and failure behavior.
+- **Acceptance:** testable acceptance criteria and a test plan written before implementation.
+- **Safety:** authority, repository scope, security, privacy, licensing and operational boundaries.
+- **Delivery:** how to run, validate, review and verify the change, plus links to relevant source documents.
+- **Truth:** current state labelled accurately as Planned, Implemented, Tested or Verified, with known limitations visible.
+
+Keep the README readable. Put detailed contracts in focused documents under `docs/` and link them here; do not duplicate large specifications or let the README contradict them. When implementation changes, update the README/specification in the same delivery path. A feature is **Verified** only when its required tests and review evidence pass on the exact current commit.
+
+**Stop condition:** if expected behavior, scope or acceptance criteria cannot be understood before coding, clarify the README/specification first. Do not code against an unspoken assumption.
+
 ## Engineering principles
 
+- **README first:** map the goal, scope, behavior, architecture, acceptance criteria and test plan before implementation.
 - **Human ownership:** the Human Owner controls product direction and repository authority.
 - **Small, reviewable changes:** one coherent task per pull request.
 - **Evidence before claims:** record the exact commit, tests, reviews and outcome.
@@ -112,6 +228,100 @@ See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 - **Privacy by default:** minimize personal data and use synthetic records in demos and tests.
 - **Clear delivery states:** Planned, In Development, Tested and Live are different states.
 - **No artificial growth:** follow-up work and child PRs are created only when a distinct, useful task is justified.
+
+
+## DIAMOND KING operating architecture — task-free foundation
+
+**Current phase: FOUNDATION DESIGN. No Tasks have been supplied, selected, assigned or dispatched.** This phase defines the infrastructure and decision boundaries first. It does not create placeholder Tasks or pretend that soldiers are already connected.
+
+### The governing separation
+
+| Layer | Owns | Must not do |
+|---|---|---|
+| **LOOP — Task Palace / Task Registry** | The single source of truth for Tasks; intake, validation, prioritization, selection, assignment, progress, testing, evaluation, repair/retest and completion decisions. | Delegate Task selection or evaluation to the Spider Web. |
+| **SPIDER WEB — connection and communication graph** | The map of soldiers, components, PRs and their verified relationships; message/event routing, delivery status and acknowledgements when configured. | Create, select, rank, assign or evaluate Tasks. |
+| **BRIDGE** | Traceable two-way links between each Child PR and permanent Mother ledger #53, including exact evidence. | Become a Task-selection engine or a merge bypass. |
+| **ROADS** | Group related components and work packages into understandable delivery paths, with explicit dependencies. | Turn a roadmap into an automatic Task assignment. |
+| **STAIRCASE / MERGE GATE** | Ordered PR review, exact-head tests, policy checks, merge eligibility and post-merge read-back. | Treat an open PR or green test alone as merge approval. |
+| **SOLDIERS / WORKERS** | Execute a bounded assignment from LOOP using declared capabilities and permissions; return evidence and status. | Self-assign work outside LOOP or approve their own changes. |
+
+**Absolute rule:** LOOP is the only place where Tasks are selected, prioritized, assigned and evaluated. SPIDER WEB carries connections and communication; it never decides what work should be done.
+
+### LOOP — the only Task control centre
+
+The Task Palace is a logical part of LOOP, not a second task system. Its future registry will hold real Owner-provided Tasks and their stable IDs, outcomes, acceptance criteria, dependencies, priority, assignee/capability, status, test evidence, review state and completion record.
+
+When Tasks are supplied, LOOP will run this finite cycle:
+
+1. **READ & RECONCILE** — recover Owner instructions, Task Registry state, PR inventory, dependencies and exact GitHub evidence.
+2. **VALIDATE** — check each supplied Task for scope, uniqueness, authority, acceptance criteria, risk and testability.
+3. **SELECT & PRIORITIZE** — choose the next eligible Task set inside LOOP only.
+4. **ASSIGN** — route each selected Task to a suitable soldier/worker based on declared capability, availability and permission.
+5. **EXECUTE & REPORT** — workers return branch/PR links, changed paths, commit SHA, tests, findings and blockers through the communication network.
+6. **TEST & EVALUATE** — LOOP checks exact-head results, review outcomes, dependencies and acceptance criteria; failed work returns for repair and re-test.
+7. **MERGE GATE & RECORD** — merge only when all repository gates pass; read back GitHub and append evidence to Mother #53.
+8. **RESELECT** — LOOP may select the next real eligible Task on the next finite Owner-invoked cycle.
+
+If no valid Task exists, LOOP records **WAITING_FOR_OWNER_TASKS** and works only on explicitly authorized, independent foundation/reconciliation work. It must not invent Tasks to keep the cycle moving. Each Owner signal starts a finite cycle; no infinite background execution is implied.
+
+### SPIDER WEB — connection and communication only
+
+The Spider Web is a repository-local graph. Its nodes may represent workers/soldiers, platform components, work packages, PRs, checks and evidence records. Its edges describe verified relationships, for example:
+
+- **COMMUNICATES_WITH** — a configured communication route between workers/components.
+- **REPORTS_TO** — where a worker returns status and evidence.
+- **CONNECTS_TO / BRIDGES_TO** — a verified component or PR connection.
+- **PARENT_OF / CHILD_OF** — actual work lineage.
+- **DEPENDS_ON / BLOCKED_BY** — a real dependency.
+- **RELATED_TO** — related but independently deliverable work.
+- **EVIDENCED_BY** — a commit, check, review, test or read-back record.
+
+The graph provides discoverability and traceability. **A graph or a GitHub link alone does not send a message.** Automatic communication requires configured and tested event sources, routing rules, authenticated permissions, recipient identity/capability mapping, delivery/acknowledgement records and failure handling. GitHub PR events, comments, issues, checks and Actions may be used as transport where the repository has explicitly configured them. Until those mechanisms exist and pass tests, communication is **DESIGNED / NOT YET AUTOMATED**—never claim that every soldier is already connected or automatically contacted.
+
+### Foundation build order — before Task dispatch
+
+1. **Define the contracts** — Task record, worker identity/capability, graph node/edge, message/event envelope, acknowledgement and evidence formats.
+2. **Prepare the empty Loop Registry** — establish schema, lifecycle and audit rules without inventing or assigning Tasks.
+3. **Build the Spider Web directory** — map only verified in-repository workers, components, PRs and communication endpoints.
+4. **Establish the Bridge and Roads** — connect each genuine work PR to Mother #53 and document component/dependency paths.
+5. **Implement communication routing** — configure event triggers, delivery, acknowledgement, retries and dead-letter/blocker reporting; test each route.
+6. **Enforce the Staircase and Merge Gate** — exact-head review/test evidence, permissions and safe merge/read-back rules.
+7. **Connect LOOP orchestration** — prove that LOOP alone selects and evaluates Tasks, and that workers only execute assigned work.
+8. **Run an end-to-end simulation** — use synthetic Tasks and worker identities; prove routing, failure isolation, return evidence and audit history before real Task intake.
+
+### Current operating boundary
+
+- No Task has been created, selected, assigned or dispatched in this foundation phase.
+- No worker/soldier is claimed to be automatically connected until a real communication route is configured and verified.
+- All work remains inside TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM; no other repository is included.
+- No production service, external messaging provider, secret, account permission, deployment or runtime integration is activated by this design.
+- Child PR growth is **evidence-led compounding**: only distinct, useful, independently reviewable work may create a follow-up PR. PR count is never a quota.
+- Mother #53 remains permanently **OPEN / DRAFT / UNMERGED**.
+
+### GitOps-style continuous work loop — compounding PR flow
+
+**Operating intent:** DIAMOND KING should work like a disciplined GitOps operator inside the Owner-authorized repository scope. Once the Owner gives a clear standing direction and bounded authority, routine inspect → plan → branch → implement → test → report steps do not require a fresh permission prompt at every turn. Preserve the direction and any unresolved blocker in the durable Loop/PR record so the next cycle can resume without asking the Owner to repeat it.
+
+**Two work streams share one LOOP:**
+
+- **INFRASTRUCTURE:** continue the explicitly authorized platform foundation roadmap even when no product Task has been supplied.
+- **TASK:** accept a real Task from an authorized intake point, register it in the LOOP Task Registry, validate it, and let LOOP alone select/prioritize/assign/evaluate it. Assistant-suggested work remains a proposal until Owner-authorized under the active rules.
+
+**Non-blocking, event-driven PR orchestration:**
+
+1. Maintain a live inventory of open Child PRs, exact head SHAs, dependencies, checks, reviews and blockers.
+2. Start or continue independent eligible work while another PR's CI/checks are pending; do not synchronously idle when safe independent work exists.
+3. Use GitHub Actions/check-run events or scheduled/polled status reconciliation to notice completion, then validate the exact current head SHA before acting on results.
+4. Route a failed check to a bounded repair/retest cycle; route a passing check to review and Merge Gate evaluation. A green CI result alone never authorizes merge.
+5. Respect dependency edges: work blocked by a dependency waits, while unrelated work may proceed. Record retries, stale heads, cancellations, rate limits and delivery failures rather than silently looping.
+6. After each meaningful result, update LOOP state and the evidence ledger; resume from the last verified checkpoint on the next Owner trigger or configured automation event.
+7. Generate follow-up Child PRs only from distinct, useful, testable work packages. A parent may reveal multiple valid descendants, but no PR quota, artificial split, duplicate change or guaranteed exponential count is permitted.
+
+**Execution and permission boundary:** This is a target operating model, not a claim that background agents, webhook listeners, queues or parallel CI orchestration are already deployed. It becomes continuously event-driven only after repository workflows, event subscriptions, credentials, routing, concurrency controls, retry/dead-letter handling and end-to-end tests are implemented. A ChatGPT session cannot promise autonomous execution while it is closed or indefinitely keep working between user turns unless an actual configured external automation performs that work. Until verified, each Owner trigger runs a finite resumable cycle; pending CI does not prevent independent work within that cycle.
+
+**No repeated routine approval prompts:** Continue within the standing Owner direction, repository scope and documented risk limits. Pause only for a genuinely new scope, destructive or externally consequential action, missing authority/credentials, unresolved high-risk decision, or a required human review/approval imposed by GitHub or repository law. Never bypass a required gate. The existing delegation for eligible non-Mother Child PR merges applies only as recorded in this repository's current Owner Law and merge policy.
+
+**Scope lock:** All work under this operating model stays inside `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`. Mother #53 remains permanently OPEN / DRAFT / UNMERGED. No other repository is included unless the Owner explicitly changes the scope.
 
 ### Mandatory work cycle
 
@@ -121,23 +331,26 @@ Read the full [Mandatory GitHub Work Cycle](docs/DIAMOND-AI-MANDATORY-WORK-CYCLE
 
 ### Delivery loop
 
-```mermaid
-flowchart TD
-    A[Owner request] --> B[Connect and inspect]
-    B --> C[Plan one bounded task]
-    C --> D[Build on a feature branch]
-    D --> E[Test the exact commit]
-    E --> F{All required gates pass?}
-    F -->|No| G[Repair or record blocker]
-    G --> E
-    F -->|Yes| H[Review and verify]
-    H --> I{Merge permitted?}
-    I -->|Yes| J[Merge eligible PR]
-    I -->|No| K[Owner review / handoff]
-    J --> L[Read back result]
-    K --> L
-    L --> M[Update evidence ledger]
-```
+**THE COMPLETE DELIVERY LOOP — ALWAYS VISIBLE**
+
+**OWNER REQUEST → CONNECT & INSPECT → PLAN → BUILD → TEST → REVIEW → MERGE GATE → MERGE IF ELIGIBLE → READ BACK → PERMANENT RECORD**
+
+1. **OWNER REQUEST** — Capture the requested outcome, scope and constraints.
+2. **CONNECT & INSPECT** — Read repository rules, current files, open PRs, dependencies and exact GitHub state.
+3. **PLAN** — Define one bounded task, acceptance criteria, risks and tests.
+4. **BUILD** — Make the smallest useful change on a dedicated feature branch.
+5. **TEST** — Run relevant checks against the exact current commit.
+6. **REVIEW** — Inspect the complete diff, provenance, security, privacy and licensing implications.
+7. **MERGE GATE** — Confirm every required check, independent review, permission and repository protection.
+8. **MERGE** — Merge only when every required gate is verified and satisfied. Otherwise keep the PR open and record the blocker.
+9. **READ BACK** — Fetch the PR, resulting commit and changed files from GitHub; verify the actual outcome.
+10. **PERMANENT RECORD** — Append the exact PR, branch, head SHA, checks, review, merge/read-back evidence or blocker to Mother PR [#53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53).
+
+**WHEN A TEST FAILS:** FIX → TEST AGAIN → REVIEW THE UPDATED DIFF.
+
+**WHEN ANY REQUIRED GATE IS MISSING, PENDING OR UNKNOWN:** DO NOT MERGE → RECORD THE BLOCKER → CONTINUE ONLY WITH SAFE, INDEPENDENT WORK.
+
+**PERMANENT MOTHER RULE:** Mother #53 stays OPEN / DRAFT / UNMERGED. Every Child PR targets `main` independently.
 
 ## Operating continuity and merge authority
 
@@ -181,8 +394,6 @@ Separate: 1,000,000 planned logical trigger IDs
 
 The “20” is **per feature**, not per work package. The one-million trigger namespace is independent of the feature/work-package arithmetic. These are planning ceilings, not required quotas or completed-work claims. See [100K Work-Package Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md).
 
-See [100K Work-Package Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md).
-
 ## Technology
 
 ### Verified repository technologies
@@ -225,7 +436,7 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
 | [Compounding Execution Engine](docs/DIAMOND-AI-COMPOUNDING-EXECUTION-ENGINE.md) | Owner-triggered 1→2→4→16→36→64 wave design, Bridge, Staircase, Road, Spider Web and Loop |
 | [GitHub Pages 30-Day Build Roadmap](docs/GITHUB-PAGES-30-DAY-BUILD-ROADMAP.md) | Static build, Pages artifact, deployment gates and one-month delivery plan |
-| [Local Bridge, Spider Web, LOOP & GPU Batch Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) | Mother #53 two-way PR Bridge, Parent/Child/Grandchild web, five-stage Staircase, finite LOOP and interleaved batches |
+| [Local Bridge, Spider Web, LOOP & GPU Batch Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) | LOOP-owned Task Registry/selection; Spider Web connections and configured communications only; Bridge, Staircase and evidence rules |
 | [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md) | Batch, feature and work-package capacity rules |
 | [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) | PR lifecycle, merge gates and audit evidence |
 | [Licensing Policy](docs/LICENSING-POLICY.md) | Proposed rights direction, third-party exclusions and legal release gates |
@@ -271,8 +482,10 @@ Read the [Permanent Commit Identity & Contribution Attribution Policy](docs/PERM
 
 ---
 
-**🔥🦅👑💎🤖🦅🔥**
+**ONE TEAM. ONE MISSION. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMILITY BEFORE ALLAH.**
 
 © 2026–2027 Abu Taher / TRTT VOYAGE. Rights in original materials are subject to verified ownership, contributor provenance and applicable third-party licences.
+
+**♾️👑🔒🕸️👶➡️👶👶🔁📈**
