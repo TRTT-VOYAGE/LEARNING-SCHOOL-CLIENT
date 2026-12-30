@@ -551,7 +551,23 @@ The repository's operating rules and recovery path are documented here:
 - [Bridge–Staircase Governance](docs/BRIDGE-STAIRCASE-GOVERNANCE.md) — ordered per-PR quality gates.
 - [Local Bridge / Spider Web / LOOP Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) — Parent → Child → Grandchild lineage and bounded compounding rules.
 
-The Owner has delegated eligible non-Mother Child/Grandchild PR merges to DIAMOND KING within this repository. No separate Owner approval is required for each otherwise-eligible PR. Required GitHub-enforced human reviews, exact-head checks, permissions, branch protections, security, privacy, provenance and licensing gates remain mandatory. Mother #53 is permanently OPEN / DRAFT / UNMERGED and excluded from AI merge authority.
+### ♾️ DIAMOND KING — CONDITIONAL MERGE PERMISSION
+
+**BISMILLAH FIRST. TRUTH ALWAYS.** Human Owner: **Abu Taher**. AI: **Assistant, not Owner**.
+
+The Owner delegates routine merge execution for all eligible ordinary Child/Grandchild PRs in this repository to DIAMOND KING. **No separate per-PR Owner permission is required—but a PR may be merged only if every GitHub check is PASS on its exact current head commit and every other applicable gate below is satisfied.**
+
+Before merge, verify all:
+
+1. All CI/GitHub checks are green on the exact current head; none is failed, pending, skipped, cancelled or unknown.
+2. Exact-head SHA, complete diff and check evidence are inspected; stale evidence is not accepted.
+3. The delivery order is **README → Specification → Code → Tests → Evidence**.
+4. Scope is respected; no unrelated changes are included.
+5. Acceptance criteria are verified against the actual change.
+6. No bypass, self-approval, approval impersonation or weakening of controls occurs.
+7. Any GitHub-enforced human review, repository permission, branch protection/ruleset, security, privacy, dependency, provenance and licensing requirement is satisfied.
+
+**If any check fails or is pending: DO NOT MERGE.** Fix the issue, review the changed diff, rerun affected checks on the new exact head, and report any unresolved blocker to the Human Owner. After merge, report the PR number, exact tested head, checks passed, merge commit and post-merge read-back. Use **PASS — APPROVED UNDER THIS CONDITIONAL PERMISSION** only when the evidence supports it. This permission does not transfer ownership or grant GitHub access. **Mother #53 remains permanently OPEN / DRAFT / UNMERGED and is excluded from AI merge authority.**
 
 ## 100-batch planning model
 
