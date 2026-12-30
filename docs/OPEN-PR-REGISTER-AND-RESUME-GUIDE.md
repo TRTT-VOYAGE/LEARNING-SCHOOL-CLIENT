@@ -461,3 +461,17 @@ The live GitHub list now contains only Mother #53 and two ordinary open PRs (#11
 Resolve #112 and #115 merge conflicts on safe branches or by safe branch updates, then re-inspect complete diffs and rerun exact-head CI. Inspect #112's workflow and build script for path safety, untrusted input handling, generated-artifact scope and absence of deployment side effects. Do not deploy or publish.
 
 **Truth boundary:** 3 open PRs total; two Child PRs remain; both CI checks pass but merge conflicts remain; Mother #53 remains OPEN / DRAFT / UNMERGED.
+
+
+## Append-only correction — 2026-12-30 (PR #115 and MEM-002 #120 completed)
+
+This correction supersedes the immediately preceding live-inventory statement only; it does not rewrite the earlier snapshot.
+
+- PR [#120 — MEM-002 latest PR register reconciliation](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/120) is MERGED at 2070bbb3b0c7cd175eb489c232a36b89636f084f. Its exact-head check-run 163285510994 completed SUCCESS; the updated register was read back from main.
+- PR [#115 — VIS-001 system map / SVG](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/115) was subsequently merged by the repository Owner (GitHub merged_by: TRTT-VOYAGE) at 6b8d96bda8bf76afe95c19135afa7dedb19cbfa8. Its final head was 406ec00ae548816c5052c04693aeef160a7be41c; exact-head check-run 163285666280 completed SUCCESS. Main read-back verified docs/DIAMOND-AI-SYSTEM-MAP.md (blob 4453ffb944de51c42c178ad6a004b3b01ae65637) and assets/diamond-ai-system-map.svg (blob 9a6201f2ddc1e949b06f7a11ff2419f24e22fbbb).
+- Current main SHA at this correction: 6b8d96bda8bf76afe95c19135afa7dedb19cbfa8.
+- Fresh open-PR inventory: **2 PRs total** — permanent Mother #53 and ordinary Child PR #112 only.
+- PR #112 remains OPEN and merge-conflicted (mergeable=false / dirty) at head 4ceb4cfe0e3aa8ec6932705cc0bc276eedf65b0a. Its exact-head Build and Validate Static Site check-run 163105063232 is SUCCESS, but three COMMENTED review records are not approvals. Conflict resolution, full re-review and exact-head retest remain required.
+- Mother #53 remains OPEN / DRAFT / UNMERGED, head 6ad8e264c08becbde292a3e09495456bb403b786.
+
+**Truth boundary:** one ordinary Child PR remains open; its CI is green but merge conflict remains; Mother #53 remains protected. Do not mark #112 eligible until the conflict is resolved and the new exact head passes review and tests.
