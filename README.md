@@ -179,6 +179,8 @@ The current prototype is suitable for interface exploration and controlled demon
 
 ## Documentation
 
+| [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md) | Read-first handoff index: current PR ideas, lineage, and session-resume procedure |
+
 | Document | Purpose |
 |---|---|
 | [Live Architecture](docs/LIVE-ARCHITECTURE.md) | Current demo boundaries, target architecture and go-live checklist |
