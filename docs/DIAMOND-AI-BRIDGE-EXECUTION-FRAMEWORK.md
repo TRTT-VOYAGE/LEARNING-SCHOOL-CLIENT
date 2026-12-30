@@ -119,7 +119,7 @@ A child PR is ready for an eligibility decision only when:
 
 ## 9. Merge authority and permanent boundaries
 
-Use [PR Merge Authority & Evidence Ledger](./PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) as the repository's operational merge gate. Delegated merge execution applies only to eligible non-Mother PRs after exact-head, required-check, human-review, scope, security, privacy, provenance and licence verification. Actual GitHub permissions and protections remain controlling. Never self-approve, bypass, weaken or disable a required control.
+Use [PR Merge Authority & Evidence Ledger](./PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) as the repository's operational merge gate. The Human Owner alone controls Step 5 approval and merge for every PR. The AI must stop at Step 4 — ELIGIBLE FOR OWNER APPROVAL. Any earlier operational merge delegation is superseded by this Owner-directed Staircase. Actual GitHub permissions, protections, required reviews/checks, security, privacy, provenance and licensing constraints remain controlling. Never self-approve, bypass, weaken or disable a required control.
 
 Mother #53 must remain OPEN / DRAFT / UNMERGED permanently. Never merge, close, mark ready, enable auto-merge or retarget it. All child PRs target `main` independently unless the Owner explicitly approves a different safe dependency strategy.
 
