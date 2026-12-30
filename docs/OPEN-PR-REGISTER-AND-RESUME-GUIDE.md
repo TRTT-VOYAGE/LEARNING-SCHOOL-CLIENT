@@ -358,3 +358,53 @@ This correction supersedes the immediately preceding note's statement that inher
 - A disposition comment was added before closure. No branch, commit, file or historical discussion was deleted; the record is preserved.
 - PR #111 remains OPEN and subject to its own review/eligibility gates.
 - Current open inventory after closure: Mother #53 plus 18 ordinary PRs (#99–#108 and #110–#117), 19 open entries total. PRs #118 and #119 are MERGED; #109 is CLOSED / SUPERSEDED.
+
+
+## Append-only live reconciliation — 2026-12-30 (post-TRTT merge and BRIDGE-002 closure)
+
+### Open inventory
+- Live GitHub open-PR list: **19 entries** — Mother #53 plus 18 ordinary PRs: #99–#108 and #110–#117.
+- #118 GOV-004 and #119 TRTT-LANG-001 are MERGED / CLOSED.
+- #109 BRIDGE-002 is CLOSED / UNMERGED / SUPERSEDED; canonical replacement #111 remains OPEN.
+- Mother #53 is OPEN / DRAFT / UNMERGED.
+
+### Exact-current-head CI
+All 18 ordinary open PR heads were individually fetched from the live open-PR list and their check-runs queried. Each current head has one completed `Validate and build static site` check with conclusion **SUCCESS**:
+
+| PR | Exact head SHA | Check-run ID |
+|---:|---|---:|
+| #99 | `05eaace2ff057c5636b6312db2b2d8ae3ec8ee0c` | 163002939388 |
+| #100 | `caa3e97d35546ce7ede25adc6b8b12e019bee9df` | 162993409127 |
+| #101 | `c88623d3123c8dc5df7be5c109654e8ba964c9a2` | 162993448344 |
+| #102 | `8be3f6fa5a2767ba3ff9b18dc99717a5611b961e` | 162993560043 |
+| #103 | `8b6726618f92386bbef2b2eea12a83e533e7b9eb` | 162993599500 |
+| #104 | `e9b674cb975c9a3f858f470f510b7b13323295a3` | 162997924262 |
+| #105 | `72dfc6d03e229d182e5cfb598f59d8bca1304b80` | 162999432412 |
+| #106 | `7dcd45ae31042a4e33efca387ffad0102bc3bfee` | 163002939388 |
+| #107 | `2e5a0e767b6085a7f556cd09b029a071361cb828` | 163059750832 |
+| #108 | `5e03bf1cd8528ac16b0b0e487ff7179a8be1090e` | 163012062505 |
+| #110 | `d13a6315ff3f5b9ad76f0d0ad7c50dcc3e60b07f` | 163058653628 |
+| #111 | `b9b401e4ee05900ab574d066a0b4d516dc1c514a` | 163058977541 |
+| #112 | `4ceb4cfe0e3aa8ec6932705cc0bc276eedf65b0a` | 163105063232 |
+| #113 | `f9ebd2cdd9b262456b5e8d0e3e9dd384146eca59` | 163112963547 |
+| #114 | `40d9cbe0d4cc02657bfa252a2bca4d5e62b5729a` | 163118553145 |
+| #115 | `91aff55f6d8c1858cc2784ba50f504016eff5df7` | 163124645700 |
+| #116 | `b6aa05105b62fe75e740186d7927da5c391afe73` | 163138485516 |
+| #117 | `0b7df6b6654904c703f6d820ebb1a68ada572653` | 163273909156 |
+
+**CI result: 18/18 exact-current-head checks SUCCESS.** This does not itself satisfy review or merge eligibility.
+
+### Review state and disposition
+- Fresh review API reads across all 18 open Child PRs: **0 APPROVED reviews**.
+- #112 has two COMMENTED submissions by `TRTT-VOYAGE`; #115 has one COMMENTED submission by `TRTT-VOYAGE`. COMMENTED is not APPROVED. The other 16 PRs have no submitted review records.
+- #99–#106 retain their declared Owner/domain-specialist review prerequisites. #107–#108 and #110–#117 retain their documented review/eligibility gates.
+- GOV-004 / #118 waives separate per-PR Owner approval only; it does not waive independent/domain-specialist review requirements or fabricate approval.
+- **No remaining Child PR is advanced to ELIGIBLE. No further Child PR was merged in this reconciliation.** Preserve the open queue until the actual review gates are met; continue independent safe work only where justified.
+
+### Repository controls
+- `main` branch metadata: `protected=false`, `protection.enabled=false`, required status-check enforcement `off`.
+- Repository rulesets query with `includes_parents=true`: empty list `[]`.
+- These current reads show no classic branch protection or inherited ruleset visible for `main`; project-level review gates still apply.
+- Mother #53 remains OPEN / DRAFT / UNMERGED.
+
+**Truth boundary:** 18 open Child PRs; 18/18 exact-head CI SUCCESS; 0 APPROVED reviews; 0 additional Child merges; #109 closed as superseded; #118 and #119 merged; Mother #53 protected. This is a dated snapshot and must be refreshed before the next cycle.
