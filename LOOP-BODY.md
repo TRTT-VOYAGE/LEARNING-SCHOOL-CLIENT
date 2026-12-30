@@ -1,5 +1,5 @@
 🔥🦅👑💎🤖🦅🔥
-> **DIAMOND AI adaptation:** This operating loop is scoped to `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`. All source-repository references have been mapped to Mother #53 and the DIAMOND AI control path. It does not authorize work in LOOP BOSS CORE or other repositories.
+> **DIAMOND AI adaptation:** This operating loop is scoped to `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`. Active execution references use Mother #53 and the DIAMOND AI control path. Historical source-repository references are retained only for provenance and do not control current work or authorize action in LOOP BOSS CORE or any other repository.
 
 # LOOP-BODY.md — 14-Step Operating Loop
 
