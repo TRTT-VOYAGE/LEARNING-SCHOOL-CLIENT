@@ -20,6 +20,16 @@ The README is the project's front door and shared map. It states the purpose, au
 
 **Before code starts:** define expected behavior, non-goals, acceptance criteria, risks and the test plan in the README or its linked specification. **After code exists:** execute those tests against the exact commit, update the documentation to match verified behavior, and never describe an untested feature as verified.
 
+
+
+## TRTT VOYAGE — Official Manifesto Poster
+
+The visual statement of the project's guiding principles: **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+![TRTT VOYAGE Official Manifesto Poster](assets/trtt-voyage-official-manifesto-poster.jpeg)
+
+[Open the original poster](assets/trtt-voyage-official-manifesto-poster.jpeg) · [View the source asset on GitHub](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/blob/main/assets/trtt-voyage-official-manifesto-poster.jpeg)
+
 ### The README-first build sequence
 
 1. **MAP** — explain the problem, users, goal, scope and non-goals.
