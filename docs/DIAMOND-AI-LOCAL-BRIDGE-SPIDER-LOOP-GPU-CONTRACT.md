@@ -42,16 +42,21 @@ No stage may be skipped. TEST PASS does not replace REVIEW. A changed head inval
 
 Mother #53 remains permanently OPEN / DRAFT / UNMERGED and is never a child PR base or delegated merge target. The Owner's standing merge delegation applies only to eligible non-Mother PRs in this repository.
 
-## 4. 🕸️ Spider Web — Mother-centered PR reference network
+## 4. 🕸️ Spider Web — connection and communication network only
 
-- **Spider / center:** local Mother PR #53.
-- **Nodes:** each distinct DIAMOND AI work PR, identified by its exact repository, PR number and URL.
-- **Threads:** recognized GitHub PR references and links in PR descriptions and Mother ledger entries.
-- **Return path:** every PR links back to Mother #53; Mother #53 records the PR link and evidence.
-- **Lineage:** every Child PR names its direct Parent PR and Mother #53. A Grandchild names its direct Child Parent and Mother #53. Do not invent a parent relationship between sibling PRs.
-- **Navigation:** use the canonical `OWNER/REPO#NUMBER` reference and full URL where useful. GitHub cross-references provide navigation/traceability; they do not create Git ancestry, code dependencies, API integration, runtime integration or guaranteed notifications.
+The Spider Web is a repository-local graph for verified relationships and communication among workers/soldiers, platform components, work packages, PRs, checks and evidence records.
 
-For a new Child PR, its description must include the Mother #53 link. For a Grandchild, include both its exact direct Parent PR link and Mother #53 link. The Mother ledger must index each PR and its generation/parent relationship. Where the workflow needs a reverse parent-to-child index, add the child PR link to the Mother ledger rather than silently assuming the parent PR body changed.
+- **Nodes:** verified workers, components, PRs, work packages, checks and evidence records.
+- **Edges:** COMMUNICATES_WITH, REPORTS_TO, CONNECTS_TO, BRIDGES_TO, PARENT_OF, CHILD_OF, DEPENDS_ON, BLOCKED_BY, RELATED_TO and EVIDENCED_BY.
+- **Communication:** configured event sources and routing rules deliver status/messages to identified recipients; acknowledgements, retries and delivery failures are recorded.
+- **Evidence return:** worker status and execution evidence flow back to LOOP through the configured communication route.
+- **Navigation:** GitHub references and links provide traceability; they do not create Git ancestry, runtime integration or automatic notifications by themselves.
+
+**The Spider Web does not own the Task Registry and never selects, ranks, prioritizes, assigns or evaluates Tasks.** It only maintains the verified connection graph and carries communications/events when the transport is actually configured and tested.
+
+A graph edge marked COMMUNICATES_WITH is not proof of a functioning message route. Automatic communication is VERIFIED only after the event source, routing, authentication/permissions, recipient mapping, delivery/acknowledgement and failure handling have passed an end-to-end test. Otherwise record DESIGN-ONLY / NOT YET AUTOMATED.
+
+The local Mother #53 remains the permanent PR evidence root. Every Child PR links to Mother #53; each Grandchild links to its direct Parent and Mother #53. These are PR/evidence relationships, not Task-selection rules.
 
 ## 5. Parent → Child → Grandchild lineage
 
@@ -64,31 +69,37 @@ For a new Child PR, its description must include the Mother #53 link. For a Gran
 
 Compounding target: a completed eligible PR may reveal **two** distinct follow-up work packages (1 → 2 → 4 → 8 ...). Two is a bounded planning target, not an instruction to fabricate work. Create only children with real outcomes, acceptance criteria, dependencies, repository permission, risk clearance and a feasible test plan. Stop generating descendants when the verified actionable backlog is exhausted; thereafter repair, review, test, reconcile evidence and report.
 
-## 6. 🎮 GPU STYLE — bounded parallel/interleaved batch execution
+## 6. 🎮 GPU STYLE — bounded parallel/interleaved execution
 
-For this DIAMOND AI repository, one batch may contain up to **15 independent PR work packages**. This is a maximum, not a quota. Because this contract is scoped to one repository, it does not claim that 15 different repositories are being onboarded.
+For this DIAMOND AI repository, one batch may contain up to **15 independent work packages**. This is a maximum, not a quota; the current foundation phase has no Owner-supplied Tasks to dispatch.
 
-- Select up to 15 distinct, eligible, non-duplicate work packages after reading Mother #53 and the current open-PR inventory.
-- Apply the same PR description template, Bridge links, Staircase, review/test evidence and Mother ledger fields to each.
-- Use separate feature branches and bounded diffs; ordinary PRs target this repository's permitted base (normally `main`) independently unless a genuine dependency requires a documented alternative.
-- Work may be interleaved across independent PRs; do not wait for one unrelated PR to finish before beginning another eligible item.
-- If one task hits a mandatory blocker, record **BLOCKED** with the exact reason in Mother #53 and continue other independent eligible tasks. Never route around the same blocker by relabelling it.
+- **LOOP alone** validates, selects and prioritizes eligible Tasks from its Task Registry. Spider Web data may help LOOP discover worker/component connectivity, but it does not decide which Task is selected.
+- LOOP may assign selected work to workers according to declared capability, availability and actual permissions.
+- Apply the same PR description template, Bridge links, Staircase, review/test evidence and Mother ledger fields to each genuine work package.
+- Use separate feature branches and bounded diffs; ordinary PRs target this repository's permitted base (normally main) independently unless a genuine dependency requires a documented alternative.
+- Work may be interleaved across independent assignments; do not wait for one unrelated PR to finish before beginning another eligible item.
+- If one assignment hits a mandatory blocker, record BLOCKED with the exact reason in Mother #53 and continue only with independent eligible work. Never route around the same blocker by relabelling it.
 - Do not exceed 15 in one batch. At batch end, publish one combined report with completed, blocked, skipped and remaining counts, each PR link, Parent/Child generation, Bridge verification, Staircase stage, exact-head checks and next action.
-- Stop after the batch. The next batch/loop requires the Owner's explicit `CONTINUE` command.
+- Stop after the batch. The next batch/loop requires the Owner's explicit CONTINUE command.
 
 Parallel/interleaved is a scheduling policy, not a claim of GPU hardware execution, simultaneous API calls, always-on agents or background automation.
 
-## 7. 🔁 LOOP — one finite five-step cycle
+## 7. 🔁 LOOP — sole Task authority and one finite work cycle
 
-Each Owner-invoked cycle performs these five steps:
+LOOP owns the Task Palace / Task Registry. It is the only control point for Task intake, validation, prioritization, selection, assignment, progress, testing, evaluation, repair/retest and completion decisions. No other layer—including Spider Web or an individual worker—may select or self-assign Tasks.
 
-1. **READ:** read Mother #53, its latest append-only ledger entries, current open PRs, prior work and remaining eligible work packages.
-2. **SEED:** choose distinct eligible work; open bounded PR(s) with the correct Parent and Mother links.
-3. **CHILD / GENERATION:** create Child or Grandchild PRs only for new, justified work packages; verify direct Parent and generation.
-4. **CONNECT:** verify the PR-to-Mother Bridge, Child-to-Parent reference and Mother-to-PR return entry.
-5. **RETURN / REPORT:** append exact PR, SHA, changed paths, links, Staircase state, review/test evidence, blockers and remaining work to Mother #53; deliver one batch report.
+Each Owner-invoked cycle performs these steps:
 
-Five steps complete one finite cycle. On the next explicit `CONTINUE`, restart at Step 1 and reconcile live GitHub state again. Never auto-repeat or run indefinitely. LOOP ends when the verified eligible backlog is zero; report completion and do not invent further PRs.
+1. **READ & RECONCILE:** read Mother #53, its latest append-only entries, the Task Registry, open PRs, prior work, dependencies and exact GitHub state.
+2. **VALIDATE:** check supplied Tasks for scope, uniqueness, authority, acceptance criteria, risk and testability. Do not invent Tasks.
+3. **SELECT & PRIORITIZE:** choose the next eligible Task set inside LOOP only.
+4. **ASSIGN:** route selected Tasks to suitable workers using verified capability, availability and permissions. Spider Web supplies connectivity and communication paths only.
+5. **EXECUTE & REPORT:** workers perform bounded assignments and return PR/branch links, changed paths, commit SHA, tests, findings and blockers through configured channels.
+6. **TEST & EVALUATE:** LOOP evaluates exact-head checks, review outcomes, dependencies and acceptance criteria. Failed work returns for repair and re-test.
+7. **MERGE GATE & RECORD:** merge only when every repository gate passes; read back GitHub and append exact evidence to Mother #53.
+8. **RESELECT / WAIT:** continue with the next real eligible Task on a later finite Owner-invoked cycle. If the registry has no valid Tasks, record WAITING_FOR_OWNER_TASKS and stop Task dispatch; do not create work to preserve a wave count.
+
+The Spider Web may carry messages, state changes and evidence between workers/components and LOOP only through configured, authenticated and tested routes. The graph itself is not a messaging service. Each Owner signal starts one finite cycle; never auto-repeat indefinitely.
 
 ## 8. Required Mother ledger record
 
