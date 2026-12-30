@@ -150,3 +150,11 @@ Before resuming a wave, reconcile the ledger against live GitHub state. If they 
 **🔥🦅👑💎🤖🦅🔥**
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 12. Owner-defined local Bridge, Spider Web, LOOP and GPU batch
+
+The repository-local operational definitions are consolidated in [DIAMOND AI Local Bridge, Spider Web, LOOP & GPU Batch Contract](./DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md).
+
+For this repository, **Bridge** means a real PR whose description links to local Mother #53 and whose exact PR URL is recorded back in Mother #53. Both directions must be read back. **Spider Web** is the Mother-centered index of PR nodes and Parent → Child → Grandchild cross-references. **Staircase** is the mandatory five-stage lifecycle: PR OPEN → REVIEW → TEST → ELIGIBLE FOR OWNER APPROVAL → OWNER APPROVAL/MERGE. **GPU STYLE** is interleaved work on up to 15 independent work packages in one bounded batch, with per-task BLOCKED isolation and one combined report. **LOOP** is a finite five-step cycle and resumes only on explicit Owner `CONTINUE`.
+
+The local Mother #53 is the only parent ledger for this repository. CORE Mother #682 is not a DIAMOND AI Bridge endpoint or required reciprocal link. All cross-repository references remain outside this repository's current execution scope.
