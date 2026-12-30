@@ -33,7 +33,8 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | Production backend, authentication and database | **NOT YET CONNECTED** |
 | WordPress REST API and WooCommerce | **PLANNED — NOT LIVE** |
 | Production payments and customer accounts | **NOT LIVE** |
-| Public hosted website / GitHub Pages deployment | **Not confirmed by this repository's current deployment evidence** |
+| Static-site CI build | **ACTIVE — validates source and creates build artifact** |
+| GitHub Pages deployment | **NOT VERIFIED — Pages settings/deployment evidence must be confirmed before publishing** |
 
 **What “LIVE” means here:** the public project workspace, source repository and documented development activity are available for inspection. It does **not** mean that every planned product module is deployed, production-ready, or accepting real users or payments.
 
@@ -185,6 +186,8 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Build Guide](docs/BUILD.md) | Build and validation instructions |
 | [5,000-Feature Master Blueprint](docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md) | 100-batch catalogue, feature IDs, localization and quality standards |
 | [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
+| [Compounding Execution Engine](docs/DIAMOND-AI-COMPOUNDING-EXECUTION-ENGINE.md) | Owner-triggered 1→2→4→16→36→64 wave design, Bridge, Staircase, Road, Spider Web and Loop |
+| [GitHub Pages 30-Day Build Roadmap](docs/GITHUB-PAGES-30-DAY-BUILD-ROADMAP.md) | Static build, Pages artifact, deployment gates and one-month delivery plan |
 | [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md) | Batch, feature and work-package capacity rules |
 | [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) | PR lifecycle, merge gates and audit evidence |
 | [Licensing Policy](docs/LICENSING-POLICY.md) | Proposed rights direction, third-party exclusions and legal release gates |
