@@ -54,7 +54,7 @@
 <path d="M405 774 H445" class="line"/>
 <rect x="455" y="720" width="300" height="108" rx="12" class="card"/><text x="605" y="760" text-anchor="middle" class="t">5,000 FEATURES</text><text x="605" y="792" text-anchor="middle" class="s">50 slots per batch</text>
 <path d="M755 774 H795" class="line"/>
-<rect x="805" y="720" width="320" height="108" rx="12" class="card"/><text x="965" y="760" text-anchor="middle" class="t">UP TO 100,000</text><text x="965" y="792" text-anchor="middle" class="s">Work-package planning slots</text>
+<rect x="805" y="720" width="320" height="108" rx="12" class="card"/><text x="965" y="760" text-anchor="middle" class="t">UP TO 100,000</text><text x="965" y="792" text-anchor="middle" class="s">Up to 20 per feature</text>
 <rect x="1160" y="720" width="330" height="108" rx="12" fill="#253b55" stroke="#c3a9ed" stroke-width="2"/><text x="1325" y="760" text-anchor="middle" class="t">1,000,000 IDs</text><text x="1325" y="792" text-anchor="middle" class="s">Separate logical trigger namespace</text>
 <text x="800" y="850" text-anchor="middle" class="s">Execution ceiling: up to 15 independent work packages per Owner-invoked batch · not a quota</text>
 
@@ -82,15 +82,17 @@
 <path d="M800 1155 V1182" class="line"/>
 <rect x="70" y="1192" width="1460" height="145" rx="18" fill="#182a40" stroke="#7196bb" stroke-width="2"/>
 <text x="800" y="1228" text-anchor="middle" class="t">COMPOUNDING PR LINEAGE + EVIDENCE RETURN</text>
-<rect x="115" y="1250" width="245" height="62" rx="10" class="card"/><text x="237" y="1288" text-anchor="middle" class="t">MOTHER #53</text>
-<path d="M360 1281 H405" class="line"/>
-<rect x="415" y="1250" width="245" height="62" rx="10" class="card"/><text x="537" y="1288" text-anchor="middle" class="t">CHILD PR</text>
-<path d="M660 1281 H705" class="line"/>
-<rect x="715" y="1250" width="245" height="62" rx="10" class="card"/><text x="837" y="1288" text-anchor="middle" class="t">GRANDCHILD PR</text>
-<path d="M960 1281 H1005" class="line"/>
-<rect x="1015" y="1250" width="245" height="62" rx="10" class="card"/><text x="1137" y="1288" text-anchor="middle" class="t">FIVE-STEP GATES</text>
-<path d="M1260 1281 H1305" class="line"/>
-<rect x="1315" y="1250" width="170" height="62" rx="10" class="card"/><text x="1400" y="1288" text-anchor="middle" class="t">READ-BACK</text>
+<rect x="100" y="1250" width="190" height="62" rx="10" class="card"/><text x="195" y="1288" text-anchor="middle" class="t">MOTHER #53</text>
+<path d="M290 1281 H325" class="line"/>
+<rect x="335" y="1250" width="190" height="62" rx="10" class="card"/><text x="430" y="1288" text-anchor="middle" class="t">CHILD PR</text>
+<path d="M525 1281 H560" class="line"/>
+<rect x="570" y="1250" width="190" height="62" rx="10" class="card"/><text x="665" y="1288" text-anchor="middle" class="t">GRANDCHILD</text>
+<path d="M760 1281 H795" class="line"/>
+<rect x="805" y="1250" width="190" height="62" rx="10" class="card"/><text x="900" y="1288" text-anchor="middle" class="t">BRIDGE LINKS</text>
+<path d="M995 1281 H1030" class="line"/>
+<rect x="1040" y="1250" width="190" height="62" rx="10" class="card"/><text x="1135" y="1288" text-anchor="middle" class="t">STAIRCASE</text>
+<path d="M1230 1281 H1265" class="line"/>
+<rect x="1275" y="1250" width="190" height="62" rx="10" class="card"/><text x="1370" y="1288" text-anchor="middle" class="t">READ-BACK</text>
 <text x="800" y="1368" text-anchor="middle" class="sub">Compounding target: 1 → 2 → 4 → 8 · only genuine follow-ups · stop when actionable backlog is exhausted</text>
 <text x="800" y="1395" text-anchor="middle" class="s">Truth boundary: planned ≠ built · built ≠ deployed · no count-only PRs · no gate bypass</text>
 </svg>
