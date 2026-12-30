@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
 <title id="title">DIAMOND AI Platform System Map</title>
-<desc id="desc">Human Owner directs the DIAMOND AI platform. Product experience, governed operations and GitHub evidence connect to the 100-batch planning hierarchy and recursive pull request evidence loop.</desc>
+<desc id="desc">Human Owner directs the DIAMOND AI platform. Product experience, governed operations and GitHub evidence connect to the 100-batch planning hierarchy and recursive pull request evidence loop governed by the five-step PR Staircase.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a2d"/><stop offset="1" stop-color="#202b45"/></linearGradient>
   <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#274b70"/><stop offset="1" stop-color="#3b376e"/></linearGradient>
@@ -59,7 +59,7 @@
 <path d="M610 974 H665" class="line"/>
 <rect x="675" y="930" width="210" height="88" rx="12" class="card"/><text x="780" y="965" text-anchor="middle" class="t">GRANDCHILD</text><text x="780" y="991" text-anchor="middle" class="s">Independent work</text>
 <path d="M885 974 H940" class="line"/>
-<rect x="950" y="930" width="210" height="88" rx="12" class="card"/><text x="1055" y="965" text-anchor="middle" class="t">SIX GATES</text><text x="1055" y="991" text-anchor="middle" class="s">Scope · test · review · merge</text>
+<rect x="950" y="930" width="210" height="88" rx="12" class="card"/><text x="1055" y="965" text-anchor="middle" class="t">FIVE STEPS</text><text x="1055" y="991" text-anchor="middle" class="s">Open · review · test · eligible · merge</text>
 <path d="M1160 974 H1215" class="line"/>
 <rect x="1225" y="930" width="240" height="88" rx="12" class="card"/><text x="1345" y="965" text-anchor="middle" class="t">READ BACK</text><text x="1345" y="991" text-anchor="middle" class="s">Append evidence to Mother</text>
 </g>
