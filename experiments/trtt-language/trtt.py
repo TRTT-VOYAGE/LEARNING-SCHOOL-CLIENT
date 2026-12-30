@@ -54,7 +54,7 @@ def parse(source: str, *, require_signature: bool = False) -> list[tuple[str, st
             raise TRTTError("ERROR: TRTT_HMAC_KEY is required to verify this signature")
         expected = hmac.new(
             key.encode("utf-8"),
-            _canonical_payload(lines, signature_index),
+            _canonical_payload(lines, signature_index + 1),
             hashlib.sha256,
         ).hexdigest()
         if not hmac.compare_digest(match.group(1), expected):
