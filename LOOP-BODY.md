@@ -68,7 +68,7 @@ NEXT LOOP ♾️
 8. EXECUTE BOUNDED WORK — অনুমোদিত সীমার মধ্যে নির্দিষ্ট কাজটুকুই করা হয়।
 9. RUN CHECKS — check চালানো হয়; FAIL হলে FIX করে আবার check, PASS হলে পরের ধাপে যাওয়া হয়।
 10. REVIEW REAL GITHUB EVIDENCE — diff, exact head, check result ও GitHub status সরাসরি পড়ে যাচাই করা হয়।
-11. UPDATE MOTHER #682 + APPENDIX — কাজের PR, commit, file, check ও ফলাফলের প্রমাণ কেন্দ্রীয় ledger ও Appendix-এ লেখা হয়।
+11. UPDATE MOTHER #53 + APPENDIX — কাজের PR, commit, file, check ও ফলাফলের প্রমাণ কেন্দ্রীয় ledger ও Appendix-এ লেখা হয়।
 12. UPDATE LOOP STATE — পরবর্তী চক্রের জন্য বর্তমান checkpoint ও প্রয়োজনীয় link সংরক্ষণ করা হয়।
 13. REPORT TO OWNER — কী হয়েছে, কী PASS/FAIL/BLOCKED এবং কী বাকি তা Owner-কে জানানো হয়।
 14. NEXT LOOP ♾️ — বর্তমান finite cycle শেষ হয়; পরবর্তী cycle অনুমোদিত নির্দেশে শুরু হয়।
@@ -93,7 +93,7 @@ HEALTH GATE
 RETURN TO CORE
    │
    ▼
-MOTHER #682 + LOOP-STATE UPDATE
+MOTHER #53 + LOOP-STATE UPDATE
    │
    ▼
 REPORT TO OWNER
