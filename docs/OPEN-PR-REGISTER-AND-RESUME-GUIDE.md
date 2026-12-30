@@ -522,3 +522,20 @@ This correction supersedes the immediately preceding live-inventory statement on
 - No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
 
 **Truth boundary:** #123, #124 and #125 are MERGED; #126 is the only ordinary open PR at this checkpoint; the visual map's five-step correction is under review and is not yet merged.
+
+
+## Append-only correction — 2026-12-30 (DAI-0451-WP01 / PR #126 merged)
+
+- [PR #126 — DAI-0451-WP01: Align system map with five-step PR Staircase](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/126) is **MERGED by DIAMOND KING**.
+- Exact PR head: `850ab4056d212b473dd7e60610075b457f74a632`.
+- Exact-head GitHub Actions run [#52759824104](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/52759824104) completed **SUCCESS**.
+- Technical review was recorded as COMMENT review ID `6560849148`; it was not an APPROVED human review. No required independent human approval was indicated for this documentation-only PR; standing delegated merge and previously verified repository controls applied.
+- Merge commit: `1bf2440545f330a5119da0aeaf7f21bba3062a0d`.
+- Main read-back verified:
+  - `docs/DIAMOND-AI-SYSTEM-MAP.md`, blob `9feb5502a99fc11244f80591f60d01b1a16f43a5`: canonical five-step sequence; no “Six merge gates”.
+  - `assets/diamond-ai-system-map.svg`, blob `8d41efb9a1f57d146b79a1fad0bf16e67f2db76c`: “FIVE STEPS”; no “SIX GATES”.
+  - `LOOP-STATE.md`, blob `831d0727d2528f56308c56dbb231f2b109d9896f`: dated local checkpoint preserved before historical imported CORE snapshot.
+- Fresh GitHub open-PR search after merge returned **Mother #53 only**. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
+
+**Truth boundary:** #126 MERGED; exact-head CI SUCCESS; two map files and both checkpoint files read back from main; no ordinary Child PR remains open; Mother #53 remains protected.
