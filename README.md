@@ -121,23 +121,34 @@ Read the full [Mandatory GitHub Work Cycle](docs/DIAMOND-AI-MANDATORY-WORK-CYCLE
 
 ### Delivery loop
 
-```mermaid
-flowchart TD
-    A[Owner request] --> B[Connect and inspect]
-    B --> C[Plan one bounded task]
-    C --> D[Build on a feature branch]
-    D --> E[Test the exact commit]
-    E --> F{All required gates pass?}
-    F -->|No| G[Repair or record blocker]
-    G --> E
-    F -->|Yes| H[Review and verify]
-    H --> I{Merge permitted?}
-    I -->|Yes| J[Merge eligible PR]
-    I -->|No| K[Owner review / handoff]
-    J --> L[Read back result]
-    K --> L
-    L --> M[Update evidence ledger]
-```
+The complete delivery path is shown below in **ordinary Markdown text**—not only inside a Mermaid code block—so it remains readable in GitHub's file view, mobile browsers and Markdown previews.
+
+<details>
+<summary><strong>Open the Delivery Loop — full step-by-step view</strong></summary>
+
+**OWNER REQUEST → CONNECT & INSPECT → PLAN → BUILD → TEST → REVIEW → MERGE GATE → READ BACK → RECORD**
+
+1. **OWNER REQUEST** — Capture the requested outcome, scope and constraints.
+2. **CONNECT & INSPECT** — Read repository rules, current files, open PRs, dependencies and exact GitHub state.
+3. **PLAN** — Define one bounded task, acceptance criteria, risks and tests.
+4. **BUILD** — Make the smallest useful change on a dedicated feature branch.
+5. **TEST** — Run relevant checks against the exact current commit.
+6. **REVIEW** — Inspect the complete diff, provenance, security, privacy and licensing implications.
+7. **MERGE GATE** — Confirm every required check, independent review, permission and repository protection.
+8. **MERGE** — Merge only when every required gate is verified and satisfied. Otherwise keep the PR open and record the blocker.
+9. **READ BACK** — Fetch the PR, resulting commit and changed files from GitHub; verify the actual outcome.
+10. **PERMANENT RECORD** — Append the exact PR, branch, head SHA, checks, review, merge/read-back evidence or blocker to Mother PR [#53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53).
+
+**WHEN A TEST FAILS:** FIX → TEST AGAIN → REVIEW THE UPDATED DIFF.
+
+**WHEN ANY REQUIRED GATE IS MISSING, PENDING OR UNKNOWN:** DO NOT MERGE → RECORD THE BLOCKER → CONTINUE ONLY WITH SAFE, INDEPENDENT WORK.
+
+**PERMANENT MOTHER RULE:** Mother #53 stays OPEN / DRAFT / UNMERGED. Every Child PR targets `main` independently.
+
+</details>
+
+**Quick view:** Request → Inspect → Plan → Build → Test → Review → Verify merge gates → Merge if eligible → Read back → Record.
+
 
 ## Operating continuity and merge authority
 
