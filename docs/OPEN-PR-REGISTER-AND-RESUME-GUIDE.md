@@ -178,3 +178,13 @@ Future sessions must refresh the queue again. This is a dated evidence snapshot,
 - PR #117's current diff was reviewed: it adds the handoff register and README navigation only; no product runtime, deployment or production configuration changes. This is an AI technical review, not a human approval.
 
 This correction supersedes only the earlier statement that branch protection had no further readable metadata; all historical snapshots remain intact.
+
+
+## Append-only correction — 2026-12-30 (inherited ruleset query)
+
+- The repository rulesets endpoint was re-queried with `includes_parents=true`; GitHub returned an empty list (`[]`). This query includes inherited organization-level rulesets.
+- Combined with the `main` branch metadata (`protected: false`, `protection.enabled: false`), no classic branch-protection rule or repository/inherited ruleset is visible for `main` in the current GitHub reads.
+- The dedicated branch-protection detail endpoint remains inaccessible (403), but its failure is no longer the only evidence. Current branch metadata plus the inherited-ruleset query indicate that no branch protection/ruleset gate is configured for `main` at this time.
+- The PR #117 update at head `733460453a0658eb1d4eb97c6b9547bda650a744` is awaiting its exact-head CI result; do not use the prior head's success as evidence for this new commit.
+
+This correction supersedes the immediately preceding note's statement that inherited organization rulesets could not be read.
