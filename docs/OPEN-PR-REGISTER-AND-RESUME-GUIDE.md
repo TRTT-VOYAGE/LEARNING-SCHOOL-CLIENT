@@ -188,3 +188,21 @@ This correction supersedes only the earlier statement that branch protection had
 - The PR #117 update at head `733460453a0658eb1d4eb97c6b9547bda650a744` is awaiting its exact-head CI result; do not use the prior head's success as evidence for this new commit.
 
 This correction supersedes the immediately preceding note's statement that inherited organization rulesets could not be read.
+
+
+## Append-only PR triage — 2026-12-30 (review gate and superseded work)
+
+### Review / disposition findings
+- #109 is explicitly marked **SUPERSEDED** in its own PR body; its earlier Bridge definition is replaced by #111. Do not merge #109 as canonical. Preserve its history and relationship until an authorized closure decision is made.
+- #99–#106 are proposal-only incident/evidence contracts. Their PR descriptions specify Owner and/or domain-specialist review before acceptance/implementation; the GOV-004 waiver does not waive those specialist gates.
+- #107–#108 and #110–#117 each retain a review gate in their PR body, the Staircase documents, or their stated merge-readiness checklist. Current review API shows no independent APPROVED human review for any of them. COMMENTED review records are not approvals; #112's comments are anchored to an older head and #115's comment is by the PR author account.
+- The mandatory work-cycle document requires all applicable independent human reviews and says an unavailable/unknown review gate blocks merge. AI technical inspection is not represented as a human approval.
+- Consequently, **no Child PR is currently merge-eligible under the repository's own review/eligibility sequence**, even though classic branch protection is disabled and the repository/inherited rulesets query is empty. Do not merge an unreviewed PR or bypass the Staircase.
+
+### Latest register PR evidence
+- PR #117 latest head: `b90da69ed6c4a7d12919cba8334d695f76562731`.
+- Exact-head `Build and Validate Static Site` workflow run #52724971472: **SUCCESS**.
+- The register file was read back from the PR branch after the update; its blob SHA is recorded by the GitHub fetch response.
+- #117 remains OPEN / non-Draft / unmerged pending the required independent review gate. Mother #53 remains OPEN / DRAFT / UNMERGED.
+
+**Disposition:** retain the current Child queue; do not merge until the required independent human review gates are satisfied. #109 is superseded and must not be merged.
