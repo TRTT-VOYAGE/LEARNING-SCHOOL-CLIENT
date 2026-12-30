@@ -111,6 +111,12 @@ See [Live Architecture & Go-Live Requirements](docs/LIVE-ARCHITECTURE.md).
 - **Clear delivery states:** Planned, In Development, Tested and Live are different states.
 - **No artificial growth:** follow-up work and child PRs are created only when a distinct, useful task is justified.
 
+### Mandatory work cycle
+
+All bounded work follows the required sequence: **কথা → পরিকল্পনা → ফাইল → Commit → PR → CI → Review → Merge → Read-back → Permanent Record**. A task is complete only after safe merge, GitHub read-back and an append-only evidence record in Mother PR [#53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53). Pending or unverifiable gates block merge; they are never bypassed.
+
+Read the full [Mandatory GitHub Work Cycle](docs/DIAMOND-AI-MANDATORY-WORK-CYCLE.md).
+
 ### Delivery loop
 
 ```mermaid
