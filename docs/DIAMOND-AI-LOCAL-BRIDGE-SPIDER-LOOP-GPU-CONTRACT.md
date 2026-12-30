@@ -35,12 +35,12 @@ Every ordinary PR climbs these stages in order:
 1. **PR OPEN** — a real bounded PR exists; record repository, work ID, branch, base, PR URL and exact head.
 2. **REVIEW** — inspect the complete diff, scope, correctness, security, privacy, dependency, licence, provenance and repository instructions; record findings and dispositions.
 3. **TEST** — after review, run applicable tests and required CI on the exact current head SHA; record PASS/FAIL, workflow links, test commands and limitations.
-4. **ELIGIBLE FOR OWNER APPROVAL** — allowed only after Stage 2 REVIEW is complete and Stage 3 TEST has PASS evidence on the same current head. Stop and hand over to the Owner.
-5. **OWNER APPROVAL → MERGE** — only the Human Owner may give Stage 5 approval and perform/authorize the merge. The AI must not merge, self-approve, bypass or simulate Owner approval.
+4. **ELIGIBLE FOR DELEGATED MERGE** — allowed only after Stage 2 REVIEW is complete and Stage 3 TEST has PASS evidence on the same current head, with every local merge-authority condition satisfied.
+5. **DELEGATED MERGE → READ-BACK** — DIAMOND KING may merge an eligible non-Mother PR under the Owner's standing delegation for this repository, then verify the merge commit and target-branch contents. No separate per-PR Owner approval is required. The AI must never self-approve or bypass GitHub-enforced controls.
 
 No stage may be skipped. TEST PASS does not replace REVIEW. A changed head invalidates stale review/test evidence. Review FAIL or TEST FAIL returns the PR to correction, then repeat REVIEW and TEST. SKIPPED, QUEUED, CANCELLED, NOT TESTED and NOT VERIFIED are not PASS.
 
-Mother #53 remains permanently OPEN / DRAFT / UNMERGED and is never a child PR base.
+Mother #53 remains permanently OPEN / DRAFT / UNMERGED and is never a child PR base or delegated merge target. The Owner's standing merge delegation applies only to eligible non-Mother PRs in this repository.
 
 ## 4. 🕸️ Spider Web — Mother-centered PR reference network
 
@@ -102,7 +102,7 @@ For each PR, record at minimum:
 - PR-body-to-Mother link verification and Mother-to-PR return-link verification.
 - Staircase stage; review result/findings; exact-head CI/test result and evidence URLs.
 - Blocker, owner/resolution dependency and next action.
-- Owner approval status and merge SHA only if the Owner actually approves and merges.
+- Standing Owner delegation reference and scope; merge actor and merge SHA only when an eligible non-Mother PR is actually merged after all required gates pass.
 - Remaining eligible work count and batch summary.
 
 Keep the ledger append-only. Correct errors by adding a new entry; do not erase prior evidence or overwrite a failure.
@@ -123,7 +123,7 @@ The latest live repository inventory showed Mother #53 OPEN / DRAFT / UNMERGED a
 - It does not authorize edits to CORE, TheRules, or any other repository.
 - It does not claim technical integration, deployment, release, production readiness, automatic fan-out or guaranteed notifications.
 - Do not change runtime code, Android sources, workflows, secrets, databases, customer data or deployment settings under this documentation-only contract.
-- The Human Owner controls product scope and Stage 5. GitHub permissions, branch protections, required reviews/checks, security, privacy, provenance and licensing constraints remain mandatory.
+- The Human Owner controls product scope and may amend or revoke the standing delegation. DIAMOND KING executes Step 5 for eligible non-Mother PRs without per-PR Owner re-approval; GitHub permissions, branch protections, required human reviews/checks, security, privacy, provenance and licensing constraints remain mandatory.
 - Mother #53 remains OPEN / DRAFT / UNMERGED permanently.
 
 ---
