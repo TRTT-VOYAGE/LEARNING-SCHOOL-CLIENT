@@ -1224,3 +1224,21 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **No external side effects:** no scheduler, webhook, queue, live integrations, deployment, release, publication, workflow dispatch, secret/settings change or production activation.
 
 **Next safe discovery:** continue B079 / DAI-3901 with a distinct follow-up only if code inspection identifies a separate useful outcome; do not create count-only PRs. Refresh main, PR inventory, exact-head CI, review and permission evidence before the next cycle.
+
+
+## Append-only local checkpoint — 2026-12-30 (DAI-0451-WP03 / PR #136 merged)
+
+- **PR:** [#136 — Clarify Task Palace, LOOP and Spider Web in system map](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/136) — MERGED.
+- **Identity:** B010 / DAI-0451 / DAI-0451-WP03.
+- **Direct Parent:** DAI-0451-WP01 / PR #126. Permanent ledger: Mother #53.
+- **Branch / final head:** `docs/system-map-task-palace-loop-clarity` / `0539f1af828920005c87afce59b646c5aebc49eb`.
+- **Changed paths:** `docs/DIAMOND-AI-SYSTEM-MAP.md`, `assets/diamond-ai-system-map.svg`.
+- **Exact-head CI:** GitHub Actions run [#52843036877 / #335](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/52843036877), “Build and Validate Static Site” — SUCCESS on the exact final head.
+- **Review:** technical COMMENT #8235165752 on the exact head; not an APPROVED review submission. Submitted review list was empty. GitHub branch metadata reported `main.protected=false`; repository rulesets list was empty; connected repository permission metadata included admin. Branch-protection detail endpoint was inaccessible to the integration; no required human-review control was surfaced by available metadata.
+- **Merge:** squash merged under the standing Owner delegation; merge commit `f506be33a209742b736b14f0b4474139e6e7fbc7`.
+- **Main read-back:** `main` points to the merge commit. Markdown map blob `eb74f0e29d3cda8689d18f4334126c9e9c269354`; SVG map blob `281c09b1b2f1387124f5d5bae2d3134108000f65`. Both were fetched from main and key content verified.
+- **Verified map boundaries:** Task Palace / Task Registry is LOOP-owned; LOOP is the sole Task authority; Spider Web is limited to verified connections and configured communication and does not select/assign Tasks; Bridge shows PR lineage and evidence return; the five-step Staircase remains explicit; compounding target is 1 → 2 → 4 → 8; one batch is capped at 15 independent work packages; capacity values remain ceilings, not completion claims.
+- **Current open-PR inventory:** Mother #53 only. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- **Safety boundary:** no product/runtime code, task automation, workflow, deployment, release, cross-repository action, secret, database, production setting or runtime activation.
+
+**Truth boundary:** PR #136 MERGED; exact-head CI SUCCESS; both map files read back from main; Mother #53 remains protected; no ordinary Child PR remains open at this checkpoint.
