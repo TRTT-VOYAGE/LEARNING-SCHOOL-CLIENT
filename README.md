@@ -1,3 +1,4 @@
+
 🔥🦅👑💎🤖🦅🔥
 
 # TRTT DIAMOND KING AI PLATFORM
