@@ -149,3 +149,21 @@ Future sessions must refresh all PR states and exact-head checks again. This dat
 **Current truth boundary:** GOV-004 is adopted; 19/19 current Child heads have successful CI; 0/19 have an APPROVED review; branch protection remains NOT VERIFIED; Child merge count remains 0/19 in this reconciliation.
 
 Future sessions must refresh the queue again. This is a dated evidence snapshot, not a live guarantee.
+
+
+## Append-only reconciliation update — 2026-12-30 (fresh bounded-cycle refresh)
+
+### Live queue and exact-head checks
+- The live open-PR list returned 20 entries: permanent Mother #53 plus 19 ordinary Child PRs #99–#117. All 19 Child PRs remain OPEN, non-Draft and unmerged; Mother #53 remains OPEN / DRAFT / UNMERGED.
+- Each current Child head SHA was fetched individually and its GitHub check-runs queried. The `Validate and build static site` check completed with conclusion `success` on the exact current head for all 19 Child PRs (#99–#117).
+- The review endpoint returned **0 APPROVED reviews across #99–#117**. PR #112 has two COMMENTED review records anchored to an older head; PR #115 has one COMMENTED review on its current head. COMMENTED is not APPROVED.
+- PR metadata reports `mergeable=true` for the Child queue. This indicates no reported merge conflict; it does not prove that branch protection, required reviews or permissions are satisfied.
+- The PR bodies for #99–#106 describe proposal-only incident/evidence contracts and explicitly call for Owner and/or specialist review before implementation/acceptance. GOV-004 waives only separate per-PR Owner approval; it does not waive these stated domain/security/privacy review gates.
+- Main branch protection remains **NOT VERIFIED**: the API returned 403 `Resource not accessible by integration`. The repository rulesets endpoint returned an empty list; that is not proof that branch protection is absent.
+- No Child PR was merged in this refresh. Merge eligibility is **BLOCKED / NOT VERIFIED** until the applicable protection/review requirements and permissions can be established. No review or protection was bypassed.
+- GOV-004 PR #118 remains MERGED at `baca73eab7d4622d24a98a9d31bbfe4204928d5f`; the adopted waiver does not change GitHub settings.
+- Mother #53 was re-fetched and remains OPEN / DRAFT / UNMERGED.
+
+**Truth boundary for this refresh:** 19/19 exact-current-head CI checks SUCCESS; 0/19 APPROVED reviews; branch protection NOT VERIFIED; 0 Child merges in this refresh. This is a dated snapshot, not a future guarantee.
+
+**Next safe action:** obtain an authorized read of the effective `main` branch protection / organization rules and merge permissions. Do not create a ruleset merely to work around this access limitation. After protection state is verifiable, re-evaluate each Child independently; #99–#106 additionally need their declared domain/specialist review.
