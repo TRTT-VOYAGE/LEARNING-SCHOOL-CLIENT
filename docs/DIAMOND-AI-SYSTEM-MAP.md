@@ -1,10 +1,10 @@
 # DIAMOND AI — Visual System Map
 
-> Canonical visual overview of the platform's planning hierarchy, delivery engine, PR lineage and evidence loop. This is a design map, not a claim that every planned product or integration is deployed.
+> Canonical visual overview of the platform's product layers, Task authority, communication graph, PR lineage, delivery gates and evidence loop. This is a design map, not a claim that every planned product, integration or automation is deployed.
 
 ![DIAMOND AI system map](../assets/diamond-ai-system-map.svg)
 
-## 1. Platform and planning hierarchy
+## 1. Platform and authority hierarchy
 
 ```mermaid
 flowchart TB
@@ -13,7 +13,8 @@ flowchart TB
     OWNER --> PLATFORM
 
     PLATFORM --> EXP["Product & Experience"]
-    PLATFORM --> OPS["Governed Operations Engine"]
+    PLATFORM --> LOOP["LOOP — sole Task authority"]
+    PLATFORM --> WEB["Spider Web — connections & communication"]
     PLATFORM --> EVID["GitHub Evidence & Audit"]
 
     EXP --> LEARN["Learning School"]
@@ -21,59 +22,80 @@ flowchart TB
     EXP --> BIZ["CRM · ERP · EPM"]
     EXP --> AI["AI Assistants & Workflow Automation"]
 
-    OPS --> BATCH["100 Batches · B001–B100"]
-    BATCH --> FEATURE["5,000 Feature Slots · 50 per batch"]
-    FEATURE --> WP["Up to 100,000 Work-Package Slots · up to 20 per feature"]
-    OPS --> TRIGGER["1,000,000 logical trigger IDs
-separate namespace; bounded Owner-invoked sessions"]
+    PALACE["Task Palace / Task Registry"]
+    PALACE <--> LOOP
+    LOOP --> INTAKE["Intake · validate · prioritize · select · assign"]
+    LOOP --> EXEC["Track · test · evaluate · repair / retest"]
+    WEB --> ROUTE["Verified graph and configured communication routes"]
+    ROUTE -. "status / evidence only" .-> LOOP
 
-    EVID --> MOTHER["Permanent Mother PR #53
-OPEN · DRAFT · UNMERGED"]
+    LOOP --> BRIDGE["Bridge — Parent / Child lineage + evidence return"]
+    BRIDGE --> MOTHER["Permanent Mother PR #53"]
     MOTHER --> CHILD["Independent Child PRs"]
     CHILD --> GRAND["Grandchild PRs"]
-    CHILD --> BRIDGE["Bridge: PR ↔ Mother evidence"]
-    GRAND --> BRIDGE
+    CHILD --> STAIR["Five-step PR Staircase"]
+    GRAND --> STAIR
+    STAIR --> EVID
 ```
 
-## 2. One bounded execution cycle
+### Responsibility boundaries
+
+- **Task Palace / Task Registry:** the central registry of supplied work items. It is owned and governed by LOOP; it is not a second task authority.
+- **LOOP:** the only control point for Task intake, validation, prioritization, selection, assignment, progress, testing, evaluation, repair/retest and completion decisions. Workers do not self-assign.
+- **Spider Web:** maintains verified relationships among workers, components, work packages, PRs, checks and evidence. It carries messages/events only through configured, authenticated and tested routes. It never selects, ranks, prioritizes or assigns Tasks.
+- **Bridge:** records the Parent → Child → Grandchild work lineage and the reciprocal PR ↔ Mother #53 evidence-return path. Links alone do not prove runtime integration or automatic communication.
+- **Staircase:** controls each PR's ordered review, test, eligibility, merge and read-back progression.
+
+## 2. One finite Owner-invoked LOOP cycle
 
 ```mermaid
-flowchart LR
-    A["Read & reconcile"] --> B["Discover real work"]
-    B --> C["Prioritize & decompose"]
-    C --> D["Build one coherent change"]
-    D --> E["Test exact head"]
-    E --> F["Review & verify gates"]
-    F --> G{"Merge eligible?"}
-    G -->|Yes, delegated and permitted| H["Merge"]
-    G -->|No| I["Repair / block / hand off"]
-    H --> J["Read back"]
-    I --> J
-    J --> K["Append evidence to Mother #53"]
-    K --> A
+flowchart TB
+    A["1. READ & RECONCILE"] --> B["2. VALIDATE supplied Tasks"]
+    B --> C["3. SELECT & PRIORITIZE inside LOOP"]
+    C --> D["4. ASSIGN by capability, availability & permission"]
+    D --> E["5. EXECUTE & REPORT bounded work"]
+    E --> F["6. TEST & EVALUATE exact-head evidence"]
+    F --> G["7. MERGE GATE & RECORD"]
+    G --> H["8. RESELECT later or WAIT"]
+    H -->|"next Owner-invoked cycle"| A
+    H -->|"no valid Task"| I["WAITING_FOR_OWNER_TASKS — stop dispatch"]
 ```
+
+Spider Web may carry status and evidence between workers/components and LOOP only through configured, authenticated and tested routes. The graph itself is not a messaging service. Each Owner signal starts one finite cycle; no background or infinite execution is implied.
 
 ## 3. Five-step PR Staircase
 
-The canonical per-PR progression is the same five-step sequence defined in [Bridge–Staircase Governance](BRIDGE-STAIRCASE-GOVERNANCE.md) and the [PR Merge Authority & Evidence Ledger](PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md):
+Every ordinary Child/Grandchild PR follows the same ordered gates:
 
-1. **PR OPEN** — record the stable work ID, bounded scope, Parent/dependency links, branch, base and exact head SHA.
-2. **REVIEW** — inspect the complete diff, correctness, security, privacy, provenance and licensing; record findings against the reviewed SHA and satisfy required independent human reviews.
+1. **PR OPEN** — record stable work ID, bounded scope, Parent/dependency links, branch, base and exact head SHA.
+2. **REVIEW** — inspect the complete diff, correctness, security, privacy, dependency, provenance and licence; record findings against the reviewed SHA.
 3. **TEST** — run required CI and relevant tests against the exact current head SHA.
-4. **ELIGIBLE FOR DELEGATED MERGE** — only after Steps 1–3 pass in order and all required reviews, checks, protections, permissions, dependencies and safety gates are satisfied.
-5. **DELEGATED MERGE → READ-BACK** — merge only an eligible non-Mother PR under the standing Owner delegation, then verify the merge commit and target-branch files and append evidence to Mother #53.
+4. **ELIGIBLE FOR DELEGATED MERGE** — only after Steps 1–3 pass in order and all required reviews, checks, permissions and safety gates are satisfied.
+5. **DELEGATED MERGE → READ-BACK** — merge only an eligible non-Mother PR under the standing Owner delegation, then verify the merge commit and target-branch contents.
 
-A green check, open PR or mergeable flag alone never establishes eligibility. Mother #53 remains OPEN / DRAFT / UNMERGED and is never merged by DIAMOND KING.
+A green check, open PR or mergeable flag alone never establishes eligibility. Never self-approve or bypass a required control. Mother #53 remains OPEN / DRAFT / UNMERGED and is never merged.
 
-## 4. Compounding PR growth
+## 4. Compounding work and bounded batches
 
-Candidate wave envelope: **1 → 2 → 4 → 16 → 36 → 64 → adaptive**.
+- Compounding target: **1 → 2 → 4 → 8 → ...**, only when completed work reveals genuinely distinct follow-up work packages.
+- One Owner-invoked batch may contain **up to 15 independent work packages**. This is a ceiling, not a quota.
+- Stop creating descendants when the verified actionable backlog is exhausted. Do not invent, duplicate, split or open count-only PRs.
+- Every work package needs its own stable Batch ID, Feature ID and Work-package ID, outcome, acceptance criteria, dependencies, bounded diff and test plan.
 
-These are ceilings for planning, not quotas. A wave grows only when distinct useful tasks, CI throughput, review capacity, dependency state and safety gates support it. No empty, duplicate or count-only PRs.
+## 5. Canonical planning capacity — ceilings, not completion claims
 
-## 5. Truth boundaries
+- **100 batches** — B001–B100.
+- **5,000 feature slots** — 50 per batch.
+- **Up to 100,000 work-package slots** — up to 20 per feature.
+- **1,000,000 logical trigger IDs** — a separate namespace, not a count of executed triggers or completed work.
 
-- The batch, feature, work-package and trigger figures are planning capacities, not completed-work counts.
+These are planning capacities, not completed-work counts or PR quotas. The 15-work-package batch ceiling remains the active bounded execution rule.
+
+## 6. Truth boundaries
+
+- Task selection and evaluation belong to LOOP alone; Spider Web is connection/communication infrastructure only.
+- Bridge links and graph edges do not prove Git ancestry, runtime integration or successful message delivery.
+- Automatic communication is VERIFIED only after event source, routing, authentication/permissions, recipient mapping, delivery/acknowledgement and failure handling pass an end-to-end test. Otherwise it is DESIGN-ONLY / NOT YET AUTOMATED.
 - A built Pages artifact is not a deployed public website.
 - Mother PR #53 is a permanent evidence ledger and must remain OPEN / DRAFT / UNMERGED.
 - This repository map does not authorize writes to other repositories.
@@ -81,6 +103,9 @@ These are ceilings for planning, not quotas. A wave grows only when distinct use
 
 ## Source and change history
 
+- Operating definitions: [Local Bridge, Spider Web, LOOP, GPU Batch & Compounding Contract](DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md).
+- PR progression: [Bridge–Staircase Governance](BRIDGE-STAIRCASE-GOVERNANCE.md).
+- Merge authority: [PR Merge Authority & Evidence Ledger](PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md).
 - Mermaid source: this Markdown file.
 - Rendered vector visual: [`assets/diamond-ai-system-map.svg`](../assets/diamond-ai-system-map.svg).
 - Changes to this map are reviewed and preserved through Git commits and pull requests.
