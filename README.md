@@ -218,6 +218,177 @@ Keep the README readable. Put detailed contracts in focused documents under `doc
 
 **Stop condition:** if expected behavior, scope or acceptance criteria cannot be understood before coding, clarify the README/specification first. Do not code against an unspoken assumption.
 
+
+## 👑 The King's Visual Identity — Official Poster Brief
+
+> BISMILLAH FIRST. TRUTH ALWAYS. ORIGINALITY ALWAYS.
+
+**Status:** Prompt approved (9.8/10). Poster not yet generated.  
+Prompt rating and poster rating are separate tests.
+
+### Title Hierarchy
+
+1. **BISMILLAH FIRST** — very top.
+2. **TRTT VOYAGE** — main title, large royal typography; never small secondary text.
+3. **Royal emblem** — crowned falcon, blue diamond, two AI head profiles and ring of fire.
+4. **Main quotation** with correct attribution and source.
+5. **INSPIRATION, NOT AFFILIATION.**
+6. **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+### Source and Honesty
+
+Quotation: Tom Preston-Werner, Co-founder of GitHub, *"Readme Driven Development"*, 23 August 2010, San Francisco.  
+Source: https://tom.preston-werner.com/2010/08/23/readme-driven-development.html
+
+**INSPIRATION, NOT AFFILIATION.** No affiliation, endorsement or partnership with GitHub or Tom Preston-Werner is claimed.
+
+<details>
+<summary>Final Meta AI Prompt (approved, ready to generate)</summary>
+
+# TRTT VOYAGE — ORIGINAL MASTER MANIFESTO POSTER
+
+Create a premium, majestic, cinematic and completely original brand manifesto poster.
+
+## 1. TOP AND MAIN TITLE — STRICT HIERARCHY
+
+At the very top, display:
+
+**BISMILLAH FIRST**
+
+Immediately underneath, display the main title in large, prominent, royal typography:
+
+# TRTT VOYAGE
+
+TRTT VOYAGE must be unmistakably visible and must never be treated as small secondary text.
+
+## 2. MAIN ROYAL EMBLEM
+
+Create an original, symmetrical royal emblem featuring:
+
+- A majestic crowned falcon at the center.
+- A brilliant blue diamond beneath the falcon.
+- Two symmetrical futuristic AI head profiles on either side.
+- A refined circular ring of fire surrounding the emblem.
+- Royal gold, midnight blue, diamond blue and controlled fire accents.
+- Premium craftsmanship, dramatic lighting and balanced composition.
+
+Make the emblem the primary visual centerpiece.
+
+Do not copy any existing company's logo, mascot or trademark.
+
+## 3. MAIN QUOTATION
+
+Display this exact quotation prominently:
+
+"Write your Readme first. First. As in, before you write any code or tests or behaviors or stories or ANYTHING."
+
+Attribution:
+
+— Tom Preston-Werner  
+Co-founder of GitHub  
+"Readme Driven Development"  
+23 August 2010, San Francisco
+
+Display the original source URL separately, in a small but readable font, on one single line:
+
+tom.preston-werner.com/2010/08/23/readme-driven-development.html
+
+Below the main quotation, display:
+
+"A perfect implementation of the wrong specification is worthless."
+
+## 4. ORIGINALITY AND HONESTY
+
+Display this exact statement:
+
+**INSPIRATION, NOT AFFILIATION.**
+
+The quotation belongs to its original author. TRTT VOYAGE is inspired by the README-first principle. It does not claim affiliation, endorsement or partnership with GitHub or Tom Preston-Werner.
+
+## 5. OUR DECLARATION
+
+Display these exact statements:
+
+"TRTT VOYAGE follows this principle at kingdom scale."
+
+"Map the battlefield first, then fight."
+
+**README FIRST. CODE SECOND. EVIDENCE ALWAYS.**
+
+## 6. OUR TEAM PRINCIPLE
+
+Display this exact statement near the bottom:
+
+**HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+This is the central team identity of TRTT VOYAGE.
+
+## 7. KINGDOM BACKGROUND
+
+Create a subtle, original fantasy-inspired living digital kingdom in the background:
+
+- A distant royal castle.
+- Connected lands and settlements.
+- Bridges representing connections.
+- Stairways representing progress.
+- A delicate spider web representing communication.
+- A subtle circular motif representing the continuous working cycle.
+
+**Kingdom background must stay faint, behind the text.**
+
+The background must never compete with the main emblem, title or quotations. Keep all background architecture atmospheric and secondary.
+
+## 8. TEXT RENDERING — CRITICAL INSTRUCTION
+
+**Explanation text is for understanding only. Do not render it. Render only the exact quoted text and explicitly requested attribution, title, source URL and labels.**
+
+Do not print section headings, design instructions, explanatory paragraphs or any extra text from this prompt.
+
+Preserve exact spelling, capitalization, punctuation and attribution.
+
+Do not invent additional slogans.
+
+## 9. COMPOSITION AND FINISH
+
+- Portrait poster, 4:5 aspect ratio.
+- Premium editorial and cinematic design.
+- Strong visual hierarchy.
+- TRTT VOYAGE must be a major title.
+- BISMILLAH FIRST must be at the top.
+- Main emblem must be visually dominant.
+- Clear, elegant and readable typography.
+- Keep the long source URL small, separate and on one line.
+- Use generous spacing.
+- Avoid clutter and unnecessary decorative symbols.
+- No emoji row at the bottom.
+- No distorted letters or incorrect words.
+
+## 10. FINAL CREATIVE DIRECTION
+
+Create an original founding declaration for a royal digital kingdom.
+
+The result should feel timeless, dignified, memorable and unmistakably TRTT VOYAGE.
+
+Communicate honesty, originality, human leadership, AI collaboration and evidence-based work through the design itself.
+
+Do not imitate another brand's identity.
+
+**Create the final poster with exceptional attention to typography, visual balance and originality.**
+
+</details>
+
+### Poster Verification Checklist
+
+- [ ] All text exact: spelling, capitalization and punctuation.
+- [ ] BISMILLAH FIRST at the top; TRTT VOYAGE is the large main title below.
+- [ ] Emblem is original, with no copied logo or mascot.
+- [ ] Attribution and source URL are correct; URL is on one line.
+- [ ] INSPIRATION, NOT AFFILIATION. is present.
+- [ ] No emoji row, extra slogans or explanation text.
+- [ ] Kingdom background is faint and behind the text.
+- [ ] Compare against the previous poster's 9.2/10 rating.
+- [ ] Rate the generated poster separately from the prompt; do not claim a poster score before the image is generated and inspected.
+
 ## Engineering principles
 
 - **README first:** map the goal, scope, behavior, architecture, acceptance criteria and test plan before implementation.
