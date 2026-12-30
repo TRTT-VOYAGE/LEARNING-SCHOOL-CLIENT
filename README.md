@@ -377,6 +377,10 @@ Do not imitate another brand's identity.
 
 </details>
 
+### Strict Exclusion Rule
+
+Render only the exact content explicitly authorized in the Final Master Prompt. Do not include phone status, battery, time, network speed, language statistics, system maps, build sequences, planning capacity, dashboards, screenshot elements, extra banners, headings, slogans, labels or sections.
+
 ### Poster Verification Checklist
 
 - [ ] All text exact: spelling, capitalization and punctuation.
