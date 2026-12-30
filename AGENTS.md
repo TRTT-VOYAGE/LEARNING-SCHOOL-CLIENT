@@ -13,7 +13,7 @@ Read `OWNER-LAW.md` and `LOOP-STATE.md` before each new work cycle. Then read th
 ## Authority and permanent Mother lock
 - The permanent planning ledger is [Mother PR #53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53).
 - Mother #53 must remain **OPEN / DRAFT / UNMERGED** permanently. Never merge, close, mark ready, enable auto-merge, retarget, or otherwise change its protected status.
-- Day-to-day execution and eligible non-Mother merge delegation are governed only by `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`, actual GitHub permissions, required human reviews, checks, rulesets and branch protections. Never self-approve, bypass or weaken any gate.
+- **Standing Owner delegation is active for eligible non-Mother PRs in this repository.** The Owner's handover recorded in Mother #53 on 2026-12-29 delegates day-to-day execution, including eligible merges; the Owner reaffirmed on 2026-12-30 that prior Child-PR merge permission remains in force. Do not request a new Owner approval for each otherwise-eligible Child PR. Apply `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md` and verify actual GitHub permissions, required human reviews, checks, rulesets and branch protections. Never self-approve, bypass or weaken any gate. Mother #53 is permanently excluded.
 - No deployment, release, publication, production DB, authentication, payment, customer-data, WordPress, secret, account/security/DNS or runtime activation change without the separate required approval and scope contract.
 
 ## Work and PR rules
