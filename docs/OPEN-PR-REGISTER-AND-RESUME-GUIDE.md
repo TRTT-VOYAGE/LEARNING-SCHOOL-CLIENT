@@ -413,3 +413,51 @@ All 18 ordinary open PR heads were individually fetched from the live open-PR li
 ## Append-only correction — 2026-12-30 (exact-head check ID in latest table)
 
 The latest live-reconciliation table above contains a transcription error in the #99 row. The correct exact-head check-run ID for PR #99 is **162993364665** (SUCCESS). Check-run **163002939388** belongs to PR #106 (SUCCESS). All other rows in that table remain as recorded. This correction supersedes only the #99 check-run ID entry; it does not change the 18/18 SUCCESS result.
+
+
+## Append-only live reconciliation — 2026-12-30 (latest merge wave)
+
+### Live PR disposition
+The live GitHub list now contains only Mother #53 and two ordinary open PRs (#112 and #115). Earlier snapshots remain historical.
+
+| PR | Current state | Merge commit / exact note |
+|---:|---|---|
+| #99 | MERGED | f769195a8633ea1d5ceb7fdaf4a83cc962b79191 |
+| #100 | MERGED | 11d31112ec19cd3951a059a45a89499439336dc1 |
+| #101 | MERGED | 41187033800375912be5aa31f1cc3113e33f2e40 |
+| #102 | MERGED | b27138b8729c6be9de7a6913ae9d5b64ca2b7cdb |
+| #103 | MERGED | fd1075e0143c0c4de8653d9285434ace0c9f07a0 |
+| #104 | MERGED | 5b159b8bdaeacf105a3c9b6efc064f00d9b5892a |
+| #105 | MERGED | f2a0441c44b034829b1bb26bb1b9cc8b4975718a |
+| #106 | MERGED | d8a9a6649f5dfebc4e98d773f654a1a1804434c7 |
+| #107 | MERGED | de481c75c307a4ae5a193edd17c5f4515447dd16 |
+| #108 | MERGED | 374d63d374015a5c1380f0a27ccc7117e2b03c99 |
+| #109 | CLOSED / UNMERGED / SUPERSEDED | Replaced by canonical local Bridge PR #111; history retained |
+| #110 | MERGED | 5acf86475a9f136a4d283f6d044a56cb74c67d24 |
+| #111 | MERGED | 65897935447caec8dffb7e44f43a5ca94f06c0c9 |
+| #112 | OPEN / BLOCKED — DIRTY | Head 4ceb4cfe0e3aa8ec6932705cc0bc276eedf65b0a; check 163105063232 SUCCESS; mergeable=false. Three COMMENTED reviews, no APPROVED. Needs conflict resolution and renewed review/test. |
+| #113 | MERGED | 51b297ed22532c9e52fdb92b035a4b2247dc9a34 |
+| #114 | MERGED | 9cf051d874d89ce7a2bdb7566340082f5ea5d0e9 |
+| #115 | OPEN / BLOCKED — DIRTY | Head 91aff55f6d8c1858cc2784ba50f504016eff5df7; check 163124645700 SUCCESS; mergeable=false. One COMMENTED review, no APPROVED. Needs conflict resolution and renewed review/test. |
+| #116 | MERGED | feb3ab2c77ff9f087d4141fbca3cbbf405e6dcc4 |
+| #117 | MERGED | e21257d30bccbf1c32308b8a528ce9be32cac5d9 |
+| #118 | MERGED | baca73eab7d4622d24a98a9d31bbfe4204928d5f |
+| #119 | MERGED | cc895161b6457f6ed407931aa80d8bbb48d992f3 |
+
+### Exact live controls and evidence
+- Current main SHA at this snapshot: 9cf051d874d89ce7a2bdb7566340082f5ea5d0e9.
+- Open inventory: 3 total — Mother #53 plus Child #112 and #115.
+- #112 and #115 each have exact-current-head Build and Validate Static Site SUCCESS, but both are merge-conflicted (DIRTY). COMMENTED review records are not approvals. Neither is eligible until conflicts are resolved and the new exact head is reviewed and tested.
+- main branch protection metadata: protected=false, required status checks off; inherited rulesets query empty. These facts do not waive project review or safety gates.
+- Mother #53: OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786.
+
+### Recent evidence
+- GOV-002 #107 merged and read back; Mother evidence [#8221602027](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53#issuecomment-8221602027).
+- MEM-001 #117 merged and read back; Mother evidence [#8221504055](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53#issuecomment-8221504055).
+- GOV-003 #116 merged and read back; Mother evidence [#8221709619](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53#issuecomment-8221709619).
+- This register records verified GitHub dispositions; it does not claim DIAMOND KING performed merges initiated by the Owner. Consult GitHub merged_by for actor attribution.
+
+### Next work
+Resolve #112 and #115 merge conflicts on safe branches or by safe branch updates, then re-inspect complete diffs and rerun exact-head CI. Inspect #112's workflow and build script for path safety, untrusted input handling, generated-artifact scope and absence of deployment side effects. Do not deploy or publish.
+
+**Truth boundary:** 3 open PRs total; two Child PRs remain; both CI checks pass but merge conflicts remain; Mother #53 remains OPEN / DRAFT / UNMERGED.
