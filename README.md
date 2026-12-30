@@ -297,7 +297,7 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
 | [Compounding Execution Engine](docs/DIAMOND-AI-COMPOUNDING-EXECUTION-ENGINE.md) | Owner-triggered 1→2→4→16→36→64 wave design, Bridge, Staircase, Road, Spider Web and Loop |
 | [GitHub Pages 30-Day Build Roadmap](docs/GITHUB-PAGES-30-DAY-BUILD-ROADMAP.md) | Static build, Pages artifact, deployment gates and one-month delivery plan |
-| [Local Bridge, Spider Web, LOOP & GPU Batch Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) | Mother #53 two-way PR Bridge, Parent/Child/Grandchild web, five-stage Staircase, finite LOOP and interleaved batches |
+| [Local Bridge, Spider Web, LOOP & GPU Batch Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) | LOOP-owned Task Registry/selection; Spider Web connections and configured communications only; Bridge, Staircase and evidence rules |
 | [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md) | Batch, feature and work-package capacity rules |
 | [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) | PR lifecycle, merge gates and audit evidence |
 | [Licensing Policy](docs/LICENSING-POLICY.md) | Proposed rights direction, third-party exclusions and legal release gates |
