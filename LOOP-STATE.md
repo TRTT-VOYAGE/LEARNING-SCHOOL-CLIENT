@@ -111,7 +111,19 @@ This entry supersedes the imported main/PR snapshot in Sections 1B and 2 for cur
 - The bug/feature boundary is local demo only: no external messages, payments, APIs, queues or production actions.
 - Historical source LOOP-STATE content below remains preserved as imported provenance and is not current DIAMOND AI state.
 
-**Current truth boundary:** #128 is OPEN / pending final exact-head validation; Mother #53 remains OPEN / DRAFT / UNMERGED.
+**Current truth boundary at this checkpoint:** #128 is OPEN / pending final exact-head validation; Mother #53 remains OPEN / DRAFT / UNMERGED. This state is superseded by the append-only post-merge checkpoint below.
+
+## 8. Append-only local checkpoint — 2026-12-30 (DAI-3901-WP01 merged)
+
+- PR #128 is MERGED at `051a1dfea0acb5330735fc73e175defa90f63b29`; final PR head `08c4a96a14f5c2e4814d089c45bff8bbfb87cff3`; exact-head CI run #52760508390 SUCCESS.
+- Technical review #6560903591 was COMMENTED, not an APPROVED human review.
+- Main read-back verified engine `468b55bad2301c4e38078b6aaee0e87c14ad7cb1`, Studio `3af80683f0177c53e353ac608381900956c2fa26`, tests `4cb59b47ed7aac04227f07059b13fe50db909fcb`, and Workflow Studio docs `ffea503b5bfb130a4634e0282685a9d9741dd75a`.
+- Priority condition now compares the configured Low/Normal/High value; legacy workflows without a saved value default to High. All workflow actions remain simulated.
+- Fresh open-PR search returned Mother #53 only. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- Main merge tip at this checkpoint: `051a1dfea0acb5330735fc73e175defa90f63b29`.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation occurred.
+
+**Current truth boundary:** no ordinary Child PR remains open; Mother #53 remains the permanent protected ledger.
 
 ---
 
