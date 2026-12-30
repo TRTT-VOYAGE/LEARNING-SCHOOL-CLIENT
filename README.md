@@ -164,6 +164,21 @@ The long-range planning framework uses three separate capacity dimensions:
 
 These figures describe **planning capacity only**. They are not counts of completed features, executed triggers, open PRs, merged changes, customers or production workloads. No conversion ratio between triggers, features, work packages and PRs is claimed.
 
+### Capacity hierarchy at a glance
+
+```text
+100 batches (B001–B100)
+  × 50 feature slots per batch
+  = 5,000 feature slots
+  × up to 20 work-package slots per specified feature
+  = up to 100,000 work-package slots
+
+Separate: 1,000,000 planned logical trigger IDs
+(for bounded, Owner-invoked sessions; not a deliverable count)
+```
+
+The “20” is **per feature**, not per work package. The one-million trigger namespace is independent of the feature/work-package arithmetic. These are planning ceilings, not required quotas or completed-work claims. See [100K Work-Package Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md).
+
 See [100K Work-Package Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md).
 
 ## Technology
