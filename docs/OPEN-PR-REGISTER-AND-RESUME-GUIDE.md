@@ -503,3 +503,22 @@ This correction supersedes the immediately preceding live-inventory statement on
 - No GitHub Pages deployment, release, publication, workflow dispatch, settings/secrets change or production activation was performed.
 
 **Truth boundary:** #112 and #122 are merged; both exact-head CI runs succeeded; both changes were read back from main; no ordinary Child PR remains open; Mother #53 remains OPEN / DRAFT / UNMERGED.
+
+
+## Append-only reconciliation — 2026-12-30 (PRs #123–#125 and DAI-0451-WP01)
+
+### Additional merged PRs and attribution boundary
+- [#123 — MEM-004: Reconcile ORCH-001 merges and current PR inventory](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/123) is **MERGED** at `64509fa8f8ea63dbdbf8f3644e22e8c161f20772`; exact-head CI run #52758015655 completed SUCCESS.
+- [#124](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/124) is MERGED at `4eb6a7da074cf4293d8850ce3331e7049f854691`. Its base was `docs/system-design-primer-review` and head was `main` (a sync direction into that review branch).
+- [#125](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/125) is MERGED at `7c5280a6c5ae93b4b17b895ba3f9cd523da24a4d`, base `main`, head `docs/system-design-primer-review`; GitHub reported **0 changed files** for #125. Do not interpret #124's 82-file branch-sync diff as 82 new changes delivered to main by #125.
+- GitHub's latest commit read-back at this reconciliation: `d7c5aa75691414bc6a1ce9bf6913a7c0cbbcd11f` (“Add emoji decoration to README header”).
+
+### DAI-0451-WP01 — system-map governance correction
+- [#126 — Align system map with five-step PR Staircase](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/126) is OPEN, non-Draft, targeting `main`.
+- **Batch:** B010; **Feature:** DAI-0451; **Work package:** DAI-0451-WP01.
+- The previous Markdown/SVG system map incorrectly described “Six merge gates” while the controlling Bridge–Staircase and Merge Authority documents define five ordered steps.
+- The PR updates only `docs/DIAMOND-AI-SYSTEM-MAP.md` and `assets/diamond-ai-system-map.svg`; its current exact head is recorded in the PR and must be re-fetched after any update.
+- The open inventory at the start of this work was Mother #53 plus Child #126. Mother #53 remains OPEN / DRAFT / UNMERGED.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation.
+
+**Truth boundary:** #123, #124 and #125 are MERGED; #126 is the only ordinary open PR at this checkpoint; the visual map's five-step correction is under review and is not yet merged.
