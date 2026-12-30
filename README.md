@@ -39,6 +39,46 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 **What “LIVE” means here:** the public project workspace, source repository and documented development activity are available for inspection. It does **not** mean that every planned product module is deployed, production-ready, or accepting real users or payments.
 
+## Live system audit & rating — evidence snapshot
+
+**Audit date:** 2026-12-30  
+**Scope:** the complete repository and product system described by this README, assessed as a real operating system—not awarded demo credit for planned capabilities.  
+**Evidence boundary:** public GitHub repository files, governance documents, the current README feature branch, and GitHub Actions evidence available at audit time. This is a point-in-time human-readable assessment, not an automatically refreshing monitoring dashboard.
+
+### Overall ratings
+
+| Rating subject | Score | Evidence-based judgement |
+|---|---:|---|
+| README and documentation quality | **8.2 / 10** | Broad coverage, clear status distinctions, navigation, operating rules and architecture. Some sections are long and overlapping; the documentation set still needs a single current operational dashboard and periodic cross-document reconciliation. |
+| Governance and change control | **8.5 / 10** | Owner authority, repository scope, Mother #53 lock, independent Child PRs, exact-head evidence and merge gates are explicitly documented. Actual GitHub enforcement and reviewer availability remain separate requirements. |
+| Architecture and responsibility boundaries | **8.0 / 10** | LOOP, Spider Web, Bridge, Roads, workers and Merge Gate have defined responsibilities. Several components remain documented designs rather than deployed services. |
+| Delivery engineering and CI evidence | **7.0 / 10** | GitHub Actions static-site build has a successful run on the audited README branch head. This proves that workflow's build/validation result only; it does not prove every product, Android or runtime path. |
+| GitOps orchestration operating live | **3.0 / 10** | The resumable, dependency-aware, non-blocking PR operating model is documented. Always-on event listeners, durable queue/workers, webhook delivery, retry/dead-letter handling and end-to-end automation are not yet evidenced as deployed. |
+| Product production readiness | **2.5 / 10** | The browser experience is a prototype. Production backend, authentication, database, payments and verified production deployment are not connected/evidenced. Android release readiness is not established by this audit. |
+| Security and privacy readiness for real users | **3.0 / 10** | The README correctly lists required controls, but production identity, authorization, tenant isolation, protected exam data, payment security and operational privacy controls are not demonstrated as live. |
+
+<text>**README quality: 8.2 / 10** — a strong and unusually explicit project/engineering README, with remaining work in concision, freshness and evidence linkage.</text>
+
+<text>**Actual platform live maturity: 3.8 / 10** — the repository, documentation and a successful static-site CI path are real; the full product and continuous orchestration system are not yet production-live.</text>
+
+These are two different scores by design. A strong README cannot raise the runtime readiness score, and a successful static build cannot be presented as production deployment.
+
+### What was verified for this snapshot
+
+- README fetched from the feature branch at blob SHA `2f9763baa82bb34cc1889150b7417e3de22311ea` before this scorecard was added.
+- GitHub Actions workflow **Build and Validate Static Site**, run **#315 / 52798786850**, completed with conclusion **SUCCESS** for the then-current README branch head `ff1aa7270c3fac2cb1fb00acc24ed42fee5d1d3b`. A new README commit requires its own exact-head CI result.
+- PR #132 was **OPEN / DRAFT / UNMERGED** at audit time. Its visible review submission was **COMMENTED**, not an independent approval. The PR branch is not the default `main` branch until merged.
+- Repository governance files `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md`, `LOOP-BODY.md`, the mandatory work-cycle guide, merge-authority ledger and live-architecture guide were present on `main` when checked.
+- The repository's own status table says production backend/authentication/database are not connected, WordPress/WooCommerce are planned, payments/customer accounts are not live, and GitHub Pages deployment is not verified.
+
+### Rating rules and next gates
+
+- **10/10** means implemented, independently verifiable, current, tested and operating within its stated scope—not merely described.
+- **PASS** applies only to the exact artifact and commit actually tested. **PLANNED**, **DESIGNED**, **NOT VERIFIED**, **NOT LIVE** and **NOT TESTED** receive no live-operation credit.
+- Raise the orchestration score only after event ingestion, authenticated routing, concurrency limits, durable state, retry/failure handling, exact-head CI reconciliation and end-to-end tests are deployed and evidenced.
+- Raise product readiness only after backend, authentication/authorization, database, payment boundaries (if enabled), security/privacy controls, production deployment and real operational monitoring are independently verified.
+- Re-score after material changes and record the audit date, exact commit, evidence and unresolved blockers. Do not silently carry forward an old score as a current live result.
+
 ## What is DIAMOND KING AI?
 
 TRTT DIAMOND KING AI is an independent product initiative led by **Abu Taher, Human Owner and Founder of TRTT VOYAGE**. Its first visible product direction is **Learning School**: a Bangla-first student learning experience with a companion administration interface.
