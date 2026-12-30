@@ -207,6 +207,7 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Contributor Guide](CONTRIBUTING.md) | Contribution, source and provenance requirements |
 | [Workflow Studio](docs/WORKFLOW-STUDIO.md) | Workflow prototype and design notes |
 | [Workspace Governance](docs/WORKSPACE-GOVERNANCE.md) | Workspace operating boundaries |
+| [Glossary & Document Structure](docs/GLOSSARY-AND-DOCUMENT-STRUCTURE.md) | Shared terminology, including Appendix (পরিশিষ্ট), and guidance for supplementary documentation |
 
 ## Repository map
 
