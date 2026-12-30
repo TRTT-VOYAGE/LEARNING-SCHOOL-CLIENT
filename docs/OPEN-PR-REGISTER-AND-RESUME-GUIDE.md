@@ -126,3 +126,26 @@ When the Owner says **PROMOTE**, **CONTINUE**, or supplies a new trigger:
 **Truth boundary:** 19/19 observed CI runs succeeded; 0/19 had an APPROVED review in the queried review records. Merge completion remains 0/19 for this reconciliation; no policy gate was bypassed.
 
 Future sessions must refresh all PR states and exact-head checks again. This dated reconciliation is historical evidence, not a live guarantee.
+
+
+## Append-only reconciliation update — 2026-12-30 (GOV-004 adoption and queue recheck)
+
+### Owner waiver adopted
+- PR [#118 — GOV-004: Waive per-PR Owner approval and delegate Child-PR merges](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/118) is **MERGED**.
+- Merge commit: `baca73eab7d4622d24a98a9d31bbfe4204928d5f`.
+- Read-back: `docs/OWNER-WAIVER-AND-CHILD-PR-MERGE-DELEGATION.md` was fetched from `main`; it confirms the standing waiver of separate Owner approval on ordinary Child/Grandchild PRs in this repository.
+- The waiver does not override GitHub-enforced branch protection, required reviews/checks, permissions or security gates. Mother #53 remains excluded.
+
+### Live Child queue
+- Open PR inventory: Mother #53 plus ordinary Child PRs #99–#117 (19 Child PRs).
+- Exact-head check-runs were queried for #99–#117. Each has a completed `Validate and build static site` check with conclusion `success` on its current head SHA (19/19).
+- Review API: no APPROVED reviews for #99–#117. PR #112's COMMENTED reviews refer to an older head SHA; PR #115 has a COMMENTED review on its current head. Neither is an approval.
+- All 19 were reported `mergeable=true` by PR metadata. This is not equivalent to satisfying all repository gates.
+- Main branch-protection endpoint returned 403 `Resource not accessible by integration`; repository rulesets endpoint returned an empty list. Protection status therefore remains **NOT VERIFIED**; an empty rulesets list does not prove that branch protection is absent.
+- PRs #99–#106 describe proposal-only incident/evidence contracts with Owner and/or specialist review gates in their own content. The project-level waiver does not waive those domain/security/privacy reviews.
+- No Child PR was merged in this reconciliation because required review/protection eligibility was not fully verified. No protection or review was bypassed.
+- Mother #53 remains OPEN / DRAFT / UNMERGED.
+
+**Current truth boundary:** GOV-004 is adopted; 19/19 current Child heads have successful CI; 0/19 have an APPROVED review; branch protection remains NOT VERIFIED; Child merge count remains 0/19 in this reconciliation.
+
+Future sessions must refresh the queue again. This is a dated evidence snapshot, not a live guarantee.
