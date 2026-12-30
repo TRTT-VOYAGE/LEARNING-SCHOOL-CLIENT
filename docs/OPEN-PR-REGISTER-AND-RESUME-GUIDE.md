@@ -167,3 +167,14 @@ Future sessions must refresh the queue again. This is a dated evidence snapshot,
 **Truth boundary for this refresh:** 19/19 exact-current-head CI checks SUCCESS; 0/19 APPROVED reviews; branch protection NOT VERIFIED; 0 Child merges in this refresh. This is a dated snapshot, not a future guarantee.
 
 **Next safe action:** obtain an authorized read of the effective `main` branch protection / organization rules and merge permissions. Do not create a ruleset merely to work around this access limitation. After protection state is verifiable, re-evaluate each Child independently; #99–#106 additionally need their declared domain/specialist review.
+
+
+## Append-only correction — 2026-12-30 (branch metadata visibility)
+
+- A follow-up read of `GET /repos/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/branches/main` returned `protected: false`, `protection.enabled: false`, and required-status-check enforcement `off`. This is evidence that classic branch protection is not enabled for `main` at the time of this read.
+- The dedicated branch-protection detail endpoint still returns 403 to the connected integration, and the repository rulesets list returned empty. The connector also cannot read organization rulesets/effective branch-rule evaluation. Therefore the classic protection result is known, but any inherited organization-level rule and the full effective merge-policy state remain **NOT VERIFIED**.
+- This additional metadata does not change the standing rule: do not infer that unknown organization controls are absent. Re-evaluate the exact effective rules/permissions before merging.
+- The fresh register update on PR #117 has exact head `d4e44e5d44f579022befbbdc2f69a50d5cb070d4`; its `Validate and build static site` check ID `163178315398` completed SUCCESS on that head.
+- PR #117's current diff was reviewed: it adds the handoff register and README navigation only; no product runtime, deployment or production configuration changes. This is an AI technical review, not a human approval.
+
+This correction supersedes only the earlier statement that branch protection had no further readable metadata; all historical snapshots remain intact.
