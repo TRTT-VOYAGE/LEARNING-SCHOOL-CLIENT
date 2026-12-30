@@ -131,6 +131,20 @@ flowchart TD
     L --> M[Update evidence ledger]
 ```
 
+## Operating continuity and merge authority
+
+The repository's operating rules and recovery path are documented here:
+
+- [AGENTS.md](AGENTS.md) — mandatory repository instructions and scope.
+- [OWNER-LAW.md](OWNER-LAW.md) — Owner authority, active delegated merge scope and safety gates.
+- [LOOP-STATE.md](LOOP-STATE.md) — persistent resume checkpoint; reconcile with live GitHub before each cycle.
+- [LOOP-BODY.md](LOOP-BODY.md) — finite execution sequence for each Owner PROMOTE/CONTINUE.
+- [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md) — exact-head, review, test, merge and read-back conditions.
+- [Bridge–Staircase Governance](docs/BRIDGE-STAIRCASE-GOVERNANCE.md) — ordered per-PR quality gates.
+- [Local Bridge / Spider Web / LOOP Contract](docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md) — Parent → Child → Grandchild lineage and bounded compounding rules.
+
+The Owner has delegated eligible non-Mother Child/Grandchild PR merges to DIAMOND KING within this repository. No separate Owner approval is required for each otherwise-eligible PR. Required GitHub-enforced human reviews, exact-head checks, permissions, branch protections, security, privacy, provenance and licensing gates remain mandatory. Mother #53 is permanently OPEN / DRAFT / UNMERGED and excluded from AI merge authority.
+
 ## 100-batch planning model
 
 The long-range planning framework uses three separate capacity dimensions:
