@@ -74,6 +74,22 @@ All eight PRs #99–#106 were OPEN / UNMERGED at the time of this live read-back
 5. Update this checkpoint and append the evidence to Mother #53 only after live read-back.
 6. Do not merge until the target merge-authority ledger and every actual GitHub gate permit it.
 
+## 5. Append-only local checkpoint — 2026-12-30 (DAI-0451-WP01)
+
+This entry supersedes the imported main/PR snapshot in Sections 1B and 2 for current-state decisions; the earlier snapshot remains preserved as historical evidence.
+
+- Latest main commit at cycle start: `d7c5aa75691414bc6a1ce9bf6913a7c0cbbcd11f`.
+- Fresh open-PR search: Mother #53 plus Child #126 only.
+- Mother #53: OPEN / DRAFT / UNMERGED; head `6ad8e264c08becbde292a3e09495456bb403b786`. It remains permanently excluded from AI merge operations.
+- #112 ORCH-001 is MERGED at `5c12293dbcc1f4987732eab49f2fedb48d6296a9`; exact-head CI run #52757398291 SUCCESS.
+- #122 five-step engine/roadmap alignment is MERGED at `ee15d198009163afb28f36f13fa60221829f2839`; exact-head CI run #52757839278 SUCCESS.
+- #123 MEM-004 register reconciliation is MERGED at `64509fa8f8ea63dbdbf8f3644e22e8c161f20772`; exact-head CI run #52758015655 SUCCESS.
+- #124 is MERGED at `4eb6a7da074cf4293d8850ce3331e7049f854691` (base `docs/system-design-primer-review`, head `main`); #125 is MERGED at `7c5280a6c5ae93b4b17b895ba3f9cd523da24a4d` (base `main`, head `docs/system-design-primer-review`, GitHub reported 0 changed files). Do not attribute #124's branch-sync diff to a new main delivery.
+- #126 [DAI-0451-WP01](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/126) is the active Child PR for aligning the system map Markdown and SVG with the canonical five-step Staircase. Its final head, checks and review must be re-fetched before any merge.
+- No deployment, release, publication, workflow dispatch, secret/settings change or production activation occurred in this cycle checkpoint.
+
+**Current truth boundary:** #126 is OPEN and pending its exact-head CI/review gate; Mother #53 remains OPEN / DRAFT / UNMERGED. Historical CORE text below is preserved as imported provenance only and does not authorize or describe current CORE work.
+
 ---
 
 ## Imported historical source LOOP-STATE snapshot
