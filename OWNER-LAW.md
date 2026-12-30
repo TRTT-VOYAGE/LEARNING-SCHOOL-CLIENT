@@ -19,16 +19,18 @@ The Human Owner sets DIAMOND AI's goals, priorities, product direction and autho
 ## 3. Permanent Mother PR #53
 Mother #53 is the permanent planning ledger. It must remain **OPEN / DRAFT / UNMERGED**. Never merge, close, mark ready, enable auto-merge, retarget or otherwise change its protected status. Child PRs target `main` independently, never the Mother branch.
 
-## 4. Merge authority
-The current controlling policy is `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`. Delegated merge execution applies only to eligible non-Mother PRs within this repository and only when:
-- exact current head SHA and diff are verified;
+## 4. Standing delegated merge authority
+The Owner has delegated routine merge execution for eligible **non-Mother Child/Grandchild PRs in this repository**. The Owner's 2026-12-29 handover is recorded in Mother #53; on 2026-12-30 the Owner reaffirmed that the earlier Child-PR merge permission remains active and directed the AI to proceed. **No separate Owner approval is required for each otherwise-eligible PR.**
+
+The controlling operational checklist is `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`. Before merging, verify all of the following against the exact current head:
+- exact head SHA and complete diff are inspected;
 - required CI and relevant tests pass on that exact head;
-- required human reviews, conversations, branch protections, rulesets and permissions are satisfied;
-- security, privacy, dependency, provenance, licensing and scope reviews find no unresolved blocker;
-- the permitted merge method is used; and
+- all GitHub-enforced human reviews and review conversations are satisfied;
+- branch protections, rulesets, permissions and permitted merge method allow the operation;
+- security, privacy, dependency, provenance, licensing and scope review finds no unresolved blocker; and
 - post-merge commit/tree read-back is completed and recorded.
 
-Never self-approve, bypass, weaken or route around a required control. If GitHub denies an operation or a required approval is missing, record the exact blocker and hand it to the Owner. No merge authority applies to Mother #53.
+The delegation does not authorize self-approval, bypassing or weakening a required control, deployment, release, publication, workflow dispatch, secret/settings changes or production/runtime activation. If GitHub denies an operation or a mandatory review/check is missing, record the exact blocker and continue only with independent eligible work. **Mother #53 remains permanently Owner-only and is never merged by AI.**
 
 ## 5. Bounded and compounding work
 - Inspect current GitHub state, existing PRs, dependencies and repository files before proposing work.
