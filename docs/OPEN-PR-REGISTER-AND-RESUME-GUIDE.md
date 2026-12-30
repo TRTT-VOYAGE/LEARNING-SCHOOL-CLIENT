@@ -1,0 +1,105 @@
+# Open PR Register & Resume Guide
+
+> **Repository:** `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` only  
+> **Human Owner:** Abu Taher  
+> **Permanent Mother ledger:** [PR #53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53) — keep OPEN / DRAFT / UNMERGED permanently.  
+> **Snapshot recorded:** 2026-12-30  
+> **Purpose:** durable handoff and memory index for future ChatGPT work sessions.
+
+## Read this before every work session
+
+At the start of every new chat, and before each new bounded work cycle:
+
+1. Read this entire file first.
+2. Read the repository's current `README.md`, `OWNER-LAW.md` and `LOOP-STATE.md` if present on the current default branch. If a named file is absent, record that fact; do not pretend it was read.
+3. Read the current mandatory work-cycle and merge-authority documents linked from README.
+4. Fetch the live GitHub open-PR list and refresh every PR relevant to the task. This register is a snapshot, not a substitute for live GitHub state.
+5. Check each current head SHA, exact-head CI, reviews, mergeability, conflicts, dependencies, repository protections and permissions before deciding what can merge.
+6. Continue only in this repository unless the Human Owner explicitly changes scope.
+7. Follow: **কথা → পরিকল্পনা → ফাইল → Commit → PR → CI → Review → Merge → Read-back → Permanent Record**.
+8. After any PR is opened, updated, merged or closed, update this register in a focused PR and append the evidence to Mother #53. Never erase historical entries; mark their current state and add a dated update.
+9. Never merge Mother #53. Never bypass required reviews, checks, branch protections, security, privacy, provenance or licensing gates. Do not claim a merge until GitHub confirms it and the merged files are read back.
+10. No public deployment, release, production activation or data migration without separate verified authorization.
+
+If this file is supplied by the Owner in a later chat, use it as the first handoff reference, then verify the live repository. If it is not on `main` yet, it is still a proposed handoff document until its PR is reviewed and merged.
+
+## Current open-PR snapshot
+
+The following 18 PRs were individually fetched from GitHub and reported **OPEN, non-Draft and unmerged** in the 2026-12-30 snapshot. Their current status may have changed; always refresh before acting.
+
+### A. Platform incident lifecycle — evidence, recovery and readiness (#99–#106)
+
+These eight work packages extend the incident lifecycle work rooted in **PR #95** and related incident command, communications and corrective-action work (#96–#98). They are distinct supporting contracts, not eight implementations of a running incident platform.
+
+| PR | Work ID / title | Core idea |
+|---|---|---|
+| [#99](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/99) | DAI-0458 — Incident Evidence Provenance & Integrity | Common evidence record, source provenance, capture context, integrity state, custody/access history, sensitivity, redaction and supersession. |
+| [#100](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/100) | DAI-0459 — Incident Impact & Scope Assessment | Evidence-backed affected capability/environment/cohort scope, uncertainty, confidence, exclusions, reassessment history and safe summaries. |
+| [#101](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/101) | DAI-0460 — Incident Recovery Validation & Reopening | Separate mitigation, restoration, resolution, residual risk and sustained effectiveness; define evidence-based reopening. |
+| [#102](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/102) | DAI-0461 — Incident Audit Event Catalogue & Correlation | Incident-specific event names and correlation mapping to the shared audit envelope, without duplicating the general audit platform. |
+| [#103](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/103) | DAI-0462 — Incident Recurrence & Problem Management | Link recurring incidents to a separate problem record, preserve incident identities, record confidence and connect verified corrective actions. |
+| [#104](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/104) | DAI-0463 — Incident Exercise & Readiness Validation | Govern safe, synthetic readiness exercises, objectives, observations, evaluation, findings and follow-up—without touching production state. |
+| [#105](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/105) | DAI-0464 — Readiness Objective Coverage & Traceability | Cross-exercise catalogue mapping readiness objectives to capabilities, dependencies, evidence and coverage; an exercise alone does not prove readiness. |
+| [#106](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/106) | DAI-0465 — Evidence Retention, Hold & Authorized Disposition | Policy-authority resolution, preservation/hold lifecycle, authorized release and source-custodian disposition evidence; does not invent retention law or periods. |
+
+**Relationship notes:** #99 supplies evidence provenance used by impact/recovery/audit/corrective work. #100 informs command, communication and recovery decisions. #101 uses #100 impact assessments and #99 evidence. #102 correlates incident transitions and records from #96–#101. #103 uses recurrence signals, #99 evidence, #100 reassessment and #101 recovery. #104 exercises the incident operating model using synthetic scenarios. #105 provides cross-exercise coverage for #104. #106 governs the retention/hold/disposition controls referenced by #99 and #102. Verify actual dependency metadata and current diffs before changing merge order.
+
+### B. Repository governance and Bridge–Staircase model (#107–#111)
+
+| PR | Title | Core idea |
+|---|---|---|
+| [#107](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/107) | GOV-002 — Import and adapt Loop Boss operating documents | Add DIAMOND AI-specific agent guidance, architecture/execution maps, hub/team lanes and read-before-work governance adapted to this repository. |
+| [#108](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/108) | GOV-003 — Add Appendix definition and documentation guide | Establish shared vocabulary and rules for appendices, supporting material, evidence and authoritative policy placement. |
+| [#109](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/109) | BRIDGE-002 — Define one Bridge structure and two-way repository links | Define one Bridge as a pillar + Parent/Child/Grandchild lineage + reciprocal evidence links; local Mother #53 remains the local ledger. |
+| [#110](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/110) | BRIDGE-003 — Establish five-step PR Staircase and delegated merge gate | Define ordered PR open, review, test, eligibility and delegated-merge gates with per-PR evidence. |
+| [#111](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/111) | BRIDGE-004 — Define DIAMOND AI local Bridge, Spider Web, GPU batch and LOOP | Connect local Bridge, typed PR lineage/Spider Web, finite execution loop, batch work and compounding follow-up rules. |
+
+**Relationship notes:** #109 is the single Bridge structure baseline; #110 defines the PR Staircase; #111 combines local Bridge/Spider Web/LOOP and batch execution. #107 supplies broader repository operating guidance; #108 supplies document-structure vocabulary. Resolve overlap and precedence by reviewing exact diffs together—do not merge conflicting parallel rules blindly.
+
+### C. Execution engine, attribution, capacity, visual map and work-cycle enforcement (#112–#116)
+
+| PR | Title | Core idea |
+|---|---|---|
+| [#112](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/112) | ORCH-001 — Add compounding execution engine and GitHub Pages build | Owner-triggered bounded cycles; 1→2→4→16→36→64 adaptive candidate waves; Bridge, Staircase, Road, Spider Web and Loop; adds Pages-compatible build artifact, not deployment authorization. |
+| [#113](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/113) | ATTR-001 — Preserve permanent truthful commit attribution | Accurate author/committer identity and contribution provenance; prohibits impersonation and artificial contribution inflation. |
+| [#114](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/114) | CAP-001 — Define canonical 100-batch planning hierarchy | 100 batches × 50 feature slots = 5,000; up to 20 work-package slots per specified feature = up to 100,000; separate 1,000,000 planned logical trigger-ID namespace. All are capacity ceilings, not execution or PR quotas. |
+| [#115](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/115) | VIS-001 — Add GitHub-rendered system map and SVG diagram | Mermaid and SVG overview of the platform, planning hierarchy, PR lineage and evidence loop. |
+| [#116](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/116) | GOV-003 — Enforce mandatory evidence-backed work cycle | Make the ten-stage work sequence explicit, with exact-head checks, independent review, safe merge, read-back and append-only evidence. |
+
+**Relationship notes:** #112 defines the execution model; #114 defines planning capacity and ID semantics; #115 visualizes the system; #113 protects truthful attribution; #116 makes the mandatory delivery sequence enforceable. #112's Pages artifact is not a public deployment. The 1,000,000 IDs in #114 are a planned namespace, not one million PRs or completed tasks.
+
+## Shared architecture and project rules
+
+- **One active repository:** `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`.
+- **Mother #53:** permanent append-only evidence/planning ledger; always OPEN / DRAFT / UNMERGED.
+- **Bridge:** explicit Parent → Child → Grandchild lineage and two-way evidence return.
+- **Staircase:** each PR independently passes scope/open, review, test, eligibility, and permitted merge gates.
+- **Road:** dependency-aware streams; independent safe work may continue when another task is blocked.
+- **Spider Web:** typed relationships such as parent/child, depends-on, blocked-by, related-to, bridges-to and evidenced-by.
+- **LOOP:** Read → Reconcile → Discover → Prioritize → Decompose → Build → Test → Review → Check gates → Merge if eligible → Read back → Record.
+- **Compounding waves:** 1 → 2 → 4 → 16 → 36 → 64 → adaptive are candidate ceilings, not mandatory quotas. Create only distinct, useful, reviewable work.
+- **Truth:** planned IDs, PRs, commits, merges, features, deployments and live services are different things. Never conflate them.
+- **Safety:** no fabricated human review, no self-approval, no bypass of required checks/protections, no impersonation, no artificial contribution activity, no unapproved production deployment.
+
+## How to resume from this file
+
+When the Owner says **PROMOTE**, **CONTINUE**, or supplies a new trigger:
+
+1. Treat this register as the handoff index and read it before doing anything else.
+2. Query GitHub for all open PRs and reconcile against this snapshot: new PRs, missing PRs, merged/closed PRs, changed heads, changed dependencies and new review/check outcomes.
+3. Inspect the active PR backlog before opening more work. Identify duplicates, overlap, stale proposals, true dependencies and implementation opportunities.
+4. Prefer a real product or engineering outcome over another governance-only document when the repository and backlog support it.
+5. Decompose work into one independently reviewable change per PR. Do not create PRs solely to increase counts.
+6. For every PR, validate the exact current head, checks, review, permissions, protection, dependencies, security, privacy, licensing and provenance.
+7. Merge only when every required gate is verified and satisfied under the repository's active delegation. Unknown or unavailable gates mean **BLOCKED**, not approved.
+8. After merge, read back the merge commit and changed files from GitHub, then append evidence to Mother #53.
+9. Update this register through its own focused PR when the inventory or durable plan changes. Preserve prior history and add a dated reconciliation note.
+
+## Reconciliation history
+
+- **2026-12-30:** Initial register created from individual GitHub reads of PRs #99–#116. All 18 were observed OPEN, non-Draft and unmerged at that snapshot. No claim is made that their checks, reviews, branch protections or merge eligibility passed as a group.
+- Future updates must append a dated note here, including the PR that changed this file and the evidence source. Do not silently rewrite the historical snapshot.
+
+---
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
