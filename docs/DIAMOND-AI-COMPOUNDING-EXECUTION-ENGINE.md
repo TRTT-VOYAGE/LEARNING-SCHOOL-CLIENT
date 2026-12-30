@@ -131,7 +131,30 @@ Before each wave, inspect:
 
 The next wave ceiling is the minimum of the Owner schedule, distinct ready work, CI capacity, review capacity and safe concurrency. Reduce wave size when the queue grows or quality falls. Increase only after evidence shows the previous wave is maintainable. The current open PR queue must be reconciled before a large fan-out; do not treat an already-open backlog as a reason to create more duplicates.
 
-## 8. Reporting and truth rules
+## 8. GitHub contribution attribution — integrity rules
+
+A merge does not automatically award the merger every contribution. Keep these identities separate and truthful:
+
+- **PR proposer:** the GitHub account that opened the PR. Opening a PR in a standalone repository may count as a contribution for that account.
+- **Commit author:** the person who actually authored the commit. The commit author's email must be associated with that person's GitHub account for commit credit.
+- **Commit committer / merge actor:** the account that records or merges the commit. This does not replace the original author's identity.
+- **Reviewer:** only a real submitted review is recorded; comments are not approvals, and AI must never impersonate a human reviewer.
+
+For commit credit, the commit must be in a standalone (non-fork) repository and reach the repository's default branch or `gh-pages` branch. A feature-branch commit alone is not enough. After a merge, allow GitHub time to refresh the contribution graph; missing contributions can take up to 24 hours after a graph rebuild to appear.
+
+### Required attribution checks
+
+Before opening a PR, inspect the commit author name, author email and GitHub-linked author identity. Use the actual contributor's verified, account-associated email (or their GitHub-provided noreply address). Never substitute the Owner's identity for AI-authored work, fabricate co-authorship, or rewrite author metadata merely to increase counts.
+
+After merge, read back the resulting commit(s) on the default branch and verify:
+1. the PR proposer is the intended GitHub account;
+2. original commit authors and associated email identities are preserved;
+3. the intended changes reached the default branch;
+4. the chosen merge method matches the repository's history needs.
+
+Choose merge-commit, squash or rebase for history quality and traceability—not to inflate contribution totals. A squash merge may consolidate several commits into one; merge commits preserve the branch's individual commits; rebase adds commits individually with updated committer information. Report PR, commit-author, committer and reviewer credit separately. If the contribution graph still appears wrong after the refresh window, check the account/profile being viewed and whether the commit email is attached to that account; do not create artificial commits to compensate.
+
+## 9. Reporting and truth rules
 
 Report separately:
 - planned candidate slots;
