@@ -1,4 +1,8 @@
+import hashlib
+import hmac
+import os
 import unittest
+from unittest.mock import patch
 
 from trtt import SEAL, TRTTError, parse
 
@@ -11,6 +15,13 @@ VALID = """🔥 START
 🦅 SAY "GITHUB PROVES"
 🔥🦅👑💎🤖🦅🔥
 """
+
+
+def signed_program(key="test-secret"):
+    lines = VALID.splitlines()[:-1]
+    payload = ("\n".join(lines) + "\n").encode("utf-8")
+    signature = hmac.new(key.encode("utf-8"), payload, hashlib.sha256).hexdigest()
+    return "\n".join(lines + [f'🔏 SIGNATURE "{signature}"', SEAL]) + "\n"
 
 
 class TRTTParserTests(unittest.TestCase):
@@ -55,6 +66,28 @@ class TRTTParserTests(unittest.TestCase):
         )
         with self.assertRaisesRegex(TRTTError, "final directive"):
             parse(bad)
+
+    def test_valid_hmac_signature_is_accepted(self):
+        with patch.dict(os.environ, {"TRTT_HMAC_KEY": "test-secret"}):
+            self.assertEqual(len(parse(signed_program(), require_signature=True)), 5)
+
+    def test_hmac_signature_rejects_wrong_key(self):
+        with patch.dict(os.environ, {"TRTT_HMAC_KEY": "wrong-secret"}):
+            with self.assertRaisesRegex(TRTTError, "signature verification failed"):
+                parse(signed_program(), require_signature=True)
+
+    def test_hmac_signature_rejects_tampered_source(self):
+        tampered = signed_program().replace("HUMAN LEADS", "HUMAN LEADS EDITED")
+        with patch.dict(os.environ, {"TRTT_HMAC_KEY": "test-secret"}):
+            with self.assertRaisesRegex(TRTTError, "signature verification failed"):
+                parse(tampered, require_signature=True)
+
+    def test_malformed_hmac_signature_is_rejected(self):
+        malformed = signed_program().replace("🔏 SIGNATURE \"", "🔏 SIGNATURE \"") 
+        malformed = malformed.replace(next(part for part in malformed.split('"') if len(part) == 64), "z" * 64)
+        with patch.dict(os.environ, {"TRTT_HMAC_KEY": "test-secret"}):
+            with self.assertRaisesRegex(TRTTError, "malformed signature"):
+                parse(malformed, require_signature=True)
 
 
 if __name__ == "__main__":
