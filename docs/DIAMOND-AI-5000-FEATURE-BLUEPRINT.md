@@ -17,6 +17,16 @@ Important distinction:
 - Do not mark anything implemented, tested, released or live without repository and test evidence.
 - The allocation below is a planning estimate. The Owner may reprioritize it through a dated decision record without deleting history.
 
+## 1.1 Canonical hierarchy and ID relationships
+
+The 5,000 feature slots are arranged as 100 batches × 50 feature slots per batch. Each specified feature may have up to 20 distinct work-package slots, yielding a maximum of 100,000 work-package slots. “20” is per feature—not per work package. The one-million logical trigger IDs are a separate namespace for bounded, Owner-invoked sessions; they are not derived from feature or work-package counts and do not represent completed work.
+
+Canonical mapping:
+- `B001`–`B100`: batch catalogue.
+- `DAI-0001`–`DAI-5000`: feature catalogue; every feature maps to one batch.
+- `DAI-xxxx-WP01` through at most `WP20`: work packages linked to a specified feature, created only when distinct work is justified.
+- Trigger IDs: allocated independently to scheduled Owner-invoked sessions; one trigger is not one feature, package, PR or merge.
+
 ## 2. Product families and 5,000-slot allocation
 
 | Product family | Feature slots | 50-slot batches | ID range |
