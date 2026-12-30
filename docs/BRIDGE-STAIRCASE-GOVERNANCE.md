@@ -14,7 +14,7 @@
 
 **Bridge = সেতু:** connects the repository's work items and their Parent → Child → Grandchild lineage. It provides the forward route, relationship links and evidence-return path.
 
-**Staircase = সিঁড়ি:** controls how each individual PR earns progression through review, testing and Owner decision. A PR does not climb merely because it exists, has a parent link, or has a green check from an earlier head.
+**Staircase = সিঁড়ি:** controls how each individual PR earns progression through review, testing and the standing delegated-merge gate. A PR does not climb merely because it exists, has a parent link, or has a green check from an earlier head.
 
 They are two coordinated parts of one DIAMOND AI system—not two competing systems:
 
@@ -32,8 +32,8 @@ A PR advances in this exact order. No step may be skipped, inferred or backdated
 | **1** | **PR OPEN** | PR number/URL, title, branch, base, stable work ID, bounded scope, Parent/dependency links, exact current head SHA | OPEN — REVIEW REQUIRED |
 | **2** | **REVIEW** | Recorded review of the exact diff: scope, correctness, security, privacy, dependency/licence/provenance and maintainability; findings and disposition | REVIEW PASSED — TEST MAY PROCEED |
 | **3** | **TEST** | Required CI and relevant tests run against the exact current head SHA; named checks, results, timestamps and logs/artifacts where available | TEST PASSED — ELIGIBILITY GATE MAY BE EVALUATED |
-| **4** | **ELIGIBLE FOR OWNER APPROVAL** | Steps 1–3 passed in order; required checks and human reviews satisfied; no unresolved requested changes, conflicts, risk or policy blocker; evidence ledger complete | WAITING FOR OWNER — NO MERGE |
-| **5** | **OWNER APPROVAL → MERGE** | Explicit approval by the Human Owner for this PR and current head, followed by a permitted GitHub merge operation and post-merge read-back | MERGED — READ-BACK VERIFICATION REQUIRED |
+| **4** | **ELIGIBLE FOR DELEGATED MERGE** | Steps 1–3 passed in order; required checks and GitHub-enforced human reviews satisfied; exact-head evidence complete; no unresolved conflict, risk or policy blocker | MERGE MAY PROCEED UNDER STANDING OWNER DELEGATION |
+| **5** | **DELEGATED MERGE → READ-BACK** | DIAMOND KING executes the permitted merge for an eligible non-Mother PR, then verifies merge commit and target-branch contents | MERGED — READ-BACK VERIFICATION REQUIRED |
 
 ### Step 1 — PR OPEN
 
@@ -47,15 +47,15 @@ Review the actual diff, not only the PR description. Record the reviewer, review
 
 Run the repository's required CI and all relevant tests after review, against the exact current head SHA. A green run for an older SHA is stale evidence. Skipped, pending, cancelled, missing or unverified checks are not PASS. If the head changes after testing, rerun the affected checks against the new head before proceeding.
 
-### Step 4 — ELIGIBLE FOR OWNER APPROVAL
+### Step 4 — ELIGIBLE FOR DELEGATED MERGE
 
-This status is forbidden until both REVIEW and TEST have passed in order and all applicable merge-authority conditions are satisfied. It means **ready for the Owner to decide**, not pre-approved and not permission for automation to merge. The PR must stop here and wait for the Human Owner.
+This status is allowed only after REVIEW and TEST have passed in order on the exact current head and every applicable condition in the local merge-authority ledger is satisfied. The Owner has already delegated routine eligible non-Mother PR merges for this repository. **No additional per-PR Owner approval is required.** Step 4 is an evidence-backed eligibility decision, not a bypass: required GitHub-enforced human reviews, checks, permissions and protections remain mandatory.
 
-### Step 5 — OWNER APPROVAL → MERGE
+### Step 5 — DELEGATED MERGE → READ-BACK
 
-Only the Human Owner may provide the Step 5 approval and decide to merge. The approval must apply to the exact current head SHA and scope. No AI, bot, contributor or delegated operator may substitute its own approval, infer consent from silence, or merge on the Owner's behalf under this Staircase policy. GitHub permissions, branch protection, required reviews/checks and organization rules still apply. If GitHub blocks the merge, preserve the blocker and hand it to the Owner; never bypass it.
+DIAMOND KING may execute the permitted merge for an eligible non-Mother PR under the standing Owner delegation. Before acting, re-read the exact current head, checks, review submissions/conversations, diff, mergeability, repository permissions and branch protections. Never self-approve or bypass any gate. If GitHub blocks the merge or a required human review/check is missing, mark BLOCKED and report the exact reason; do not ask for routine per-PR re-authorization where the standing delegation already covers the work.
 
-After an Owner-authorized merge, read back the merge commit and target-branch contents. A merge without post-merge read-back is not READ-BACK-VERIFIED.
+After merge, read back the merge commit and target-branch contents. A merge without post-merge read-back is not READ-BACK-VERIFIED. Mother #53 is permanently excluded from delegated merging.
 
 ## 3. Fail, rework and climb again
 
@@ -65,7 +65,7 @@ A failed gate never advances the PR.
 - **Test FAIL:** record the failing exact SHA, check, logs and reproduction; fix the issue; repeat review of the changed diff, then rerun the required tests.
 - **Stale or changed head:** invalidate any evidence that no longer applies; review and test the new exact head.
 - **Conflict, missing permission, policy or safety blocker:** mark BLOCKED with the precise evidence and next permitted action. Do not relabel it as PASS or ELIGIBLE.
-- **Owner declines approval:** record the decision and reason; do not merge. Rework only if the Owner requests it.
+- **Delegation revoked or narrowed by the Owner:** stop only the affected merge action and record the new scope. A missing GitHub permission or mandatory review/check remains BLOCKED; never bypass it.
 
 A repair may require returning to an earlier step. The ledger must preserve the prior FAIL and the subsequent retry; never erase or overwrite the history.
 
@@ -81,7 +81,7 @@ Mother PR #53 is the permanent append-only planning and evidence ledger. It must
 - Step 2 reviewer, reviewed SHA, findings, requested changes and resolution.
 - Step 3 CI/test names, exact tested SHA, PASS/FAIL/NOT TESTED, timestamp and evidence links.
 - Step 4 eligibility decision, gate-by-gate evidence and explicit outstanding items.
-- Step 5 Owner approval identity/time/head SHA, merge actor/time/method/SHA, if approved and merged.
+- Standing Owner delegation reference and scope; merge actor/time/method/SHA if merged; record any explicit Owner restriction/revocation if applicable.
 - Post-merge read-back result and follow-up/recovery links.
 
 Use append-only comments or another explicitly approved append-only ledger mechanism. Corrections are new entries that point to the earlier record. Reconcile each entry against live GitHub state before relying on it.
@@ -93,8 +93,8 @@ Use only evidence-backed labels:
 - `STEP-1-OPEN`
 - `STEP-2-REVIEW-PENDING`, `STEP-2-REVIEW-PASS`, `STEP-2-REVIEW-FAIL`
 - `STEP-3-TEST-PENDING`, `STEP-3-TEST-PASS`, `STEP-3-TEST-FAIL`
-- `STEP-4-ELIGIBLE-FOR-OWNER-APPROVAL`
-- `STEP-5-OWNER-APPROVED`, `MERGED`, `READ-BACK-VERIFIED`
+- `STEP-4-ELIGIBLE-FOR-DELEGATED-MERGE`
+- `STEP-5-DELEGATED-MERGE`, `MERGED`, `READ-BACK-VERIFIED`
 - `REWORK-REQUIRED`, `BLOCKED`, `OWNER-DECISION-PENDING`, `CLOSED-UNMERGED`
 
 **Never write ELIGIBLE** when Step 2 or Step 3 is incomplete, failed, stale or unverified. A test PASS alone does not skip the Review gate. A PR being open, non-Draft or mergeable does not establish any later step.
@@ -125,8 +125,8 @@ A Bridge is not complete merely because its PRs are open or linked. Its parts, r
 - No other repository is changed or authorized by this document.
 - Mother #53 is permanently OPEN / DRAFT / UNMERGED.
 - All ordinary Child/Grandchild PRs target `main` independently unless the Owner explicitly authorizes a different safe strategy.
-- The Human Owner alone controls Step 5 approval and merge decision.
-- No self-approval, bypass, force-promotion, false PASS, silent ledger rewrite or merge on inferred consent.
+- The Human Owner controls product scope and may amend or revoke delegation; routine eligible non-Mother merges are delegated to DIAMOND KING without per-PR Owner re-approval.
+- No self-approval, bypass, force-promotion, false PASS, silent ledger rewrite or merge outside the active delegation.
 - This document does not authorize deployment, release, publication, workflow dispatch, secrets/settings changes or production/runtime activation.
 
 ---
