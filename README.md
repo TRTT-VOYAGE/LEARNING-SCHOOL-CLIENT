@@ -121,12 +121,9 @@ Read the full [Mandatory GitHub Work Cycle](docs/DIAMOND-AI-MANDATORY-WORK-CYCLE
 
 ### Delivery loop
 
-The complete delivery path is shown below in **ordinary Markdown text**—not only inside a Mermaid code block—so it remains readable in GitHub's file view, mobile browsers and Markdown previews.
+**THE COMPLETE DELIVERY LOOP — ALWAYS VISIBLE**
 
-<details>
-<summary><strong>Open the Delivery Loop — full step-by-step view</strong></summary>
-
-**OWNER REQUEST → CONNECT & INSPECT → PLAN → BUILD → TEST → REVIEW → MERGE GATE → READ BACK → RECORD**
+**OWNER REQUEST → CONNECT & INSPECT → PLAN → BUILD → TEST → REVIEW → MERGE GATE → MERGE IF ELIGIBLE → READ BACK → PERMANENT RECORD**
 
 1. **OWNER REQUEST** — Capture the requested outcome, scope and constraints.
 2. **CONNECT & INSPECT** — Read repository rules, current files, open PRs, dependencies and exact GitHub state.
@@ -144,11 +141,6 @@ The complete delivery path is shown below in **ordinary Markdown text**—not on
 **WHEN ANY REQUIRED GATE IS MISSING, PENDING OR UNKNOWN:** DO NOT MERGE → RECORD THE BLOCKER → CONTINUE ONLY WITH SAFE, INDEPENDENT WORK.
 
 **PERMANENT MOTHER RULE:** Mother #53 stays OPEN / DRAFT / UNMERGED. Every Child PR targets `main` independently.
-
-</details>
-
-**Quick view:** Request → Inspect → Plan → Build → Test → Review → Verify merge gates → Merge if eligible → Read back → Record.
-
 
 ## Operating continuity and merge authority
 
