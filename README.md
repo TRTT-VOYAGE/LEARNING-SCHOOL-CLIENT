@@ -56,7 +56,7 @@ Open the [visual system map and editable Mermaid source](docs/DIAMOND-AI-SYSTEM-
 
 ## Start here
 
-- **New to the project?** Read [What is DIAMOND KING AI?](#what-is-diamond-king-ai), [Project status](#project-status), and [Explore what is available now](#explore-what-is-available-now).
+- **New to the project?** Read [README First: The King's Rule](#readme-first-the-kings-rule), [What is DIAMOND KING AI?](#what-is-diamond-king-ai), [Project status](#project-status), and [Explore what is available now](#explore-what-is-available-now).
 - **Want to understand delivery?** Read [Engineering principles](#engineering-principles), [Mandatory work cycle](#mandatory-work-cycle), and [Delivery loop](#delivery-loop).
 - **Want the rules and current state?** Read [Operating continuity and merge authority](#operating-continuity-and-merge-authority), then the [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md).
 - **Want to contribute or run the demo?** See [Run the static prototype locally](#run-the-static-prototype-locally) and [Contributor Guide](CONTRIBUTING.md).
@@ -107,7 +107,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 | Rating subject | Score | Evidence-based judgement |
 |---|---:|---|
-| README quality (this file) | **10.0 / 10** | The content review finds the README complete across its audience entry point, Owner/AI team contract, visible status boundaries, product and architecture overview, delivery process, governance links, practical run instructions and explicit evidence limits. Exact-head static-site CI is a separate pending validation gate; this is not a platform live-readiness score. |
+| README quality (this file) | **10.0 / 10** | Editorial checklist score: clear front door, Owner/AI team contract, system diagram, README-first sequence, specification/testing gate, product status, delivery workflow, governance and run/contribution guidance. This measures documentation quality only; exact-head CI is a separate gate and does not imply runtime readiness. |
 | Governance and change control | **8.5 / 10** | Owner authority, repository scope, Mother #53 lock, independent Child PRs, exact-head evidence and merge gates are explicitly documented. Actual GitHub enforcement and reviewer availability remain separate requirements. |
 | Architecture and responsibility boundaries | **8.0 / 10** | LOOP, Spider Web, Bridge, Roads, workers and Merge Gate have defined responsibilities. Several components remain documented designs rather than deployed services. |
 | Delivery engineering and CI evidence | **7.0 / 10** | The configured GitHub Actions static-site pipeline passed on the previously audited exact README branch head (run #321). This proves only the checks in that workflow; each new PR head must pass its own exact-head run. It does not prove every product, Android or runtime path. |
@@ -124,10 +124,11 @@ These are two different scores by design. A strong README cannot raise the runti
 ### What was verified for this snapshot
 
 - The previously audited README branch head `90803bcf64591ecc649b099850eef00c275e4d82` passed GitHub Actions workflow **Build and Validate Static Site**, run **#321 / 52802977934**, with conclusion **SUCCESS**. The job completed JavaScript syntax checks, workflow-engine tests, the Python static-site build, build-artifact upload and GitHub Pages artifact packaging.
-- Run #321 validates only that exact previous head. This README-first revision must pass a fresh exact-head check on its own PR head before it can be called CI-verified. The PR's live Checks tab is the source of truth for the current revision; the README does not pre-claim a result for a commit that has not yet been tested.
+- The next README revision, head `e6b6d57dc0e08ab1940a57a55af1b3735f51ec45`, also passed the same workflow as run **#322 / 52809510792**. All nine job steps completed successfully, including JavaScript syntax, workflow-engine tests, static-site build and both artifact uploads. This evidence applies only to that exact head; any later commit must pass its own exact-head run.
 - PR #132 was **OPEN / DRAFT / UNMERGED** at this snapshot. Its recorded review was **COMMENTED**, not an APPROVED review. The feature branch is not the default `main` branch until a permitted merge occurs.
 - Repository governance files `AGENTS.md`, `OWNER-LAW.md`, `LOOP-STATE.md`, `LOOP-BODY.md`, the mandatory work-cycle guide, merge-authority ledger and live-architecture guide were present on `main` when checked.
 - The repository's own status table says production backend/authentication/database are not connected, WordPress/WooCommerce are planned, payments/customer accounts are not live, and GitHub Pages deployment is not verified.
+ 
 ### Rating rules and next gates
 
 - **README content 10/10** is an editorial target, not a CI result or platform-readiness claim. It is earned only when this README's quality gate is complete: clear purpose/audience/scope, architecture diagram and links, behavior/specification boundaries, acceptance criteria and test plan, run/contribution guidance, honest status labels, and no known broken in-repository links. Exact-head static-site CI is a separate technical validation gate and must pass before this revision is marked CI-verified. It does not mean every linked subsystem is live. For runtime/system scores, 10/10 still requires independently verified, tested operation within the stated scope—not merely a description.
