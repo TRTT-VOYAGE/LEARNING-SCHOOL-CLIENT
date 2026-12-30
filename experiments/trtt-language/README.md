@@ -14,6 +14,9 @@ python trtt.py hello.trtt
 python -m unittest discover -s tests -v
 ```
 
+The test suite includes 11 checks covering the grammar, seal handling, and
+valid, missing, malformed, tampered, and incorrectly keyed HMAC signatures.
+
 Expected output:
 
 ```text
