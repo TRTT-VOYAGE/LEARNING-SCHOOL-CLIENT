@@ -8,7 +8,7 @@
 
 ## 1. Intended direction
 
-The Owner-selected direction for **verified original DIAMOND AI materials** is proprietary / All Rights Reserved rather than a broad open-source grant by default.
+The Human Owner has selected **Apache License 2.0 (Apache-2.0)** as the project's licensing direction. The root `LICENSE` was published through PR #142 and is present on `main`. The licence applies to the Work as defined by its terms; this statement does not establish exclusive ownership of every repository file or override third-party rights.
 
 This is a policy preference, not an operative legal instrument. It does not establish who legally owns every file, transfer contributors' rights, override third-party licences or prevent copying of publicly accessible source.
 
@@ -27,18 +27,18 @@ The policy does **not** claim ownership of:
 
 Third-party materials remain governed by their own applicable licences and notices. A proprietary project policy cannot override those rights.
 
-## 3. Rights-holder and chain-of-title gate
+## 3. Rights-holder, provenance and distribution review
 
-Before publishing an operative root `LICENSE` or making an exclusive-ownership claim:
+The root `LICENSE` is already published as Apache-2.0. The following evidence gates remain necessary for accurate ownership statements and responsible distribution; they do not imply that the published file is absent or unpublished:
 
-1. Confirm the exact legal rights-holder name and the authority of the person approving the instrument.
+1. Confirm the exact legal rights-holder name and the authority behind any exclusive-ownership claim.
 2. Review repository contributors, commit history, imported code, prior repositories, forks, copied snippets and generated/supplied material.
-3. Identify the author and source of each material contribution and establish the necessary written permission, assignment or licence.
+3. Identify the author and source of each material contribution and establish the necessary written permission, assignment or licence where required.
 4. Inventory direct and transitive software dependencies, build tools, fonts, icons, images, datasets and other assets.
 5. Record each declared licence/SPDX identifier, required attribution, notice text, source and permitted distribution scope.
 6. Identify exclusions, incompatible terms, unknown provenance and unresolved ownership conflicts.
-7. Obtain qualified legal review for the relevant jurisdictions, intended distribution model and commercial restrictions.
-8. Obtain explicit Human Owner approval of the final legal instrument, rights-holder details and effective date.
+7. Obtain qualified legal review for unresolved rights, jurisdiction, distribution and commercial questions.
+8. Obtain explicit Human Owner approval before changing the project's licensing direction or replacing the published root `LICENSE`.
 
 Unknown or incomplete evidence is **NOT VERIFIED**, not presumed owned or permitted.
 
@@ -69,27 +69,27 @@ If source secrecy is required, genuinely confidential code, credentials, persona
 
 ## 7. Release and distribution gate
 
-Until all required evidence and approvals are complete:
-- Do not publish a root operative `LICENSE`.
+- The root `LICENSE` is published as Apache-2.0; see [PR #142](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/142) and the current `main` branch.
+- Preserve the Apache-2.0 licence text and the repository `NOTICE` as applicable. Do not silently replace, narrow or supplement the published licence.
 - Do not claim exclusive ownership of all repository contents.
-- Do not claim that third-party components are covered by the proprietary policy.
-- Do not claim that commercial distribution, sublicensing or redistribution rights are cleared.
-- Do not represent the repository as legally reviewed, fully licensed or copy-proof.
+- Do not claim that third-party components are covered by the project's own copyright notice; each remains subject to its applicable licence and notice obligations.
+- Do not claim that every dependency, asset, contribution or commercial distribution question has been cleared.
+- Do not represent the repository as having completed legal review or as being free of third-party restrictions.
 
-The release checklist must show each gate as VERIFIED, BLOCKED, NOT APPLICABLE or NOT VERIFIED with an evidence link, reviewer and review date. Qualified counsel and the Human Owner must approve the final instrument before publication.
+For each intended distribution, reconcile the actual release tree with the provenance register and third-party notices. Record each gate as VERIFIED, BLOCKED, NOT APPLICABLE or NOT VERIFIED with an evidence link, reviewer and review date. Obtain qualified legal review where required; the Human Owner approves any future change to the licensing direction or root licence text.
 
 ## 8. Current decision status
 
 | Item | Current status |
 |---|---|
-| Intended policy direction for verified original materials | Owner-selected: proprietary / All Rights Reserved |
-| Exact legal rights-holder | NOT VERIFIED |
-| Contributor and commit provenance | NOT VERIFIED by this LIC-001 work item |
-| Dependency and asset inventory | NOT VERIFIED by this LIC-001 work item |
-| Third-party notice set | NOT COMPLETE |
-| Qualified legal review | NOT PERFORMED |
-| Operative root `LICENSE` | NOT PUBLISHED |
-| Human Owner approval of final legal instrument | PENDING |
+| Project licensing direction | Owner-selected: Apache-2.0; root `LICENSE` published via PR #142 |
+| Exact legal rights-holder for exclusive-ownership claims | NOT VERIFIED |
+| Contributor and commit provenance | NOT VERIFIED by this reconciliation |
+| Dependency and asset inventory | NOT VERIFIED by this reconciliation |
+| Third-party notice set | NOT COMPLETE; template is not an inventory |
+| Qualified legal review | NOT PERFORMED / not evidenced here |
+| Operative root `LICENSE` | PUBLISHED — Apache-2.0 |
+| Owner approval of licensing direction | RECORDED; any future licence-text/direction change requires new approval |
 
 This policy records the intended direction and controls only. It is not legal advice and does not itself create or publish a licence.
 
