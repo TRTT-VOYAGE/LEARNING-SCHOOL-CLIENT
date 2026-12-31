@@ -1,20 +1,40 @@
 # ID-STANDARD
-Mother: B001 | One name, one meaning.
-Rule: no ID reuse, no ID change after PASS.
+Mother: B001 | One canonical identity, one meaning.
+Rule: no reuse, no silent reassignment after PASS.
 
-## Formula
-- Batch: B001 to B100.
-- Slot: S001 to S100.
-- PR: B001-S009-P001.
-- Branch: b001-s009-blueprint-100.
+## Canonical identity
+- Batch ID: B001 to B100.
+- Slot ID: DAI-0001 to DAI-5000.
+- Origin Batch: mandatory for every Slot.
+- Work Package: DAI-xxxx-WP01 to DAI-xxxx-WP20.
+- PR ID: Bxxx-Syyy-Pnnn.
+- Branch: lowercase, scoped to one work package.
 
-## Laws
-- Parent ID before child ID.
-- Generation from BATCH-REGISTRY tree.
-- Missing ID means BLOCKED.
-- Duplicate ID means STOP.
-- Owner verdict settles ID conflict.
+## Mapping laws
+- Verify every Slot against the Master Blueprint.
+- One Feature ID belongs to one Origin Batch.
+- PR ID and Feature ID are separate namespaces.
+- Work Package belongs to exactly one Feature ID.
+- Parent identity must exist before child identity.
+- Never allocate an ID by guess or convenience.
+- Unused feature slots remain Unspecified.
+
+- Missing or ambiguous identity means BLOCKED.
+- Duplicate assignment means STOP.
+- Owner verdict settles an identity conflict.
+
+## Current approved example
+- Batch: B002.
+- Slot: DAI-0056 (origin Batch: B002).
+- Work Package: DAI-0056-WP01.
+- PR title: B002-S005-P001.
+- Parent: Mother PR #53.
+
+## Enforcement boundary
+- This document defines the identity contract.
+- Documentation alone does not prove CI enforcement.
+- Automated validation requires its own tested implementation.
 
 ## Proof
-- Example PASS: B001-S008-P001, PR #146.
+- Existing example: B001-S008-P001, PR #146.
 - Ideal first, convenience later.
