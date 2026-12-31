@@ -19,22 +19,31 @@ class SurahCatalogueTests(unittest.TestCase):
 
 
 class ProgressTrackerTests(unittest.TestCase):
-    def test_initial_progress_is_zero_and_all_are_remaining(self) -> None:
+    def test_owner_initial_state_marks_al_fatihah_complete(self) -> None:
         tracker = ProgressTracker()
+        self.assertEqual(tracker.completed_count, 1)
+        self.assertEqual(tracker.remaining_count, 113)
+        self.assertEqual(tracker.progress_percent, 0.88)
+        self.assertEqual(tracker.completed_surahs[0].number, 1)
+        self.assertEqual(tracker.completed_surahs[0].name, "Al-Fatihah")
+        self.assertEqual(len(tracker.remaining_surahs), 113)
+
+    def test_explicit_empty_tracker_starts_at_zero(self) -> None:
+        tracker = ProgressTracker(())
         self.assertEqual(tracker.completed_count, 0)
         self.assertEqual(tracker.remaining_count, 114)
         self.assertEqual(tracker.progress_percent, 0.0)
         self.assertEqual(len(tracker.remaining_surahs), 114)
 
     def test_marking_one_surah_updates_counts_and_percentage(self) -> None:
-        tracker = ProgressTracker()
+        tracker = ProgressTracker(())
         tracker.mark_completed(1)
         self.assertEqual(tracker.completed_count, 1)
         self.assertEqual(tracker.remaining_count, 113)
         self.assertEqual(tracker.progress_percent, 0.88)
 
     def test_duplicate_completion_is_idempotent(self) -> None:
-        tracker = ProgressTracker()
+        tracker = ProgressTracker(())
         tracker.mark_completed(1)
         tracker.mark_completed(1)
         self.assertEqual(tracker.completed_count, 1)
