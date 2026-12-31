@@ -1,7 +1,9 @@
 """A small, dependency-free tracker for the 114 surahs in IQRA.
 
-Progress is in-memory only. Mark a surah complete only after the real work
-has been completed; this module does not claim that reading has occurred.
+Progress is in-memory only. Al-Fatihah (1) is the Owner-designated first
+completed entry for the current IQRA milestone. Pass an empty iterable to
+construct a fresh 0/114 tracker. A code status is not independent proof of
+any person's reading or understanding.
 """
 from __future__ import annotations
 
@@ -135,11 +137,17 @@ SURAH_LIST: tuple[Surah, ...] = (
 TOTAL_SURAHS = 114
 SURAH_BY_NUMBER = {surah.number: surah for surah in SURAH_LIST}
 
+# Owner-directed initial journey state: the first Surah entry is complete.
+# Pass () explicitly to start a fresh tracker at 0/114.
+DEFAULT_COMPLETED_NUMBERS: tuple[int, ...] = (1,)
+
 
 class ProgressTracker:
     """Track completed surah numbers and calculate remaining work."""
 
-    def __init__(self, completed_numbers: Iterable[int] = ()) -> None:
+    def __init__(
+        self, completed_numbers: Iterable[int] = DEFAULT_COMPLETED_NUMBERS
+    ) -> None:
         numbers = set(completed_numbers)
         invalid = [number for number in numbers if type(number) is not int or number not in SURAH_BY_NUMBER]
         if invalid:

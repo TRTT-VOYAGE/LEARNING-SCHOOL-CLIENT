@@ -111,7 +111,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 ### Latest verified implementation milestone
 
-**Verified: 2027-01-01 — B002-S001 through B002-S008; independent IQRA-0001 merged**
+**Verified: 2027-01-01 — B002-S001 through B002-S009; independent IQRA-0001 and IQRA-0002**
 
 | Slot | Verified outcome | Child PR / merge commit |
 |---|---|---|
@@ -123,9 +123,9 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | S006 / DAI-0057 | B002 progress checkpoint in LOOP-STATE.md | [#164](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/164) · `7484f05034d46069c4054172c5d183040a8050db` |
 | S007 / DAI-0058 | Kun-Mizan Loop declaration | [#165](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/165) · `9a24aa3c22153b5e8badd9cbf7a2b08f3c587f54` |
 | S008 / DAI-0059 | Al-Hisab — permanent evidence reconciliation (Owner-designated scope; no Master Blueprint remap claimed) | [#166](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/166) · `062475116bf036ea5ec00898acda21a1b74aa26d` |
-| S009 / DAI-0060 | Al-Amanah — repository trust and integrity checks | IN PROGRESS — current Child PR is open for Owner review; not merged |
+| S009 / DAI-0060 | Al-Amanah — repository trust and integrity checks | [#168](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/168) · `9a440877aeaf0e4f240250d901d8787494f80270` |
 
-**Latest merged DAI Slot Child PR:** #166. **Merge commit:** `062475116bf036ea5ec00898acda21a1b74aa26d`.  
+**Latest merged DAI Slot Child PR:** #168. **Merge commit:** `9a440877aeaf0e4f240250d901d8787494f80270`.  
 **Latest independent Feature PR:** [IQRA #167](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/167), merged by the Owner at `88435a825e90b1474646aff5c55be7f029e682c7`.
 
 This milestone records verified repository work only. It does not claim production deployment, runtime activation, complete secret absence, enforced branch protection, marketing reach or customer conversion.
@@ -137,9 +137,20 @@ This milestone records verified repository work only. It does not claim producti
 - Journey declaration and principles: [IQRA.md](IQRA.md).
 - 114-surah catalogue and in-memory progress tracker: [iqra.py](iqra.py).
 - Automated count, validation and progress tests: [test_iqra.py](test_iqra.py), run by GitHub Actions.
-- Initial tracker state: **0 / 114 completed · 114 remaining · 0.00%**.
+- Initial tracker baseline at IQRA-0001 launch: **0 / 114 · 0.00%**; current state is recorded below under IQRA-0002.
 - [PR #167](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/167) was merged by the Human Owner; merge commit: `88435a825e90b1474646aff5c55be7f029e682c7`.
-- Progress is not persisted. The tracker remains at 0/114 unless a real reading/review is completed; no Surah is claimed as read or completed.
+- Progress is in-memory only. The current tracker state records Al-Fatihah as the Owner-designated completed entry; the software status is not independent proof of anyone's recitation, understanding or practice.
+
+### IQRA-0002 — সূরা আল-ফাতিহা
+
+**Feature ID:** `IQRA-0002` · **Work Package:** `IQRA-0002-WP01` · **PR:** this independent IQRA Child PR, parent Mother #53.
+
+- Surah 1, Al-Fatihah: Makki, 7 verses.
+- Study file: [surahs/001-al-fatihah.md](surahs/001-al-fatihah.md).
+- Each Arabic ayah is kept separate from its Bengali meaning and short learning note. Arabic text and verse numbering are checked against [Quran.com — Al-Fatihah](https://quran.com/al-fatihah).
+- The tracker records Al-Fatihah (Surah 1) as complete per the Owner's explicit instruction: **1 / 114 completed · 113 remaining · 0.88%**.
+- Automated tests verify the default state, explicit fresh 0/114 state, completion count, remaining count and percentage.
+- Tracker state is in-memory only; this PR does not add persistent personal reading history. The completion flag records the Owner-directed project status, not independent evidence of recitation or comprehension.
 
 ### Al-Amanah — repository trust and integrity
 
