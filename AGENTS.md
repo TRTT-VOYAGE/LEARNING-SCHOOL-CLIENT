@@ -99,6 +99,53 @@ Do not use PASS for pending or unverified work.
 - No deployment, release, publication, production/runtime activation, database, authentication, payment, account/security/DNS, secret or settings change without a separate explicit scope and required Owner approval.
 - A PR merge is not proof of deployment, release or production readiness.
 
+## 9. Execution packet and marketing evidence
+
+Before implementing a Child or Grandchild work package,
+record and verify:
+- Batch ID, canonical Slot ID with origin Batch,
+  and Work Package ID.
+- Parent/Mother reference and target branch.
+- One distinct outcome, bounded paths, non-goals,
+  dependencies and risk classification.
+- Testable acceptance criteria and test plan.
+- Required Owner authorization and applicable safety gates.
+
+### Marketing proof — mandatory for S017 and S018
+
+When work includes marketing, audience acquisition,
+engagement or customer conversion, record evidence
+as separate stages:
+
+1. SEEN — who saw it: audience/cohort, channel,
+   date or measurement window, and verified reach.
+2. REPLIED — who replied: verified reply count,
+   response category and source evidence.
+3. CUSTOMER — who became a customer: explicitly
+   confirmed customer conversion and its evidence.
+
+For each stage, record the measurement source,
+time window, evidence reference and limitations.
+Distinguish zero, unknown and not measured.
+Never infer a customer from a view, click or reply.
+Never invent, inflate or combine unsupported metrics.
+
+Protect personal data: use aggregate or anonymized
+evidence by default. Do not put private contact details,
+student/child data, credentials or sensitive customer
+records in repository files, PRs or LOOP records.
+Use a permissioned, privacy-safe evidence reference.
+
+If no activity occurred, record NOT STARTED or
+NOT MEASURED; do not claim marketing progress.
+Missing proof blocks the related marketing outcome
+claim, not unrelated work.
+
+This requirement does not authorize unsolicited
+outreach, advertising spend, tracking, publication,
+or customer-data/CRM integration. Those require
+separate scope and authorization.
+
 ---
 
 **Binding operating principle:** BISMILLAH FIRST. TRUTH ALWAYS. Human Owner leads. AI assists under the repository's standing delegated authority. Exact-head GitHub evidence proves.
