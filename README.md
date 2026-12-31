@@ -636,6 +636,7 @@ The current prototype is suitable for interface exploration and controlled demon
 | [Live Architecture](docs/LIVE-ARCHITECTURE.md) | Current demo boundaries, target architecture and go-live checklist |
 | [Build Guide](docs/BUILD.md) | Build and validation instructions |
 | [5,000-Feature Master Blueprint](docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md) | 100-batch catalogue, feature IDs, localization and quality standards |
+| [B001 — Student Profile & Preferences (proposed)](docs/work-packages/B001/DAI-0002-WP-01-student-profile-preferences-contract.md) | First Owner-review package for Batch 1; documentation-only proposal, implementation not approved |
 | [Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md) | Work hierarchy, PR sequence, quality gates and evidence loop |
 | [Compounding Execution Engine](docs/DIAMOND-AI-COMPOUNDING-EXECUTION-ENGINE.md) | Owner-triggered 1→2→4→16→36→64 wave design, Bridge, Staircase, Road, Spider Web and Loop |
 | [GitHub Pages 30-Day Build Roadmap](docs/GITHUB-PAGES-30-DAY-BUILD-ROADMAP.md) | Static build, Pages artifact, deployment gates and one-month delivery plan |
