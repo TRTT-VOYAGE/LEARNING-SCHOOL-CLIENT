@@ -1257,3 +1257,21 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **No side effects:** no workflow dispatch, deployment, release, publication, secret/settings change, production activation or cross-repository action.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Append-only checkpoint — 2026-12-31 (B010 / DAI-0467-WP01 — Batch/Slot origin identity)
+
+- **PR:** [#143 — Standardize Batch–Slot Origin Identity Across Bridge and LOOP](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/143) — OPEN / non-Draft / unmerged at this checkpoint.
+- **Identity:** Batch ID `B010`; Slot ID `DAI-0467` (origin Batch: `B010`); Work Package ID `DAI-0467-WP01`.
+- **Parent / permanent evidence ledger:** Mother #53, verified OPEN / DRAFT / UNMERGED.
+- **Branch / base:** `docs/batch-slot-origin-traceability` → `main`; base SHA `03a7946fe2f260d0ac45675ebe4b41435b3d3354`.
+- **Initial exact head:** `3aecaf0e38117893dd1e8382b4889209b3b176af`; refresh after this checkpoint commit and test the final head.
+- **Changed paths at PR opening:** `OWNER-LAW.md`, `AGENTS.md`, `README.md`, `docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md`, `docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md`, `docs/BRIDGE-STAIRCASE-GOVERNANCE.md`, `docs/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.md`, `docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md`, `docs/DIAMOND-AI-SYSTEM-MAP.md`, `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`, and `docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md`. This is documentation/traceability only.
+- **Canonical display rule:** Batch ID is the batch code only; Slot ID is the existing Feature ID namespace and includes its origin Batch; Work Package ID resolves to that Slot. Example: `B010` / `DAI-0467 (origin Batch: B010)` / `DAI-0467-WP01`.
+- **PR #140:** body identity metadata updated to the same format: `B001` / `DAI-0002 (origin Batch: B001)` / legacy package ID `DAI-0002-WP-01`. Its title, branch, head, scope and explicit DO NOT MERGE instruction were preserved.
+- **PR #142:** previously merged at `03a7946fe2f260d0ac45675ebe4b41435b3d3354`; exact tested head `b615fd1ababc91829876675ebe4b41435b3d3354`; Actions run #348 SUCCESS. README, LICENSE and NOTICE were read back from main. Its separate Slot 2 licensing-policy reconciliation remains outstanding.
+- **Staircase for #143:** Step 1 OPEN; Step 2 REVIEW pending; Step 3 TEST pending on final head; Steps 4/5 not eligible.
+- **No side effects:** no runtime/product code, workflow, deployment, release, secret/settings, database, authentication, customer/student data or external repository change.
+- **Next:** verify the final PR #143 head, run required CI on that exact SHA, complete review and append reciprocal evidence to Mother #53. Do not merge unless every local and GitHub gate passes.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
