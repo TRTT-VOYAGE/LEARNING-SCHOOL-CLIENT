@@ -17,4 +17,3 @@ Rule: compound growth, parent before child.
 1+1+2+4+8+16+32+32+4 = 100
 No batch created yet except B001.
 Creation order: generation by generation.
-
