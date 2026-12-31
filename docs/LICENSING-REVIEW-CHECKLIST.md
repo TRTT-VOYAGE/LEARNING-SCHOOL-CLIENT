@@ -43,7 +43,7 @@ A blank field is not a pass. Unknown, missing or conflicting evidence must remai
 - [ ] Inventory transitive dependencies where relevant to distribution.
 - [ ] Inventory build, test, code-generation and packaging tools.
 - [ ] Record package name, version, source, declared licence/SPDX ID and licence text.
-- [ ] Review compatibility with the intended proprietary distribution.
+- [ ] Review compatibility with Apache-2.0 distribution and any separate third-party restrictions.
 - [ ] Preserve copyright, attribution, NOTICE and source-offer obligations.
 - [ ] Record unknown, custom, dual, commercial or incompatible terms for legal review.
 - [ ] Produce an SBOM where appropriate for the release format.
