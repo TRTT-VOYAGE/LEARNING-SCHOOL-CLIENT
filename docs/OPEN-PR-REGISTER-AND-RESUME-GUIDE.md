@@ -21,6 +21,14 @@ At the start of every new chat, and before each new bounded work cycle:
 9. Never merge Mother #53. Never bypass required reviews, checks, branch protections, security, privacy, provenance or licensing gates. Do not claim a merge until GitHub confirms it and the merged files are read back.
 10. No public deployment, release, production activation or data migration without separate verified authorization.
 
+
+### Canonical PR identity (required for every new or updated Child/Grandchild PR)
+
+- `Batch ID`: batch code only, for example `B010`.
+- `Slot ID`: canonical Feature ID plus its origin Batch, for example `DAI-0467 (origin Batch: B010)`.
+- `Work Package ID`: stable package under that Slot, for example `DAI-0467-WP01`.
+- Validate the mapping against the 5,000-Feature Master Blueprint and repeat it unchanged in the PR body, Parent/Mother return record, Bridge lineage, Spider Web node and LOOP checkpoint. The PR title may use `[B010][DAI-0467-WP01]`; the PR body must contain the complete three-line identity block.
+
 If this file is supplied by the Owner in a later chat, use it as the first handoff reference, then verify the live repository. If it is not on `main` yet, it is still a proposed handoff document until its PR is reviewed and merged.
 
 ## Current open-PR snapshot
