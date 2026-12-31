@@ -111,7 +111,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 ### Latest verified implementation milestone
 
-**Verified: 2026-12-31 — B002-S001 through B002-S007**
+**Verified: 2027-01-01 — B002-S001 through B002-S008; independent IQRA-0001 merged**
 
 | Slot | Verified outcome | Child PR / merge commit |
 |---|---|---|
@@ -122,10 +122,13 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | S005 / DAI-0056 | Canonical Batch / Slot / Work Package ID standard | [#163](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/163) · `dde70e2450c42be985ec8f8339d53f68c3244b7f` |
 | S006 / DAI-0057 | B002 progress checkpoint in LOOP-STATE.md | [#164](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/164) · `7484f05034d46069c4054172c5d183040a8050db` |
 | S007 / DAI-0058 | Kun-Mizan Loop declaration | [#165](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/165) · `9a24aa3c22153b5e8badd9cbf7a2b08f3c587f54` |
+| S008 / DAI-0059 | Al-Hisab — permanent evidence reconciliation (Owner-designated scope; no Master Blueprint remap claimed) | [#166](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/166) · `062475116bf036ea5ec00898acda21a1b74aa26d` |
+| S009 / DAI-0060 | Al-Amanah — repository trust and integrity checks | IN PROGRESS — current Child PR is open for Owner review; not merged |
 
-**Latest merged Child PR:** #165. **Latest merge commit:** `9a24aa3c22153b5e8badd9cbf7a2b08f3c587f54`. All seven Child PR outcomes were read back from `main`.
+**Latest merged DAI Slot Child PR:** #166. **Merge commit:** `062475116bf036ea5ec00898acda21a1b74aa26d`.  
+**Latest independent Feature PR:** [IQRA #167](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/167), merged by the Owner at `88435a825e90b1474646aff5c55be7f029e682c7`.
 
-This milestone records verified repository documentation progress only. It does not claim production deployment, runtime activation, marketing reach or customer conversion.
+This milestone records verified repository work only. It does not claim production deployment, runtime activation, complete secret absence, enforced branch protection, marketing reach or customer conversion.
 
 ### IQRA — 114-Surah journey
 
@@ -135,7 +138,17 @@ This milestone records verified repository documentation progress only. It does 
 - 114-surah catalogue and in-memory progress tracker: [iqra.py](iqra.py).
 - Automated count, validation and progress tests: [test_iqra.py](test_iqra.py), run by GitHub Actions.
 - Initial tracker state: **0 / 114 completed · 114 remaining · 0.00%**.
-- Progress is not persisted and no Surah is claimed as read or completed. This PR starts the journey; Owner review and merge remain pending.
+- [PR #167](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/167) was merged by the Human Owner; merge commit: `88435a825e90b1474646aff5c55be7f029e682c7`.
+- Progress is not persisted. The tracker remains at 0/114 unless a real reading/review is completed; no Surah is claimed as read or completed.
+
+### Al-Amanah — repository trust and integrity
+
+**B002-S009 / DAI-0060** is the Owner-designated Al-Amanah work item (origin Batch: B002). Its implementation adds the [Al-Amanah law](AL-AMANAH.md), [path ownership register](OWNERSHIP.md), corrected [Spider Web node manifest](.github/TRTT-SPIDER-WEB-NODE.yml), dependency-free [secret-pattern checker](amanah_check.py), and automated [unit tests](test_amanah_check.py).
+
+- GitHub Actions runs the Al-Amanah unit tests and three-light checker.
+- The scanner checks configured patterns in Git-tracked working-tree text files; it does not scan Git history or remote secret stores and cannot guarantee that no secret exists.
+- [Branch protection status](docs/BRANCH-PROTECTION-STATUS.md) records the current API evidence as **NOT VERIFIED**.
+- This Child PR remains open and unmerged for Human Owner review. No production security certification or branch-protection enforcement is claimed.
 
 ## Live system audit & rating — evidence snapshot
 

@@ -1,5 +1,5 @@
 schema_version: "1.0.0"
-node_id: "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP"
+node_id: "TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM"
 owner: "TRTT-VOYAGE"
 human_owner: "ABU TAHER"
 visibility: "public"
@@ -10,7 +10,7 @@ spider_web:
   discovery_status: "REPOSITORY_SEARCH_VERIFIED"
   node_manifest_status: "MOTHER_PR_OPEN_METADATA_ONLY"
   technical_edge_status: "NOT_RUNTIME_TESTED"
-repository_purpose: "Repository placeholder/pending-classification workspace; the README records documentation-only contents and no application source, workflow, or deployment configuration at the time of review."
+repository_purpose: "Bangla-first Learning School browser prototype, Android demo source, and modular AI platform documentation/governance. Production backend, authentication and payments are not connected; production deployment is not verified."
 operating_contract:
   append_only: true
   deletion_zero: true
@@ -19,6 +19,6 @@ operating_contract:
   no_runtime_activation: true
   preserve_repository_ownership_and_release_process: true
 validation:
-  metadata_source: "repository README reviewed for this change"
-  workflow_status: "NO_WORKFLOW_DEFINITIONS_FOUND_IN_INSPECTED_INVENTORY"
+  metadata_source: "README.md and the .github/workflows inventory reviewed on 2027-01-01"
+  workflow_status: "WORKFLOW_DEFINITIONS_PRESENT_IN_INSPECTED_INVENTORY"
   integration_status: "METADATA_ONLY_RUNTIME_NOT_TESTED"
