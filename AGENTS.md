@@ -31,6 +31,12 @@ If a required specification or acceptance criterion is missing, ambiguous or con
 - Follow the standing delegated authority recorded in `OWNER-LAW.md` for eligible non-Mother Child/Grandchild PR merges; do not extend that authority to Mother PRs or other actions.
 - Never claim an action succeeded without live GitHub evidence.
 
+### Canonical work identity on every PR
+- Show `Batch ID` as the batch code only (for example `B010`).
+- Show `Slot ID` as the canonical Feature ID plus its origin batch (for example `DAI-0467 (origin Batch: B010)`). The Slot ID is not a second batch code or a new ID namespace.
+- Show the `Work Package ID` under that slot (for example `DAI-0467-WP01`).
+- Verify the Slot-to-Batch mapping against `docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md`; carry the same three identifiers into the PR body, Parent/Mother evidence, LOOP checkpoint and Spider Web node metadata. Do not silently infer or change a slot's origin batch.
+
 ## 3. Child and Grandchild PR merge gate
 
 An eligible non-Mother Child or Grandchild PR **may be merged by the AI without waiting for a separate per-PR Owner instruction** only when every applicable gate below is satisfied.

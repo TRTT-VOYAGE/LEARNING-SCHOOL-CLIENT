@@ -78,6 +78,12 @@ The following catalogue names all 100 batches and defines their 50-slot coverage
 | B008 | Platform Core & SaaS | Audit & platform activity | DAI-0351–DAI-0400 | Audit event catalogue, activity timeline, actor attribution, filters, export policy and retention hooks. |
 | B009 | Platform Core & SaaS | Localization & platform configuration | DAI-0401–DAI-0450 | Language preferences, locale resources, regional settings, configurable defaults and tenant-level settings. |
 | B010 | Platform Core & SaaS | Platform admin & support console | DAI-0451–DAI-0500 | Platform overview, tenant support tools, support cases, safe impersonation policy and admin activity. |
+
+**B010 slot allocation status — 2026-12-31 (recorded outcomes, not batch completion):**
+- `DAI-0466` — Platform Licensing & Distribution Declaration; `DAI-0466-WP01` / PR #142 MERGED (README, LICENSE and NOTICE only).
+- `DAI-0467` — Batch–Slot Origin Traceability Contract; `DAI-0467-WP01` / current governance PR; remains proposed until its own merge and read-back are verified.
+- `DAI-0468–DAI-0500`: **Unspecified**. Do not invent requirements or treat this note as approval for other slots.
+
 | B011 | Education | Learner onboarding & access | DAI-0501–DAI-0550 | Student registration journey, onboarding checklist, age-appropriate consent flow and learner access states. |
 | B012 | Education | Learner profile & preferences | DAI-0551–DAI-0600 | Student profile, avatar, learning preferences, language, accessibility and account settings. |
 | B013 | Education | Guardian & family workspace | DAI-0601–DAI-0650 | Guardian linking, multiple learners, consent, family overview and guardian access boundaries. |
@@ -211,8 +217,9 @@ Every accepted feature record must include:
 
 | Field | Requirement |
 |---|---|
-| Feature ID | Stable ID such as DAI-0001; never reused |
-| Batch | B001–B100 |
+| Feature ID / Slot ID | Stable slot ID such as DAI-0001; never reused; PR-facing Slot ID must include its origin Batch |
+| Batch ID | B001–B100; display only the batch code, e.g. B010 |
+| Slot origin | The single Batch ID to which the Slot is allocated; display as `DAI-0001 (origin Batch: B001)` |
 | Name | Short, unique, user-readable |
 | Bangla explanation | What it does, in plain Bangla |
 | English description | Concise technical/product description |

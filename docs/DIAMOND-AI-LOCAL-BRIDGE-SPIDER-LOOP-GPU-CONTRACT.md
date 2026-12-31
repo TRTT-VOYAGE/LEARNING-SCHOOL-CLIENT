@@ -67,6 +67,8 @@ The local Mother #53 remains the permanent PR evidence root. Every Child PR link
 - Sibling PRs do not become parents of each other merely because one was opened earlier.
 - Each PR has a stable Batch ID, Feature ID and Work-package ID; no ID reuse, duplicate task, empty PR or count-only PR.
 
+- Canonical identity tuple for every Parent/Child/Grandchild node: Batch ID (code only), Slot ID (canonical Feature ID plus origin Batch), and Work Package ID under that Slot. Example: `B010` / `DAI-0467 (origin Batch: B010)` / `DAI-0467-WP01`. Validate the mapping against the blueprint; every lineage node carries its own tuple and direct Parent link.
+
 Compounding target: a completed eligible PR may reveal **two** distinct follow-up work packages (1 → 2 → 4 → 8 ...). Two is a bounded planning target, not an instruction to fabricate work. Create only children with real outcomes, acceptance criteria, dependencies, repository permission, risk clearance and a feasible test plan. Stop generating descendants when the verified actionable backlog is exhausted; thereafter repair, review, test, reconcile evidence and report.
 
 ## 6. 🎮 GPU STYLE — bounded parallel/interleaved execution

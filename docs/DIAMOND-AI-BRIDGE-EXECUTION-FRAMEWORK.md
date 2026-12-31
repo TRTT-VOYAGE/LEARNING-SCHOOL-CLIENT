@@ -41,6 +41,8 @@ Every actionable item must record:
 - Batch ID: `B001`–`B100`.
 - Feature ID: `DAI-0001`–`DAI-5000`.
 - Work-package ID: `DAI-0001-WP-01` (stable, unique within its feature).
+
+**PR-facing identity block:** `Batch ID: B010` (batch code only); `Slot ID: DAI-0467 (origin Batch: B010)`; `Work Package ID: DAI-0467-WP01`. Slot ID is the existing Feature ID namespace. Validate the Slot-to-Batch mapping against the master blueprint; repeat the tuple unchanged in PR, Bridge, Mother and LOOP records.
 - One-sentence outcome and user/business value.
 - Acceptance criteria, edge cases and explicit non-goals.
 - Parent, child and dependency links.

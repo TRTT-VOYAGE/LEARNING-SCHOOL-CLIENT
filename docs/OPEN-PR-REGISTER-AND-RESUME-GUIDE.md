@@ -21,6 +21,14 @@ At the start of every new chat, and before each new bounded work cycle:
 9. Never merge Mother #53. Never bypass required reviews, checks, branch protections, security, privacy, provenance or licensing gates. Do not claim a merge until GitHub confirms it and the merged files are read back.
 10. No public deployment, release, production activation or data migration without separate verified authorization.
 
+
+### Canonical PR identity (required for every new or updated Child/Grandchild PR)
+
+- `Batch ID`: batch code only, for example `B010`.
+- `Slot ID`: canonical Feature ID plus its origin Batch, for example `DAI-0467 (origin Batch: B010)`.
+- `Work Package ID`: stable package under that Slot, for example `DAI-0467-WP01`.
+- Validate the mapping against the 5,000-Feature Master Blueprint and repeat it unchanged in the PR body, Parent/Mother return record, Bridge lineage, Spider Web node and LOOP checkpoint. The PR title may use `[B010][DAI-0467-WP01]`; the PR body must contain the complete three-line identity block.
+
 If this file is supplied by the Owner in a later chat, use it as the first handoff reference, then verify the live repository. If it is not on `main` yet, it is still a proposed handoff document until its PR is reviewed and merged.
 
 ## Current open-PR snapshot
@@ -629,3 +637,15 @@ This correction supersedes the immediately preceding live-inventory statement on
 - **Mother #53:** remains OPEN / DRAFT / UNMERGED.
 
 **Truth boundary:** PR #139 is opened; the initial head passed its configured Actions workflow, but later checkpoint commits invalidate that initial-head result. Verify the final head afresh before any merge.
+
+
+## Append-only reconciliation update — 2026-12-31 (Batch/Slot identity PR #143)
+
+- [PR #142](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/142) is MERGED at `03a7946fe2f260d0ac45675ebe4b41435b3d3354`; exact tested head `b615fd1ababc91829876675ebe4b41435b3d3354`; Actions run #348 SUCCESS; main read-back verified README, LICENSE and NOTICE.
+- [PR #140](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/140) remains OPEN / non-Draft / unmerged. Its description identity block was normalized to Batch `B001`, Slot `DAI-0002 (origin Batch: B001)`, Work Package `DAI-0002-WP-01`. Existing scope, title, head and explicit DO NOT MERGE instruction were preserved.
+- [PR #143](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/143) is OPEN / non-Draft / unmerged. Identity: Batch `B010`; Slot `DAI-0467 (origin Batch: B010)`; Work Package `DAI-0467-WP01`. It standardizes this identity display across Owner Law, AGENTS, README, the feature blueprint, Bridge, Staircase, Spider Web, LOOP, system map and merge/evidence guidance.
+- Fresh live inventory at this update: permanent Mother #53 plus Child PRs #140 and #143. Refresh before every later transition; this is not a permanent status.
+- Mother #53 remains OPEN / DRAFT / UNMERGED. PR #143 is at Step 1 OPEN; review and final-head CI are pending. No merge is claimed.
+- Historical 2026-12-30 inventory above remains preserved as a dated snapshot; it is not rewritten.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

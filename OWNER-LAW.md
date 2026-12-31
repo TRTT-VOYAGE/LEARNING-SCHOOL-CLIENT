@@ -35,6 +35,7 @@ The delegation does not authorize self-approval, bypassing or weakening a requir
 ## 5. Bounded and compounding work
 - Inspect current GitHub state, existing PRs, dependencies and repository files before proposing work.
 - Every Child PR must have a stable Batch ID, Feature ID and Work-package ID; one distinct user/business outcome; acceptance criteria; dependencies; bounded paths; tests/evidence; and parent/child links.
+- **Canonical PR identity display:** `Batch ID` contains only the batch code (for example `B010`). `Slot ID` uses the canonical Feature ID (for example `DAI-0467`) and must show its origin as `DAI-0467 (origin Batch: B010)`. `Work Package ID` remains under that slot (for example `DAI-0467-WP01`). The Slot-to-Batch mapping must match the 5,000-Feature Master Blueprint. Repeat this identity consistently in PR descriptions, Mother #53 evidence, LOOP records and Bridge/Spider Web references.
 - Compounding growth means discovering genuine independent follow-ups—not creating duplicate, empty, speculative or count-only PRs.
 - Capacity limits and trigger namespaces are not quotas. Never fabricate work, commits, triggers, PRs or activity.
 - A blocked item does not automatically block unrelated work, but the same blocked work must not be relabelled to evade its gate.

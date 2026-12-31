@@ -52,6 +52,8 @@ Never mark a PR ELIGIBLE while review or test is incomplete, failed, stale or un
 Every PR/work package must record:
 
 - Stable Batch ID, Feature ID, Work-package ID.
+
+- Canonical identity tuple: Batch ID (batch code only); Slot ID (canonical Feature ID plus origin Batch, e.g. `DAI-0467 (origin Batch: B010)`); Work Package ID under that Slot (e.g. `DAI-0467-WP01`). Verify the mapping against the blueprint and preserve the same tuple through PR, Bridge, Staircase, Spider Web and LOOP evidence.
 - PR number and URL; title; head branch; base branch.
 - Parent PR/work item and dependency links.
 - Exact head commit SHA and changed paths.
