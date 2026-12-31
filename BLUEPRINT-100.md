@@ -138,3 +138,13 @@ Method: Spec-Driven PR Governance
 - S098 Owner final review
 - S099 Batch completion certificate
 - S100 Mother seal and archive
+
+## Execution Rules
+- One file, one PR, one check.
+- Spec first. No spec means BLOCKED.
+- Every PR carries account and evidence.
+- Checks must be green before merge.
+- Slot 01-18: Owner merges personally.
+- Slot 19-100: Child PR reports to Mother.
+- Conflict found: STOP and ask Owner.
+- Ideal first, convenience later.
