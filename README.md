@@ -689,6 +689,27 @@ Read the [Permanent Commit Identity & Contribution Attribution Policy](docs/PERM
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMILITY BEFORE ALLAH.**
 
-© 2026–2027 Abu Taher / TRTT VOYAGE. Rights in original materials are subject to verified ownership, contributor provenance and applicable third-party licences.
+© 2027 Abu Taher / TRTT VOYAGE. Rights in original materials are subject to verified ownership, contributor provenance and applicable third-party licences.
 
 **♾️👑🔒🕸️👶➡️👶👶🔁📈**
+
+---
+
+## Diamond Spec-Driven Batch Review
+
+**README is the map. Specification comes before code.** Every change follows the documented order: README → Specification → Code → Tests → Evidence.
+
+- Work is organized in bounded batches; each batch is divided into reviewable slots.
+- Slots are planning units, not PR quotas. Open a Child PR only for a distinct, independently reviewable outcome, following the existing [100K Work-Package Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md); do not create a PR solely to represent a slot.
+- **Child PR:** DIAMOND KING may merge only when every required GitHub check is **PASS** on the exact current head and every additional review, security, scope, permission and evidence gate in [AGENTS.md](AGENTS.md) is satisfied.
+- **Mother PR:** Human Owner only. AI must never merge Mother PR #53; it remains OPEN / DRAFT / UNMERGED.
+- Review verdicts: **PASS / CHANGES REQUIRED / BLOCKED**.
+- [AGENTS.md](AGENTS.md) is the binding repository law for AI-assisted work; it is read together with [OWNER-LAW.md](OWNER-LAW.md).
+
+## License
+
+Diamond AI Platform is licensed under Apache-2.0.
+See [LICENSE](LICENSE) and [NOTICE](NOTICE) files.
+
+Copyright 2027 Abu Taher.
+
