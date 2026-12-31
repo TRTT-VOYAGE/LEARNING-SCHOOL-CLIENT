@@ -19,7 +19,3 @@ Method: Spec-Driven PR Governance
   AI executes. AI never works alone.
 - Mother-Child: B001 governs, B002-B100 follow.
 - Every PR carries its account and evidence.
-
-Rules:
-- No other files. No other sections yet.
-- Do not merge.
