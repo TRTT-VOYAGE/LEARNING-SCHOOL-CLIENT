@@ -16,7 +16,7 @@ This policy document is not itself the operative licence, a legal opinion, a cop
 
 ## 2. Scope and exclusions
 
-Subject to evidence, the reserved-rights policy may cover original work created specifically for DIAMOND AI, such as original source code, documentation, UI designs, graphics, schemas and project-specific assets.
+The published Apache-2.0 licence governs the Work as defined by the root `LICENSE`. It does not erase separate third-party licence terms, attribution duties or exclusions for materials that are not part of the licensed Work.
 
 The policy does **not** claim ownership of:
 - Open-source or commercial libraries, frameworks, SDKs, tools and transitive dependencies.
