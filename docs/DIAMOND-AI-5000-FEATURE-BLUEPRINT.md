@@ -78,7 +78,7 @@ The following catalogue names all 100 batches and defines their 50-slot coverage
 | B008 | Platform Core & SaaS | Audit & platform activity | DAI-0351–DAI-0400 | Audit event catalogue, activity timeline, actor attribution, filters, export policy and retention hooks. |
 | B009 | Platform Core & SaaS | Localization & platform configuration | DAI-0401–DAI-0450 | Language preferences, locale resources, regional settings, configurable defaults and tenant-level settings. |
 | B010 | Platform Core & SaaS | Platform admin & support console | DAI-0451–DAI-0500 | Platform overview, tenant support tools, support cases, safe impersonation policy and admin activity. |
- 
+
 **B010 slot allocation status — 2026-12-31 (recorded outcomes, not batch completion):**
 - `DAI-0466` — Platform Licensing & Distribution Declaration; `DAI-0466-WP01` / PR #142 MERGED (README, LICENSE and NOTICE only).
 - `DAI-0467` — Batch–Slot Origin Traceability Contract; `DAI-0467-WP01` / current governance PR; remains proposed until its own merge and read-back are verified.
