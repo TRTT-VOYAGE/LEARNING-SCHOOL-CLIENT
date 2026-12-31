@@ -10,7 +10,7 @@
 
 The Human Owner has selected **Apache License 2.0 (Apache-2.0)** as the project's licensing direction. The root `LICENSE` was published through PR #142 and is present on `main`. The licence applies to the Work as defined by its terms; this statement does not establish exclusive ownership of every repository file or override third-party rights.
 
-This is a policy preference, not an operative legal instrument. It does not establish who legally owns every file, transfer contributors' rights, override third-party licences or prevent copying of publicly accessible source.
+This policy document is not itself the operative licence, a legal opinion, a copyright assignment or proof of ownership. It does not establish who legally owns every file, transfer contributors' rights, override third-party licences or prevent copying of publicly accessible source.
 
 **Rights-holder status: NOT VERIFIED.** Do not describe Abu Taher, TRTT VOYAGE or another person/entity as the exclusive rights-holder for all repository contents until the legal identity and chain of title have been independently established and approved.
 
@@ -25,7 +25,7 @@ The policy does **not** claim ownership of:
 - Contributions where authorship, permission, assignment or licence grant has not been established.
 - Materials whose terms prohibit the intended use, modification, redistribution or commercial distribution.
 
-Third-party materials remain governed by their own applicable licences and notices. A proprietary project policy cannot override those rights.
+Third-party materials remain governed by their own applicable licences and notices. The project's Apache-2.0 licence does not override those rights or erase their separate attribution and notice obligations.
 
 ## 3. Rights-holder, provenance and distribution review
 
@@ -63,7 +63,7 @@ Do not mark an inventory complete because a template exists. Every entry require
 
 ## 6. Public repository limitation
 
-A public GitHub repository allows visitors to view, clone and download its public contents. A proprietary notice communicates legal restrictions; it cannot technically prevent copying, screenshots, forks or downloads.
+A public GitHub repository allows visitors to view, clone and download its public contents. A licence notice communicates applicable legal terms; it cannot technically prevent copying, screenshots, forks or downloads.
 
 If source secrecy is required, genuinely confidential code, credentials, personal data and deployment configuration must be kept in appropriately access-controlled systems. Never commit secrets or private customer/student data.
 
