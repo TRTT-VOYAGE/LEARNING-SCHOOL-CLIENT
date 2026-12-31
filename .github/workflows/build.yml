@@ -38,6 +38,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Test IQRA progress tracker
+        run: python -m unittest -v test_iqra
+
       - name: Validate and build
         run: python scripts/build_site.py
 

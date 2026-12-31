@@ -127,6 +127,16 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 This milestone records verified repository documentation progress only. It does not claim production deployment, runtime activation, marketing reach or customer conversion.
 
+### IQRA — 114-Surah journey
+
+**IQRA-0001** begins the independent IQRA namespace, outside the DAI Batch/Slot catalogue. The DAI-0001–DAI-5000 allocation remains unchanged, including **B002-S009 / DAI-0060 — Al-Amanah**.
+
+- Journey declaration and principles: [IQRA.md](IQRA.md).
+- 114-surah catalogue and in-memory progress tracker: [iqra.py](iqra.py).
+- Automated count, validation and progress tests: [test_iqra.py](test_iqra.py), run by GitHub Actions.
+- Initial tracker state: **0 / 114 completed · 114 remaining · 0.00%**.
+- Progress is not persisted and no Surah is claimed as read or completed. This PR starts the journey; Owner review and merge remain pending.
+
 ## Live system audit & rating — evidence snapshot
 
 **Audit date:** 2026-12-30  
