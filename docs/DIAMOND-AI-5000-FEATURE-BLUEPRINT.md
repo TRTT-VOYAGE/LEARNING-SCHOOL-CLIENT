@@ -211,8 +211,9 @@ Every accepted feature record must include:
 
 | Field | Requirement |
 |---|---|
-| Feature ID | Stable ID such as DAI-0001; never reused |
-| Batch | B001–B100 |
+| Feature ID / Slot ID | Stable slot ID such as DAI-0001; never reused; PR-facing Slot ID must include its origin Batch |
+| Batch ID | B001–B100; display only the batch code, e.g. B010 |
+| Slot origin | The single Batch ID to which the Slot is allocated; display as `DAI-0001 (origin Batch: B001)` |
 | Name | Short, unique, user-readable |
 | Bangla explanation | What it does, in plain Bangla |
 | English description | Concise technical/product description |
