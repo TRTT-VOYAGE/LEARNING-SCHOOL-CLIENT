@@ -41,6 +41,12 @@ jobs:
       - name: Test IQRA progress tracker
         run: python -m unittest -v test_iqra
 
+      - name: Test Al-Amanah secret checker
+        run: python -m unittest -v test_amanah_check
+
+      - name: Run Al-Amanah three-light check
+        run: python amanah_check.py
+
       - name: Validate and build
         run: python scripts/build_site.py
 
