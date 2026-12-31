@@ -39,6 +39,17 @@ A PR advances in this exact order. No step may be skipped, inferred or backdated
 
 Opening a PR records the proposed change; it is not approval, review, test success or merge eligibility. The PR description must identify its stable work ID, purpose, acceptance criteria, changed-path boundary, explicit non-goals, Parent/dependency links and test plan.
 
+
+**Required identity block in every PR description:**
+
+```text
+Batch ID: B010
+Slot ID: DAI-0467 (origin Batch: B010)
+Work Package ID: DAI-0467-WP01
+```
+
+`Batch ID` contains only the batch code. `Slot ID` is the canonical Feature ID and must name its origin Batch. `Work Package ID` must resolve to that Slot. Validate the mapping against the 5,000-Feature Master Blueprint before Step 1 is recorded.
+
 ### Step 2 — REVIEW
 
 Review the actual diff, not only the PR description. Record the reviewer, reviewed head SHA, findings, severity, requested changes and their disposition. A self-review by the author/automation is not a substitute for any required independent or Owner review. If review requests changes, the PR returns to rework and must be reviewed again after the fix.
