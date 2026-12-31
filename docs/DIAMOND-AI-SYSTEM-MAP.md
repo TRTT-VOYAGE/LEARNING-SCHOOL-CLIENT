@@ -86,6 +86,8 @@ A green check, open PR or mergeable flag alone never establishes eligibility. Ne
 - Stop creating descendants when the verified actionable backlog is exhausted. Do not invent, duplicate, split or open count-only PRs.
 - Every work package needs its own stable Batch ID, Feature ID and Work-package ID, outcome, acceptance criteria, dependencies, bounded diff and test plan.
 
+- Display identity consistently: `Batch ID: B010` (batch code only); `Slot ID: DAI-0467 (origin Batch: B010)`; `Work Package ID: DAI-0467-WP01`. Slot ID is the existing Feature ID namespace; verify its origin against the batch blueprint.
+
 ## 5. Canonical planning capacity — ceilings, not completion claims
 
 - **100 batches** — B001–B100.
