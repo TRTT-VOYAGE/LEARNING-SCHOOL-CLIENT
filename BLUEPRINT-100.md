@@ -72,3 +72,25 @@ Method: Spec-Driven PR Governance
 - S038 LANGUAGE i18n spec
 - S039 ACCESSIBILITY spec
 - S040 PERFORMANCE spec
+
+## Slot 41-60: AI Child PR
+- S041 HOME page spec
+- S042 ABOUT page spec
+- S043 PROJECTS page spec
+- S044 SERVICES page spec
+- S045 BLOG content system
+- S046 MEDIA assets law
+- S047 SEO spec
+- S048 ANALYTICS privacy first
+- S049 CONTACT form spec
+- S050 SEARCH spec
+- S051 NAVIGATION spec
+- S052 PROGRESS page
+- S053 STATUS page
+- S054 DOCS site spec
+- S055 FAQ spec
+- S056 LEGAL pages privacy terms
+- S057 COOKIE consent spec
+- S058 SOCIAL links spec
+- S059 NEWSLETTER spec
+- S060 FEEDBACK system
