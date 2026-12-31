@@ -94,3 +94,25 @@ Method: Spec-Driven PR Governance
 - S058 SOCIAL links spec
 - S059 NEWSLETTER spec
 - S060 FEEDBACK system
+
+## Slot 61-80: AI Child PR
+- S061 AUTOMATION spec
+- S062 Constitution sync bot
+- S063 Child batch generator
+- S064 PR auto check bot
+- S065 LOOP-STATE updater bot
+- S066 Central dashboard
+- S067 Repo health check
+- S068 Stale PR hunter
+- S069 Conflict detector
+- S070 Evidence collector
+- S071 Weekly report generator
+- S072 Notification system
+- S073 Backup mirror
+- S074 Archive law
+- S075 Migration spec
+- S076 Template versioning
+- S077 Child pilot B002
+- S078 Pilot review and fix
+- S079 Scale plan for 436 repos
+- S080 Web rollout
