@@ -1276,3 +1276,12 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **Next:** verify the final PR #143 head, run required CI on that exact SHA, complete review and append reciprocal evidence to Mother #53. Do not merge unless every local and GitHub gate passes.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## Append-only checkpoint — B001 Mother Loop
+- PR #145 | B001-S009 | BLUEPRINT-100 | 150 lines | PASS, open.
+- PR #146 | B001-S008 | BATCH-REGISTRY | 20 lines | PASS, open.
+- Batch tree B001-B100 compound growth PASS.
+- No merge without Owner verdict.
+- No batch creation yet.
+- Ideal first, convenience later.
+- Next: Owner chooses next slot.
