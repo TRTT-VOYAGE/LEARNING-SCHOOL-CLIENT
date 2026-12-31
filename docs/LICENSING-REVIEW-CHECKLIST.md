@@ -1,7 +1,7 @@
 # DIAMOND AI — Licensing Review & Release Checklist
 
 > **Scope:** `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` only.
-> **Status at LIC-001:** checklist established; evidence collection and legal review are not represented as complete.
+> **Status at B002-S003:** Apache-2.0 root `LICENSE` and `NOTICE` are already published via PR #142; this checklist tracks provenance, third-party compliance and remaining review evidence.
 > **Policy:** [LICENSING-POLICY.md](./LICENSING-POLICY.md)
 > **Register:** [LICENSING-PROVENANCE-REGISTER-TEMPLATE.csv](./LICENSING-PROVENANCE-REGISTER-TEMPLATE.csv)
 
@@ -43,7 +43,7 @@ A blank field is not a pass. Unknown, missing or conflicting evidence must remai
 - [ ] Inventory transitive dependencies where relevant to distribution.
 - [ ] Inventory build, test, code-generation and packaging tools.
 - [ ] Record package name, version, source, declared licence/SPDX ID and licence text.
-- [ ] Review compatibility with the intended proprietary distribution.
+- [ ] Review compatibility with Apache-2.0 distribution and any separate third-party restrictions.
 - [ ] Preserve copyright, attribution, NOTICE and source-offer obligations.
 - [ ] Record unknown, custom, dual, commercial or incompatible terms for legal review.
 - [ ] Produce an SBOM where appropriate for the release format.
@@ -85,19 +85,23 @@ A blank field is not a pass. Unknown, missing or conflicting evidence must remai
 
 **Status:** NOT PERFORMED.
 
-## 8. Publication and release gate
+## 8. Published licence and future distribution gate
 
-Do not publish an operative root `LICENSE` until every applicable gate above is VERIFIED or has a documented legal resolution, the final legal text has qualified review, and the Human Owner approves the exact text and effective date.
+The root `LICENSE` is already published as Apache-2.0 through PR #142. This checklist does not authorize removing or replacing it. The published licence is not proof that every contributor, dependency, asset or third-party right has been inventoried or cleared.
 
-- [ ] Final licence text approved.
-- [ ] Root `LICENSE` matches the approved text exactly.
-- [ ] Third-party notices and exclusions are complete.
-- [ ] Contributor terms are approved and published.
-- [ ] Security reporting instructions are present.
-- [ ] Release tag/tree is reconciled against the reviewed inventory.
-- [ ] Owner approval and evidence are recorded in the PR and permanent Mother ledger.
+Before representing a particular release or distribution as fully reviewed:
 
-**Release status:** BLOCKED pending evidence, qualified legal review and Owner approval.
+- [ ] Confirm the root `LICENSE` remains the intended Apache-2.0 text.
+- [ ] Reconcile the actual release tree against the provenance register.
+- [ ] Verify third-party notices, exclusions and attribution obligations.
+- [ ] Review contributor provenance and any permissions required for included material.
+- [ ] Review direct/transitive dependency and asset licences for the intended distribution.
+- [ ] Record unresolved rights, compatibility or jurisdiction questions as BLOCKED / NOT VERIFIED.
+- [ ] Obtain qualified legal review where required and record the reviewer/date/evidence.
+- [ ] Record Human Owner approval for any proposed change to the licensing direction or published licence text.
+- [ ] Link the release evidence and decision to the permanent Mother ledger.
+
+**Current status:** Apache-2.0 root licence PUBLISHED. Full provenance inventory and legal clearance remain NOT VERIFIED / NOT COMPLETE; do not claim a fully cleared release.
 
 ## 9. Evidence record for each completed check
 

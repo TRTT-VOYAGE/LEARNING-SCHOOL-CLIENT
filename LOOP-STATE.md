@@ -1172,7 +1172,7 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **Initial implementation head before this checkpoint:** `576fd614677ae4d536f2c7812e0bf53786101cf2`.
 - **Files changed:** `docs/governance/DIAMOND-KING-PERMANENT-CONSTITUTION-v1.md` (new); `README.md`; `LOOP-STATE.md`; `spider-web/golden-child/APPENDIX-LOOP-RULE.md`.
 - **Source provenance:** exact source text from `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/DIAMOND-KING-PERMANENT-CONSTITUTION-v1.md`, source blob SHA `ed5c7665ae122ab82c87a1e82f9e681bbf575d27`. Source text retained verbatim; target-repository applicability addendum appended.
-- **Local governance mapping:** source Mother #53 belongs to DIAMOND AI Platform; local permanent Mother is #682. Mother #682 remains OPEN / DRAFT / UNMERGED. Local Owner Law, LOOP-STATE, AGENTS, Mother and platform gates remain controlling. Local Spider Web PR remains Draft / Owner-review-only.
+- **Repository mapping:** this historical checkpoint is preserved in DIAMOND AI's `LOOP-STATE.md`. DIAMOND AI's permanent Mother is PR #53 (OPEN / DRAFT / UNMERGED). CORE Child PR #798 belongs to `TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE`; its parent Mother #682 is CORE source-repository context only, not the DIAMOND AI Mother. Local DIAMOND AI work is governed by this repository's `OWNER-LAW.md`, `AGENTS.md`, Mother #53 and applicable platform gates. CORE links below are historical provenance only.
 - **README:** added a prominent link to the full governance document; no image, workflow, application/runtime, secret, setting, branch protection, deployment or release changed.
 - **Checks:** exact-head workflow validation for final PR head PENDING at this checkpoint. Structural source-preservation and Markdown-link read-back performed in the implementation script; independent final read-back and CI result to be recorded in Mother #682.
 - **Owner decision:** placement requested and authorized; PR remains Draft / Unmerged for review. No production or cross-repository action authorized.
@@ -1285,3 +1285,17 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - No batch creation yet.
 - Ideal first, convenience later.
 - Next: Owner chooses next slot.
+
+## Append-only checkpoint — 2026-12-31 (B002-S003 / DAI-0054-WP01 — Apache-2.0 policy reconciliation)
+
+- **Owner decision:** Apache-2.0 is the selected project licensing direction. This checkpoint reconciles existing policy records with the already-published root `LICENSE` and `NOTICE`; it does not change either file.
+- **Prior publication evidence:** PR [#142](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/142) MERGED; merge commit `03a7946fe2f260d0ac45675ebe4b41435b3d3354`. Its changed paths were `README.md`, `LICENSE` and `NOTICE`.
+- **Current base:** `main` at `cbbb0a52752676244861f1158aa1c23da3a3fd98` when this work branch was created.
+- **Identity:** Batch `B002`; Slot `DAI-0054` (origin Batch: `B002`); Work Package `DAI-0054-WP01`.
+- **Parent / permanent ledger:** Mother PR #53, which remains OPEN / DRAFT / UNMERGED.
+- **Branch:** `b002-s003-apache-license-reconciliation` → `main`.
+- **Authorized paths:** `docs/LICENSING-POLICY.md`, `docs/LICENSING-REVIEW-CHECKLIST.md`, `docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md`, and this `LOOP-STATE.md` checkpoint only.
+- **Boundary:** root `LICENSE` and `NOTICE` remain unchanged. No claim is made that rights-holder identity, contributor chain of title, dependency/asset inventory, third-party notices or qualified legal review are complete.
+- **State at checkpoint creation:** implementation branch opened under Owner authorization; PR/check results are to be recorded from live GitHub after publication. No merge, release, deployment or production activation is authorized by this work item.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

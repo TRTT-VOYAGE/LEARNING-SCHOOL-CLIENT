@@ -387,7 +387,7 @@ A test result must identify command/workflow, commit SHA, outcome and known limi
 
 ## 11. First execution order
 
-1. After BRIDGE-001, open **LIC-001 as the first follow-up child PR**. Keep it separate from product implementation; document DIAMOND AI's rights policy, contributor/provenance controls and third-party exclusions. Do not publish an operative root `LICENSE` until the rights-holder, chain of title, third-party inventory, qualified legal review and Human Owner approval are complete.
+1. **LIC-001 / PR #142 is complete and merged:** the Owner-selected Apache-2.0 root `LICENSE`, `NOTICE` and README declaration are published. B002-S003 reconciles the remaining licensing-policy/checklist wording with that recorded decision. Continue to verify contributor provenance, dependencies, assets and third-party exclusions; do not claim complete legal clearance or exclusive ownership without evidence.
 2. Confirm this 5,000-slot allocation and the first priority batches.
 3. Reconcile existing Education PRs #22–#52 with canonical feature IDs; do not assume their status or mergeability.
 4. Establish the feature registry format and seed it with already documented requirements.
@@ -408,6 +408,7 @@ A test result must identify command/workflow, commit SHA, outcome and known limi
 | DAI-BP-006 | Mother PR #53 remains Draft/Open/Unmerged | Owner requested |
 | DAI-BP-007 | Eligible non-Mother PR execution may use the recorded delegated merge policy after all gates pass | Current repository governance; Mother #53 excluded |
 | DAI-BP-008 | Unspecified slots must not be presented as real or completed features | Truth/quality rule |
+| DAI-BP-009 | Project licensing direction is Owner-selected Apache-2.0; root LICENSE and NOTICE were published through PR #142; third-party and provenance obligations remain | Owner decision recorded; evidence/review gates remain |
 
 ---
 
