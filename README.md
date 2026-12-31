@@ -109,6 +109,20 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 
 **What “LIVE” means here:** the public project workspace, source repository and documented development activity are available for inspection. It does **not** mean that every planned product module is deployed, production-ready, or accepting real users or payments.
 
+### Latest verified implementation milestone
+
+**Verified: 2026-12-31**
+
+- B002-S001 — DAI-0052-WP01:
+  PR #159 MERGED.
+- AGENTS.md Section 9 was read back from main.
+- Merge commit:
+  7a164de85dd62d5e05f6669c89b725a1e9a9c62b
+
+This milestone records repository documentation
+progress only. It does not claim production deployment,
+runtime activation, marketing reach or customer conversion.
+
 ## Live system audit & rating — evidence snapshot
 
 **Audit date:** 2026-12-30  
@@ -670,6 +684,25 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000` in your browser. This serves the static prototype locally; it does not provision a backend or production service.
+
+## Validate and build the static site
+
+Requirements: Node.js 22+ and Python 3.12+.
+
+Run the same core validation steps used by CI:
+
+```bash
+node --check assets/app.js
+node --check assets/workflow-engine.js
+node --check assets/workflow-studio.js
+node --test tests/workflow-engine.test.js
+python scripts/build_site.py
+```
+
+The build creates `dist/` for validation and packaging.
+It does not deploy the site or activate production services.
+
+See [docs/BUILD.md](docs/BUILD.md) for the complete build guide.
 
 ## Commit identity and contribution attribution
 
