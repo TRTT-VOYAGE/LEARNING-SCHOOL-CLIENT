@@ -45,6 +45,8 @@ Separate namespace:
 - Batch: `B001`–`B100`.
 - Feature: `DAI-0001`–`DAI-5000`, mapped to exactly one batch.
 - Work package: assign a stable package ID linked to one canonical feature (for example `DAI-0001-WP01`); use only as many as justified, up to 20 per feature.
+
+- PR display labels: `Batch ID` contains only the batch code (e.g. `B010`); `Slot ID` is the canonical Feature ID plus origin Batch (e.g. `DAI-0467 (origin Batch: B010)`); `Work Package ID` belongs to that Slot (e.g. `DAI-0467-WP01`). Slot ID is a display label for the existing Feature ID namespace, not a new namespace. The origin mapping must match the blueprint.
 - Trigger: assign a unique planned trigger ID from the reserved one-million-ID namespace only when an Owner-invoked bounded session is scheduled. A trigger records an execution invocation, not a deliverable.
 
 ### Execution and truth controls
