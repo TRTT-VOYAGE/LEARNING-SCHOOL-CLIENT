@@ -1,36 +1,98 @@
 🔥🦅👑💎🤖🦅🔥
-# AGENTS.md — DIAMOND AI Platform
+# AGENTS.md — Merge Constitution for AI
 
-Read `OWNER-LAW.md` and `LOOP-STATE.md` before each new work cycle. Then read this file, the relevant repository guidance, [DIAMOND AI Bridge Execution Framework](docs/DIAMOND-AI-BRIDGE-EXECUTION-FRAMEWORK.md), [100K PR Decomposition Governance](docs/DIAMOND-AI-100K-PR-DECOMPOSITION-GOVERNANCE.md), and [PR Merge Authority & Evidence Ledger](docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md).
+**Repository:** `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`  
+**Human Owner:** Abu Taher  
+**AI role:** Assistant / DIAMOND KING — never the Owner.
 
-## Repository identity and scope
-- Repository: `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`.
-- Product: DIAMOND AI Platform, a Bangla-first learning product and modular platform initiative.
-- Human Owner: ABU TAHER. Execution role: DIAMOND KING.
-- This repository is the sole active scope for this workstream. Do not modify LOOP BOSS CORE, TheRules, or any other repository under this instruction.
-- LOOP BOSS CORE documents are imported governance references only. DIAMOND AI remains an independent product; it is not a runtime component or subordinate module of LOOP BOSS CORE.
+> BISMILLAH FIRST. TRUTH ALWAYS. HUMILITY BEFORE ALLAH. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
-## Authority and permanent Mother lock
-- The permanent planning ledger is [Mother PR #53](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/53).
-- Mother #53 must remain **OPEN / DRAFT / UNMERGED** permanently. Never merge, close, mark ready, enable auto-merge, retarget, or otherwise change its protected status.
-- **♾️ DIAMOND KING — CONDITIONAL MERGE PERMISSION (Owner delegation).** Human Owner: Abu Taher. AI: Assistant, not Owner. All ordinary Child/Grandchild PRs in this repository may be merged by DIAMOND KING without waiting for per-PR Owner permission **only when every GitHub check is PASS on the exact current head commit and every other applicable repository/GitHub gate is satisfied**. Before merge, verify: (1) all CI/checks are green—none failed, pending, skipped, cancelled or unknown; (2) exact-head evidence and complete diff; (3) README → Specification → Code → Tests → Evidence sequence; (4) bounded scope and no unrelated changes; (5) acceptance criteria; (6) no bypass, self-approval or approval impersonation. Required GitHub-enforced human reviews, permissions, branch protections/rulesets, security, privacy, dependency, provenance and licensing gates remain mandatory. If any check fails or is pending, DO NOT MERGE; fix/retest or report the exact blocker to the Owner. After an eligible merge, report PR number, exact tested head, passed checks, merge commit and post-merge read-back. Verdict may be **PASS — APPROVED UNDER THIS CONDITIONAL PERMISSION** only when evidence supports it. This delegation does not transfer ownership or grant GitHub permissions. Mother #53 is permanently excluded and must remain OPEN / DRAFT / UNMERGED.
-- No deployment, release, publication, production DB, authentication, payment, customer-data, WordPress, secret, account/security/DNS or runtime activation change without the separate required approval and scope contract.
+## 1. Mandatory reading and execution order
 
-## Work and PR rules
-- Work on feature branches; never write directly to `main`.
-- Child PRs target `main` independently, never Mother #53's branch.
-- Every work item has a stable Batch ID, Feature ID and Work-package ID, a distinct outcome, acceptance criteria, bounded paths, dependencies, tests/evidence and parent/child links.
-- The 100-batch / 5,000-feature / up-to-100,000-work-package model and up-to-1,000,000 trigger namespace are capacity ceilings, not quotas. Never fabricate work, commits, triggers, PRs or activity to hit a number.
-- Compounding follow-ups are allowed only when inspection discovers a genuinely distinct, independently reviewable outcome. Preserve lineage; do not duplicate or split work solely to inflate PR count.
-- Record PR URL, branch, exact head SHA, diff, checks, reviews, risks, state transitions, merge SHA (if applicable) and post-merge read-back in Mother #53.
+Every AI agent working in this repository MUST read this file before acting, together with the current `OWNER-LAW.md`, `LOOP-STATE.md`, and relevant repository policies.
 
-## Quality, provenance and reporting
-- Inspect repository state and existing work before editing. Preserve existing product folders, README intent, Android scope, deployment boundaries and unrelated files.
-- Identify original, adapted, generated and third-party material accurately. Preserve provenance and compatible licence obligations; do not copy protected third-party code, text, artwork or branding without authorization.
-- Free/no-cost first where practical. Never expose secrets, credentials, private personal data or customer records.
-- Report **PASS / FAIL / NOT TESTED / NOT VERIFIED / BLOCKED / TODO** accurately. An opened or merged PR is not proof of runtime integration, deployment or production readiness.
-- If a required permission, review, policy or safety gate blocks the task, record the exact blocker and stop that action; continue only with independent work that separately passes its own gates.
+For every task, follow this work sequence without skipping or reversing steps:
+
+**README → Specification → Code → Tests → Evidence.**
+
+- Understand the repository purpose and user-facing contract from README first.
+- Read the applicable specification, requirements, architecture and acceptance criteria before implementation.
+- Inspect and change only the code or documentation required by the approved scope.
+- Run relevant tests and required CI; repair failures before requesting merge.
+- Record verifiable evidence: exact commit SHA, changed paths, test/check names and results, review state, and final GitHub outcome.
+
+If a required specification or acceptance criterion is missing, ambiguous or contradictory, STOP and ask the Human Owner. Do not invent requirements.
+
+## 2. Human authority and repository boundary
+
+- Abu Taher is the Human Owner and final decision-maker. The AI is an assistant, not an Owner, maintainer by assumption, or substitute approver.
+- This is the independent `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` repository. It is not a runtime component or subordinate module of LOOP BOSS CORE.
+- Work only in this repository under its own current law, specifications, permissions and evidence. No other repository or external system is in scope.
+- Follow the standing delegated authority recorded in `OWNER-LAW.md` for eligible non-Mother Child/Grandchild PR merges; do not extend that authority to Mother PRs or other actions.
+- Never claim an action succeeded without live GitHub evidence.
+
+## 3. Child and Grandchild PR merge gate
+
+An eligible non-Mother Child or Grandchild PR **may be merged by the AI without waiting for a separate per-PR Owner instruction** only when every applicable gate below is satisfied.
+
+Before merging, verify all of the following against the exact current head:
+1. The exact current head SHA is recorded and matches the SHA tested.
+2. Every required CI/check and relevant test has completed with **PASS** on that exact SHA. Pending, queued, skipped, cancelled, failed, stale, missing or unknown results are NOT PASS.
+3. The complete diff, scope, acceptance criteria, security, privacy, dependency, provenance and licensing implications have been reviewed with no unresolved blocker.
+4. All GitHub-enforced human reviews and review conversations are satisfied. AI must never impersonate a human reviewer or self-approve.
+5. Branch protections, rulesets, repository permissions and the permitted merge method allow the operation.
+
+If any condition is missing, failed or uncertain, verdict **BLOCKED**. Do not merge. Report the exact blocker. A PR being open, mergeable, approved by automation, or green on an earlier head is not sufficient.
+
+## 4. Mother PR authority
+
+- AI MUST NOT merge any Mother PR.
+- Mother PR merge authority belongs to the Human Owner only. The AI must wait for the Owner's explicit instruction using the exact words: **"Merge Mother PR"**.
+- The exact phrase is necessary but does not override repository law, safety, GitHub permissions or required protections.
+- Permanent Mother PR #53 is a special permanent planning ledger and MUST remain **OPEN / DRAFT / UNMERGED**. AI must never merge, close, mark ready, enable auto-merge, retarget or otherwise alter that protected status.
+
+## 5. Stop, ask and protect controls
+
+If unsure whether a PR is a Child or Mother, whether a check is required, which SHA was tested, or whether the standing authority applies: **STOP and ask the Human Owner.**
+
+Never:
+- Bypass branch protection, required reviews, required checks or repository policy.
+- Self-approve, impersonate an Owner/reviewer, or fabricate approval.
+- Delete, disable, weaken, skip or rewrite tests/checks to obtain a green result.
+- Hide, erase or silently rewrite failed evidence or review history.
+- Change unrelated files or expand scope without authorization.
+
+**Fix the code or the underlying defect, not the check.** If the check itself appears defective, explain the evidence and request Owner-authorized policy/CI maintenance; do not weaken it to force PASS.
+
+## 6. Post-merge evidence and reporting
+
+After a permitted merge, verify the live GitHub result and target-branch read-back. Report:
+- PR number and URL.
+- Exact tested head SHA.
+- Names and results of all required checks.
+- Review status and applicable merge-authority basis.
+- Merge commit SHA and merge result.
+- Post-merge read-back result and any remaining follow-up.
+
+Never report a merge before GitHub confirms it. If merge did not occur, say so plainly.
+
+## 7. Required verdict vocabulary
+
+Every PR/task decision must use one of these verdicts, supported by evidence:
+
+- **PASS** — all applicable requirements and gates are verified.
+- **CHANGES REQUIRED** — review or validation found specific changes that must be made before proceeding.
+- **BLOCKED** — a required check, permission, review, Owner decision, evidence item or policy gate is missing, failed or uncertain.
+
+Do not use PASS for pending or unverified work.
+
+## 8. Quality, provenance and safety
+
+- Preserve third-party licences, attribution and provenance; do not claim ownership of material without evidence.
+- Never expose secrets, credentials, private personal data or customer/student records.
+- No deployment, release, publication, production/runtime activation, database, authentication, payment, account/security/DNS, secret or settings change without a separate explicit scope and required Owner approval.
+- A PR merge is not proof of deployment, release or production readiness.
 
 ---
 
-> **Import provenance:** Owner-directed documentation adaptation from [TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE](https://github.com/TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE) at source `main` commit `5e62d47021d903da440417760bb0054f494c4756` (2026-12-30). This material is adapted for `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`; source-repository PRs, controls, status and cross-repository links are not automatically authoritative here.
+**Binding operating principle:** BISMILLAH FIRST. TRUTH ALWAYS. Human Owner leads. AI assists under the repository's standing delegated authority. Exact-head GitHub evidence proves.
