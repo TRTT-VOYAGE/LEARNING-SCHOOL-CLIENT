@@ -48,3 +48,11 @@ Each Owner work signal starts one finite cycle: **Plan → Arrange → Build →
 
 ## 8. Provenance and source attribution
 This document is an Owner-directed adaptation of governance material from `TRTT-VOYAGE/TRTT-LOOP-BOSS-CORE` at source `main` commit `5e62d47021d903da440417760bb0054f494c4756`. The DIAMOND-specific rules above and the target repository's current governance documents control work in this repository. Source-repository Mother numbers, permissions and status records do not transfer.
+
+## 9. Mandatory execution packet and marketing evidence
+
+Before implementation, every Child or Grandchild work package MUST satisfy the execution-packet requirements in `AGENTS.md` §9. The packet must identify the distinct outcome, bounded paths, non-goals, dependencies, risk classification, testable acceptance criteria, test plan, required authorization and applicable safety gates. A missing, ambiguous or contradictory required field means **BLOCKED**; do not begin implementation until the gap is resolved.
+
+For S017/S018 work involving marketing, audience acquisition, engagement or customer conversion, the separate **SEEN → REPLIED → CUSTOMER** evidence stages in `AGENTS.md` §9 are mandatory. Views, clicks or replies MUST NOT be reported as confirmed customers. Keep zero, unknown and not measured distinct; use privacy-safe, permissioned evidence references.
+
+This evidence requirement does not authorize outreach, advertising spend, tracking, publication or CRM/customer-data integration. Those activities require separate scope and authorization. This section establishes an operating requirement; it does not claim that CI or GitHub automatically enforces every packet or marketing-evidence field.
