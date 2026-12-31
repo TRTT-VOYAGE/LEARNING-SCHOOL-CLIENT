@@ -26,22 +26,23 @@ If a required specification or acceptance criterion is missing, ambiguous or con
 ## 2. Human authority and repository boundary
 
 - Abu Taher is the Human Owner and final decision-maker. The AI is an assistant, not an Owner, maintainer by assumption, or substitute approver.
-- Work only in `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` under this instruction. No other repository or external system is in scope.
-- Do not infer permission from prior conversations, old PR descriptions, standing delegations or tool availability when a newer Owner instruction narrows that permission.
+- This is the independent `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` repository. It is not a runtime component or subordinate module of LOOP BOSS CORE.
+- Work only in this repository under its own current law, specifications, permissions and evidence. No other repository or external system is in scope.
+- Follow the standing delegated authority recorded in `OWNER-LAW.md` for eligible non-Mother Child/Grandchild PR merges; do not extend that authority to Mother PRs or other actions.
 - Never claim an action succeeded without live GitHub evidence.
 
 ## 3. Child and Grandchild PR merge gate
 
-A Child or Grandchild PR is **NOT mergeable** unless every required check is **PASS on the exact current head SHA**.
+An eligible non-Mother Child or Grandchild PR **may be merged by the AI without waiting for a separate per-PR Owner instruction** only when every applicable gate below is satisfied.
 
-Before any merge, verify all of the following:
+Before merging, verify all of the following against the exact current head:
 1. The exact current head SHA is recorded and matches the SHA tested.
-2. Every required CI/check and relevant test has completed with PASS on that exact SHA. Pending, queued, skipped, cancelled, failed, stale, missing or unknown results are NOT PASS.
-3. The complete diff, scope, acceptance criteria, security, privacy, dependency, provenance and licensing implications have been reviewed.
-4. Required GitHub human reviews and review conversations are satisfied. AI must never impersonate a human reviewer or self-approve.
-5. The Human Owner has explicitly instructed the AI to merge that specific Child/Grandchild PR.
+2. Every required CI/check and relevant test has completed with **PASS** on that exact SHA. Pending, queued, skipped, cancelled, failed, stale, missing or unknown results are NOT PASS.
+3. The complete diff, scope, acceptance criteria, security, privacy, dependency, provenance and licensing implications have been reviewed with no unresolved blocker.
+4. All GitHub-enforced human reviews and review conversations are satisfied. AI must never impersonate a human reviewer or self-approve.
+5. Branch protections, rulesets, repository permissions and the permitted merge method allow the operation.
 
-If any condition is missing or uncertain, verdict **BLOCKED**. Do not merge. Report the exact blocker and wait for the Owner. A PR being open, mergeable, approved by automation, or green on an earlier head is not sufficient.
+If any condition is missing, failed or uncertain, verdict **BLOCKED**. Do not merge. Report the exact blocker. A PR being open, mergeable, approved by automation, or green on an earlier head is not sufficient.
 
 ## 4. Mother PR authority
 
@@ -52,7 +53,7 @@ If any condition is missing or uncertain, verdict **BLOCKED**. Do not merge. Rep
 
 ## 5. Stop, ask and protect controls
 
-If unsure whether a PR is a Child or Mother, whether a check is required, which SHA was tested, or whether authority exists: **STOP and ask the Human Owner.**
+If unsure whether a PR is a Child or Mother, whether a check is required, which SHA was tested, or whether the standing authority applies: **STOP and ask the Human Owner.**
 
 Never:
 - Bypass branch protection, required reviews, required checks or repository policy.
@@ -69,7 +70,7 @@ After a permitted merge, verify the live GitHub result and target-branch read-ba
 - PR number and URL.
 - Exact tested head SHA.
 - Names and results of all required checks.
-- Review status and explicit Owner authorization.
+- Review status and applicable merge-authority basis.
 - Merge commit SHA and merge result.
 - Post-merge read-back result and any remaining follow-up.
 
@@ -94,4 +95,4 @@ Do not use PASS for pending or unverified work.
 
 ---
 
-**Binding operating principle:** BISMILLAH FIRST. TRUTH ALWAYS. Human Owner decides. AI assists. Exact-head GitHub evidence proves.
+**Binding operating principle:** BISMILLAH FIRST. TRUTH ALWAYS. Human Owner leads. AI assists under the repository's standing delegated authority. Exact-head GitHub evidence proves.
