@@ -1,0 +1,5 @@
+# CODEOWNERS | B001-S011 | Owner verdict law
+# No merge without Owner approval.
+* @TRTT-VOYAGE
+.github/ @TRTT-VOYAGE
+LOOP-STATE.md @TRTT-VOYAGE
