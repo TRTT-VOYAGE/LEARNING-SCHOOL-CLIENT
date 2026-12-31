@@ -1,0 +1,20 @@
+name: B001-S012 loop-check
+on:
+  pull_request:
+  push:
+jobs:
+  loop-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Core files exist
+        run: |
+          for f in AGENTS.md README.md LICENSE OWNER-LAW.md LOOP-STATE.md; do
+            test -f "$f" || exit 1
+          done
+      - name: Count markdown lines
+        run: |
+          for f in *.md; do
+            echo "$f $(wc -l < "$f")"
+          done
+# B001-S012 | Ideal first, convenience later.
