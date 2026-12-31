@@ -69,6 +69,12 @@ The following catalogue names all 100 batches and defines their 50-slot coverage
 | Batch | Product family | Batch name | Feature ID range | 50-slot coverage / discovery scope |
 |---|---|---|---|---|
 | B001 | Platform Core & SaaS | Identity & account foundation | DAI-0001–DAI-0050 | User identity lifecycle, profile basics, sign-in boundary, account recovery and session entry points. |
+
+**B001 feature allocation status — 2026-12-31 (proposal, not completion):**
+- `DAI-0001`: identity/account boundary; existing `DAI-0001-WP-01` provider-neutral contract is already present on `main`. Do not recreate it.
+- `DAI-0002`: student profile and learning preferences; proposed in `DAI-0002-WP-01` for Human Owner review only. No implementation is approved.
+- `DAI-0003–DAI-0050`: **Unspecified**. Do not invent or open work for these slots without distinct captured requirements.
+
 | B002 | Platform Core & SaaS | Organization & tenant lifecycle | DAI-0051–DAI-0100 | Tenant creation, workspace setup, organizations, branches, invitations and tenant lifecycle states. |
 | B003 | Platform Core & SaaS | Roles & authorization | DAI-0101–DAI-0150 | Role catalogue, permission matrix, role assignment, access review and authorization UX. |
 | B004 | Platform Core & SaaS | Module catalogue & entitlements | DAI-0151–DAI-0200 | Product catalogue, module enablement, feature flags, entitlement checks and tenant module settings. |
