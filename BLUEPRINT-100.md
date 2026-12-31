@@ -28,3 +28,23 @@ Method: Spec-Driven PR Governance
 - P = Micro PR number inside the slot.
 - No ID means the PR is not accepted.
 - Branch name: b001-s009-short-name
+
+## Slot 01-18: Owner Merge
+- S001 AGENTS.md constitution
+- S002 README.md front door
+- S003 LICENSE and NOTICE
+- S004 OWNER-LAW.md authority
+- S005 ID-STANDARD naming law
+- S006 LOOP-STATE account book
+- S007 COMMUNITY rules
+- S008 BATCH-REGISTRY
+- S009 BLUEPRINT-100 this file
+- S010 PR-SPEC Mother Child rules
+- S011 CODEOWNERS protection
+- S012 CI checks green law
+- S013 WEBSITE-SPEC
+- S014 BRAND-SPEC and CONTENT-SPEC
+- S015 OWNER-INFO-SPEC
+- S016 REPO-REGISTRY
+- S017 AI-BOUNDARIES
+- S018 HANDOVER to auto loop
