@@ -626,5 +626,5 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Dataset totals:** Math 20; IQRA 10.
 - **Vault / Challenge compatibility:** both continue resolving question IDs through the shared complete Math + IQRA datasets; new IDs are supported without a separate hard-coded catalogue.
 - **Initial implementation head:** `2dfb3362b30a3ee7ded6c86005640d0b7f33c4f7` (3 commits at PR opening; 3 changed files).
-- **Checks:** exact-head workflow validation pending after the ledger checkpoint.
+- **Checks:** 7/7 GitHub Actions checks completed SUCCESS on verification head `8cfb09d5d6deb686d804cec2f5dcb46a18d77954`; the final head after this ledger-only correction is revalidated separately and recorded in PR #219.
 - **Boundary:** static browser demo only; no backend, deployment or production activation. Mother #53 untouched.
