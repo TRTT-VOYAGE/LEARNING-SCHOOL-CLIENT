@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_106",
+    "surah": "Al-Baqarah (2:78)",
+    "question": "আয়াত ২:৭৮-এ কিছু নিরক্ষর লোকের কিতাব-সম্পর্কিত জ্ঞান কেমন বলা হয়েছে?",
+    "options": [
+      "তাদের কাছে কিতাবের প্রকৃত জ্ঞান নেই; তারা কেবল ধারণা পোষণ করে",
+      "তারা কিতাবের সব বিধান জানে",
+      "তারা সব আয়াত মুখস্থ করেছে",
+      "তারা কিতাবের লেখক"
+    ],
+    "correct": "আয়াতে তাদের প্রকৃত জ্ঞানের অভাব ও অনুমাননির্ভরতার কথা বলা হয়েছে।",
+    "trap_reason": "২:৭৮ = জ্ঞান নয়, অনুমান।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/78",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_107",
+    "surah": "Al-Baqarah (2:79)",
+    "question": "আয়াত ২:৭৯-এ কারা নিজেদের হাতে লেখা বিষয়কে আল্লাহর পক্ষ থেকে বলে দাবি করত?",
+    "options": [
+      "যারা সামান্য পার্থিব লাভের জন্য তা লিখত",
+      "যারা কিতাব সংরক্ষণ করত",
+      "যারা কিতাব পড়তে শিখত",
+      "যারা সত্য প্রকাশ করত"
+    ],
+    "correct": "আয়াতে নিজেদের হাতে লিখে তা আল্লাহর পক্ষ থেকে বলে সামান্য মূল্য নেওয়ার কথা আছে।",
+    "trap_reason": "২:৭৯ = নিজের লেখা + আল্লাহর নামে দাবি + সামান্য লাভ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/79",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_108",
+    "surah": "Al-Baqarah (2:80)",
+    "question": "আয়াত ২:৮০-এ তারা জাহান্নামের আগুন সম্পর্কে কী দাবি করেছিল?",
+    "options": [
+      "গণনাকৃত কয়েকটি দিন ছাড়া আগুন তাদের স্পর্শ করবে না",
+      "আগুন কখনো কাউকে স্পর্শ করবে না",
+      "সবাই একই সময় আগুনে থাকবে",
+      "আগুন কেবল দুনিয়ায় থাকবে"
+    ],
+    "correct": "আয়াতে তাদের সীমিত কয়েক দিনের শাস্তির দাবির উল্লেখ আছে।",
+    "trap_reason": "২:৮০ = কয়েকটি দিনের দাবির সত্যতা নিয়ে প্রশ্ন।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/80",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_109",
+    "surah": "Al-Baqarah (2:81)",
+    "question": "আয়াত ২:৮১ অনুযায়ী কারা আগুনের অধিবাসী?",
+    "options": [
+      "যারা মন্দ কাজ অর্জন করে এবং পাপ তাদের ঘিরে ফেলে",
+      "যারা সৎকর্ম করে",
+      "যারা দান করে",
+      "যারা জ্ঞান অন্বেষণ করে"
+    ],
+    "correct": "আয়াতে মন্দ কাজ ও পাপে পরিবেষ্টিত হওয়ার কথা বলা হয়েছে।",
+    "trap_reason": "২:৮১ = মন্দ কাজ + পাপে পরিবেষ্টিত।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/81",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_110",
+    "surah": "Al-Baqarah (2:82)",
+    "question": "আয়াত ২:৮২ অনুযায়ী কারা জান্নাতের অধিবাসী?",
+    "options": [
+      "যারা ঈমান আনে এবং সৎকর্ম করে",
+      "যারা শুধু সম্পদ জমায়",
+      "যারা শুধু বংশের পরিচয় দেয়",
+      "যারা অন্যের অধিকার নষ্ট করে"
+    ],
+    "correct": "আয়াতে ঈমান ও সৎকর্মকারীদের জান্নাতবাসী বলা হয়েছে।",
+    "trap_reason": "২:৮২ = ঈমান + সৎকর্ম।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/82",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
