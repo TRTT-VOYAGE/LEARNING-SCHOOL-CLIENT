@@ -58,3 +58,53 @@ The following facts were read back while preparing B002-S010 on 2027-01-01; they
 - The README records B002-S001–S009 as DAI-0052–DAI-0060. This work uses the next sequential slot ID, DAI-0061, origin Batch B002; no broader blueprint allocation is claimed.
 
 A later session MUST repeat the live checks rather than copy this snapshot as current truth.
+
+
+## 5. Prohibited actions and stop conditions
+
+The receiving AI MUST NOT:
+
+- **Assume.** Do not invent Owner intent, approvals, feature mappings, file contents, PR states, test results, dates, evidence or completion. Do not silently fill gaps.
+- **Merge.** Under this S010 handover, AI opens and prepares reviewable PRs only. The Human Owner reviews and merges personally. Do not merge this PR or any PR covered by an instruction that invokes this handover. This is a stricter task-level limit; it does not silently rewrite the broader repository delegation text. If a later instruction appears to conflict with the repository's merge documents, stop and request an explicit Owner reconciliation before any merge.
+- **Touch Mother #53.** Do not merge, close, mark ready, retarget, enable auto-merge, edit its branch or change its protected status. It remains OPEN / DRAFT / UNMERGED.
+- **Handle tokens or secrets.** Never request, read, print, copy, store, commit, expose, rotate or configure `GIST_TOKEN` or any other secret. Never put a token in source, logs, PR text or this document. The public Gist can be read without obtaining the secret.
+- **Change the ledger without authority.** Do not edit the Gist, its automation, repository secrets or workflow settings as part of handover. A separate explicit scope and authorization is required.
+- **Bypass controls.** Never bypass branch protection, required reviews, required checks, permissions, policy or security controls. Never self-approve or impersonate the Owner or a reviewer.
+- **Expand scope.** Do not modify another repository, unrelated paths, product runtime, production database, authentication, payment, customer data, deployment, release, publication or external integration under this handover.
+- **Erase evidence.** Do not rewrite history, remove failed checks, hide review findings, force-push over another person's work or silently replace a prior ledger entry.
+- **Overstate.** Do not describe a PR as reviewed, tested, eligible, merged, deployed, synchronized or complete unless the corresponding live evidence proves it.
+
+### 5.1 BLOCKED response
+
+Stop the affected work immediately when a required file, ID mapping, authorization, dependency, permission, review, check, source record or safety condition is missing, contradictory or uncertain.
+
+Report to the Human Owner:
+
+1. **BLOCKED** and the exact step that cannot proceed.
+2. The relevant file, PR, branch, commit SHA, check or public-ledger reference.
+3. What was verified and what remains NOT VERIFIED.
+4. The smallest specific Owner decision or evidence needed to resume.
+
+Do not guess, relabel the work, continue past the blocker, or perform a substitute action to evade it. Unrelated work may proceed only when it is independently authorized and does not depend on the blocked item.
+
+## 6. Handover acceptance checklist
+
+A receiving AI may begin the authorized implementation only after it can answer YES with evidence:
+
+- [ ] Owner request, scope and non-goals are explicit.
+- [ ] `PROJECT-MEMORY.md` and all applicable local governance files were read.
+- [ ] Live `main` SHA and repository identity were verified.
+- [ ] Mother #53 was read and confirmed OPEN / DRAFT / UNMERGED.
+- [ ] Public Gist ledger was read and compared with live GitHub outcomes.
+- [ ] Live open PRs and relevant PR heads/reviews/checks were inspected.
+- [ ] File and branch collisions were checked.
+- [ ] Batch, Feature and Work Package IDs are grounded and consistent.
+- [ ] Bounded paths, acceptance criteria, tests and non-goals are recorded.
+- [ ] No prohibited action or unresolved blocker remains.
+
+If any item is NO or NOT VERIFIED, the handover verdict is **BLOCKED** for the dependent work.
+
+---
+
+**🔥🦅👑💎🤖🦅🔥**  
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
