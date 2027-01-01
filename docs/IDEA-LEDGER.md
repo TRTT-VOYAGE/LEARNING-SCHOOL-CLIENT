@@ -5,3 +5,8 @@
 ## First idea
 
 - **Idea — APPROVED-QUEUED (CHAIN PR-6):** Build a read-only CHAIN timeline that visualizes each PR's parent, exact head SHA, child link and verified check state directly from the append-only CHAIN-LEDGER. Owner approval received 2027-01-01; queued for PR-6, not implemented in this PR.
+
+
+## Next approved idea
+
+- **Idea — APPROVED-QUEUED (CHAIN PR-7):** Add a concise reader guide to every major documentation page: what the page is, who it is for, and what to read next. Owner approval received 2027-01-01; queued for PR-7, not implemented in PR-6.
