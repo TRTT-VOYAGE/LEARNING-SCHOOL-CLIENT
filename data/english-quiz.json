@@ -1,0 +1,72 @@
+[
+  {
+    "id": "english_01",
+    "category": "present_simple",
+    "question": "Choose the correct verb: She ___ to school every day.",
+    "options": [
+      "go",
+      "goes",
+      "going",
+      "gone"
+    ],
+    "correct": "goes",
+    "trap_reason": "With a third-person singular subject in the present simple, the verb takes -s or -es.",
+    "trick": "She/he/it → verb + s/es: She goes."
+  },
+  {
+    "id": "english_02",
+    "category": "irregular_verbs",
+    "question": "What is the past simple form of “write”?",
+    "options": [
+      "writed",
+      "written",
+      "wrote",
+      "writing"
+    ],
+    "correct": "wrote",
+    "trap_reason": "“Write” is irregular; “writed” is not a standard past simple form.",
+    "trick": "write – wrote – written."
+  },
+  {
+    "id": "english_03",
+    "category": "synonyms",
+    "question": "Choose the closest synonym of “rapid”.",
+    "options": [
+      "slow",
+      "quick",
+      "careful",
+      "quiet"
+    ],
+    "correct": "quick",
+    "trap_reason": "“Rapid” means happening or moving quickly.",
+    "trick": "rapid ≈ quick / fast."
+  },
+  {
+    "id": "english_04",
+    "category": "articles",
+    "question": "Choose the correct article: He is ___ honest man.",
+    "options": [
+      "a",
+      "an",
+      "the",
+      "no article"
+    ],
+    "correct": "an",
+    "trap_reason": "“Honest” begins with a vowel sound because the h is silent.",
+    "trick": "Choose a/an by sound: an honest man."
+  },
+  {
+    "id": "english_05",
+    "category": "prepositions",
+    "question": "Choose the correct preposition: She is interested ___ science.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "for"
+    ],
+    "correct": "in",
+    "trap_reason": "The standard collocation is “interested in”.",
+    "trick": "interested in + noun / gerund."
+  }
+]
