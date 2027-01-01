@@ -419,3 +419,23 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## CHAIN PR-18 — Complete IQRA 114-Surah website catalogue — 2027-01-01
+
+- **IQRA identity:** IQRA-001-P020; work package IQRA-001-WP20; independent IQRA namespace.
+- **GitHub PR:** #208 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/208
+- **Parent:** PR #207 exact head 3121fc158bb915266ad8d64a3ce67ddf48a12dca.
+- **Child branch:** iqra-001-wp20-iqra-complete-page-pr18.
+- **Commits at this checkpoint:** 5 substantive commits: create complete 114-row catalogue page; wire homepage navigation and correct IQRA log label; link reading plan to catalogue; add page/catalogue consistency test; this CHAIN/IDEA/LOOP checkpoint and test-regex correction. No empty commits.
+- **Page:** docs/iqra/IQRA-114.html lists all 114 Surahs in order with name, ayah count and Quran.com chapter link.
+- **Source verification:** data/surahs.json has 114 contiguous records; IQRA-LOG.md has 114 unique headings and 114 education/application fields each.
+- **Truth boundary:** 114/114 means repository catalogue and note coverage only, not a person's completed reading, understanding, memorization or practice.
+- **Tests:** test_iqra.py checks all 114 page rows against data/surahs.json and the 114 source links; exact-head Actions pending.
+- **PR-17 exact-head verification:** #207 head 3121fc158bb915266ad8d64a3ce67ddf48a12dca; 5 commits; IQRA tests (21/21), internal-link validation and loop-check PASS.
+- **Next:** PR-19, plain-language FAQ page.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

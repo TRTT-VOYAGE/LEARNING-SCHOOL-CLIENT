@@ -2192,3 +2192,23 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** Human Owner alone merges; AI prepares and validates.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-18 checkpoint — Complete IQRA 114-Surah website catalogue — 2027-01-01
+
+- **PR:** #208 — IQRA-001-P020; CHAIN PR-18.
+- **Branch/base:** iqra-001-wp20-iqra-complete-page-pr18 → iqra-001-wp19-iqra-surah-101-114-pr17.
+- **Parent SHA:** 3121fc158bb915266ad8d64a3ce67ddf48a12dca.
+- **Current head before checkpoint:** 0e38da811e7e8b010feb3f8f8af9507d7d34b77b.
+- **Commit count after checkpoint:** 5 non-empty commits: four functional changes plus this evidence/test-correction commit.
+- **Page:** docs/iqra/IQRA-114.html; 114 rows, names, ayah counts and Quran.com numeric routes; linked from homepage and reading plan.
+- **Coverage read-back:** source JSON 114 records; learning log 114 unique Surah headings, 114 education fields and 114 application fields.
+- **Test:** added catalogue/page equality check and corrected regex escaping in this checkpoint; exact-head Actions pending.
+- **PR-17 read-back:** #207 exact head 3121fc158bb915266ad8d64a3ce67ddf48a12dca; 5 commits; IQRA 21/21, internal links and loop-check PASS.
+- **Next:** PR-19, plain-language FAQ page.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
