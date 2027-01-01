@@ -12,7 +12,7 @@ layout: default
 
 ## কী যাচাই হয়
 
-- Markdown link ও image destination: [label](path), ![alt](path)
+- Markdown link ও image destination syntax: `[label](path)` এবং `![alt](path)`
 - HTML href, src ও poster attribute
 - Jekyll relative_url-এর মতো স্থির route
 - Root-relative route docs/ site root থেকে; relative route বর্তমান source page থেকে
