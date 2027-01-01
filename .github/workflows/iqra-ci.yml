@@ -1,0 +1,37 @@
+name: IQRA GitOps Contract Validation
+on:
+  pull_request:
+    paths:
+      - "IQRA-GITOPS.md"
+      - "IQRA-HANDOVER.md"
+      - "IQRA-STATE.json"
+      - "IQRA-MERGE-QUEUE.md"
+      - ".github/PULL_REQUEST_TEMPLATE/iqra.md"
+      - ".github/workflows/iqra-ci.yml"
+  push:
+    branches: [main]
+    paths:
+      - "IQRA-GITOPS.md"
+      - "IQRA-HANDOVER.md"
+      - "IQRA-STATE.json"
+      - "IQRA-MERGE-QUEUE.md"
+      - ".github/PULL_REQUEST_TEMPLATE/iqra.md"
+permissions:
+  contents: read
+jobs:
+  contract:
+    name: IQRA GitOps files and state
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate persisted state and handover files
+        run: |
+          python -c "import json,pathlib; s=json.loads(pathlib.Path('IQRA-STATE.json').read_text()); assert s['merge_order']==['A','B','C']; assert s['ayah_work']['growth_stage_caps']==[1,2,4,8,16,32,64]; assert s['ayah_work']['allowed'] is False"
+          test -s IQRA-GITOPS.md
+          test -s IQRA-HANDOVER.md
+          test -s IQRA-MERGE-QUEUE.md
+          test -s docs/iqra/GITOPS.md
+          test -s docs/iqra/IQRA-HANDOVER.md
