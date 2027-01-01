@@ -29,3 +29,32 @@ Establish a repeatable, evidence-first handover procedure so that a new AI sessi
 A handover is complete only when the receiving AI has reconciled the Owner memory, local law, current repository state, public ledger, open PRs, and the bounded task before making changes. The detailed sequence and stop conditions are defined in the next sections of this document.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 4. Mandatory handover sequence
+
+Complete these steps in order at the start of every new AI session or resumed work cycle.
+
+1. **Confirm the instruction.** Identify the Human Owner's current request, explicit authorization, bounded outcome, non-goals and any stated stop condition. Do not expand the task.
+2. **Read the project memory in full.** Read `PROJECT-MEMORY.md` before acting. Treat it as Owner-supplied context, not a substitute for live GitHub evidence.
+3. **Read local law and continuity.** Read `README.md`, `OWNER-LAW.md`, `AGENTS.md`, `LOOP-STATE.md`, the applicable specification, and `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`. Read other directly relevant policies when the task requires them.
+4. **Verify the repository and base.** Confirm the exact repository is `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`; read the live `main` ref and record its full commit SHA before creating a branch. Do not rely on an old checkpoint SHA.
+5. **Protect the permanent Mother.** Read PR #53 directly. Confirm it remains OPEN / DRAFT / UNMERGED and record its current head. Never use its branch as a base and never edit, merge, close, mark ready, retarget, enable auto-merge or otherwise alter it.
+6. **Verify the public Gist ledger.** Read the current public [Kun-Mizan Loop Gist](https://gist.github.com/TRTT-VOYAGE/f837753ba2183b805ca469c761abdd68). Compare its recorded PR outcomes with live GitHub PR states and merge commits. Treat GitHub as the authority for actual PR state; the Gist is a public continuity ledger. Record mismatches as NOT VERIFIED and investigate—never silently repair or claim synchronization. Do not change the Gist as part of handover unless separately authorized.
+7. **Inspect open and relevant PRs.** Fetch the live open-PR list, then inspect relevant PRs, branches, exact heads, reviews, checks and changed paths. Distinguish Mother #53 from Child PRs. Do not assume a remembered PR is still open or merged.
+8. **Check for collisions and dependencies.** Confirm the requested file does not already exist, the proposed branch is available, the feature/work-package mapping is grounded in the blueprint and prior records, and no existing PR already implements the same outcome. If an ID or dependency is ambiguous, stop and ask.
+9. **Prepare the bounded change.** State the purpose, acceptance criteria, allowed paths, non-goals, risk, test plan and parent link. Change only the authorized paths. Keep each requested commit meaningful and in its specified order.
+10. **Verify and hand over.** Read back the complete diff, commit list and final head. Run the required checks and report each exact result against that final head. Report the PR URL, branch, target, head SHA, files, commits, review state, checks, Mother state and any blocker. Leave the merge decision to the Human Owner.
+
+### 4.1 Verified handover snapshot for this law
+
+The following facts were read back while preparing B002-S010 on 2027-01-01; they are a dated snapshot, not permanent state:
+
+- `main` was at `7a2430a9d2e3b28e6d26613d09aa1e420acfb330`.
+- PR #176, MEM-0001, was MERGED by the Human Owner; merge commit `7a2430a9d2e3b28e6d26613d09aa1e420acfb330` matched the live `main` ref.
+- The public Gist ledger showed PR #175 and #176 as Merged, listed Mother #53 as unchanged, and repeated that the Owner reviews and merges personally.
+- The live open-PR list contained Mother #53 only at the time of inspection.
+- Mother #53 was OPEN / DRAFT / UNMERGED, head `6ad8e264c08becbde292a3e09495456bb403b786`; its recorded `updated_at` remained `2026-12-31T15:18:11Z`.
+- The README records B002-S001–S009 as DAI-0052–DAI-0060. This work uses the next sequential slot ID, DAI-0061, origin Batch B002; no broader blueprint allocation is claimed.
+
+A later session MUST repeat the live checks rather than copy this snapshot as current truth.
