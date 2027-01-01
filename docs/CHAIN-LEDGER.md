@@ -680,3 +680,15 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Attribution:** Gemini (Owner-reported feature origin); Meta AI check Owner-reported, not independently verified; ChatGPT Code Factory; Abu Taher Architect.
 - **Checks:** exact final-head status NOT VERIFIED at this ledger checkpoint; do not infer PASS from workflow creation.
 - **State:** OPEN / UNMERGED; Human Owner review/merge required. Mother #53 untouched.
+
+
+## CHAIN PR-31 — TRTT BONDU Daily Sprint & Boss Mode — 2027-01-01
+
+- **Work package:** DAI-1351-WP05; **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP05.
+- **GitHub PR:** #227 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/227.
+- **Branch:** `education-pr31-challenge-sprint-boss` → `education-pr30-vault-state-engine`; parent PR #226.
+- **Scope:** deterministic Sprint and timer / Boss Mode engine in `assets/challenge.js`; responsive hub page and CSS; four Python regression tests; dedicated validation workflow and contract.
+- **Acceptance:** identical date/pool gives identical five mixed question IDs; 4/5 Sprint pass; streak is idempotent by date; one wrong Boss answer ends the run; ten consecutive correct answers unlock TRTT_CROWN.
+- **Attribution:** Gemini (Owner-reported feature origin); Meta AI check Owner-reported, not independently verified; ChatGPT Code Factory; Abu Taher Architect.
+- **Checks:** exact final-head status NOT VERIFIED at this ledger checkpoint; do not infer PASS from workflow creation.
+- **State:** OPEN / UNMERGED; Human Owner review/merge required. Mother #53 untouched.
