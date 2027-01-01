@@ -1503,3 +1503,24 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **PR state at checkpoint creation:** OPEN / UNMERGED; 3 commits before this fourth commit. Final four-commit head and exact-head checks must be read back from GitHub after this update; no PASS is claimed here.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## B002-S011 — Backup and Recovery Law evidence — 2027-01-01
+
+**Purpose:** Record the eleventh B002 slot and its Owner-review PR. This is an append-only progress checkpoint; it does not claim that backup infrastructure has been created or a restore exercise has been performed.
+
+- **Batch:** B002 · **Progress:** 11/18 slots reached (S001–S010 merged; S011 opened for Owner review; S012–S018 remain).
+- **Slot:** B002-S011 / DAI-0062 (origin Batch: B002).
+- **Work Package:** DAI-0062-WP01.
+- **PR:** To be recorded after opening the four-commit Child PR; this is commit 4 and the final requested commit.
+- **Branch / target:** `b002-s011-backup-recovery-law` → `main`; parent Mother #53.
+- **Scope:** add `docs/b002/S011-backup-recovery-law.md`; this entry records the 11/18 progress and S011 evidence.
+- **Commit sequence:** 1) purpose and principles; 2) repository mirror, public Gist snapshot, private PROJECT-MEMORY copy and weekly verification; 3) ordered recovery (memory → state → ledger → glossary → decisions) and isolated restore safeguards; 4) this progress/evidence checkpoint.
+- **Pre-change main:** `4c1f5c2d79758291fdcb0f9d340cbca0caeeb332`.
+- **Prior slot verification:** PR #177, B002-S010, was merged by the Human Owner at `2027-01-01T05:46:37Z`; merge commit and live `main` read-back both equal `4c1f5c2d79758291fdcb0f9d340cbca0caeeb332`. The public Kun-Mizan Gist read-back lists #177 as Merged.
+- **Memory reconciliation note:** the current `PROJECT-MEMORY.md` still says S010–S018 remain. That statement is stale relative to live PR #177 and `main`. This S011 scope does not edit PROJECT-MEMORY.md; record the mismatch for a separately authorized memory reconciliation. Live GitHub state takes precedence for PR/merge status.
+- **Backup boundary:** no mirror, external backup destination, storage account, scheduled job, Gist write, secret/token copy or recovery operation was created or performed. Such actions require the Owner-approved destination and separate authorization described in the law.
+- **Mother protection:** PR #53 was read back as OPEN / DRAFT / UNMERGED, head `6ad8e264c08becbde292a3e09495456bb403b786`, updated at `2026-12-31T15:18:11Z`. No Mother field, branch or content was changed.
+- **PR state at checkpoint creation:** the first three S011 commits are present on the feature branch. Final four-commit head, PR number and exact-head checks must be read back after PR creation; no PASS is claimed here.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
