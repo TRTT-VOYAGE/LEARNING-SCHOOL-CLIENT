@@ -2084,3 +2084,12 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - Added .github/workflows/iqra-validation.yml to run test_iqra.py and scripts/generate_iqra_log_entries.py --check on every PR and main push.
 - Final implementation is six functional commits plus one non-empty CHAIN/IDEA/LOOP checkpoint commit (7 commits total); no empty commits.
 - Exact-head GitHub Actions remain pending; do not claim PASS until the final SHA is read back.
+
+
+### PR-12 exact-head verification and correction — 2027-01-01
+
+- **Verified head before this ledger correction:** f286daea1f27260cc8cf155e302702b9e58404fb.
+- **First run:** IQRA validation failed because the new test used over-escaped regex tokens. The failure was preserved; corrective commit 8 fixed the assertion.
+- **Exact-head re-run:** Validate IQRA learning records PASS (21 tests OK; generator check PASS); Validate internal documentation links PASS; loop-check PASS (two completed runs).
+- **Commit accounting:** 8 non-empty commits before this evidence correction; final PR total becomes 9 including this three-ledger correction commit.
+- **PR #202:** OPEN / UNMERGED; exact head and checks above verified. Next sequence PR-13 Surah 061–070.

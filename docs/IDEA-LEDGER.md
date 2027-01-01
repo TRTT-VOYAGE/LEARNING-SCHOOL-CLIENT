@@ -42,3 +42,6 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 
 - **PR-12 validation evidence:** added a dedicated IQRA Learning Validation workflow so stacked pull requests execute the learning tests rather than relying only on the main-targeted site build. Included in PR #202; exact-head result pending.
+
+
+- **PR-12 verification addendum:** exact-head SHA f286daea1f27260cc8cf155e302702b9e58404fb passed IQRA tests (21/21), internal-link validation and loop-check (two runs). The first IQRA test run failed due to over-escaped regex in the new assertion; corrective commit 8 fixed it and the subsequent exact-head run passed. PR #202 remains OPEN / UNMERGED.

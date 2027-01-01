@@ -292,3 +292,17 @@ This append-only correction supersedes the earlier PR-11 paragraph's provisional
 - **New workflow:** .github/workflows/iqra-validation.yml runs test_iqra.py and the existing IQRA generator --check on every pull request and main push.
 - **No empty commits:** every commit changes source, tests, workflow or evidence files.
 - **Exact-head checks:** pending read-back on the final PR #202 head.
+
+
+### PR-12 exact-head correction — test repair and final accounting — 2027-01-01
+
+This addendum supersedes the earlier provisional commit count and pending check statement while retaining them as historical checkpoints.
+
+- **PR:** #202 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/202
+- **Final verified head before this ledger correction:** f286daea1f27260cc8cf155e302702b9e58404fb
+- **Commits before this correction:** 8 non-empty commits. Commit 8 repairs over-escaped regex patterns in the new Surah coverage test after the first IQRA validation run failed.
+- **Exact-head checks on f286daea1f27260cc8cf155e302702b9e58404fb:** Validate IQRA learning records — PASS; Validate internal documentation links — PASS; loop-check — PASS (two completed successful runs).
+- **IQRA test log:** 21 tests ran; all passed. Generator check: Surah 011–040 structure matches catalogue; curated notes preserved.
+- **Final commit count after this evidence correction:** 9, including this substantive ledger correction; no empty commits.
+- **Coverage:** Surah 051–060 learning and application prompts present; learner-owned reflection fields blank; existing 011–050 content preserved.
+- **Next:** CHAIN PR-13, Surah 061–070.
