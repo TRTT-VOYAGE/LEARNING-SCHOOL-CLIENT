@@ -87,3 +87,21 @@
 - Gist-এর public content/synchronization এখনো **NOT VERIFIED**; এই learning plan সেটিকে PASS ঘোষণা করে না।
 
 **ক্রম মনে রাখো: GitHub → AI → নিজের repository → ছোট অনুশীলন → অনুমোদিত build।**
+
+
+## 9. Surah 031–040 — IQRA PR-8
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 031 Luqman — https://quran.com/luqman
+- 032 As-Sajdah — https://quran.com/as-sajdah
+- 033 Al-Ahzab — https://quran.com/al-ahzab
+- 034 Saba — https://quran.com/saba
+- 035 Fatir — https://quran.com/fatir
+- 036 Ya-Sin — https://quran.com/ya-sin
+- 037 As-Saffat — https://quran.com/as-saffat
+- 038 Sad — https://quran.com/sad
+- 039 Az-Zumar — https://quran.com/az-zumar
+- 040 Ghafir — https://quran.com/ghafir
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
