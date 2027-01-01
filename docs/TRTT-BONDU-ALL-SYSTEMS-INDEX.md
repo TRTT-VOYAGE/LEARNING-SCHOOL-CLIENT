@@ -109,3 +109,6 @@ layout: default
 - Missing evidence remains NOT VERIFIED.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="repository-র সব প্রধান system, governance, learning ও product requirement-এর মানচিত্র।" audience="নতুন পাঠক, contributor, reviewer ও product/architecture reader।" next_label="TRTT-BONDU-PUBLIC — প্রথম পাঠ" next_url="/TRTT-BONDU-PUBLIC.html" %}
