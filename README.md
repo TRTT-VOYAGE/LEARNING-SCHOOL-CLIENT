@@ -68,6 +68,10 @@ Open the [visual system map and editable Mermaid source](docs/DIAMOND-AI-SYSTEM-
 
 ## Start here
 
+### New AI start here
+
+Read [PROJECT-MEMORY.md](PROJECT-MEMORY.md) first for the Owner-provided project memory.
+
 - **New to the project?** Read [README First: The King's Rule](#readme-first-the-kings-rule), [What is DIAMOND KING AI?](#what-is-diamond-king-ai), [Project status](#project-status), and [Explore what is available now](#explore-what-is-available-now).
 - **Want to understand delivery?** Read [Engineering principles](#engineering-principles), [Mandatory work cycle](#mandatory-work-cycle), and [Delivery loop](#delivery-loop).
 - **Want the rules and current state?** Read [Operating continuity and merge authority](#operating-continuity-and-merge-authority), then the [Open PR Register & Resume Guide](docs/OPEN-PR-REGISTER-AND-RESUME-GUIDE.md).
