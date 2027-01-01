@@ -21,9 +21,9 @@
 
 
 
-## Future idea — PROPOSED, not approved
+## Delivered idea — CHAIN PR-11
 
-- **Idea — IN DELIVERY (CHAIN PR-11):** Add fail-closed site-wide local-link validation for Jekyll documentation routes, with unit tests and a dedicated pull-request workflow. Owner authorization received 2027-01-01; PR #201 is open and exact-head checks are pending.
+- **Idea — DELIVERED:** Fail-closed site-wide local-link validation for Jekyll documentation routes, with unit tests and a dedicated pull-request workflow. Delivered in PR #201; exact-head checks PASS, 113 pages and 124 local links checked. External URL reachability and fragment anchors remain outside scope.
 
 
 ## Owner-approved CHAIN PR-12–PR-20 queue — 2027-01-01

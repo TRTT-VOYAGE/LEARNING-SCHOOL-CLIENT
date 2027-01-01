@@ -245,3 +245,23 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Next approved sequence:** IQRA Surah 051–060 — CHAIN PR-12.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+### PR-11 corrective evidence addendum — exact-head read-back — 2027-01-01
+
+This append-only correction supersedes the earlier PR-11 paragraph's provisional commit count and pending-check statement; the original checkpoint is retained as historical evidence.
+
+- **GitHub PR:** #201 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/201
+- **Final verified head before this ledger-only correction:** a0c4233c6541791613af44f1d7b93f73d6b31ba4
+- **Actual commits before this correction:** 9; all 9 contain non-empty tree changes. The initial seven-commit count in the earlier checkpoint was incorrect.
+- **Changed paths before correction:** scripts/validate_internal_links.py; tests/test_internal_links.py; .github/workflows/internal-link-validation.yml; docs/TRTT-BONDU-LINK-VALIDATION.md; docs/index.md; docs/TRTT-BONDU-ALL-SYSTEMS-INDEX.md; docs/work-packages/B001/DAI-0001-WP-01-identity-contract.md; plus the required three ledgers.
+- **Exact-head checks on a0c4233c6541791613af44f1d7b93f73d6b31ba4:** Validate internal documentation links — completed / success; loop-check — completed / success (two runs).
+- **Validator log:** 9 unit tests passed; 113 documentation pages scanned; 124 local links checked; no broken local link reported.
+- **Final PR commit count after this corrective ledger commit:** 10, including this substantive evidence correction. The correction commit itself changes all three required ledgers and is not empty.
+- **Scope result:** site-wide local documentation link validation delivered. External URL reachability, fragment-anchor verification and live Pages deployment remain outside scope.
+- **Gist synchronization:** NOT VERIFIED; no Gist write or secret access.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next sequence:** PR-12, Surah 051–060.
+

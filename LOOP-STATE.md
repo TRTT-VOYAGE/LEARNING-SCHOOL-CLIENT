@@ -2041,3 +2041,19 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-11 corrective exact-head evidence — 2027-01-01
+
+- **GitHub PR:** #201 — IQRA-001-P013, Site-wide internal-link validation.
+- **Verified head before this corrective ledger commit:** a0c4233c6541791613af44f1d7b93f73d6b31ba4.
+- **Actual commits before correction:** 9 non-empty commits. Earlier checkpoint's 7-commit count is superseded by this correction.
+- **Exact-head checks:** Validate internal documentation links — PASS; loop-check — PASS (two completed successful runs).
+- **Workflow log:** 9 unit tests OK; scanned 113 pages and checked 124 local links; validator PASS.
+- **Corrective evidence commit:** this commit appends the PR-11 exact accounting and check results to CHAIN-LEDGER, IDEA-LEDGER and LOOP-STATE. Final PR count becomes 10, with no empty commits.
+- **Idea status:** DELIVERED.
+- **Next:** PR-12 IQRA Surah 051–060, stacked from PR-11 final branch head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
