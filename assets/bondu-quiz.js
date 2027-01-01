@@ -1,7 +1,7 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id);let allMath=[],allIqra=[],questions=[],index=0,answered=false,score=0,module='math',category='all';
 const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[Number(d)]);
-const labels={all:'সব Math Trap',100_vs_110:'100 vs 110',1000_vs_1100:'1000 vs 1100',multiply_11:'Multiply by 11',square_ending_5:'Square ending 5',double_and_half:'Double & half',reversible_percent:'Percent trick',discount_one_step:'Discount'};
+const labels={all:'সব Math Trap','100_vs_110':'100 vs 110','1000_vs_1100':'1000 vs 1100',multiply_11:'Multiply by 11',square_ending_5:'Square ending 5',double_and_half:'Double & half',reversible_percent:'Percent trick',discount_one_step:'Discount'};
 async function getData(kind){return window.TRTTQuizData.load(kind)}
 async function init(){try{[allMath,allIqra]=await Promise.all([getData('math'),getData('iqra')]);buildCategoryButtons();start('math','all')}catch(e){$('question-text').textContent='প্রশ্ন লোড করা যায়নি';$('answer-status').textContent='ডেটা ফাইল পাওয়া যায়নি।';console.error(e)}}
 function buildCategoryButtons(){const wrap=$('category-strip');wrap.replaceChildren();[['all','সব Math Trap'],...Object.entries(labels).filter(([k])=>k!=='all')].forEach(([key,label])=>{const b=document.createElement('button');b.textContent=label;b.dataset.category=key;b.addEventListener('click',()=>start('math',key));wrap.append(b)})}
