@@ -1,7 +1,8 @@
-"""Generate honest, blank IQRA log entries from the verified Surah catalogue.
+"""Generate honest IQRA log structure without overwriting curated study notes.
 
-The generator creates only structure for Surahs 011–040. It does not write
-learning notes or personal reflections. Existing entries are never overwritten.
+The generator creates blank structure for Surahs 011–040 when absent. If the
+complete range already exists, it validates catalogue alignment and preserves
+the existing learning/application text verbatim.
 """
 from __future__ import annotations
 
@@ -45,7 +46,7 @@ def load_catalogue(path: Path = DATA_PATH) -> list[dict[str, Any]]:
 
 
 def render_entries(surahs: list[dict[str, Any]]) -> str:
-    """Render the requested 011–040 entries with no invented learning content."""
+    """Render the requested 011–040 entries as blank placeholders."""
     selected = [item for item in surahs if FIRST_SURAH <= item["number"] <= LAST_SURAH]
     if [item["number"] for item in selected] != list(range(FIRST_SURAH, LAST_SURAH + 1)):
         raise ValueError("Catalogue does not contain every Surah from 011 through 040")
@@ -61,8 +62,36 @@ def render_entries(surahs: list[dict[str, Any]]) -> str:
     return "\n---\n\n".join(blocks)
 
 
+def _validate_existing_entries(log_text: str, surahs: list[dict[str, Any]]) -> None:
+    """Validate all target headings/metadata/fields without changing their text."""
+    selected = [item for item in surahs if FIRST_SURAH <= item["number"] <= LAST_SURAH]
+    blocks = re.split(r"(?=^## Surah \d{3} — )", log_text, flags=re.MULTILINE)
+    target_blocks = [
+        block for block in blocks
+        if re.match(r"^## Surah (\d{3}) — ", block)
+        and FIRST_SURAH <= int(re.match(r"^## Surah (\d{3}) — ", block).group(1)) <= LAST_SURAH
+    ]
+    if len(target_blocks) != LAST_SURAH - FIRST_SURAH + 1:
+        raise ValueError("Target range must contain exactly 30 complete Surah entries")
+    for item, block in zip(selected, target_blocks):
+        heading = f"## Surah {item['number']:03d} — {item['name']}"
+        if not block.startswith(heading + "\n"):
+            raise ValueError(f"Surah {item['number']:03d}: heading/name mismatch")
+        if not re.search(rf"^- \*\*আয়াত:\*\* {item['ayah_count']}\s*$", block, re.MULTILINE):
+            raise ValueError(f"Surah {item['number']:03d}: ayah count mismatch")
+        education = re.search(r"^- \*\*শিক্ষা \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
+        application = re.search(r"^- \*\*কাজে লাগানো \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
+        personal = re.search(r"^- \*\*আমার নিজের ভাষায়:\*\*[ \t]*(.*?)[ \t]*$", block, re.MULTILINE)
+        if not education or not education.group(1).strip():
+            raise ValueError(f"Surah {item['number']:03d}: education field missing")
+        if not application or not application.group(1).strip():
+            raise ValueError(f"Surah {item['number']:03d}: application field missing")
+        if not personal or personal.group(1).strip():
+            raise ValueError(f"Surah {item['number']:03d}: personal-language field must remain blank")
+
+
 def append_entries(log_text: str, surahs: list[dict[str, Any]]) -> str:
-    """Append entries once; refuse partial or conflicting pre-existing entries."""
+    """Append once; validate and preserve a complete pre-existing curated range."""
     target_numbers = set(range(FIRST_SURAH, LAST_SURAH + 1))
     heading_numbers = [
         int(match.group(1))
@@ -70,35 +99,34 @@ def append_entries(log_text: str, surahs: list[dict[str, Any]]) -> str:
     ]
     if len(heading_numbers) != len(set(heading_numbers)):
         raise ValueError("Duplicate Surah headings found; refusing to overwrite")
-    headings = set(heading_numbers)
-    present = headings & target_numbers
-    rendered = render_entries(surahs)
+    present = set(heading_numbers) & target_numbers
     if present:
-        if present == target_numbers and rendered.strip() in log_text:
-            return log_text
-        raise ValueError("Some target entries already exist or differ; refusing to overwrite")
+        if present != target_numbers:
+            raise ValueError("Some target entries already exist or are missing; refusing partial range")
+        _validate_existing_entries(log_text, surahs)
+        return log_text
     last_heading = re.findall(r"^## Surah (\d{3}) — ", log_text, flags=re.MULTILINE)
     if not last_heading or int(last_heading[-1]) != 10:
         raise ValueError("Expected the existing IQRA log to end its Surah sequence at 010")
-    return log_text.rstrip() + "\n\n---\n\n" + rendered + "\n"
+    return log_text.rstrip() + "\n\n---\n\n" + render_entries(surahs) + "\n"
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="check generated entries without writing")
+    parser.add_argument("--check", action="store_true", help="check generated structure without writing")
     args = parser.parse_args()
-    updated = append_entries(LOG_PATH.read_text(encoding="utf-8"), load_catalogue())
     current = LOG_PATH.read_text(encoding="utf-8")
+    updated = append_entries(current, load_catalogue())
     if args.check:
         if updated != current:
-            raise SystemExit("IQRA-LOG is missing or differs from generated Surah 011–040 placeholders")
-        print("PASS: Surah 011–040 placeholders match data/surahs.json")
+            raise SystemExit("IQRA-LOG is missing Surah 011–040 entries")
+        print("PASS: Surah 011–040 structure matches data/surahs.json; curated notes preserved")
         return 0
     if updated != current:
         LOG_PATH.write_text(updated, encoding="utf-8")
         print("Generated 30 blank IQRA entries (Surah 011–040).")
     else:
-        print("No change: Surah 011–040 entries already match the catalogue.")
+        print("No change: validated existing Surah 011–040 entries; curated notes preserved.")
     return 0
 
 
