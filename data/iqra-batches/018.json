@@ -11,10 +11,10 @@
     ],
     "correct": "নতশিরে প্রবেশ ও ক্ষমা প্রার্থনার নির্দেশই আয়াতে আছে।",
     "trap_reason": "২:৫৮ = বিনয় + ক্ষমা প্রার্থনা।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/58",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_87",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে বলা হয়েছে, তারা নির্দেশিত কথার বদলে অন্য কথা বলেছিল।",
     "trap_reason": "২:৫৯ = নির্দেশিত কথা বদলানো।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/59",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_88",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াত ২:৬০-এ বারোটি ঝরনার কথা স্পষ্টভাবে আছে।",
     "trap_reason": "২:৬০ = বারো ঝরনা।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/60",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_89",
@@ -62,10 +62,10 @@
     ],
     "correct": "এই পাঁচটি খাদ্যই আয়াতের তালিকায় এসেছে।",
     "trap_reason": "২:৬১ = শাক + শসা + রসুন + মসুর + পেঁয়াজ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/61",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_90",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে আল্লাহ ও শেষ দিবসে বিশ্বাস এবং সৎকর্মের কথা আছে।",
     "trap_reason": "২:৬২ = ঈমান + সৎকর্ম।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/62",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]

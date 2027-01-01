@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "batches": [
+    {
+      "batch": 18,
+      "path": "data/iqra-batches/018.json",
+      "first_id": 86,
+      "last_id": 90,
+      "surah": "Al-Baqarah",
+      "surah_number": 2,
+      "ayah_start": 58,
+      "ayah_end": 62,
+      "source": "Quran.com Bengali Quran text/translation",
+      "verified_questions": 5
+    }
+  ]
+}
