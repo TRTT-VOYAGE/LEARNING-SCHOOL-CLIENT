@@ -82,3 +82,13 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 - **PR-20 / #210:** FINAL REGISTER DELIVERED FOR REVIEW; 20 sequential PR rows with actual GitHub commit counts, branch targets, base/head and merge SHAs, timestamps, state, exact-head check evidence and historical discrepancy notes. Ledger tests 5/5, IQRA 22/22, FAQ 5/5, internal-link validation 9/9 (115 pages, 138 links), and loop-check passed at pre-reconciliation SHA `64921e15326f93a86085a55f50770b3b2b5b60ee`; final ledger reconciliation triggers a fresh exact-head run.
 - **Next idea:** add a generated machine-readable CHAIN register export only if separately approved; current authoritative record remains this manually reconciled Markdown ledger.
+
+
+## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
+
+- **Idea origin:** Gemini (Owner-reported).
+- **Meta AI check:** Owner-reported; no independent verification is claimed.
+- **Authoritative content source:** JSON arrays supplied directly by the Human Owner. Preserve all supplied content and option order, applying only the two explicitly permitted changes: (1) simplify `math_01.trick` into accurate plain Bangla; (2) normalize IQRA IDs to `iqra_02_01`–`iqra_02_05`.
+- **Owner-approved sequence:** Math Trap dataset (PR-21), IQRA Al-Baqarah quiz dataset (PR-22), instant-feedback quiz page (PR-23), consolidated Trick Library (PR-24), browser-local 24-hour Mistake Vault (PR-25), and shareable side-by-side Trap Challenge (PR-26).
+- **Batch/Feature identities:** B019 / DAI-0901 and DAI-0902; B021 / DAI-1001; B016 / DAI-0751; B025 / DAI-1201; B028 / DAI-1351.
+- **Status:** APPROVED-QUEUED. Allocation PR #211 establishes IDs/contracts; each implementation is a separate stacked PR and remains unverified until exact-head checks pass.
