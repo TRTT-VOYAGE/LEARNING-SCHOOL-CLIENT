@@ -2452,3 +2452,20 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Checks:** 7/7 GitHub Actions SUCCESS on verification head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation ran 8 Python tests and JavaScript syntax check, all SUCCESS. This evidence must be revalidated if the head changes.
 - **Boundary:** static presentation only; no deployment or runtime activation.
 - **Mother #53:** not modified.
+
+
+---
+
+## DAI-0468 — Copy-Friendly Output Contract checkpoint (2027-01-01)
+
+- **Identity:** B010 / DAI-0468 (origin Batch: B010) / DAI-0468-WP01 / B010-S018-P001.
+- **Owner idea:** every ChatGPT reply should be presented in a genuinely copy-friendly block because mobile copying is difficult.
+- **DIAMOND KING idea:** standardize one primary plain-text copy block and concise phone-readable reports, with explicit exceptions for code, writing artifacts and requested visual/interactive outputs.
+- **Child PR:** [#232 — DAI-0468 Copy-Friendly Output Contract](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/232); permanent Parent/Mother #53 is reference-only and remains OPEN / DRAFT / UNMERGED.
+- **Branch/base:** `docs/b010-dai-0468-copy-friendly-output-law-20270101` → `main`.
+- **Changed paths:** `docs/COPY-FRIENDLY-OUTPUT-LAW.md`, `docs/work-packages/B010/DAI-0468-WP01-copy-friendly-output-contract.md`, `docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md`, `OWNER-LAW.md`, `AGENTS.md`, and this checkpoint.
+- **Implementation head before LOOP-STATE checkpoint:** `c20140d4c02f5828094440034a7ee8f886d58fdc`.
+- **PR state at checkpoint:** OPEN / UNMERGED; exact final head, checks and review must be read back after this checkpoint commit.
+- **Validation:** documentation read-back and exact-head workflows pending; no PASS claim made.
+- **Boundary:** no product/runtime, backend, database, external account, deployment, release, publication, secret/settings or Mother #53 mutation.
+- **Next:** read back the final head and all changed paths; inspect exact-head checks and review state; append final evidence to Mother #53. Human Owner alone merges.
