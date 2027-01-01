@@ -2463,3 +2463,14 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Storage boundary:** `trtt_diamond_vault_v1` is separate from the existing 24-hour Mistake Vault storage.
 - **Validation:** Python regression suite and JavaScript syntax workflow added; exact-head checks NOT VERIFIED until GitHub read-back.
 - **State:** OPEN / UNMERGED; Human Owner alone reviews and merges. Mother #53 OPEN / DRAFT / UNMERGED and unchanged.
+
+
+## PR-31 — Daily Sprint & One-Strike Boss Mode — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP05.
+- **GitHub PR:** #227 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/227.
+- **Branch:** `education-pr31-challenge-sprint-boss` → `education-pr30-vault-state-engine`; parent PR #226.
+- **Implementation:** deterministic five-question mixed Sprint, five-minute timer, 4/5 pass threshold, once-per-day Vault streak update, one-life Boss Mode and TRTT_CROWN unlock after ten consecutive correct answers.
+- **UI:** responsive black/gold Sprint and Boss cards; existing friend face-off page remains in place.
+- **Validation:** four Python regression tests and dedicated JavaScript syntax workflow added; exact-head checks NOT VERIFIED until GitHub read-back.
+- **State:** OPEN / UNMERGED; Human Owner alone reviews and merges. Mother #53 OPEN / DRAFT / UNMERGED and unchanged.
