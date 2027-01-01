@@ -665,5 +665,5 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Branch/base:** education-pr28-diamond-logo → education-pr27-quiz-batch-2.
 - **Change:** use the repository existing assets/TRTT-DIAMOND-LOGO-01.png in the website and BONDU Quiz headers; preserve black/gold contrast and a compact mobile size with accessible alt text.
 - **Scope:** static HTML/CSS and a regression test only; no quiz data, backend, deployment or runtime activation changes.
-- **Checks:** pending exact-head GitHub Actions read-back.
+- **Checks:** 7/7 GitHub Actions SUCCESS on final verified head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation includes 8 passing Python tests, including both new branding regressions and the quiz JavaScript syntax check.
 - **Mother #53:** not modified.
