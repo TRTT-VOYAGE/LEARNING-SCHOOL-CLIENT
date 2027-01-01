@@ -48,3 +48,6 @@
 **প্রথমে জ্ঞান। তারপর কাজ। সবশেষে প্রমাণ।**
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="IQRA-001-এর পড়া, বোঝা, অনুশীলন ও evidence রাখার learning charter।" audience="IQRA learner ও learning-workstream contributor।" next_label="IQRA Daily Learning Log" next_url="/iqra/IQRA-LOG.html" %}

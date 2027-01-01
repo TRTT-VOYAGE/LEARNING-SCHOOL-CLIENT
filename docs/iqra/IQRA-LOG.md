@@ -391,3 +391,6 @@
 - **কাজে লাগানো (এক লাইন):** NOT FILLED
 - **আমার নিজের ভাষায়:** 
 
+
+
+{% include reader-guide.html what="Surah-ভিত্তিক ব্যক্তিগত learning note ও reflection log।" audience="নিজে পড়া ও নিজের ভাষায় reflection লিখছেন এমন learner।" next_label="IQRA Reading Plan" next_url="/iqra/IQRA-READING-PLAN.html" %}
