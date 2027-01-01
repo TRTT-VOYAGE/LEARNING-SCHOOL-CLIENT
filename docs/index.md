@@ -38,7 +38,8 @@ TRTT-BONDU-OPOS অনুযায়ী প্রতিটি PR একটি c
 
 ## Website status
 
-- Source files: এই repository-তে।
-- Proposed Pages source: `main` branch, `/docs` folder.
-- Pages activation: Human Owner-এর কাজ; এই PR সেটিংস পরিবর্তন করে না।
-- Public URL and deployment: **NOT VERIFIED** until Owner activates Pages and verifies the live URL.
+- **Status:** LIVE — Human Owner confirmed the public website is live.
+- **Public URL:** [TRTT-BONDU — TRTT DIAMOND AI PLATFORM](https://trtt-voyage.github.io/TRTT-DIAMOND-AI-PLATFORM/)
+- **GitHub Pages source:** `main` branch, `/docs` folder.
+- **Deployment evidence:** [GitHub Pages build and deployment workflow #193](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/53118674327) completed with `success` for main commit `31543d9ee783a37f58ffde4c230ae326f9a79910`.
+- **Verification boundary:** Owner-confirmed live status and successful GitHub Pages deployment are recorded. Independent public-URL and rendered-content read-back by this AI remains **NOT VERIFIED** because the public host was inaccessible from the current verification environment. Workflow success proves the deployment job completed; it does not independently verify every public page or menu link.
