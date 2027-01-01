@@ -69,3 +69,6 @@ Human Owner প্রকল্পের দিকনির্দেশ, অন�
 ---
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="TRTT-BONDU ও এর নথি-ব্যবস্থার সহজ পরিচয়।" audience="নতুন পাঠক, সহযোগী ও প্রথমবারের দর্শক।" next_label="TRTT Compound Loop" next_url="/TRTT-COMPOUND-LOOP.html" %}

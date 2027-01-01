@@ -133,3 +133,6 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Mother #53:** protected and unchanged.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="CHAIN sequence-এর append-only PR ও evidence register।" audience="Owner, reviewer এবং sequence auditor।" next_label="TRTT-BONDU-TIMELINE" next_url="/TRTT-BONDU-TIMELINE.html" %}
