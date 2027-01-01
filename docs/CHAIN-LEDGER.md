@@ -486,7 +486,7 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 | PR-17 | IQRA Surah 101–114 | [#207](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/207) | `iqra-001-wp19-iqra-surah-101-114-pr17` → `iqra-001-wp18-iqra-surah-091-100-pr16` | `b642676373fdd60f82206f1269a84abe3e992b42` | `3121fc158bb915266ad8d64a3ce67ddf48a12dca` | — | 5 | OPEN / UNMERGED | PASS: IQRA learning records, internal-link validation, loop-check |
 | PR-18 | IQRA complete 114-Surah catalogue page | [#208](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/208) | `iqra-001-wp20-iqra-complete-page-pr18` → `iqra-001-wp19-iqra-surah-101-114-pr17` | `3121fc158bb915266ad8d64a3ce67ddf48a12dca` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | — | 5 | OPEN / UNMERGED | PASS: IQRA learning records, internal-link validation, loop-check |
 | PR-19 | Human-friendly TRTT-BONDU FAQ | [#209](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/209) | `iqra-001-wp21-human-faq-pr19` → `iqra-001-wp20-iqra-complete-page-pr18` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | — | 6 | OPEN / UNMERGED | PASS: public FAQ (5 tests), IQRA learning records, internal-link validation, loop-check |
-| PR-20 | CHAIN-LEDGER full PR-1–PR-20 accounting | [#210](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/210) | `iqra-001-wp22-chain-ledger-pr20` → `iqra-001-wp21-human-faq-pr19` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | SELF-REFERENTIAL — final checkpoint SHA is read from live PR metadata | — | 5 (verified after checkpoint) | OPEN / UNMERGED | Exact-head checks pending at this checkpoint; live GitHub read-back controls final verdict |
+| PR-20 | CHAIN-LEDGER full PR-1–PR-20 accounting | [#210](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/210) | `iqra-001-wp22-chain-ledger-pr20` → `iqra-001-wp21-human-faq-pr19` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | SELF-REFERENTIAL — final checkpoint SHA is read from live PR metadata | — | 6 | OPEN / UNMERGED | PASS: CHAIN ledger (5 tests), IQRA learning (22 tests), FAQ (5 tests), internal links (9 tests; 115 pages/138 links), loop-check |
 
 ### 8.1 Merge timestamps and target-branch read-back
 
@@ -538,3 +538,15 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Next:** no further PR in the authorized PR-11–PR-20 batch; final exact-head validation and evidence read-back only.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### 8.3 Final PR-20 exact-head verification — 2027-01-01
+
+- **PR:** #210; pre-reconciliation head `64921e15326f93a86085a55f50770b3b2b5b60ee`.
+- **Actual commits at final verification:** 5 before this reconciliation; this evidence commit makes the final PR total 6. All six commits change repository content; no empty commits.
+- **CHAIN ledger validation:** 5/5 tests PASS.
+- **IQRA learning validation:** 22/22 tests PASS; includes the 114-row catalogue consistency check.
+- **Public FAQ validation:** 5/5 tests PASS.
+- **Site-wide internal-link validation:** 9/9 tests PASS; scanned 115 pages and checked 138 local links.
+- **Loop-check:** completed success on the same exact pre-reconciliation SHA.
+- **Final reconciliation SHA:** read from live PR metadata after this commit; rerun exact-head checks and report that final state. Do not treat the pre-reconciliation checks above as checks on the new SHA.
