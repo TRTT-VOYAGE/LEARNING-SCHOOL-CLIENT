@@ -19,11 +19,11 @@ class BonduQuizDataTests(unittest.TestCase):
             self.assertTrue(row["trap_reason"].strip())
             self.assertTrue(row["trick"].strip())
 
-    def test_math_trap_dataset_has_sixty_valid_questions(self):
+    def test_math_trap_dataset_has_seventy_valid_questions(self):
         rows = load_json("data/math-trap.json")
-        self.assert_questions(rows, 60)
+        self.assert_questions(rows, 70)
         self.assertEqual(rows[0]["id"], "math_01")
-        self.assertEqual([row["id"] for row in rows], [f"math_{i:02d}" for i in range(1, 61)])
+        self.assertEqual([row["id"] for row in rows], [f"math_{i:02d}" for i in range(1, 71)])
         self.assertEqual(rows[0]["trick"], "40 + 60 = 100, আর 4 + 6 = 10; তাই মোট 110।")
 
     def test_iqra_dataset_uses_authorized_ids_and_eighty_five_questions(self):
