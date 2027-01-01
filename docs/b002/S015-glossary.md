@@ -33,3 +33,16 @@ Every work item carries the same identity tuple everywhere:
 - **PR ID:** a human-readable work-package PR sequence, e.g. `B002-S015-P001`; GitHub's numeric PR number is a separate platform identifier.
 
 Do not swap IDs, infer a different origin Batch, or silently renumber a Slot.
+
+## 4. Git and review terms
+
+- **Branch:** a movable Git reference to a line of commits; this work uses a separate feature branch.
+- **main:** the repository's target integration branch for Child PRs.
+- **Commit:** an immutable Git snapshot with a unique SHA and parent history.
+- **Base:** the target branch/commit against which a PR proposes changes.
+- **Head:** the exact source-branch commit proposed by a PR. The full SHA identifies the version under review.
+- **Diff:** the complete set of changes between the PR base and head.
+- **Check / workflow:** an automated validation reported by GitHub Actions or another configured CI system.
+- **Review:** human inspection of the exact diff and head, including findings and unresolved conversations.
+- **Merge:** GitHub's integration of a Child PR into its target branch. Under the current Owner instruction, the Human Owner performs the merge.
+- **Read-back:** a fresh read of GitHub state after an operation to confirm the actual result.
