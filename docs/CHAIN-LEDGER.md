@@ -75,3 +75,21 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Truth boundary:** this addendum records the Owner's sequence decision and proposed PR metadata; it does not claim PR-3 is merged or activated.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 6. Owner sequence ruling — DAKPIYON visual asset / CHAIN PR-4
+
+- **CHAIN sequence:** PR-4 — DAKPIYON visual identity and documentation presentation.
+- **IQRA PR identity:** `IQRA-001-P006`; work package `IQRA-001-WP06`.
+- **Parent:** DAKPIYON PR #193, merged commit `0c92c9efd19172da49073db079067a9570376b8e`.
+- **Child branch:** `iqra-001-wp06-bondu-dakpiyon-visual-pr4`, based on that exact parent commit.
+- **Image source:** `assets/trtt-bondu-dakpiyon-ashes-kingpng.jpeg`, Git blob `4699f2daa81584d9107f20434f9728c9a177a942`.
+- **Requested documentation asset:** `docs/assets/trtt-bondu-dakpiyon-ashes-king.png`. The existing source blob is reused byte-for-byte; the image is not edited or recompressed. The source bytes are JPEG while the requested destination filename ends in `.png`; this extension mismatch is intentionally disclosed, not represented as a converted PNG.
+- **Presentation:** DAKPIYON page title is “ডাকপিয়ন সিস্টেম, তিনজনের কারখানা”, followed by “Human-in-the-Loop Multi-Agent Relay”. The homepage thumbnail links directly to the DAKPIYON page.
+- **PUBLIC sequence correction:** the earlier PR-3 plan and subsequent PR-3 addendum are preserved as history. This Owner sequence ruling assigns DAKPIYON visual PR-4; PUBLIC is deferred to CHAIN PR-5.
+- **Idea ledger:** `docs/IDEA-LEDGER.md` is born with one AI-proposed idea, status PROPOSED. An idea is not authorized work and does not become a PR unless the Owner directs it.
+- **Status:** visual asset and documentation changes **PROPOSED** until review; no publication/activation is claimed.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
