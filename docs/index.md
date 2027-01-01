@@ -34,6 +34,8 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 
 <a href="{{ '/TRTT-BONDU-DAKPIYON.html' | relative_url }}"><img src="{{ '/assets/trtt-bondu-dakpiyon-ashes-king.png' | relative_url }}" alt="ডাকপিয়ন সিস্টেম, তিনজনের কারখানা" width="180"></a>
 
+- [TRTT-BONDU-TIMELINE — CHAIN সময়রেখা]({{ '/TRTT-BONDU-TIMELINE.html' | relative_url }})
+
 ### IQRA — পড়া, শেখা, তারপর build
 
 - [IQRA-001 Learning Charter]({{ '/iqra/IQRA-CHARTER.html' | relative_url }})
