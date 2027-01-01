@@ -177,3 +177,21 @@
 - 080 Abasa — https://quran.com/abasa
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 14. Surah 081–090 — IQRA PR-15
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 081 At-Takwir — https://quran.com/at-takwir
+- 082 Al-Infitar — https://quran.com/al-infitar
+- 083 Al-Mutaffifin — https://quran.com/al-mutaffifin
+- 084 Al-Inshiqaq — https://quran.com/al-inshiqaq
+- 085 Al-Buruj — https://quran.com/al-buruj
+- 086 At-Tariq — https://quran.com/at-tariq
+- 087 Al-A'la — https://quran.com/al-ala
+- 088 Al-Ghashiyah — https://quran.com/al-ghashiyah
+- 089 Al-Fajr — https://quran.com/al-fajr
+- 090 Al-Balad — https://quran.com/al-balad
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
