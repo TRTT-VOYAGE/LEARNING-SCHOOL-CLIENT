@@ -35,3 +35,11 @@ Classify the event:
 - **HIGH:** possible secret exposure, data loss, unauthorized action, Mother #53 mutation, production/release action, security/privacy incident or unexplained state change.
 
 Notify the Human Owner with concise facts, impact, safe evidence and the action paused. HIGH events require immediate escalation through an approved private channel; do not disclose the sensitive value itself. If authority or impact is unclear, treat it as HIGH and remain stopped.
+
+## 5. Repair only within authority
+
+- Confirm the root cause before changing anything.
+- Make the smallest in-scope repair; do not weaken checks, protections, tests or policy to make an error disappear.
+- If the repair expands scope, changes a release/security boundary, touches protected state or requires Owner-only action, stop and request authorization.
+- Preserve the original failure and record the repair as a new event.
+- Never rewrite shared history or delete evidence without explicit authorization.
