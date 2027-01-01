@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_101",
+    "surah": "Al-Baqarah (2:73)",
+    "question": "আয়াত ২:৭৩-এ মৃত ব্যক্তিকে কী দিয়ে আঘাত করতে বলা হয়েছিল?",
+    "options": [
+      "জবাই করা গরুর একটি অংশ দিয়ে",
+      "একটি পাথর দিয়ে",
+      "একটি লাঠি দিয়ে",
+      "একটি তলোয়ার দিয়ে"
+    ],
+    "correct": "আয়াতে গরুর একটি অংশ দিয়ে আঘাত করার নির্দেশ এসেছে।",
+    "trap_reason": "২:৭৩ = গরুর অংশ দিয়ে আঘাত।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/73",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_102",
+    "surah": "Al-Baqarah (2:74)",
+    "question": "আয়াত ২:৭৪-এ কঠিন হৃদয়ের তুলনা কীসের সঙ্গে করা হয়েছে?",
+    "options": [
+      "পাথরের সঙ্গে বা তার চেয়েও কঠিন",
+      "মেঘের সঙ্গে",
+      "পানির সঙ্গে",
+      "বাতাসের সঙ্গে"
+    ],
+    "correct": "আয়াতে হৃদয়কে পাথরের মতো বা তার চেয়েও কঠিন বলা হয়েছে।",
+    "trap_reason": "২:৭৪ = পাথরের মতো বা আরও কঠিন।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/74",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_103",
+    "surah": "Al-Baqarah (2:75)",
+    "question": "আয়াত ২:৭৫-এ একদল লোক আল্লাহর বাণী বোঝার পর কী করেছিল?",
+    "options": [
+      "জেনেশুনে তা বিকৃত করেছিল",
+      "তা সবার কাছে প্রচার করেছিল",
+      "তা লিখে সংরক্ষণ করেছিল",
+      "তা ভুলে গিয়েছিল"
+    ],
+    "correct": "আয়াতে বোঝার পর জেনেশুনে বাণী বিকৃত করার কথা আছে।",
+    "trap_reason": "২:৭৫ = বুঝে-শুনে বিকৃতি।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/75",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_104",
+    "surah": "Al-Baqarah (2:76)",
+    "question": "আয়াত ২:৭৬ অনুযায়ী মুমিনদের সামনে তারা কী বলত?",
+    "options": [
+      "আমরা ঈমান এনেছি",
+      "আমরা কিছুই জানি না",
+      "আমরা কখনো কথা বলিনি",
+      "আমরা শহর ছেড়ে যাচ্ছি"
+    ],
+    "correct": "আয়াতে মুমিনদের সঙ্গে দেখা হলে ঈমানের কথা বলার উল্লেখ আছে।",
+    "trap_reason": "২:৭৬ = প্রকাশ্যে এক কথা, নির্জনে অন্য কথা।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/76",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_105",
+    "surah": "Al-Baqarah (2:77)",
+    "question": "আয়াত ২:৭৭ অনুযায়ী আল্লাহ কী জানেন?",
+    "options": [
+      "তারা যা গোপন করে এবং যা প্রকাশ করে",
+      "শুধু তাদের প্রকাশ্য কথা",
+      "শুধু তাদের সম্পদ",
+      "শুধু তাদের ভ্রমণ"
+    ],
+    "correct": "আয়াতে গোপন ও প্রকাশ—উভয় বিষয় আল্লাহর জানা থাকার কথা বলা হয়েছে।",
+    "trap_reason": "২:৭৭ = গোপন + প্রকাশ—সবই জানা।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/77",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
