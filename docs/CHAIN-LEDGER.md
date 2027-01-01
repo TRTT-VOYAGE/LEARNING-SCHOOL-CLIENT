@@ -439,3 +439,22 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## CHAIN PR-19 — Human-friendly TRTT-BONDU FAQ — 2027-01-01
+
+- **IQRA identity:** IQRA-001-P021; work package IQRA-001-WP21; independent IQRA namespace.
+- **GitHub PR:** #209 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/209
+- **Parent:** PR #208 exact head 122273a456bd6e4b2b434f38b7ffd58e52356b1e.
+- **Child branch:** iqra-001-wp21-human-faq-pr19.
+- **Commits:** 6 non-empty commits after this checkpoint: FAQ content; homepage/PUBLIC navigation; FAQ truth-boundary tests; dedicated validation workflow; robust unittest discovery command; this CHAIN/IDEA/LOOP evidence checkpoint.
+- **Scope:** docs/TRTT-BONDU-FAQ.md; docs/index.md; docs/TRTT-BONDU-PUBLIC.md; tests/test_public_faq.py; .github/workflows/faq-validation.yml.
+- **Acceptance:** plain-language Bengali FAQ with 16 question sections; human Owner/AI roles; no autonomous relay claim; PR/check vocabulary; IQRA 114/114 and tafsir/fatwa truth boundaries; production and secret safety boundaries.
+- **PR-18 exact-head verification:** #208 head 122273a456bd6e4b2b434f38b7ffd58e52356b1e; 5 commits; Validate IQRA learning records PASS; Validate internal documentation links PASS; loop-check PASS (three successful runs).
+- **PR-19 checks:** exact-head Actions pending on checkpoint SHA; no PASS claimed yet.
+- **Next:** PR-20, full PR-1–PR-20 CHAIN-LEDGER table based on live GitHub evidence.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
