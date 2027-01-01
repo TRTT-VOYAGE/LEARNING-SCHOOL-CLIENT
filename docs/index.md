@@ -5,6 +5,8 @@ layout: default
 
 > **নতুন এখানে?** [TRTT-BONDU-PUBLIC — শুরু থেকে পড়ুন]({{ '/TRTT-BONDU-PUBLIC.html' | relative_url }}) — এই প্ল্যাটফর্ম কী এবং কীভাবে পড়বেন, আগে জানুন।
 
+> **সাধারণ প্রশ্ন?** [TRTT-BONDU সহজ প্রশ্নোত্তর]({{ '/TRTT-BONDU-FAQ.html' | relative_url }})
+
 # TRTT-BONDU
 
 **TRTT VOYAGE-এর documentation website ও জ্ঞান-প্রবেশদ্বার।**
