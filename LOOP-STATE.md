@@ -1524,3 +1524,24 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - **PR state at checkpoint creation:** the first three S011 commits are present on the feature branch. Final four-commit head, PR number and exact-head checks must be read back after PR creation; no PASS is claimed here.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## B002-S012–S014 — Secret, Merge and Decision Laws — 2027-01-01
+
+**Purpose:** Record the combined three-slot Mega Batch, its Owner-approved Gist verification exception, and the B002 progress checkpoint. This is an append-only proposal for review; it does not claim a merge.
+
+- **Batch:** B002 · **Progress:** 14/18 slots reached (S001–S011 merged; S012–S014 included in this Mega Batch for Owner review; S015–S018 remain).
+- **S012:** DAI-0063 (origin Batch: B002) · Work Package DAI-0063-WP04 · `docs/b002/S012-secret-law.md` and root `.gitignore`.
+- **S013:** DAI-0064 (origin Batch: B002) · Work Package DAI-0064-WP01 · `docs/b002/S013-merge-law.md`.
+- **S014:** DAI-0065 (origin Batch: B002) · Work Package DAI-0065-WP01 · `docs/b002/S014-decisions.md`.
+- **PR:** This branch's Child PR; GitHub assigns the PR number when it is opened.
+- **Branch / target:** `b002-s012-s014-mega-batch` → `main`; parent Mother #53.
+- **Commit sequence:** 1–4 S012 Secret Law; 5–8 S013 Merge Law; 9–11 S014 Decisions; 12 this LOOP-STATE progress/evidence checkpoint.
+- **Progress basis:** PR #178 (S011) is live MERGED with merge commit `b10f797dab8f926ec9bdd00b2d6e8b0b148ba660`, equal to the pre-change `main` SHA. PR #181 (18 Slots README image) is live MERGED. The 18 Slots image is embedded in README; the prior TARGET image is not embedded.
+- **Gist verification:** **NOT VERIFIED**. The connected reader failed to retrieve the public Kun-Mizan Gist. The Human Owner explicitly directed this Mega Batch to proceed without Gist verification. This exception does not turn Gist status into PASS; direct read-back and reconciliation remain a follow-up.
+- **Authority:** Human Owner reviews and merges personally. AI does not merge. No bypass of required checks or exact-head review.
+- **Mother protection:** PR #53 read-back is OPEN / DRAFT / UNMERGED, head `6ad8e264c08becbde292a3e09495456bb403b786`. No Mother field, branch or content is changed.
+- **Scope boundary:** No secret values are requested, read, copied, stored, printed or rotated. No Gist write, secret-store access, deployment, release, runtime activation or external backup operation is performed.
+- **PR state at checkpoint creation:** final 12-commit head and exact-head checks must be read back after PR creation. No PASS or merge is claimed here.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
