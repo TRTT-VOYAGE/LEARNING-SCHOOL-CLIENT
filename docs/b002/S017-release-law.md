@@ -41,3 +41,19 @@ Version numbers are proposals until the Owner approves the exact version and sco
 - Use an immutable version tag such as `v0.4.0`; never move or overwrite a published tag.
 - Verify tag target, commit ancestry, source tree and release notes before distribution.
 - A tag is a source marker, not permission to publish or deploy.
+
+## 5. Changelog
+
+Maintain a human-readable changelog for any future release. Group entries under Added, Changed, Fixed, Security and Deprecated/Removed as applicable. Each entry must link to the relevant PR or commit, describe user-visible impact and identify known limitations. Do not claim a feature is shipped if it is only planned, open, unmerged or untested. Record unreleased work separately from published releases.
+
+## 6. Owner authorization — mandatory
+
+No release, pre-release, hotfix distribution, Git tag creation, GitHub Release publication, package upload, Pages publication or deployment may proceed without the Human Owner's explicit permission for that exact action and version. Permission to create a PR or merge a PR is not release permission.
+
+Before asking for release approval, present the exact version, source commit SHA, tag name, changelog, artifacts, audience, distribution channel, test evidence, security/licence review, rollback/withdrawal plan and known limitations. If any item is missing, mark it NOT VERIFIED or BLOCKED. No implied consent, standing delegation or green CI can replace release authorization.
+
+## 7. Non-goals
+
+This Slot does not publish a release, create a tag, edit a changelog, deploy a site, dispatch a workflow, upload an artifact or change production/runtime state. All such actions remain separately gated by the Owner.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
