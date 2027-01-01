@@ -1,0 +1,28 @@
+🔥🦅👑💎🤖🦅🔥
+# B002-S016 — Error Protocol
+
+**Batch ID:** B002  
+**Slot ID:** DAI-0067 (origin Batch: B002)  
+**Work Package ID:** DAI-0067-WP01  
+**Parent:** Permanent Mother PR #53  
+**Target:** `main`  
+**Status:** Proposed for Human Owner review; effective after Owner merge.
+
+## 1. Purpose
+
+Define one safe, repeatable response when a command, change, test, workflow, API operation or verification produces an unexpected result.
+
+## 2. First response — STOP
+
+When an error or contradiction appears:
+1. Stop the affected operation immediately.
+2. Do not repeat a destructive or state-changing action blindly.
+3. Do not hide, overwrite or delete the failure evidence.
+4. Keep unrelated work paused if it could depend on the uncertain result.
+5. Identify the exact repository, branch, path, PR, commit SHA and operation involved.
+
+STOP means pause the unsafe or uncertain action—not conceal the issue or abandon safe evidence collection.
+
+## 3. Preserve safe evidence
+
+Record the timestamp, command/action, expected result, actual result, exact error text, relevant run/PR/commit URL, head SHA and affected paths. Redact tokens, passwords, private keys, personal data and customer/student information. Never copy a secret into a log or report.
