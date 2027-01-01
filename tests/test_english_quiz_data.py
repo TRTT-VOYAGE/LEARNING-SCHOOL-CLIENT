@@ -7,8 +7,8 @@ class EnglishQuizDataTests(unittest.TestCase):
  @classmethod
  def setUpClass(cls): cls.rows=json.loads(DATA.read_text(encoding="utf-8"))
  def test_order_and_unique_ids(self):
-  self.assertEqual([q["id"] for q in self.rows],[f"english_{i:02d}" for i in range(1,6)])
-  self.assertEqual(len({q["id"] for q in self.rows}),5)
+  self.assertEqual([q["id"] for q in self.rows],[f"english_{i:02d}" for i in range(1,11)])
+  self.assertEqual(len({q["id"] for q in self.rows}),10)
  def test_all_questions_have_four_unique_options_and_explanations(self):
   for q in self.rows:
    self.assertEqual(len(q["options"]),4);self.assertEqual(len(set(q["options"])),4);self.assertIn(q["correct"],q["options"]);self.assertTrue(q["trap_reason"].strip());self.assertTrue(q["trick"].strip())
