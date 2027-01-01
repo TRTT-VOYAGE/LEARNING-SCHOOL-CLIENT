@@ -22,3 +22,14 @@ This document defines a release-control policy only. It does not create, tag, pu
 - **Hotfix:** a narrowly scoped corrective release linked to the affected version and incident record.
 
 Every release must state its intended audience, supported scope, known limitations and whether it is a pre-release or stable release.
+
+## 3. Version numbering
+
+Use Semantic Versioning `MAJOR.MINOR.PATCH` for stable releases:
+- **MAJOR:** incompatible public contract or behavior change.
+- **MINOR:** backward-compatible capability addition.
+- **PATCH:** backward-compatible bug or documentation correction.
+
+Until the Owner explicitly declares a 1.0 stable contract, use `0.y.z` for unstable development; `0.y.z` does not promise a stable public API. Optional pre-release identifiers follow SemVer (for example `0.4.0-beta.1`). Build metadata may identify a build but does not change precedence.
+
+Version numbers are proposals until the Owner approves the exact version and scope. Never invent or reuse an already published version.
