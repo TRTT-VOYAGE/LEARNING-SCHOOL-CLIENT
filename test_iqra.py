@@ -26,9 +26,9 @@ class SurahCatalogueTests(unittest.TestCase):
 
 
 class InProgressStudyTests(unittest.TestCase):
-    def test_al_baqarah_first_twenty_verses_are_in_progress(self) -> None:
-        self.assertEqual(get_in_progress_verses(2), ((1, 20),))
-        self.assertEqual(IN_PROGRESS_SURAH_RANGES[2], ((1, 20),))
+    def test_al_baqarah_first_thirty_nine_verses_are_in_progress(self) -> None:
+        self.assertEqual(get_in_progress_verses(2), ((1, 39),))
+        self.assertEqual(IN_PROGRESS_SURAH_RANGES[2], ((1, 39),))
 
     def test_in_progress_does_not_increase_completed_progress(self) -> None:
         tracker = ProgressTracker()
@@ -39,6 +39,14 @@ class InProgressStudyTests(unittest.TestCase):
 
     def test_surahs_without_documented_segments_return_empty(self) -> None:
         self.assertEqual(get_in_progress_verses(1), ())
+
+    def test_second_segment_does_not_complete_al_baqarah(self) -> None:
+        tracker = ProgressTracker()
+        self.assertEqual(get_in_progress_verses(2), ((1, 39),))
+        self.assertNotIn(2, tracker.completed_numbers)
+        self.assertEqual(tracker.completed_count, 1)
+        self.assertEqual(tracker.remaining_count, 113)
+        self.assertEqual(tracker.progress_percent, 0.88)
 
     def test_invalid_in_progress_surah_number_is_rejected(self) -> None:
         for invalid in (0, 115, -1, True):

@@ -126,7 +126,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | S009 / DAI-0060 | Al-Amanah — repository trust and integrity checks | [#168](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/168) · `9a440877aeaf0e4f240250d901d8787494f80270` |
 
 **Latest merged DAI Slot Child PR:** #168. **Merge commit:** `9a440877aeaf0e4f240250d901d8787494f80270`.  
-**Latest merged independent IQRA Feature PR:** [IQRA #169](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/169), merged at `219a0fe575d36dd85e0408e043d3817d1c35ffc0`.
+**Latest merged independent IQRA Feature PR:** [IQRA #170](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/170), merged at `82e8308baeadd2ca7f6ba701199646b9b8795a1b`.
 
 This milestone records verified repository work only. It does not claim production deployment, runtime activation, complete secret absence, enforced branch protection, marketing reach or customer conversion.
 
@@ -157,10 +157,10 @@ This milestone records verified repository work only. It does not claim producti
 **Feature ID:** `IQRA-0003` · **Work Package:** `IQRA-0003-WP01` · independent IQRA namespace, outside DAI Slots.
 
 - Surah 2, Al-Baqarah: Madani, 286 verses.
-- This work documents the first segment only: verses **1–20** in [surahs/002-al-baqarah.md](surahs/002-al-baqarah.md).
+- The study record now contains two bounded segments: WP01 verses **1–20** (PR #170) and WP02 verses **21–39** in [surahs/002-al-baqarah.md](surahs/002-al-baqarah.md).
 - Study status: **in progress**. This segment does not mark Al-Baqarah complete.
-- Completed Surah progress remains **1 / 114 · 113 remaining · 0.88%**; in-progress study ranges are tracked separately and do not increase the completion count.
-- Arabic text and Surah metadata are checked against [Quran.com — Al-Baqarah 1–20](https://quran.com/al-baqarah/1-20) and [Surah information](https://quran.com/al-baqarah/info).
+- The combined documented in-progress range is **1–39**. Al-Baqarah is not complete. Completed Surah progress remains **1 / 114 · 113 remaining · 0.88%**; in-progress study ranges are tracked separately and do not increase the completion count.
+- Arabic text and Surah metadata are checked against [Quran.com — Al-Baqarah 1–20](https://quran.com/al-baqarah/1-20) and [Surah information](https://quran.com/al-baqarah/info). The second segment, verses 21–39, is checked against [Quran.com — Al-Baqarah 21–30](https://quran.com/al-baqarah?startingVerse=21), [31–37](https://quran.com/al-baqarah/31-37), and [38–39](https://quran.com/al-baqarah?startingVerse=31).
 
 ### Al-Amanah — repository trust and integrity
 
