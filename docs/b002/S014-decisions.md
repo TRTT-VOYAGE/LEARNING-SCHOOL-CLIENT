@@ -43,3 +43,16 @@ Start an append-only decision register for material Owner decisions affecting B0
 Append new decisions with stable IDs, date, decision-maker, exact wording, scope, source evidence, status and follow-up. If a decision is superseded, append a new record linked to the prior decision; never erase the earlier record.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### DEC-B002-004 — B002 law completion and IQRA authorization boundary
+
+- **Date:** 2027-01-01.
+- **Decision-maker:** Human Owner.
+- **Canonical identity:** Batch B002 · Feature DAI-0065 (origin Batch: B002) · Work Package DAI-0065-WP02.
+- **Decision:** B002's 18 law/documentation Slots, S001–S018, are complete and merged. The next planned workstream is **IQRA**.
+- **Authorization boundary:** Naming IQRA as the next step is planning direction only. IQRA work must **NOT START** until the Human Owner gives separate, explicit authorization defining the permitted IQRA scope. This decision does not authorize implementation, file changes, branch creation, PR creation, publication or any other IQRA activity.
+- **Evidence:** PR #183 merged at `acc93d867301e4380b9cea0916fd44e3efc00981`; fresh `main` read-back confirmed S015, S016, S017 and S018 files are present. The append-only LOOP-STATE closure record identifies all S001–S018 as MERGED and records their PR evidence.
+- **Gist verification boundary:** Public Kun-Mizan Gist content/synchronization remain **NOT VERIFIED**. Follow-up remains a direct public Gist read-back and reconciliation against live GitHub. Do not mark PASS until independently verified.
+- **Authority:** The Human Owner personally reviews and merges Child PRs under the current instruction. The AI must not merge this PR or start IQRA without the separate Owner authorization above.
+
