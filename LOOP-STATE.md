@@ -2293,3 +2293,16 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** untouched; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-23 checkpoint — Guided category and scorecard loop — 2027-01-01
+
+- **Identity:** B021 / DAI-1001 (origin Batch: B021) / DAI-1001-WP01.
+- **PR:** #215 — `education-pr23-guided-loop` → `education-pr22-iqra-feedback`; parent PR #214 exact head `05b2f58f18ff83d636589d1a12397bd066c73024`.
+- **Scope:** Math category filter, scorecard after selected category run, next-category and IQRA actions; existing answer feedback preserved.
+- **Commits at PR opening:** 3; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-22:** #214 final head `05b2f58f18ff83d636589d1a12397bd066c73024`, 7 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
