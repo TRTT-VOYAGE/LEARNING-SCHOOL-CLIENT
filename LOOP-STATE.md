@@ -2231,3 +2231,40 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** Human Owner alone merges; AI prepares and validates.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-20 checkpoint — Full CHAIN PR-1–PR-20 register — 2027-01-01
+
+- **PR:** #210 — IQRA-001-P022; CHAIN PR-20.
+- **Branch/base:** iqra-001-wp22-chain-ledger-pr20 → iqra-001-wp21-human-faq-pr19.
+- **Parent SHA:** 41355d0cf2b832a4baa53909fb4d6b473664b139.
+- **Current head before checkpoint:** 0142df7e24c10e750911566a48dc56fa72ad0130.
+- **Commit count after checkpoint:** 5 non-empty commits: consolidated register; merge timestamps/target branches; register tests; dedicated validation workflow; this CHAIN/IDEA/LOOP checkpoint.
+- **Ledger:** docs/CHAIN-LEDGER.md now contains a PR-1–PR-20 register with actual GitHub commit counts, full base/head SHAs, merge SHAs, target branches, merge timestamps and exact-head check outcomes for PR #191–#209. PR #210's final SHA is self-referential and is read from live GitHub.
+- **Historical discrepancies preserved:** PR #191 requested 6 but actual 4; PR #196–#199 base SHAs diverged from later parent branch heads; PR #196–#200 were merged to stacked target branches, not individually to main; PR #195 corrective test commit was not inherited by the earlier #196 fork.
+- **Tests:** tests/test_chain_ledger.py verifies 20 sequential rows, GitHub PR mapping, stacked merge labels and self-reference. .github/workflows/chain-ledger-validation.yml runs it; exact-head checks pending.
+- **PR-19 read-back:** #209 exact head 41355d0cf2b832a4baa53909fb4d6b473664b139; 6 commits; FAQ 5/5, IQRA validation, internal-link validation and loop-check all PASS.
+- **Main:** b6e590fd6250f610771d28acf7ebaedff3aaade9.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-20 final evidence reconciliation — 2027-01-01
+
+- **PR:** #210 — IQRA-001-P022 / CHAIN PR-20.
+- **Branch:** `iqra-001-wp22-chain-ledger-pr20`; base `iqra-001-wp21-human-faq-pr19`.
+- **Pre-reconciliation head:** `64921e15326f93a86085a55f50770b3b2b5b60ee`.
+- **Final commit count:** 6 non-empty commits after this reconciliation: four ledger/test/workflow implementation commits, the first evidence checkpoint, and this final exact-count/checkpoint reconciliation.
+- **Ledger:** PR-1–PR-20 register now records PR #210's actual six-commit count; no estimated count remains.
+- **Exact pre-reconciliation checks:** CHAIN ledger 5/5 PASS; IQRA 22/22 PASS; FAQ 5/5 PASS; internal links 9/9 PASS across 115 pages and 138 local links; loop-check PASS.
+- **Final-head rule:** those runs are tied to the pre-reconciliation SHA above. New exact-head checks must be read back for the final commit before calling the final PR state PASS.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head `6ad8e264c08becbde292a3e09495456bb403b786`; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

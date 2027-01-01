@@ -1,0 +1,23 @@
+name: CHAIN Ledger Validation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ledger-tests:
+    name: Validate CHAIN PR register
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run PR-1 to PR-20 ledger integrity tests
+        run: python -m unittest discover -s tests -p 'test_chain_ledger.py' -v
