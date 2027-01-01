@@ -1,0 +1,33 @@
+name: Spider Web Node Manifest Validation
+
+on:
+  pull_request:
+    paths:
+      - ".github/TRTT-SPIDER-WEB-NODE.yml"
+      - ".github/workflows/spider-web-node-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - ".github/TRTT-SPIDER-WEB-NODE.yml"
+      - ".github/workflows/spider-web-node-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  node-manifest:
+    name: Validate repository work-package node registration
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate YAML structure and integrated node statuses
+        run: |
+          ruby -ryaml -e '
+            doc = YAML.load_file(".github/TRTT-SPIDER-WEB-NODE.yml")
+            nodes = doc.fetch("work_package_nodes")
+            expected = ["DAI-1201-WP03", "DAI-1351-WP06"]
+            actual = nodes.map { |node| node.fetch("node_id") }
+            abort "work-package nodes mismatch" unless actual == expected
+            abort "integration status mismatch" unless nodes.all? { |node| node.fetch("status") == "IMPLEMENTATION_PRESENT_ON_MAIN" }
+            abort "runtime claim must remain unverified" unless nodes.all? { |node| node.fetch("runtime_integration") == "NOT_CLAIMED" }
+          '
