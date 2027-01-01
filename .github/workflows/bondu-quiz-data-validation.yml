@@ -25,5 +25,9 @@ jobs:
           node-version: "22"
       - name: Check quiz JavaScript syntax
         run: node --check assets/bondu-quiz.js
+      - name: Check Vault JavaScript syntax
+        run: node --check assets/vault.js
+      - name: Run Vault state regression tests
+        run: python -m unittest tests.test_vault_state -v
       - name: Run BONDU data integrity tests
         run: python -m unittest discover -s tests -p 'test_bondu_quiz_data.py' -v
