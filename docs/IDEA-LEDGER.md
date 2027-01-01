@@ -114,3 +114,6 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 
 - **PR-26 / #218:** implementation delivered; 13 commits at the validation SHA, six exact-head workflows SUCCESS including dedicated BONDU Quiz Data Validation. Data checks cover 10 Math questions, 5 IQRA questions, both sample schemas, six unique Feature IDs and B011–B028 Batch records. Final evidence checkpoint follows; exact final head must be re-read.
+
+
+- **PR-26 correction:** Mistake Vault now visibly retains the success/retry feedback banner after state re-render; wrong retries show `trap_reason` while the 24-hour lock is reset. Browser-local behavior only.
