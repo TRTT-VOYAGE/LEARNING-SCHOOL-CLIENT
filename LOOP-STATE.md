@@ -2306,6 +2306,19 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** untouched; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-24 checkpoint — JSON loader and Trick library — 2027-01-01
+
+- **Identity:** B016 / DAI-0752 (origin Batch: B016) / DAI-0752-WP01.
+- **PR:** #216 — `education-pr24-json-loader-tricks-seq` → `education-pr23-guided-loop`; parent PR #215 exact head `ce00d4fcffe33743ac309202c5b2defea802b6c4`.
+- **Scope:** allowlisted Math/IQRA JSON loader with structural validation; quiz page now uses the loader; unified Trick library reads both modules' trap_reason and trick fields.
+- **Commits at PR opening:** 6; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-23:** #215 final head `ce00d4fcffe33743ac309202c5b2defea802b6c4`, 6 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 ---
 
 ## Owner verdict — Education Batch generation and CHAIN PR-21–PR-26 — 2027-01-01

@@ -99,6 +99,10 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 - **PR-22 / #214:** exact-head verification completed: 7 commits, five named workflows SUCCESS on final head `05b2f58f18ff83d636589d1a12397bd066c73024`. OPEN / UNMERGED.
 - **PR-23 / #215:** IN REVIEW; category selector, scorecard after 5/10-question run, next-category and IQRA navigation. Exact-head checks pending.
+
+
+- **PR-23 / #215:** exact-head verification completed: 6 commits, five named workflows SUCCESS on final head `ce00d4fcffe33743ac309202c5b2defea802b6c4`. OPEN / UNMERGED.
+- **PR-24 / #216:** IN REVIEW; shared validated JSON loader and Math/IQRA Trick library. Exact-head checks pending.
 ## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
 
 - **Idea origin:** Gemini (Owner-reported).
