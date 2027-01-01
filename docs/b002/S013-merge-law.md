@@ -34,3 +34,11 @@ Before considering a merge, verify and record:
 7. No secret, safety, licensing, scope or Mother-PR violation.
 
 A review is stale when its reviewed head differs from the current head. Re-review is mandatory.
+
+## 4. Human Owner merge authority
+
+- The Human Owner personally reviews and merges Child PRs.
+- **AI MUST NOT merge.** AI may prepare branches, commits, PR descriptions, tests and evidence, but leaves the merge action to the Owner.
+- Approval to create or update a PR is not merge authorization.
+- No merge is inferred from silence, green checks, mergeability, a review comment or a previous PR's approval.
+- Mother PR #53 is permanently excluded: it remains OPEN / DRAFT / UNMERGED and must never be merged, closed, marked ready, retargeted or altered.
