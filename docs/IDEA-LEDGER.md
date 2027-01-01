@@ -84,6 +84,14 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Next idea:** add a generated machine-readable CHAIN register export only if separately approved; current authoritative record remains this manually reconciled Markdown ledger.
 
 
+## Owner-approved TRTT-BONDU-QUIZ sequence — 2027-01-01
+
+- **Idea origin:** Gemini (Owner-reported origin).
+- **Meta AI check:** Owner-reported; no claim of independent verification.
+- **Approved sequence:** PR-21 Math Trap dataset/core UI; PR-22 IQRA Al-Baqarah five-question dataset and feedback drawer; PR-23 guided next-step loop; PR-24 module-based JSON loader and Trick library; PR-25 TRTT-MISTAKE-VAULT; PR-26 TRTT-TRAP-CHALLENGE.
+- **Identity allocations:** B019 / DAI-0901 / DAI-0901-WP01; B016 / DAI-0751 / DAI-0751-WP01; B021 / DAI-1001 / DAI-1001-WP01; B016 / DAI-0752 / DAI-0752-WP01; B025 / DAI-1201 / DAI-1201-WP01; B028 / DAI-1351 / DAI-1351-WP01.
+- **PR-21 / #212:** Math Trap JSON and core quiz UI opened for review; 25 commits at opening. Exact-head checks pending after evidence checkpoint.
+- **Attribution boundary:** Gemini is recorded as idea origin; Meta AI check is recorded only as Owner-reported. No independent verification is asserted.
 ## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
 
 - **Idea origin:** Gemini (Owner-reported).
