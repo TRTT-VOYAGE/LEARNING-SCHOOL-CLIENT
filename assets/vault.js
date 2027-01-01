@@ -94,6 +94,8 @@
     const payload = { score: state.stats.total_solved, streak: state.stats.current_streak, badges: state.unlocked_badges.slice() };
     const encoded = encodeBase64Url(JSON.stringify(payload));
     const url = new URL(baseUrl, typeof location !== "undefined" ? location.href : "https://example.invalid/");
+    url.search = "";
+    url.hash = "";
     url.searchParams.set("share", encoded);
     return url.toString();
   }
