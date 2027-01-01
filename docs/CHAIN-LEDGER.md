@@ -223,3 +223,45 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Commit accounting:** six commits total: five substantive changes plus one no-op commit (commit 2). The no-op is preserved in history and is not counted as delivered work.
 - **Idea ledger:** the duplicated PR-10 queue record is reconciled into one DELIVERED entry; a separate future link-validation idea is PROPOSED only.
 - **Final head/checks:** read the live PR #200 head and exact-head workflow result; do not reuse an earlier SHA's check.
+
+
+---
+
+## 13. Site-wide internal-link validation — CHAIN PR-11
+
+- **System:** fail-closed validation of local links across the Jekyll documentation site.
+- **Identity:** IQRA-001-P013; work package IQRA-001-WP13; independent IQRA namespace; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** [#201](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/201).
+- **Parent:** PR #200 merge commit 7f47d4adb450f59ad8bded2ac0cd243b6f2f68e4.
+- **Parent branch:** iqra-001-chain-pr10-parent-20270101; child branch iqra-001-wp13-sitewide-link-validation-pr11.
+- **Commit accounting:** seven substantive commits, including this CHAIN/IDEA/LOOP checkpoint; no empty commits. PR metadata is the authority for the final exact head.
+- **Changed system:** scripts/validate_internal_links.py; tests/test_internal_links.py; .github/workflows/internal-link-validation.yml; docs/TRTT-BONDU-LINK-VALIDATION.md; docs/index.md; docs/TRTT-BONDU-ALL-SYSTEMS-INDEX.md; and the three required ledgers.
+- **Validation scope:** Markdown/HTML local routes, static asset paths, Jekyll relative_url literal paths, .html-to-.md route mapping. External URL reachability, fragment anchors and live Pages rendering are explicitly outside scope.
+- **Workflow:** dedicated validator workflow runs unit tests and the site-wide local-link scan on every pull request and on main pushes. Existing static-site build workflow is unchanged.
+- **Gist read-back:** public Kun-Mizan Gist was directly read on 2027-01-01. Its latest listed PR is #194. Live GitHub shows PR #195 OPEN at corrected head 8bc2ddfc66269cb98a8180b4b99c05b5522e00dc and PRs #196–#200 MERGED in the stacked chain. The Gist has not yet recorded #195–#200; synchronization is **NOT VERIFIED**. No Gist write, token access or workflow/secret change was performed.
+- **Lineage note:** PR #195's corrective test commit 8bc2ddf is later than the parent head used by PR #196; PRs #196–#200 therefore do not inherit that correction. This is preserved as a known historical branch-lineage discrepancy, not silently rewritten.
+- **Checks:** pending exact-head GitHub Actions at this ledger checkpoint; final results must be read from PR #201's current head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next approved sequence:** IQRA Surah 051–060 — CHAIN PR-12.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+### PR-11 corrective evidence addendum — exact-head read-back — 2027-01-01
+
+This append-only correction supersedes the earlier PR-11 paragraph's provisional commit count and pending-check statement; the original checkpoint is retained as historical evidence.
+
+- **GitHub PR:** #201 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/201
+- **Final verified head before this ledger-only correction:** a0c4233c6541791613af44f1d7b93f73d6b31ba4
+- **Actual commits before this correction:** 9; all 9 contain non-empty tree changes. The initial seven-commit count in the earlier checkpoint was incorrect.
+- **Changed paths before correction:** scripts/validate_internal_links.py; tests/test_internal_links.py; .github/workflows/internal-link-validation.yml; docs/TRTT-BONDU-LINK-VALIDATION.md; docs/index.md; docs/TRTT-BONDU-ALL-SYSTEMS-INDEX.md; docs/work-packages/B001/DAI-0001-WP-01-identity-contract.md; plus the required three ledgers.
+- **Exact-head checks on a0c4233c6541791613af44f1d7b93f73d6b31ba4:** Validate internal documentation links — completed / success; loop-check — completed / success (two runs).
+- **Validator log:** 9 unit tests passed; 113 documentation pages scanned; 124 local links checked; no broken local link reported.
+- **Final PR commit count after this corrective ledger commit:** 10, including this substantive evidence correction. The correction commit itself changes all three required ledgers and is not empty.
+- **Scope result:** site-wide local documentation link validation delivered. External URL reachability, fragment-anchor verification and live Pages deployment remain outside scope.
+- **Gist synchronization:** NOT VERIFIED; no Gist write or secret access.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next sequence:** PR-12, Surah 051–060.
+
