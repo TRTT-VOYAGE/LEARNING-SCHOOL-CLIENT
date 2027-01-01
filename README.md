@@ -807,4 +807,8 @@ Diamond AI Platform is licensed under Apache-2.0.
 See [LICENSE](LICENSE) and [NOTICE](NOTICE) files.
 
 Copyright 2027 Abu Taher.
+## The 18 Slots
 
+One person, one GitHub, 18 real tasks, to be done by hand. From S001 Purpose to S018 Closure Seal. This image is for the benefit of everyone; no check marks, a fresh start.
+
+![The 18 Slots — fresh start](docs/assets/the-18-slots-fresh.jpeg)
