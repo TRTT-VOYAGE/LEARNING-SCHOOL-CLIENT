@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_91",
+    "surah": "Al-Baqarah (2:63)",
+    "question": "আয়াত ২:৬৩-এ অঙ্গীকারের সঙ্গে কোন নির্দেশ দেওয়া হয়েছিল?",
+    "options": [
+      "প্রদত্ত কিতাব দৃঢ়ভাবে ধারণ ও তার কথা স্মরণ রাখা",
+      "কিতাব গোপন করে রাখা",
+      "শুধু মুখস্থ না করে ফেলে রাখা",
+      "অঙ্গীকার বাতিল করা"
+    ],
+    "correct": "আয়াতে কিতাব দৃঢ়ভাবে ধারণ ও তার বিষয় স্মরণ করার নির্দেশ আছে।",
+    "trap_reason": "২:৬৩ = দৃঢ়ভাবে ধারণ + স্মরণ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/63",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_92",
+    "surah": "Al-Baqarah (2:64)",
+    "question": "আয়াত ২:৬৪ অনুযায়ী মুখ ফিরিয়ে নেওয়ার পর কী তাদের ক্ষতি থেকে রক্ষা করেছিল?",
+    "options": [
+      "আল্লাহর অনুগ্রহ ও রহমত",
+      "তাদের সম্পদ",
+      "তাদের বাহিনী",
+      "তাদের ভ্রমণ"
+    ],
+    "correct": "আয়াতে আল্লাহর অনুগ্রহ ও রহমতের কথা বলা হয়েছে।",
+    "trap_reason": "২:৬৪ = আল্লাহর অনুগ্রহ ও রহমত।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/64",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_93",
+    "surah": "Al-Baqarah (2:65)",
+    "question": "আয়াত ২:৬৫-এ সাবাথের সীমালঙ্ঘনকারীদের কী বলা হয়েছিল?",
+    "options": [
+      "লাঞ্ছিত বানর হয়ে যেতে",
+      "পাহাড়ে চলে যেতে",
+      "সমুদ্র পার হতে",
+      "শহর নির্মাণ করতে"
+    ],
+    "correct": "আয়াতে তাদেরকে লাঞ্ছিত বানর হওয়ার নির্দেশের কথা এসেছে।",
+    "trap_reason": "২:৬৫ = সাবাথ লঙ্ঘনকারীদের দৃষ্টান্ত।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/65",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_94",
+    "surah": "Al-Baqarah (2:66)",
+    "question": "আয়াত ২:৬৬-এ ওই ঘটনাকে কী হিসেবে বর্ণনা করা হয়েছে?",
+    "options": [
+      "পরবর্তী ও পূর্ববর্তী লোকদের জন্য দৃষ্টান্ত এবং মুত্তাকিদের উপদেশ",
+      "একটি ব্যবসায়িক চুক্তি",
+      "একটি ভ্রমণ নির্দেশনা",
+      "একটি খাদ্যতালিকা"
+    ],
+    "correct": "আয়াতে দৃষ্টান্ত ও মুত্তাকিদের জন্য উপদেশ—দুটিই উল্লেখ আছে।",
+    "trap_reason": "২:৬৬ = দৃষ্টান্ত + উপদেশ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/66",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_95",
+    "surah": "Al-Baqarah (2:67)",
+    "question": "মূসা (আ.) তাঁর সম্প্রদায়কে কোন প্রাণী জবাই করতে বলেছিলেন?",
+    "options": [
+      "একটি গরু",
+      "একটি উট",
+      "একটি ছাগল",
+      "একটি ভেড়া"
+    ],
+    "correct": "আয়াত ২:৬৭-এ গরু জবাইয়ের নির্দেশের কথা আছে।",
+    "trap_reason": "২:৬৭ = গরু জবাইয়ের নির্দেশ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/67",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
