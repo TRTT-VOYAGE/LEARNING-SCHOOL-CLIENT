@@ -21,10 +21,10 @@ class ChainLedgerRegisterTests(unittest.TestCase):
             if re.match(r"^\| PR-\d+ \|", line)
         ]
 
-    def test_register_has_exactly_twenty_sequential_rows(self) -> None:
-        self.assertEqual(len(self.rows), 20)
+    def test_register_has_exactly_twenty_one_sequential_rows(self) -> None:
+        self.assertEqual(len(self.rows), 21)
         sequence = [int(line.split("|")[1].strip().removeprefix("PR-")) for line in self.rows]
-        self.assertEqual(sequence, list(range(1, 21)))
+        self.assertEqual(sequence, list(range(1, 22)))
 
     def test_each_sequence_links_to_the_expected_github_pr(self) -> None:
         for sequence, line in enumerate(self.rows, start=1):
