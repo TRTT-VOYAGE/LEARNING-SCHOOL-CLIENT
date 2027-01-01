@@ -1726,3 +1726,21 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Branch protection:** Owner will configure GitHub settings separately. Proposed steps are recorded in the PR body; no repository settings were changed by this PR.
 - **Status:** PROPOSED only. Effective status requires Owner review/merge and fresh `main` read-back; PR creation or green checks alone do not activate it.
 
+
+---
+
+## TRTT-BONDU-PAGES — PROPOSED (2027-01-01)
+
+- **System:** TRTT-BONDU-PAGES — repository website foundation.
+- **Batch / Slot / Work Package:** B002 · DAI-0071 (origin Batch: B002) · DAI-0071-WP01.
+- **PR:** B002-S020-P001 — exactly five sequential commits, targeting `main`.
+- **Repository homepage:** root `README.md` is the repository landing page and contains a placeholder for the verified Pages URL.
+- **Proposed Pages homepage:** `docs/index.md`; Jekyll configuration: `docs/_config.yml` using `jekyll-theme-minimal`.
+- **Name menu:** Compound Loop, IQRA Charter, IQRA-LOG (10/114 PROPOSED), TRTT-BONDU-OPOS, TRTT-BONDU-PAGES, and this LOOP-STATE record.
+- **Pages source requested:** Owner will set Settings → Pages → Source: Deploy from a branch → Branch: `main` → Folder: `/docs` → Save. AI does not change settings.
+- **Publication boundary:** B002-S017 requires explicit Owner authorization for Pages publication/deployment. This PR only prepares files; it does not activate or publish Pages.
+- **URL / deployment:** **NOT VERIFIED** until Owner activation and direct live URL/deployment read-back.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Gist:** public content/synchronization remain **NOT VERIFIED**.
+- **Status:** PROPOSED; Owner review/merge and later Pages activation/read-back are separate gates.
+
