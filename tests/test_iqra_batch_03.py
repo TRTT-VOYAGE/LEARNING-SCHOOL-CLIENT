@@ -42,7 +42,7 @@ class IqraBatch03DataTests(unittest.TestCase):
         q = self.questions[11]
         self.assertEqual(q["surah"], "Al-Baqarah (2:1–7)")
         self.assertEqual(q["correct"], "২টি — মুত্তাকি/মুমিন ও কাফির")
-        self.assertIn("২:৮", q["trap_reason"])
+        self.assertIn("৮ নম্বর আয়াত থেকে", q["trap_reason"])
 
 if __name__ == "__main__":
     unittest.main()
