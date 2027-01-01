@@ -1,5 +1,8 @@
 """Unit tests for the IQRA 114-surah progress tracker."""
 import unittest
+import re
+from pathlib import Path
+import json
 
 from iqra import (
     IN_PROGRESS_SURAH_RANGES,
@@ -108,10 +111,6 @@ class ProgressTrackerTests(unittest.TestCase):
             ProgressTracker([1, 115])
 
 
-
-from pathlib import Path
-import json
-
 from scripts.generate_iqra_log_entries import (
     DATA_PATH,
     LOG_PATH,
@@ -137,25 +136,44 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(payload["source"]["url"], "https://quran.com/surahs")
         self.assertEqual(payload["total_surahs"], 114)
 
-    def test_surah_011_to_040_are_present_as_blank_placeholders(self) -> None:
+    def test_surah_011_to_030_have_curated_notes_and_031_to_040_remain_blank(self) -> None:
         surahs = load_catalogue()
-        selected = [item for item in surahs if FIRST_SURAH <= item["number"] <= LAST_SURAH]
-        self.assertEqual(len(selected), 30)
-        rendered = render_entries(surahs)
+        self.assertEqual(len([s for s in surahs if FIRST_SURAH <= s["number"] <= LAST_SURAH]), 30)
         log_text = LOG_PATH.read_text(encoding="utf-8")
-        self.assertIn(rendered.strip(), log_text)
-        self.assertEqual(rendered.count(NOT_FILLED), 60)
-        self.assertEqual(rendered.count("আমার নিজের ভাষায়:** \n"), 30)
+        for number in range(11, 41):
+            match = re.search(
+                rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\Z)",
+                log_text,
+            )
+            self.assertIsNotNone(match, f"Surah {number:03d} entry missing")
+            block = match.group(0)
+            education = re.search(r"^- \*\*শিক্ষা \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
+            application = re.search(r"^- \*\*কাজে লাগানো \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
+            personal = re.search(r"^- \*\*আমার নিজের ভাষায়:\*\*[ \t]*(.*?)[ \t]*$", block, re.MULTILINE)
+            self.assertIsNotNone(education)
+            self.assertIsNotNone(application)
+            self.assertIsNotNone(personal)
+            self.assertEqual(personal.group(1).strip(), "")
+            if number <= 30:
+                self.assertTrue(education.group(1).strip())
+                self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
+                self.assertTrue(application.group(1).strip())
+                self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
+            else:
+                self.assertEqual(education.group(1).strip(), NOT_FILLED)
+                self.assertEqual(application.group(1).strip(), NOT_FILLED)
 
-    def test_generator_is_idempotent(self) -> None:
+    def test_generator_is_idempotent_and_preserves_curated_notes(self) -> None:
         surahs = load_catalogue()
         log_text = LOG_PATH.read_text(encoding="utf-8")
         self.assertEqual(append_entries(log_text, surahs), log_text)
+        self.assertIn("আল্লাহর একত্ব, তওবা", log_text)
+        self.assertIn("ইতিহাসের পরিবর্তন", log_text)
 
     def test_partial_existing_target_entry_fails_closed(self) -> None:
         surahs = load_catalogue()
         log_text = LOG_PATH.read_text(encoding="utf-8")
-        partial = log_text + "\n## Surah 011 — conflicting entry\n"
+        partial = log_text.replace("## Surah 040 — Ghafir", "## Surah 041 — Ghafir", 1)
         with self.assertRaises(ValueError):
             append_entries(partial, surahs)
 
