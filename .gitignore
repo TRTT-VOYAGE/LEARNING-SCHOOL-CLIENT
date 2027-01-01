@@ -1,0 +1,21 @@
+# Local environment and secret-bearing files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Private keys and credential containers
+*.pem
+*.key
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.jks
+*.keystore
+*.ppk
+
+# Common local credential/config directories
+.aws/
+.ssh/

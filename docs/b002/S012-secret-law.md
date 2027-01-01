@@ -43,3 +43,20 @@ If a secret is committed, pushed, pasted, logged or otherwise exposed:
 7. Verify the replacement works without displaying it, and record any remaining risk.
 
 Rotation is immediate containment. Deleting a file or editing a later commit does not make an exposed credential safe again.
+
+## 5. Verification evidence and verdicts
+
+Every secret-related review records the exact commit SHA, scan/check name, time, scope and result.
+
+- **PASS:** required checks completed on the exact reviewed head; no configured secret finding was reported within the stated scanner scope.
+- **FAIL:** a secret or configured credential pattern was detected, a credential file was staged/tracked unexpectedly, or a required check failed. Stop merge consideration and begin the exposure response.
+- **NOT VERIFIED:** scan unavailable, incomplete, stale, or not run against the exact head. Do not describe this as PASS.
+- **NOT TESTED:** a check was not part of the run. State this plainly.
+
+A PASS is not a guarantee that no secret exists. Report scanner limitations and never reproduce matched values in evidence.
+
+## 6. Scope and authority
+
+This law does not authorize reading repository secret stores, requesting tokens, rotating credentials, changing GitHub settings, or performing external incident response. Those actions require the appropriate Owner authorization and secure operator access.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
