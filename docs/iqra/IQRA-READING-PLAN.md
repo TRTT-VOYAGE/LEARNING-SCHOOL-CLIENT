@@ -141,3 +141,21 @@
 - 060 Al-Mumtahanah — https://quran.com/al-mumtahanah
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 12. Surah 061–070 — IQRA PR-13
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 061 As-Saff — https://quran.com/as-saf
+- 062 Al-Jumu'ah — https://quran.com/al-jumuah
+- 063 Al-Munafiqun — https://quran.com/al-munafiqun
+- 064 At-Taghabun — https://quran.com/at-taghabun
+- 065 At-Talaq — https://quran.com/at-talaq
+- 066 At-Tahrim — https://quran.com/at-tahrim
+- 067 Al-Mulk — https://quran.com/al-mulk
+- 068 Al-Qalam — https://quran.com/al-qalam
+- 069 Al-Haqqah — https://quran.com/al-haqqah
+- 070 Al-Ma'arij — https://quran.com/al-maarij
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
