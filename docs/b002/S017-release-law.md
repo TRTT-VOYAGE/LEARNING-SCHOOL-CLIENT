@@ -33,3 +33,11 @@ Use Semantic Versioning `MAJOR.MINOR.PATCH` for stable releases:
 Until the Owner explicitly declares a 1.0 stable contract, use `0.y.z` for unstable development; `0.y.z` does not promise a stable public API. Optional pre-release identifiers follow SemVer (for example `0.4.0-beta.1`). Build metadata may identify a build but does not change precedence.
 
 Version numbers are proposals until the Owner approves the exact version and scope. Never invent or reuse an already published version.
+
+## 4. Tag and source integrity
+
+- Use an annotated, signed tag where repository capability and Owner-approved signing keys permit; otherwise record the signing limitation as NOT VERIFIED.
+- A release tag must point to the exact reviewed commit SHA, not a moving branch name.
+- Use an immutable version tag such as `v0.4.0`; never move or overwrite a published tag.
+- Verify tag target, commit ancestry, source tree and release notes before distribution.
+- A tag is a source marker, not permission to publish or deploy.
