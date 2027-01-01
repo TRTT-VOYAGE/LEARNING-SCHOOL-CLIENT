@@ -126,7 +126,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | S009 / DAI-0060 | Al-Amanah — repository trust and integrity checks | [#168](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/168) · `9a440877aeaf0e4f240250d901d8787494f80270` |
 
 **Latest merged DAI Slot Child PR:** #168. **Merge commit:** `9a440877aeaf0e4f240250d901d8787494f80270`.  
-**Latest independent Feature PR:** [IQRA #167](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/167), merged by the Owner at `88435a825e90b1474646aff5c55be7f029e682c7`.
+**Latest merged independent IQRA Feature PR:** [IQRA #169](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/169), merged at `219a0fe575d36dd85e0408e043d3817d1c35ffc0`.
 
 This milestone records verified repository work only. It does not claim production deployment, runtime activation, complete secret absence, enforced branch protection, marketing reach or customer conversion.
 
@@ -137,7 +137,7 @@ This milestone records verified repository work only. It does not claim producti
 - Journey declaration and principles: [IQRA.md](IQRA.md).
 - 114-surah catalogue and in-memory progress tracker: [iqra.py](iqra.py).
 - Automated count, validation and progress tests: [test_iqra.py](test_iqra.py), run by GitHub Actions.
-- Initial tracker baseline at IQRA-0001 launch: **0 / 114 · 0.00%**; current state is recorded below under IQRA-0002.
+- Initial tracker baseline at IQRA-0001 launch: **0 / 114 · 0.00%**; current state is recorded below under IQRA-0002 and IQRA-0003.
 - [PR #167](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/167) was merged by the Human Owner; merge commit: `88435a825e90b1474646aff5c55be7f029e682c7`.
 - Progress is in-memory only. The current tracker state records Al-Fatihah as the Owner-designated completed entry; the software status is not independent proof of anyone's recitation, understanding or practice.
 
@@ -151,6 +151,16 @@ This milestone records verified repository work only. It does not claim producti
 - The tracker records Al-Fatihah (Surah 1) as complete per the Owner's explicit instruction: **1 / 114 completed · 113 remaining · 0.88%**.
 - Automated tests verify the default state, explicit fresh 0/114 state, completion count, remaining count and percentage.
 - Tracker state is in-memory only; this PR does not add persistent personal reading history. The completion flag records the Owner-directed project status, not independent evidence of recitation or comprehension.
+
+### IQRA-0003 — সূরা আল-বাকারা, প্রথম অংশ
+
+**Feature ID:** `IQRA-0003` · **Work Package:** `IQRA-0003-WP01` · independent IQRA namespace, outside DAI Slots.
+
+- Surah 2, Al-Baqarah: Madani, 286 verses.
+- This work documents the first segment only: verses **1–20** in [surahs/002-al-baqarah.md](surahs/002-al-baqarah.md).
+- Study status: **in progress**. This segment does not mark Al-Baqarah complete.
+- Completed Surah progress remains **1 / 114 · 113 remaining · 0.88%**; in-progress study ranges are tracked separately and do not increase the completion count.
+- Arabic text and Surah metadata are checked against [Quran.com — Al-Baqarah 1–20](https://quran.com/al-baqarah/1-20) and [Surah information](https://quran.com/al-baqarah/info).
 
 ### Al-Amanah — repository trust and integrity
 
