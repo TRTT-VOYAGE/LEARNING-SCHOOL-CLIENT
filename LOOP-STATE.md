@@ -2402,3 +2402,38 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Commit count at checkpoint:** 3; final head and exact-head checks are read from live GitHub.
 - **State:** OPEN / UNMERGED; checks pending in this checkpoint.
 - **Next:** CHAIN PR-22 IQRA Al-Baqarah dataset, stacked on this PR's final head.
+
+
+## TRTT-BONDU-QUIZ PR-27 — Batch 2 — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP02.
+- **PR:** #219 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/219
+- **Parent:** PR #218 (PR-26), exact parent head `82f58442e07bf820ee44d293846d70c3ff2aeac4`.
+- **Branch:** `education-pr27-quiz-batch-2` → `education-pr26-trap-challenge`.
+- **Owner-supplied source:** Math IDs `math_11`–`math_20`; IQRA IDs `iqra_02_06`–`iqra_02_10`. The supplied question text/options/answers/feedback are copied as source data; no AI-authored questions.
+- **Dataset target:** Math 20; IQRA 10.
+- **Quiz:** existing dynamic progress and question rendering consume the expanded arrays.
+- **Mistake Vault:** loads both complete datasets and resolves each stored `question_id` against their combined set.
+- **Trap Challenge:** loads the selected complete dataset and resolves the shared question ID, so new Math and IQRA questions can be challenged.
+- **Initial PR head:** `2dfb3362b30a3ee7ded6c86005640d0b7f33c4f7`; 3 commits / 3 changed files at opening.
+- **Exact-head checks:** pending after the three-ledger evidence checkpoint; final SHA and results must be read back from GitHub.
+- **Scope:** browser-local static demo; no backend, deployment, release, publication or production activation.
+- **Mother #53:** not modified.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-27 exact-head validation addendum — 2027-01-01
+
+- **Verified checkpoint SHA:** `be59e0d73527b233ca1335bcea45996e75924ed8`.
+- **GitHub Actions:** 7/7 checks completed SUCCESS on that exact SHA:
+  - Validate public FAQ
+  - Validate BONDU Math, IQRA, Vault and Challenge JSON
+  - loop-check (two completed runs)
+  - Validate CHAIN PR register
+  - Validate IQRA learning records
+  - Validate internal documentation links
+- **Data read-back:** Math 20/20 IDs `math_01`–`math_20`; IQRA 10/10 IDs `iqra_02_01`–`iqra_02_10`.
+- **Dataset integrity:** BONDU data test job completed successfully; JavaScript syntax check completed successfully.
+- **PR #219:** OPEN; exact final head after this addendum must be re-read and its checks verified again.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
