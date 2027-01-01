@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে তাদের প্রকৃত জ্ঞানের অভাব ও অনুমাননির্ভরতার কথা বলা হয়েছে।",
     "trap_reason": "২:৭৮ = জ্ঞান নয়, অনুমান।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/78",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_107",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে নিজেদের হাতে লিখে তা আল্লাহর পক্ষ থেকে বলে সামান্য মূল্য নেওয়ার কথা আছে।",
     "trap_reason": "২:৭৯ = নিজের লেখা + আল্লাহর নামে দাবি + সামান্য লাভ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/79",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_108",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে তাদের সীমিত কয়েক দিনের শাস্তির দাবির উল্লেখ আছে।",
     "trap_reason": "২:৮০ = কয়েকটি দিনের দাবির সত্যতা নিয়ে প্রশ্ন।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/80",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_109",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে মন্দ কাজ ও পাপে পরিবেষ্টিত হওয়ার কথা বলা হয়েছে।",
     "trap_reason": "২:৮১ = মন্দ কাজ + পাপে পরিবেষ্টিত।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/81",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_110",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে ঈমান ও সৎকর্মকারীদের জান্নাতবাসী বলা হয়েছে।",
     "trap_reason": "২:৮২ = ঈমান + সৎকর্ম।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/82",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
