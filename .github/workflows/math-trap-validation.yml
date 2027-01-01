@@ -1,0 +1,23 @@
+name: Math Trap Dataset Validation
+
+on:
+  pull_request:
+    paths:
+      - "data/math-trap-questions.json"
+      - "tests/test_math_trap_data.py"
+      - ".github/workflows/math-trap-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  math-trap:
+    name: Validate Math Trap question data
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Math Trap JSON
+        run: python -m unittest discover -s tests -p 'test_math_trap_data.py' -v
