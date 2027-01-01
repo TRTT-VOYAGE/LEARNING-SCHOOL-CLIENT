@@ -7,7 +7,7 @@
 **Batch:** B001 — Identity & account foundation  
 **Feature:** DAI-0001 — Student identity and account boundary  
 **Work package:** DAI-0001-WP-01  
-**Related captured requirement:** [LS-REQ-01 — Student login and personal account](../product-requirements/01-student-account-login.md)  
+**Related captured requirement:** [LS-REQ-01 — Student login and personal account](../../product-requirements/01-student-account-login.html)  
 **Status:** Contract specification only; provider decision and implementation are not approved by this document.
 
 ## 1. User outcome

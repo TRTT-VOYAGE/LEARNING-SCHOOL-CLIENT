@@ -136,11 +136,12 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(payload["source"]["url"], "https://quran.com/surahs")
         self.assertEqual(payload["total_surahs"], 114)
 
+    def test_surah_011_to_114_have_curated_notes(self) -> None:
     def test_surah_011_to_040_have_curated_notes(self) -> None:
         surahs = load_catalogue()
-        self.assertEqual(len([s for s in surahs if FIRST_SURAH <= s["number"] <= LAST_SURAH]), 30)
+        self.assertEqual(len([s for s in surahs if 11 <= s["number"] <= 114]), 104)
         log_text = LOG_PATH.read_text(encoding="utf-8")
-        for number in range(11, 41):
+        for number in range(11, 115):
             match = re.search(
                 rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\Z)",
                 log_text,
@@ -149,11 +150,31 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
             block = match.group(0)
             education = re.search(r"^- \*\*শিক্ষা \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
             application = re.search(r"^- \*\*কাজে লাগানো \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
-            personal = re.search(r"^- \*\*আমার নিজের ভাষায়:\*\*[ \t]*(.*?)[ \t]*$", block, re.MULTILINE)
+            personal = re.search(r"^- \*\*আমার নিজের ভাষায়:\*\*[ \\t]*(.*?)[ \\t]*$", block, re.MULTILINE)
             self.assertIsNotNone(education)
             self.assertIsNotNone(application)
             self.assertIsNotNone(personal)
+            self.assertTrue(education.group(1).strip())
+            self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
+            self.assertTrue(application.group(1).strip())
+            self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
             self.assertEqual(personal.group(1).strip(), "")
+
+    def test_complete_iqra_page_lists_all_114_surahs_from_catalogue(self) -> None:
+        page_path = Path(__file__).resolve().parent / "docs" / "iqra" / "IQRA-114.html"
+        page_text = page_path.read_text(encoding="utf-8")
+        records = re.findall(
+            r'<tr data-surah="(\d+)" data-name="([^"]+)" data-ayah-count="(\d+)">',
+            page_text,
+        )
+        expected = [
+            (str(item["number"]), item["name"], str(item["ayah_count"]))
+            for item in load_catalogue()
+        ]
+        self.assertEqual(records, expected)
+        self.assertEqual(len(re.findall(r'href="https://quran\.com/\d+"', page_text)), 114)
+        self.assertIn("114/114 CATALOGUE + LEARNING-NOTE COVERAGE", page_text)
+        self.assertIn("ব্যক্তিগত", page_text)
             self.assertTrue(education.group(1).strip())
             self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
             self.assertTrue(application.group(1).strip())

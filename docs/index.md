@@ -5,6 +5,8 @@ layout: default
 
 > **নতুন এখানে?** [TRTT-BONDU-PUBLIC — শুরু থেকে পড়ুন]({{ '/TRTT-BONDU-PUBLIC.html' | relative_url }}) — এই প্ল্যাটফর্ম কী এবং কীভাবে পড়বেন, আগে জানুন।
 
+> **সাধারণ প্রশ্ন?** [TRTT-BONDU সহজ প্রশ্নোত্তর]({{ '/TRTT-BONDU-FAQ.html' | relative_url }})
+
 # TRTT-BONDU
 
 **TRTT VOYAGE-এর documentation website ও জ্ঞান-প্রবেশদ্বার।**
@@ -24,6 +26,8 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 
 ## Website navigation
 
+- [ALL SYSTEMS INDEX — সব প্রধান সিস্টেম ও নথি]({{ '/TRTT-BONDU-ALL-SYSTEMS-INDEX.html' | relative_url }})
+
 ### পরিচয় ও নিয়ম
 
 - [TRTT Compound Loop — আইন → ব্যাচ → সিল → শিখা → আবার আইন]({{ '/TRTT-COMPOUND-LOOP.html' | relative_url }})
@@ -39,10 +43,13 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 ### IQRA — পড়া, শেখা, তারপর build
 
 - [IQRA-001 Learning Charter]({{ '/iqra/IQRA-CHARTER.html' | relative_url }})
-- [IQRA-001 Learning Log — Surah 001–050 (PROPOSED)]({{ '/iqra/IQRA-LOG.html' | relative_url }})
+- [IQRA — Complete 114 Surah Catalogue]({{ '/iqra/IQRA-114.html' | relative_url }})
+- [IQRA-001 Learning Log — Surah 001–114]({{ '/iqra/IQRA-LOG.html' | relative_url }})
 - [IQRA-001 Reading Plan]({{ '/iqra/IQRA-READING-PLAN.html' | relative_url }})
 
 ### Platform documentation
+
+- [Site-wide internal-link validation]({{ '/TRTT-BONDU-LINK-VALIDATION.html' | relative_url }})
 
 - [DIAMOND AI System Map]({{ '/DIAMOND-AI-SYSTEM-MAP.html' | relative_url }})
 - [Bridge & Staircase Governance]({{ '/BRIDGE-STAIRCASE-GOVERNANCE.html' | relative_url }})

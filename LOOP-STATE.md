@@ -1993,3 +1993,462 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepares and validates; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU ALL SYSTEMS INDEX — CHAIN PR-10 — 2027-01-01
+
+- **Identity:** `IQRA-001-P012`, `IQRA-001-WP12`; independent IQRA namespace.
+- **Sequence:** CHAIN PR-10; GitHub PR [#200](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/200).
+- **Parent:** PR #199 exact head `06d91a863647f54056746f7ca61d07bbc3d094d6`.
+- **Branch/base:** `iqra-001-wp12-all-systems-index-pr10` → `iqra-001-wp11-iqra-surah-041-050-pr9`.
+- **Seven commits total:** six substantive changes plus one no-op. Commit 2 had no tree changes despite its homepage-navigation message; commit 6 adds the missing homepage link and reconciles the duplicate idea record; commit 7 synchronizes CHAIN-LEDGER, IDEA-LEDGER and LOOP-STATE. The no-op is preserved but not counted as delivered work.
+- **Index scope:** onboarding, governance, CHAIN, IQRA, architecture, 26 product requirements, operations/licensing.
+- **Truth boundary:** product requirements are linked as specifications, not implemented product features. No deployment/publication/runtime activation is claimed.
+- **Checks:** NOT VERIFIED until read-back on final exact PR #200 head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-10 corrective read-back — commit 6
+
+- **Correction:** commit 2's message said homepage navigation was updated, but its Git tree contained no changed files. The omission is corrected by commit 6, which adds the direct homepage link to `TRTT-BONDU-ALL-SYSTEMS-INDEX.html`.
+- **Commit accounting:** six commits total: five substantive changes plus one no-op commit (commit 2). The no-op is preserved in history and is not counted as delivered work.
+- **Idea ledger:** the duplicated PR-10 queue record is reconciled into one DELIVERED entry; a separate future link-validation idea is PROPOSED only.
+- **Final head/checks:** read the live PR #200 head and exact-head workflow result; do not reuse an earlier SHA's check.
+
+
+---
+
+## CHAIN PR-11 — Site-wide internal-link validation — 2027-01-01
+
+- **IQRA identity:** IQRA-001-P013; work package IQRA-001-WP13; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** #201 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/201
+- **Parent:** PR #200 merge commit 7f47d4adb450f59ad8bded2ac0cd243b6f2f68e4; parent branch iqra-001-chain-pr10-parent-20270101.
+- **Child branch:** iqra-001-wp13-sitewide-link-validation-pr11.
+- **Final checkpoint commit:** pending live PR metadata after this ledger commit.
+- **Scope:** local Markdown/HTML route and static asset validation; Liquid relative_url literal route extraction; .html-to-.md source mapping; missing local targets fail.
+- **Tests:** unit tests cover root/relative routes, static assets, external and fragment-only skips, Liquid paths, fenced code exclusion and broken-link failures. Dedicated GitHub Actions workflow runs tests and validator on every PR and main push.
+- **Boundary:** external URL uptime, heading anchors, live Pages rendering, Gist content mutation, secrets, deployment and release are not part of this system.
+- **Public Gist:** direct read succeeded, but last listed PR is #194; live PR #195 is OPEN (corrective test head 8bc2ddf) and #196–#200 are MERGED in the stacked chain. Gist synchronization remains NOT VERIFIED; no edit or token access.
+- **Lineage discrepancy:** PR #195 corrective test commit post-dates PR #196's parent SHA; #196–#200 do not inherit that correction. Preserve as a known historical discrepancy.
+- **Commit count:** seven substantive commits including this checkpoint; no empty commits.
+- **Checks:** pending exact-head run/read-back.
+- **Next:** PR-12, Surah 051–060 learning entries, Owner-authorized.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-11 corrective exact-head evidence — 2027-01-01
+
+- **GitHub PR:** #201 — IQRA-001-P013, Site-wide internal-link validation.
+- **Verified head before this corrective ledger commit:** a0c4233c6541791613af44f1d7b93f73d6b31ba4.
+- **Actual commits before correction:** 9 non-empty commits. Earlier checkpoint's 7-commit count is superseded by this correction.
+- **Exact-head checks:** Validate internal documentation links — PASS; loop-check — PASS (two completed successful runs).
+- **Workflow log:** 9 unit tests OK; scanned 113 pages and checked 124 local links; validator PASS.
+- **Corrective evidence commit:** this commit appends the PR-11 exact accounting and check results to CHAIN-LEDGER, IDEA-LEDGER and LOOP-STATE. Final PR count becomes 10, with no empty commits.
+- **Idea status:** DELIVERED.
+- **Next:** PR-12 IQRA Surah 051–060, stacked from PR-11 final branch head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
+
+
+---
+
+## IQRA SURAH 051–060 — CHAIN PR-12 — 2027-01-01
+
+- **Identity:** IQRA-001-P014; IQRA-001-WP14; independent IQRA namespace.
+- **Sequence:** CHAIN PR-12; GitHub PR pending creation at checkpoint authoring.
+- **Parent:** PR #201 final exact head d22efede72ae36ae59866837afe7c95af0546810.
+- **Branch/base:** iqra-001-wp14-iqra-surah-051-060-pr12 → iqra-001-wp13-sitewide-link-validation-pr11.
+- **Five meaningful commits:** Surah 051–055 notes; Surah 056–060 notes; Quran.com reading-source plan; curated-coverage test; CHAIN/IDEA/LOOP checkpoint.
+- **Learning content:** each Surah 051–060 has one concise Bengali learning line and one application prompt. Learner's own-language reflection remains blank.
+- **Test change:** update IQRA coverage test to verify curated entries across Surah 011–060; preserve the existing generator's 011–040 behavior.
+- **Truth boundary:** reading aids only, not tafsir/fatwa or evidence of personal reading/understanding/practice.
+- **Checks:** pending final exact-head GitHub Actions read-back.
+- **Next:** PR-13, Surah 061–070, Owner-authorized.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-12 validation workflow and commit accounting correction — 2027-01-01
+
+- Added .github/workflows/iqra-validation.yml to run test_iqra.py and scripts/generate_iqra_log_entries.py --check on every PR and main push.
+- Final implementation is six functional commits plus one non-empty CHAIN/IDEA/LOOP checkpoint commit (7 commits total); no empty commits.
+- Exact-head GitHub Actions remain pending; do not claim PASS until the final SHA is read back.
+
+
+### PR-12 exact-head verification and correction — 2027-01-01
+
+- **Verified head before this ledger correction:** f286daea1f27260cc8cf155e302702b9e58404fb.
+- **First run:** IQRA validation failed because the new test used over-escaped regex tokens. The failure was preserved; corrective commit 8 fixed the assertion.
+- **Exact-head re-run:** Validate IQRA learning records PASS (21 tests OK; generator check PASS); Validate internal documentation links PASS; loop-check PASS (two completed runs).
+- **Commit accounting:** 8 non-empty commits before this evidence correction; final PR total becomes 9 including this three-ledger correction commit.
+- **PR #202:** OPEN / UNMERGED; exact head and checks above verified. Next sequence PR-13 Surah 061–070.
+
+
+---
+
+## IQRA SURAH 061–070 — CHAIN PR-13 — 2027-01-01
+
+- **Identity:** IQRA-001-P015; IQRA-001-WP15; independent IQRA namespace.
+- **Sequence:** CHAIN PR-13; GitHub PR pending creation at checkpoint authoring.
+- **Parent:** PR #202 final exact head fa5dc487b38ceacf5da3f10921a2d9141ff61a8b.
+- **Branch/base:** iqra-001-wp15-iqra-surah-061-070-pr13 → iqra-001-wp14-iqra-surah-051-060-pr12.
+- **Five meaningful commits:** Surah 061–065 notes; Surah 066–070 notes; Quran.com reading-source plan; curated-coverage test; CHAIN/IDEA/LOOP checkpoint.
+- **Learning content:** each Surah 061–070 has one concise Bengali learning line and one application prompt. Learner's own-language reflection remains blank.
+- **Test change:** update IQRA coverage test to verify curated entries across Surah 011–070.
+- **Truth boundary:** reading aids only, not tafsir/fatwa or evidence of personal reading/understanding/practice.
+- **Checks:** pending final exact-head GitHub Actions read-back.
+- **Next:** PR-14, Surah 071–080, Owner-authorized.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## IQRA SURAH 071–080 — CHAIN PR-14 — 2027-01-01
+
+- **Identity:** IQRA-001-P016; IQRA-001-WP16; independent IQRA namespace.
+- **Sequence:** CHAIN PR-14; GitHub PR pending creation at checkpoint authoring.
+- **Parent:** PR #203 final exact head fd7edd827595d53efbc4b71210e474ec05aafe74.
+- **Branch/base:** iqra-001-wp16-iqra-surah-071-080-pr14 → iqra-001-wp15-iqra-surah-061-070-pr13.
+- **Five meaningful commits:** Surah 071–075 notes; Surah 076–080 notes; Quran.com reading-source plan; curated-coverage test; CHAIN/IDEA/LOOP checkpoint.
+- **Learning content:** each Surah 071–080 has one concise Bengali learning line and one application prompt. Learner's own-language reflection remains blank.
+- **Test change:** update IQRA coverage test to verify curated entries across Surah 011–080.
+- **Truth boundary:** reading aids only, not tafsir/fatwa or evidence of personal reading/understanding/practice.
+- **Checks:** pending final exact-head GitHub Actions read-back.
+- **Next:** PR-15, Surah 081–090, Owner-authorized.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-15 checkpoint and live reconciliation — 2027-01-01
+
+- **PR:** #205 — IQRA-001-P017, Surah 081–090 learning entries; CHAIN PR-15.
+- **Branch/base:** iqra-001-wp17-iqra-surah-081-090-pr15 → iqra-001-wp16-iqra-surah-071-080-pr14.
+- **Parent SHA:** 56f5cc92e23ced708ad50eb4dc0bb3cda735b7a1.
+- **Current checkpoint SHA before this ledger commit:** 3d6dff531667438495f42e306b4d008fb794fda4.
+- **Commit count:** 5 non-empty commits after this checkpoint (four functional implementation commits plus this three-ledger evidence commit).
+- **Scope:** Surah 081–090 learning/application lines, Quran.com reading plan, IQRA coverage test through Surah 090, CHAIN/IDEA/LOOP evidence.
+- **Tests:** exact-head GitHub Actions on the new checkpoint SHA pending; do not inherit an earlier SHA's PASS.
+- **Previous exact-head reconciliation:** #201 d22efede… (10 commits) PASS; #202 fa5dc487… (9 commits) PASS; #203 fd7edd82… (5 commits) PASS; #204 56f5cc92… (5 commits) PASS. Each has IQRA/internal-link/loop checks where applicable, all successful on its exact head.
+- **Public Gist:** direct read succeeded. Gist records #195 merged but omits #196–#200 (live GitHub says all five are closed/merged into stacked parent branches); #201–#204 remain open. Gist synchronization NOT VERIFIED. No Gist write, token access, or secret access.
+- **Main:** live main SHA b6e590fd6250f610771d28acf7ebaedff3aaade9; no change made to main.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+- **Next:** PR-16, Surah 091–100, stacked from PR #205's final head.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-16 checkpoint — IQRA Surah 091–100 — 2027-01-01
+
+- **PR:** #206 — IQRA-001-P018; CHAIN PR-16.
+- **Branch/base:** iqra-001-wp18-iqra-surah-091-100-pr16 → iqra-001-wp17-iqra-surah-081-090-pr15.
+- **Parent SHA:** 069a49e726f43108fe0fd8b962112194351c11eb.
+- **Current head before checkpoint:** 1656c39b35c72967fa98a9ba1ddc4a66a08ac274.
+- **Commit count after checkpoint:** 5 non-empty commits: four functional changes plus this evidence commit.
+- **Learning coverage:** Surah 091–100 each has a concise Bengali learning line and application prompt; learner reflection remains blank.
+- **Test:** IQRA coverage assertion extended through Surah 100; exact-head checks pending.
+- **PR-15 read-back:** #205 exact head 069a49e726f43108fe0fd8b962112194351c11eb; 5 commits; IQRA tests 21/21 PASS; internal links PASS; loop-check PASS (two runs).
+- **Next:** PR-17 Surah 101–114, including Surah 114.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-17 checkpoint — IQRA Surah 101–114 — 2027-01-01
+
+- **PR:** #207 — IQRA-001-P019; CHAIN PR-17.
+- **Branch/base:** iqra-001-wp19-iqra-surah-101-114-pr17 → iqra-001-wp18-iqra-surah-091-100-pr16.
+- **Parent SHA:** b642676373fdd60f82206f1269a84abe3e992b42.
+- **Current head before checkpoint:** 3f3a003cbbe35b50b8ab5564bd077195d75648bf.
+- **Commit count after checkpoint:** 5 non-empty commits: four functional changes plus this evidence commit.
+- **Learning coverage:** Surah 101–114, including 114 An-Nas, each has one concise Bengali learning line and application prompt; learner reflection remains blank.
+- **Test:** IQRA coverage assertion extended through Surah 114 (104 catalogue entries from 011–114); exact-head checks pending.
+- **PR-16 read-back:** #206 exact head b642676373fdd60f82206f1269a84abe3e992b42; 5 commits; IQRA, internal-link and loop checks all PASS.
+- **Next:** PR-18, complete IQRA website catalogue page 114/114.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-18 checkpoint — Complete IQRA 114-Surah website catalogue — 2027-01-01
+
+- **PR:** #208 — IQRA-001-P020; CHAIN PR-18.
+- **Branch/base:** iqra-001-wp20-iqra-complete-page-pr18 → iqra-001-wp19-iqra-surah-101-114-pr17.
+- **Parent SHA:** 3121fc158bb915266ad8d64a3ce67ddf48a12dca.
+- **Current head before checkpoint:** 0e38da811e7e8b010feb3f8f8af9507d7d34b77b.
+- **Commit count after checkpoint:** 5 non-empty commits: four functional changes plus this evidence/test-correction commit.
+- **Page:** docs/iqra/IQRA-114.html; 114 rows, names, ayah counts and Quran.com numeric routes; linked from homepage and reading plan.
+- **Coverage read-back:** source JSON 114 records; learning log 114 unique Surah headings, 114 education fields and 114 application fields.
+- **Test:** added catalogue/page equality check and corrected regex escaping in this checkpoint; exact-head Actions pending.
+- **PR-17 read-back:** #207 exact head 3121fc158bb915266ad8d64a3ce67ddf48a12dca; 5 commits; IQRA 21/21, internal links and loop-check PASS.
+- **Next:** PR-19, plain-language FAQ page.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-19 checkpoint — Human-friendly TRTT-BONDU FAQ — 2027-01-01
+
+- **PR:** #209 — IQRA-001-P021; CHAIN PR-19.
+- **Branch/base:** iqra-001-wp21-human-faq-pr19 → iqra-001-wp20-iqra-complete-page-pr18.
+- **Parent SHA:** 122273a456bd6e4b2b434f38b7ffd58e52356b1e.
+- **Current head before checkpoint:** 8b96aabbbcdab275199e55cfb49e898a56243a81.
+- **Commit count after checkpoint:** 6 non-empty commits: five substantive FAQ implementation/test/workflow commits plus this evidence checkpoint.
+- **Page:** docs/TRTT-BONDU-FAQ.md; 16 question sections in plain Bengali; linked from homepage and first-reader PUBLIC page.
+- **Validation:** tests/test_public_faq.py checks question structure, Owner/AI authority, IQRA completion boundary, tafsir/fatwa boundary and production/secret truth; faq-validation.yml runs it. Exact-head checks pending.
+- **PR-18 read-back:** #208 exact head 122273a456bd6e4b2b434f38b7ffd58e52356b1e; 5 commits; IQRA validation, internal-link validation and loop-check PASS.
+- **Next:** PR-20, full PR-1–PR-20 CHAIN-LEDGER register.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-20 checkpoint — Full CHAIN PR-1–PR-20 register — 2027-01-01
+
+- **PR:** #210 — IQRA-001-P022; CHAIN PR-20.
+- **Branch/base:** iqra-001-wp22-chain-ledger-pr20 → iqra-001-wp21-human-faq-pr19.
+- **Parent SHA:** 41355d0cf2b832a4baa53909fb4d6b473664b139.
+- **Current head before checkpoint:** 0142df7e24c10e750911566a48dc56fa72ad0130.
+- **Commit count after checkpoint:** 5 non-empty commits: consolidated register; merge timestamps/target branches; register tests; dedicated validation workflow; this CHAIN/IDEA/LOOP checkpoint.
+- **Ledger:** docs/CHAIN-LEDGER.md now contains a PR-1–PR-20 register with actual GitHub commit counts, full base/head SHAs, merge SHAs, target branches, merge timestamps and exact-head check outcomes for PR #191–#209. PR #210's final SHA is self-referential and is read from live GitHub.
+- **Historical discrepancies preserved:** PR #191 requested 6 but actual 4; PR #196–#199 base SHAs diverged from later parent branch heads; PR #196–#200 were merged to stacked target branches, not individually to main; PR #195 corrective test commit was not inherited by the earlier #196 fork.
+- **Tests:** tests/test_chain_ledger.py verifies 20 sequential rows, GitHub PR mapping, stacked merge labels and self-reference. .github/workflows/chain-ledger-validation.yml runs it; exact-head checks pending.
+- **PR-19 read-back:** #209 exact head 41355d0cf2b832a4baa53909fb4d6b473664b139; 6 commits; FAQ 5/5, IQRA validation, internal-link validation and loop-check all PASS.
+- **Main:** b6e590fd6250f610771d28acf7ebaedff3aaade9.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-20 final evidence reconciliation — 2027-01-01
+
+- **PR:** #210 — IQRA-001-P022 / CHAIN PR-20.
+- **Branch:** `iqra-001-wp22-chain-ledger-pr20`; base `iqra-001-wp21-human-faq-pr19`.
+- **Pre-reconciliation head:** `64921e15326f93a86085a55f50770b3b2b5b60ee`.
+- **Final commit count:** 6 non-empty commits after this reconciliation: four ledger/test/workflow implementation commits, the first evidence checkpoint, and this final exact-count/checkpoint reconciliation.
+- **Ledger:** PR-1–PR-20 register now records PR #210's actual six-commit count; no estimated count remains.
+- **Exact pre-reconciliation checks:** CHAIN ledger 5/5 PASS; IQRA 22/22 PASS; FAQ 5/5 PASS; internal links 9/9 PASS across 115 pages and 138 local links; loop-check PASS.
+- **Final-head rule:** those runs are tied to the pre-reconciliation SHA above. New exact-head checks must be read back for the final commit before calling the final PR state PASS.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head `6ad8e264c08becbde292a3e09495456bb403b786`; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-21 checkpoint — TRTT-BONDU-QUIZ Math Trap — 2027-01-01
+
+- **Identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01.
+- **PR:** #212 — `education-pr21-math-trap` → `iqra-001-wp22-chain-ledger-pr20`; parent PR #210 at `82e0c77b91b3e530c7bb40cf3d4e0927afb14a92`.
+- **Content:** 10 Owner-supplied Math Trap questions; the first trick was simplified exactly as authorized. Four-option quiz page, red wrong choice / green correct answer feedback, homepage navigation.
+- **Batch registration:** B011–B028 registered in generation order; existing B002 evidence and B003–B010 Work Package records retained. Six feature allocations recorded for PR-21–PR-26.
+- **Commit count at PR opening:** 25; ledger checkpoint commits are additional and final count must be read back.
+- **Checks:** exact final-head status pending GitHub read-back.
+- **Boundary:** static browser demo only; no backend, production, deployment or external account changes. Mother #53 unchanged. Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-22 checkpoint — IQRA Quiz and feedback drawer — 2027-01-01
+
+- **Identity:** B016 / DAI-0751 (origin Batch: B016) / DAI-0751-WP01.
+- **PR:** #214 — `education-pr22-iqra-feedback` → `education-pr21-math-trap`; parent PR #212 exact head `98a22731d846ac9121724995b63d2293a7a471d8`.
+- **Scope:** five Owner-provided Al-Baqarah questions in `data/iqra-quiz.json`; IDs changed to `iqra_02_01`–`iqra_02_05`, with supplied question text/options/answers/trap_reason/trick preserved. Quiz page now switches between Math Trap and IQRA and shows the two-line feedback drawer.
+- **Commits at PR opening:** 4; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending; do not report PASS until completed on the final SHA.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-23 checkpoint — Guided category and scorecard loop — 2027-01-01
+
+- **Identity:** B021 / DAI-1001 (origin Batch: B021) / DAI-1001-WP01.
+- **PR:** #215 — `education-pr23-guided-loop` → `education-pr22-iqra-feedback`; parent PR #214 exact head `05b2f58f18ff83d636589d1a12397bd066c73024`.
+- **Scope:** Math category filter, scorecard after selected category run, next-category and IQRA actions; existing answer feedback preserved.
+- **Commits at PR opening:** 3; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-22:** #214 final head `05b2f58f18ff83d636589d1a12397bd066c73024`, 7 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-24 checkpoint — JSON loader and Trick library — 2027-01-01
+
+- **Identity:** B016 / DAI-0752 (origin Batch: B016) / DAI-0752-WP01.
+- **PR:** #216 — `education-pr24-json-loader-tricks-seq` → `education-pr23-guided-loop`; parent PR #215 exact head `ce00d4fcffe33743ac309202c5b2defea802b6c4`.
+- **Scope:** allowlisted Math/IQRA JSON loader with structural validation; quiz page now uses the loader; unified Trick library reads both modules' trap_reason and trick fields.
+- **Commits at PR opening:** 6; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-23:** #215 final head `ce00d4fcffe33743ac309202c5b2defea802b6c4`, 6 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-25 checkpoint — TRTT-MISTAKE-VAULT — 2027-01-01
+
+- **Identity:** B025 / DAI-1201 (origin Batch: B025) / DAI-1201-WP01.
+- **PR:** #217 — `education-pr25-mistake-vault` → `education-pr24-json-loader-tricks-seq`; parent PR #216 exact head `4172886bb74862eb7a0f3e1705d909566199040b`.
+- **Scope:** auto-capture incorrect quiz answers to browser-local storage; UTC 24-hour unlock; local timezone rendering; retest UI; remove-on-correct and streak update; reset timer on repeated error; sample JSON schema uses `iqra_02_03`.
+- **Commits at PR opening:** 8; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-24:** #216 final head `4172886bb74862eb7a0f3e1705d909566199040b`, 9 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 checkpoint — TRTT-TRAP-CHALLENGE — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP01.
+- **PR:** #218 — `education-pr26-trap-challenge` → `education-pr25-mistake-vault`; parent PR #217 exact head `3f2e8714ce74c7174555856463dc3e087794dc69`.
+- **Scope:** question challenge URL with question ID/sender/pick/module; receiver gets one question and four options; face-off result compares sender/receiver picks and pass/fail; counter-challenge link and full-quiz action; sample session schema.
+- **Commits at PR opening:** 7; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-25:** #217 final head `3f2e8714ce74c7174555856463dc3e087794dc69`, 11 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged. Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 final evidence checkpoint — TRTT-TRAP-CHALLENGE — 2027-01-01
+
+- **PR:** #218 — B028 / DAI-1351 / DAI-1351-WP01; branch `education-pr26-trap-challenge` → `education-pr25-mistake-vault`.
+- **Parent:** PR #217 exact head `3f2e8714ce74c7174555856463dc3e087794dc69`.
+- **Implementation validation head:** `987f2a556390186cffcf1147bbb83427419898ba`; 13 commits, 12 changed files.
+- **Exact-head checks on implementation SHA:** six completed SUCCESS — BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation, B001-S012 loop-check.
+- **Dedicated data tests:** passed six unittest cases covering Math/IQRA dataset structure, authorized IDs, Vault/Challenge schema, six unique Feature allocations and B011–B028 parent Batch records.
+- **Final ledger checkpoint:** this commit records the preceding verified implementation SHA. GitHub final head and exact-head workflows must be read back again after all three evidence commits.
+- **Mother #53:** OPEN / DRAFT / UNMERGED, unchanged; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 Vault feedback correction — 2027-01-01
+
+- **PR:** #218, branch `education-pr26-trap-challenge`.
+- **Correction:** correct Vault retest now renders the gold/green “ফাঁদ জয়! ব্যাংক থেকে মুক্ত ✅” banner after removing the item; repeated wrong retest renders the one-line `trap_reason` and displays the newly reset UTC unlock time in local browser time.
+- **Commit:** `23fa1912bb87ab80fc20b257ede161ea5edcb167`.
+- **No schema change:** existing sample data and localStorage keys remain unchanged.
+- **Exact-head checks:** rerun required after this correction and the evidence update below.
+
+
+## CHAIN PR-21 Math Trap browser syntax correction — 2027-01-01
+
+- **Affected identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01; original implementation PR #212.
+- **Correction carried in:** PR #218, branch `education-pr26-trap-challenge` (stacked continuation containing the Math Trap implementation).
+- **Root cause:** unquoted numeric-leading category keys (`100_vs_110`, `1000_vs_1100`) made `assets/bondu-quiz.js` fail JavaScript parsing. Two literal `\\n` sequences also interrupted statement boundaries.
+- **Fix:** quote both category keys, restore real source line breaks, and preserve the Bengali digit regex. Add Node.js `node --check assets/bondu-quiz.js` to BONDU Quiz Data Validation.
+- **Verification:** final exact PR #218 head `19c4932d0fe528ecb70b6026f92b075162214e90`; BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation and B001-S012 loop-check all completed SUCCESS.
+- **Boundary:** static browser demo only; no deployment or runtime activation. Mother #53 was not modified.
+---
+
+## Owner verdict — Education Batch generation and CHAIN PR-21–PR-26 — 2027-01-01
+
+- **Authorization:** Owner approved registering the necessary parent batches from B002 onward in generation order and allocating six Education Feature IDs.
+- **Reconciliation:** B002 and B003–B010 already exist in repository evidence. No recreation. B002 S001–S009 remain HISTORICAL GAP; S010–S018 are the applicable evidence set.
+- **New batches:** B011–B016 (Gen 4) then B017–B028 (Gen 5), with exact parent mapping recorded in BATCH-REGISTRY.md and per-batch records.
+- **Feature allocation:** DAI-0901 (B019), DAI-0902 (B019), DAI-1001 (B021), DAI-0751 (B016), DAI-1201 (B025), DAI-1351 (B028).
+- **PR lineage:** allocation prerequisite PR #211; CHAIN PR-21–PR-26 follow as six distinct stacked Child PRs. Each PR carries one coherent outcome and updates CHAIN-LEDGER, IDEA-LEDGER and this checkpoint.
+- **Content provenance:** Idea origin Gemini; Meta AI check Owner-reported; no independent verification claimed. Owner-supplied JSON is authoritative; only the two expressly permitted corrections apply.
+- **Safety boundary:** no backend, production account, database, external service, deployment, release or Mother #53 change. Mistake Vault is browser-local only; challenge comparison is self-contained in the recipient browser and is not server-synchronized.
+
+
+
+---
+
+## CHAIN PR-21 — TRTT-BONDU-QUIZ Math Trap dataset — 2027-01-01
+
+- **Identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01 / B019-S001-P001.
+- **GitHub PR:** #212; branch `b019-s001-math-trap-dataset-pr21`; base branch `education-batches-b011-b028-allocation-pr`; base SHA `63fccfc8f2120f26a21adbbff2b920748d2b1205`.
+- **Scope:** `data/math-trap-questions.json`, data integrity test and dedicated validation workflow; no UI/backend.
+- **Content boundary:** preserve the Owner JSON exactly except the approved `math_01.trick` simplification.
+- **Commit count at checkpoint:** 3; final head and exact-head checks are read from live GitHub.
+- **State:** OPEN / UNMERGED; checks pending in this checkpoint.
+- **Next:** CHAIN PR-22 IQRA Al-Baqarah dataset, stacked on this PR's final head.
+
+
+## TRTT-BONDU-QUIZ PR-27 — Batch 2 — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP02.
+- **PR:** #219 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/219
+- **Parent:** PR #218 (PR-26), merged head `b80d0193460b02cb23ea3dc355bde2759031326f`; merge commit `701049d7a2dc043187a0e78c023fb06b811893dd`.
+- **Branch:** `education-pr27-quiz-batch-2` → `education-pr26-trap-challenge`.
+- **Owner-supplied source:** Math IDs `math_11`–`math_20`; IQRA IDs `iqra_02_06`–`iqra_02_10`. The supplied question text/options/answers/feedback are copied as source data; no AI-authored questions.
+- **Dataset target:** Math 20; IQRA 10.
+- **Quiz:** existing dynamic progress and question rendering consume the expanded arrays.
+- **Mistake Vault:** loads both complete datasets and resolves each stored `question_id` against their combined set.
+- **Trap Challenge:** loads the selected complete dataset and resolves the shared question ID, so new Math and IQRA questions can be challenged.
+- **Initial PR head:** `2dfb3362b30a3ee7ded6c86005640d0b7f33c4f7`; 3 commits / 3 changed files at opening.
+- **Exact-head checks:** pending after the three-ledger evidence checkpoint; final SHA and results must be read back from GitHub.
+- **Scope:** browser-local static demo; no backend, deployment, release, publication or production activation.
+- **Mother #53:** not modified.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-27 exact-head validation addendum — 2027-01-01
+
+- **Verified checkpoint SHA:** `be59e0d73527b233ca1335bcea45996e75924ed8`.
+- **GitHub Actions:** 7/7 checks completed SUCCESS on that exact SHA:
+  - Validate public FAQ
+  - Validate BONDU Math, IQRA, Vault and Challenge JSON
+  - loop-check (two completed runs)
+  - Validate CHAIN PR register
+  - Validate IQRA learning records
+  - Validate internal documentation links
+- **Data read-back:** Math 20/20 IDs `math_01`–`math_20`; IQRA 10/10 IDs `iqra_02_01`–`iqra_02_10`.
+- **Dataset integrity:** BONDU data test job completed successfully; JavaScript syntax check completed successfully.
+- **PR #219:** OPEN; exact final head after this addendum must be re-read and its checks verified again.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
+
+---
+
+## TRTT-BONDU-QUIZ PR-28 — TRTT DIAMOND header branding — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP03.
+- **PR:** #220 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/220.
+- **Parent:** PR #219 (PR-27), predecessor head e31ee3ae3f7144dc9496a35650ffab5c19b520b4.
+- **Branch/base:** education-pr28-diamond-logo → education-pr27-quiz-batch-2.
+- **Implementation:** existing logo in website and Quiz headers; dark/gold header styling, responsive compact logo and accessible alt text.
+- **Regression coverage:** verifies both header references, asset presence and dark/gold responsive styling.
+- **Checks:** 7/7 GitHub Actions SUCCESS on verification head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation ran 8 Python tests and JavaScript syntax check, all SUCCESS. This evidence must be revalidated if the head changes.
+- **Boundary:** static presentation only; no deployment or runtime activation.
+- **Mother #53:** not modified.

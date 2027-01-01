@@ -1,6 +1,8 @@
 🔥🦅👑💎🤖🦅🔥
 # IQRA-001 — Reading & Learning Plan
 
+**সম্পূর্ণ ক্যাটালগ:** [IQRA — ১১৪ সূরার তালিকা]({{ '/iqra/IQRA-114.html' | relative_url }})। এখানে ১১৪/১১৪ ক্যাটালগ ও learning-note coverage দেখানো হয়েছে; ব্যক্তিগত পাঠ সম্পন্ন হওয়ার দাবি নয়।
+
 **উদ্দেশ্য:** কী পড়ব, কোন ক্রমে পড়ব, কীভাবে বুঝব এবং কখন build-এ যাব—তার ব্যবহারিক পথ।
 
 ## শেখার ক্রম
@@ -123,3 +125,115 @@
 - 050 Qaf — https://quran.com/qaf
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 11. Surah 051–060 — IQRA PR-12
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 051 Adh-Dhariyat — https://quran.com/adh-dhariyat
+- 052 At-Tur — https://quran.com/at-tur
+- 053 An-Najm — https://quran.com/an-najm
+- 054 Al-Qamar — https://quran.com/al-qamar
+- 055 Ar-Rahman — https://quran.com/ar-rahman
+- 056 Al-Waqi'ah — https://quran.com/al-waqiah
+- 057 Al-Hadid — https://quran.com/al-hadid
+- 058 Al-Mujadila — https://quran.com/al-mujadila
+- 059 Al-Hashr — https://quran.com/al-hashr
+- 060 Al-Mumtahanah — https://quran.com/al-mumtahanah
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 12. Surah 061–070 — IQRA PR-13
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 061 As-Saff — https://quran.com/as-saf
+- 062 Al-Jumu'ah — https://quran.com/al-jumuah
+- 063 Al-Munafiqun — https://quran.com/al-munafiqun
+- 064 At-Taghabun — https://quran.com/at-taghabun
+- 065 At-Talaq — https://quran.com/at-talaq
+- 066 At-Tahrim — https://quran.com/at-tahrim
+- 067 Al-Mulk — https://quran.com/al-mulk
+- 068 Al-Qalam — https://quran.com/al-qalam
+- 069 Al-Haqqah — https://quran.com/al-haqqah
+- 070 Al-Ma'arij — https://quran.com/al-maarij
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 13. Surah 071–080 — IQRA PR-14
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 071 Nuh — https://quran.com/nuh
+- 072 Al-Jinn — https://quran.com/al-jinn
+- 073 Al-Muzzammil — https://quran.com/al-muzzammil
+- 074 Al-Muddaththir — https://quran.com/al-muddaththir
+- 075 Al-Qiyamah — https://quran.com/al-qiyamah
+- 076 Al-Insan — https://quran.com/al-insan
+- 077 Al-Mursalat — https://quran.com/al-mursalat
+- 078 An-Naba — https://quran.com/an-naba
+- 079 An-Nazi'at — https://quran.com/an-naziat
+- 080 Abasa — https://quran.com/abasa
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 14. Surah 081–090 — IQRA PR-15
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 081 At-Takwir — https://quran.com/at-takwir
+- 082 Al-Infitar — https://quran.com/al-infitar
+- 083 Al-Mutaffifin — https://quran.com/al-mutaffifin
+- 084 Al-Inshiqaq — https://quran.com/al-inshiqaq
+- 085 Al-Buruj — https://quran.com/al-buruj
+- 086 At-Tariq — https://quran.com/at-tariq
+- 087 Al-A'la — https://quran.com/al-ala
+- 088 Al-Ghashiyah — https://quran.com/al-ghashiyah
+- 089 Al-Fajr — https://quran.com/al-fajr
+- 090 Al-Balad — https://quran.com/al-balad
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 15. Surah 091–100 — IQRA PR-16
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 091 Ash-Shams — https://quran.com/ash-shams
+- 092 Al-Layl — https://quran.com/al-layl
+- 093 Ad-Duha — https://quran.com/ad-duha
+- 094 Ash-Sharh — https://quran.com/ash-sharh
+- 095 At-Tin — https://quran.com/at-tin
+- 096 Al-Alaq — https://quran.com/al-alaq
+- 097 Al-Qadr — https://quran.com/al-qadr
+- 098 Al-Bayyinah — https://quran.com/al-bayyinah
+- 099 Az-Zalzalah — https://quran.com/az-zalzalah
+- 100 Al-Adiyat — https://quran.com/al-adiyat
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 16. Surah 101–114 — IQRA PR-17
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 101 Al-Qari'ah — https://quran.com/al-qariah
+- 102 At-Takathur — https://quran.com/at-takathur
+- 103 Al-Asr — https://quran.com/al-asr
+- 104 Al-Humazah — https://quran.com/al-humazah
+- 105 Al-Fil — https://quran.com/al-fil
+- 106 Quraysh — https://quran.com/quraysh
+- 107 Al-Ma'un — https://quran.com/al-maun
+- 108 Al-Kawthar — https://quran.com/al-kawthar
+- 109 Al-Kafirun — https://quran.com/al-kafirun
+- 110 An-Nasr — https://quran.com/an-nasr
+- 111 Al-Masad — https://quran.com/al-masad
+- 112 Al-Ikhlas — https://quran.com/al-ikhlas
+- 113 Al-Falaq — https://quran.com/al-falaq
+- 114 An-Nas — https://quran.com/an-nas
+
+এই ধাপে 101–114 পর্যন্ত শেষ 14টি সূরার সংক্ষিপ্ত পড়ার-সারাংশ ও প্রয়োগ-ভাবনা যোগ করা হয়েছে; ফলে IQRA catalogue-এর 114টি সূরার জন্য learning/application entry coverage সম্পূর্ণ। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে। এটি নোটের coverage, ব্যক্তিগত পাঠ সম্পন্ন হওয়ার দাবি নয়; নোটগুলো তাফসির বা ফতোয়া নয়।

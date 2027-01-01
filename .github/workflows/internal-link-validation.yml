@@ -1,0 +1,25 @@
+name: Site-wide Internal Link Validation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate internal documentation links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test internal-link validator
+        run: python -m unittest discover -s tests -p 'test_internal_links.py' -v
+      - name: Validate site-wide internal links
+        run: python scripts/validate_internal_links.py
