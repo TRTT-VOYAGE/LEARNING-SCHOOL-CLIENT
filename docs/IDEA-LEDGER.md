@@ -64,3 +64,8 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **PR-16 / #206:** implementation delivered for review; exact-head IQRA validation, internal-link validation and loop-check PASS at b642676373fdd60f82206f1269a84abe3e992b42.
 - **PR-17 / #207:** IN REVIEW; Surah 101–114 (including An-Nas) entries and full curated-note test coverage through 114; exact-head checks pending after the ledger checkpoint.
 - **PR-18 / next:** complete IQRA website catalogue page with 114/114 Surah listing; this is catalogue coverage, not learner completion.
+
+
+- **PR-17 / #207:** exact-head IQRA validation (21/21 tests), internal-link validation and loop-check PASS at 3121fc158bb915266ad8d64a3ce67ddf48a12dca.
+- **PR-18 / #208:** IN REVIEW; complete 114-row IQRA catalogue page, homepage/reading-plan navigation, and catalogue consistency test; exact-head checks pending after checkpoint.
+- **PR-19 / next:** plain-language FAQ page for first-time readers.

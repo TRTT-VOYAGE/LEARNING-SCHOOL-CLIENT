@@ -163,7 +163,7 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         page_path = Path(__file__).resolve().parent / "docs" / "iqra" / "IQRA-114.html"
         page_text = page_path.read_text(encoding="utf-8")
         records = re.findall(
-            r'<tr data-surah="(\\d+)" data-name="([^"]+)" data-ayah-count="(\\d+)">',
+            r'<tr data-surah="(\d+)" data-name="([^"]+)" data-ayah-count="(\d+)">',
             page_text,
         )
         expected = [
@@ -171,7 +171,7 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
             for item in load_catalogue()
         ]
         self.assertEqual(records, expected)
-        self.assertEqual(len(re.findall(r'href="https://quran\\.com/\\d+"', page_text)), 114)
+        self.assertEqual(len(re.findall(r'href="https://quran\.com/\d+"', page_text)), 114)
         self.assertIn("114/114 CATALOGUE + LEARNING-NOTE COVERAGE", page_text)
         self.assertIn("ব্যক্তিগত", page_text)
 
