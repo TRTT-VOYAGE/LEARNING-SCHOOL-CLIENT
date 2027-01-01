@@ -23,4 +23,19 @@
 
 ## Future idea — PROPOSED, not approved
 
-- **Idea — PROPOSED:** Add a site-wide internal-link validation report for documentation routes. This is a suggestion only; it is not authorized for implementation.
+- **Idea — IN DELIVERY (CHAIN PR-11):** Add fail-closed site-wide local-link validation for Jekyll documentation routes, with unit tests and a dedicated pull-request workflow. Owner authorization received 2027-01-01; PR #201 is open and exact-head checks are pending.
+
+
+## Owner-approved CHAIN PR-12–PR-20 queue — 2027-01-01
+
+- **APPROVED-QUEUED — PR-12:** IQRA Surah 051–060 concise learning and application entries; personal-language reflections remain blank.
+- **APPROVED-QUEUED — PR-13:** IQRA Surah 061–070 concise learning and application entries; personal-language reflections remain blank.
+- **APPROVED-QUEUED — PR-14:** IQRA Surah 071–080 concise learning and application entries; personal-language reflections remain blank.
+- **APPROVED-QUEUED — PR-15:** IQRA Surah 081–090 concise learning and application entries; personal-language reflections remain blank.
+- **APPROVED-QUEUED — PR-16:** IQRA Surah 091–100 concise learning and application entries; personal-language reflections remain blank.
+- **APPROVED-QUEUED — PR-17:** IQRA Surah 101–114 concise learning and application entries, including Surah 114; personal-language reflections remain blank.
+- **APPROVED-QUEUED — PR-18:** publish a complete website IQRA catalogue page listing 114/114 Surahs; catalogue coverage must not be described as 114/114 personally completed.
+- **APPROVED-QUEUED — PR-19:** plain-language human FAQ page for first-time readers.
+- **APPROVED-QUEUED — PR-20:** reconcile the append-only CHAIN-LEDGER into a full PR-1–PR-20 register using live GitHub evidence and truthful commit/check states.
+
+These are Owner-authorized sequence tasks, not claims of implementation or completion. Quran learning prompts remain reading aids, not tafsir or fatwa.

@@ -2019,3 +2019,25 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Commit accounting:** six commits total: five substantive changes plus one no-op commit (commit 2). The no-op is preserved in history and is not counted as delivered work.
 - **Idea ledger:** the duplicated PR-10 queue record is reconciled into one DELIVERED entry; a separate future link-validation idea is PROPOSED only.
 - **Final head/checks:** read the live PR #200 head and exact-head workflow result; do not reuse an earlier SHA's check.
+
+
+---
+
+## CHAIN PR-11 — Site-wide internal-link validation — 2027-01-01
+
+- **IQRA identity:** IQRA-001-P013; work package IQRA-001-WP13; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** #201 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/201
+- **Parent:** PR #200 merge commit 7f47d4adb450f59ad8bded2ac0cd243b6f2f68e4; parent branch iqra-001-chain-pr10-parent-20270101.
+- **Child branch:** iqra-001-wp13-sitewide-link-validation-pr11.
+- **Final checkpoint commit:** pending live PR metadata after this ledger commit.
+- **Scope:** local Markdown/HTML route and static asset validation; Liquid relative_url literal route extraction; .html-to-.md source mapping; missing local targets fail.
+- **Tests:** unit tests cover root/relative routes, static assets, external and fragment-only skips, Liquid paths, fenced code exclusion and broken-link failures. Dedicated GitHub Actions workflow runs tests and validator on every PR and main push.
+- **Boundary:** external URL uptime, heading anchors, live Pages rendering, Gist content mutation, secrets, deployment and release are not part of this system.
+- **Public Gist:** direct read succeeded, but last listed PR is #194; live PR #195 is OPEN (corrective test head 8bc2ddf) and #196–#200 are MERGED in the stacked chain. Gist synchronization remains NOT VERIFIED; no edit or token access.
+- **Lineage discrepancy:** PR #195 corrective test commit post-dates PR #196's parent SHA; #196–#200 do not inherit that correction. Preserve as a known historical discrepancy.
+- **Commit count:** seven substantive commits including this checkpoint; no empty commits.
+- **Checks:** pending exact-head run/read-back.
+- **Next:** PR-12, Surah 051–060 learning entries, Owner-authorized.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

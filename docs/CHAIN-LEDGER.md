@@ -223,3 +223,25 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Commit accounting:** six commits total: five substantive changes plus one no-op commit (commit 2). The no-op is preserved in history and is not counted as delivered work.
 - **Idea ledger:** the duplicated PR-10 queue record is reconciled into one DELIVERED entry; a separate future link-validation idea is PROPOSED only.
 - **Final head/checks:** read the live PR #200 head and exact-head workflow result; do not reuse an earlier SHA's check.
+
+
+---
+
+## 13. Site-wide internal-link validation — CHAIN PR-11
+
+- **System:** fail-closed validation of local links across the Jekyll documentation site.
+- **Identity:** IQRA-001-P013; work package IQRA-001-WP13; independent IQRA namespace; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** [#201](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/201).
+- **Parent:** PR #200 merge commit 7f47d4adb450f59ad8bded2ac0cd243b6f2f68e4.
+- **Parent branch:** iqra-001-chain-pr10-parent-20270101; child branch iqra-001-wp13-sitewide-link-validation-pr11.
+- **Commit accounting:** seven substantive commits, including this CHAIN/IDEA/LOOP checkpoint; no empty commits. PR metadata is the authority for the final exact head.
+- **Changed system:** scripts/validate_internal_links.py; tests/test_internal_links.py; .github/workflows/internal-link-validation.yml; docs/TRTT-BONDU-LINK-VALIDATION.md; docs/index.md; docs/TRTT-BONDU-ALL-SYSTEMS-INDEX.md; and the three required ledgers.
+- **Validation scope:** Markdown/HTML local routes, static asset paths, Jekyll relative_url literal paths, .html-to-.md route mapping. External URL reachability, fragment anchors and live Pages rendering are explicitly outside scope.
+- **Workflow:** dedicated validator workflow runs unit tests and the site-wide local-link scan on every pull request and on main pushes. Existing static-site build workflow is unchanged.
+- **Gist read-back:** public Kun-Mizan Gist was directly read on 2027-01-01. Its latest listed PR is #194. Live GitHub shows PR #195 OPEN at corrected head 8bc2ddfc66269cb98a8180b4b99c05b5522e00dc and PRs #196–#200 MERGED in the stacked chain. The Gist has not yet recorded #195–#200; synchronization is **NOT VERIFIED**. No Gist write, token access or workflow/secret change was performed.
+- **Lineage note:** PR #195's corrective test commit 8bc2ddf is later than the parent head used by PR #196; PRs #196–#200 therefore do not inherit that correction. This is preserved as a known historical branch-lineage discrepancy, not silently rewritten.
+- **Checks:** pending exact-head GitHub Actions at this ledger checkpoint; final results must be read from PR #201's current head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next approved sequence:** IQRA Surah 051–060 — CHAIN PR-12.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
