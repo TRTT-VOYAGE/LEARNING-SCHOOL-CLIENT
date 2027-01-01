@@ -20,3 +20,17 @@ Define non-negotiable review and merge gates so every integration is deliberate,
 - Checks must belong to the exact current PR head SHA. A green run on an earlier commit does not qualify.
 - If the head changes after review or checks, review the new diff and wait for checks on the new exact head.
 - Never bypass, dismiss or weaken required checks, branch protection, review requirements or repository controls.
+
+## 3. Exact-head review
+
+Before considering a merge, verify and record:
+
+1. Repository identity and target branch (`main`).
+2. PR number, title, source branch and complete head SHA.
+3. Complete diff, changed paths, commit sequence and acceptance criteria.
+4. Required checks and conclusions on that exact head.
+5. Review state, unresolved conversations, requested changes and required approvals.
+6. Mergeability and base-branch movement; re-evaluate if base or head changes.
+7. No secret, safety, licensing, scope or Mother-PR violation.
+
+A review is stale when its reviewed head differs from the current head. Re-review is mandatory.
