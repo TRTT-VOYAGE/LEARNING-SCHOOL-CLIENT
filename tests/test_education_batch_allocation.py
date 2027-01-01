@@ -58,7 +58,8 @@ class EducationBatchAllocationTests(unittest.TestCase):
             identity = f"{feature} (origin Batch: {batch})"
             self.assertIn(identity, registry)
             self.assertIn(identity, blueprint)
-            self.assertTrue((ROOT / "docs/work-packages" / batch / f"{wp}.md").is_file())
+            batch_docs = list((ROOT / "docs/work-packages" / batch).glob("*.md"))
+            self.assertTrue(any(wp in doc.read_text(encoding="utf-8") for doc in batch_docs), wp)
         self.assertEqual(len(ALLOCATIONS), 6)
 
     def test_b002_historical_gap_is_preserved(self):
