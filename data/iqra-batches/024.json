@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে তাদের হৃদয় আচ্ছাদিত—এমন দাবির উল্লেখ আছে।",
     "trap_reason": "২:৮৮ = হৃদয় আচ্ছাদিত—তাদের দাবি।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/88",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_117",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে আল্লাহর পক্ষ থেকে আসা কিতাব পূর্ববর্তী কিতাবকে সত্যায়ন করার কথা বলা হয়েছে।",
     "trap_reason": "২:৮৯ = নতুন কিতাব পূর্ববর্তী কিতাবকে সত্যায়ন করে।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/89",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_118",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে আল্লাহর অনুগ্রহ যাকে ইচ্ছা দেন—এ নিয়ে বিদ্বেষের কথা আছে।",
     "trap_reason": "২:৯০ = অনুগ্রহ নিয়ে হিংসা।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/90",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_119",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে তাদের নিজেদের ওপর নাযিল হওয়া কিতাবে বিশ্বাসের দাবির উল্লেখ আছে।",
     "trap_reason": "২:৯১ = শুধু নিজেদের ওপর নাযিল হওয়া কিতাবের দাবি।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/91",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_120",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে মূসা (আ.)-এর পর বাছুর গ্রহণ করার কথা এসেছে।",
     "trap_reason": "২:৯২ = নিদর্শনের পরও বাছুর গ্রহণ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/92",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
