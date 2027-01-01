@@ -35,4 +35,4 @@ jobs:
           node --check js/vault.js
           node --check js/challenge.js
       - name: Run Python regression suite
-        run: python -m unittest -v tests.test_vault_challenge
+        run: python -m unittest discover -s tests -p 'test_vault_challenge.py' -v
