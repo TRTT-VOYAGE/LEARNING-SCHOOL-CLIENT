@@ -55,3 +55,23 @@ The one-line study prompts for Surah 011–030 are concise reading summaries, no
 For each opened PR, record the URL, exact head SHA, base SHA, changed paths, commit count, required checks and their exact-head results, review state, merge actor/time/commit if merged, and post-merge read-back. If any value is not verified, write NOT VERIFIED rather than infer it.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 5. Owner sequence ruling — DAKPIYON / CHAIN PR-3
+
+The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human Owner has since ruled that the next sequence is DAKPIYON; this dated addendum supersedes that plan without rewriting the historical row.
+
+- **Actual next sequence:** CHAIN PR-3 — TRTT-BONDU-DAKPIYON governance protocol.
+- **IQRA PR identity:** `IQRA-001-P005` (the next sequential IQRA PR ID).
+- **Work package:** `IQRA-001-WP05`.
+- **Owner-requested checkpoint marker:** `S024` (sequence marker only; not a DAI Slot ID).
+- **Branch lineage:** stacked directly from PR #192 branch `iqra-001-wp04-bondu-chain-pr2`, exact parent head `eb664d24e13873799ef308be451374758e877f0c`.
+- **Spider Web rule:** every CHAIN PR records its predecessor PR, exact predecessor head, child branch and child PR identity. The next child starts from the preceding chain head unless the Owner explicitly changes the sequence. Preserve the full parent → child lineage; never flatten or conceal it.
+- **Sequence rule:** IQRA PR IDs advance one at a time (P003 → P004 → P005); CHAIN PR numbers advance independently (PR-1 → PR-2 → PR-3). Do not invent a Batch or Feature ID to label a governance protocol.
+- **Identity ruling:** DAKPIYON is a CHAIN governance protocol only. It is not B003, not a new Batch and not a Feature ID. B003 / DAI-0101 remain unchanged and untouched.
+- **PUBLIC:** deferred to CHAIN PR-4; it remains planned only and no PR is claimed open.
+- **Truth boundary:** this addendum records the Owner's sequence decision and proposed PR metadata; it does not claim PR-3 is merged or activated.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
