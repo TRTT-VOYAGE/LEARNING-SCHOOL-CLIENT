@@ -213,3 +213,25 @@
 - 100 Al-Adiyat — https://quran.com/al-adiyat
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 16. Surah 101–114 — IQRA PR-17
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 101 Al-Qari'ah — https://quran.com/al-qariah
+- 102 At-Takathur — https://quran.com/at-takathur
+- 103 Al-Asr — https://quran.com/al-asr
+- 104 Al-Humazah — https://quran.com/al-humazah
+- 105 Al-Fil — https://quran.com/al-fil
+- 106 Quraysh — https://quran.com/quraysh
+- 107 Al-Ma'un — https://quran.com/al-maun
+- 108 Al-Kawthar — https://quran.com/al-kawthar
+- 109 Al-Kafirun — https://quran.com/al-kafirun
+- 110 An-Nasr — https://quran.com/an-nasr
+- 111 Al-Masad — https://quran.com/al-masad
+- 112 Al-Ikhlas — https://quran.com/al-ikhlas
+- 113 Al-Falaq — https://quran.com/al-falaq
+- 114 An-Nas — https://quran.com/an-nas
+
+এই ধাপে 101–114 পর্যন্ত শেষ 14টি সূরার সংক্ষিপ্ত পড়ার-সারাংশ ও প্রয়োগ-ভাবনা যোগ করা হয়েছে; ফলে IQRA catalogue-এর 114টি সূরার জন্য learning/application entry coverage সম্পূর্ণ। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে। এটি নোটের coverage, ব্যক্তিগত পাঠ সম্পন্ন হওয়ার দাবি নয়; নোটগুলো তাফসির বা ফতোয়া নয়।
