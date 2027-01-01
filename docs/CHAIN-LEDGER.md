@@ -400,3 +400,22 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## CHAIN PR-17 — IQRA Surah 101–114 — 2027-01-01
+
+- **IQRA identity:** IQRA-001-P019; work package IQRA-001-WP19; independent IQRA namespace.
+- **GitHub PR:** #207 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/207
+- **Parent:** PR #206 exact head b642676373fdd60f82206f1269a84abe3e992b42.
+- **Child branch:** iqra-001-wp19-iqra-surah-101-114-pr17.
+- **Commits at this checkpoint:** 5 substantive commits: entries 101–107; entries 108–114; reading-source plan; coverage-test extension; this CHAIN/IDEA/LOOP checkpoint. No empty commits.
+- **Coverage:** all Surah 101–114, including 114 An-Nas, have one concise learning line and one application prompt; learner-owned reflection remains blank.
+- **Test:** test_iqra.py now verifies curated notes for Surah 011–114 (104 Surahs).
+- **PR-16 exact-head verification:** #206 head b642676373fdd60f82206f1269a84abe3e992b42, 5 commits; Validate IQRA learning records PASS; Validate internal documentation links PASS; loop-check PASS (two completed runs).
+- **Checks:** exact-head Actions pending on this checkpoint SHA.
+- **Next:** PR-18, complete IQRA website page with 114/114 catalogue coverage (not personal completion).
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
