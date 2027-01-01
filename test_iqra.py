@@ -142,14 +142,14 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         log_text = LOG_PATH.read_text(encoding="utf-8")
         for number in range(11, 61):
             match = re.search(
-                rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\\Z)",
+                rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\Z)",
                 log_text,
             )
             self.assertIsNotNone(match, f"Surah {number:03d} entry missing")
             block = match.group(0)
-            education = re.search(r"^- \\*\\*শিক্ষা \\(এক লাইন\\):\\*\\*\\s*(.*?)\\s*$", block, re.MULTILINE)
-            application = re.search(r"^- \\*\\*কাজে লাগানো \\(এক লাইন\\):\\*\\*\\s*(.*?)\\s*$", block, re.MULTILINE)
-            personal = re.search(r"^- \\*\\*আমার নিজের ভাষায়:\\*\\*[ \\t]*(.*?)[ \\t]*$", block, re.MULTILINE)
+            education = re.search(r"^- \*\*শিক্ষা \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
+            application = re.search(r"^- \*\*কাজে লাগানো \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
+            personal = re.search(r"^- \*\*আমার নিজের ভাষায়:\*\*[ \\t]*(.*?)[ \\t]*$", block, re.MULTILINE)
             self.assertIsNotNone(education)
             self.assertIsNotNone(application)
             self.assertIsNotNone(personal)
