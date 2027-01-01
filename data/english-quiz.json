@@ -278,5 +278,75 @@
     "correct": "hearing",
     "trap_reason": "In 'look forward to', 'to' is a preposition and is followed by a noun or gerund.",
     "trick": "look forward to + -ing form."
+  },
+  {
+    "id": "english_21",
+    "category": "inversion",
+    "question": "Choose the correct word: No sooner had he arrived ___ it began to rain.",
+    "options": [
+      "when",
+      "than",
+      "then",
+      "while"
+    ],
+    "correct": "than",
+    "trap_reason": "The fixed correlative structure is 'no sooner ... than'.",
+    "trick": "No sooner + past perfect → than + past simple."
+  },
+  {
+    "id": "english_22",
+    "category": "subject_verb_agreement",
+    "question": "Choose the correct verb: The book, along with its notes, ___ on the table.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have"
+    ],
+    "correct": "is",
+    "trap_reason": "The main subject is the singular noun 'book'; the phrase 'along with its notes' does not change the subject.",
+    "trick": "Ignore the interrupting phrase: The book is on the table."
+  },
+  {
+    "id": "english_23",
+    "category": "determiners",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Each of the players have a jersey.",
+      "Each of the players has a jersey.",
+      "Each players has a jersey.",
+      "Each of players have a jersey."
+    ],
+    "correct": "Each of the players has a jersey.",
+    "trap_reason": "'Each' is grammatically singular and takes a singular verb.",
+    "trick": "Each of + plural noun → singular verb: each ... has."
+  },
+  {
+    "id": "english_24",
+    "category": "adjective_collocation",
+    "question": "Choose the correct adjective: The medicine had no ___ effect.",
+    "options": [
+      "adverse",
+      "averse",
+      "reverse",
+      "diverse"
+    ],
+    "correct": "adverse",
+    "trap_reason": "'Adverse effect' is the standard collocation meaning a harmful or unwanted effect.",
+    "trick": "adverse effect = harmful side effect; averse = unwilling."
+  },
+  {
+    "id": "english_25",
+    "category": "prepositions",
+    "question": "Choose the correct preposition: She is good ___ solving puzzles.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "for"
+    ],
+    "correct": "at",
+    "trap_reason": "The standard expression is 'good at' followed by a noun or gerund.",
+    "trick": "good at + noun / -ing form."
   }
 ]
