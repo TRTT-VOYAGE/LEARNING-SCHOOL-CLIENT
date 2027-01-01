@@ -136,32 +136,28 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(payload["source"]["url"], "https://quran.com/surahs")
         self.assertEqual(payload["total_surahs"], 114)
 
-    def test_surah_011_to_030_have_curated_notes_and_031_to_040_remain_blank(self) -> None:
+    def test_surah_011_to_060_have_curated_notes(self) -> None:
         surahs = load_catalogue()
-        self.assertEqual(len([s for s in surahs if FIRST_SURAH <= s["number"] <= LAST_SURAH]), 30)
+        self.assertEqual(len([s for s in surahs if 11 <= s["number"] <= 60]), 50)
         log_text = LOG_PATH.read_text(encoding="utf-8")
-        for number in range(11, 41):
+        for number in range(11, 61):
             match = re.search(
-                rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\Z)",
+                rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\\Z)",
                 log_text,
             )
             self.assertIsNotNone(match, f"Surah {number:03d} entry missing")
             block = match.group(0)
-            education = re.search(r"^- \*\*শিক্ষা \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
-            application = re.search(r"^- \*\*কাজে লাগানো \(এক লাইন\):\*\*\s*(.*?)\s*$", block, re.MULTILINE)
-            personal = re.search(r"^- \*\*আমার নিজের ভাষায়:\*\*[ \t]*(.*?)[ \t]*$", block, re.MULTILINE)
+            education = re.search(r"^- \\*\\*শিক্ষা \\(এক লাইন\\):\\*\\*\\s*(.*?)\\s*$", block, re.MULTILINE)
+            application = re.search(r"^- \\*\\*কাজে লাগানো \\(এক লাইন\\):\\*\\*\\s*(.*?)\\s*$", block, re.MULTILINE)
+            personal = re.search(r"^- \\*\\*আমার নিজের ভাষায়:\\*\\*[ \\t]*(.*?)[ \\t]*$", block, re.MULTILINE)
             self.assertIsNotNone(education)
             self.assertIsNotNone(application)
             self.assertIsNotNone(personal)
+            self.assertTrue(education.group(1).strip())
+            self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
+            self.assertTrue(application.group(1).strip())
+            self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
             self.assertEqual(personal.group(1).strip(), "")
-            if number <= 30:
-                self.assertTrue(education.group(1).strip())
-                self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
-                self.assertTrue(application.group(1).strip())
-                self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
-            else:
-                self.assertEqual(education.group(1).strip(), NOT_FILLED)
-                self.assertEqual(application.group(1).strip(), NOT_FILLED)
 
     def test_generator_is_idempotent_and_preserves_curated_notes(self) -> None:
         surahs = load_catalogue()
