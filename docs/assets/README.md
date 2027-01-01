@@ -1,6 +1,1 @@
-# Documentation Assets
-
-- `github-amar-ayna-b002-10of18.png` = আজকের সত্য, 10/18
-- `target-b002-18of18-ayna.png` = লক্ষ্য, TARGET, এখনো অর্জন না
-
-আসল ছবি README-র একদম নিচে সিল হিসাবে বসবে।
+শুধু TARGET ছবি README-তে বসছে। 10/18 ছবি README-তে বসবে না, অসম্পূর্ণ ছবি দেখে সম্পূর্ণ মনে করার ভুল ঠেকাতে।
