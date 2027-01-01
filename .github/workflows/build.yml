@@ -46,6 +46,9 @@ jobs:
       - name: Run Al-Amanah three-light check
         run: python amanah_check.py
 
+      - name: Test internal-link validator
+        run: python -m unittest discover -s tests -p 'test_internal_links.py' -v
+
       - name: Validate site-wide internal documentation links
         run: python scripts/validate_internal_links.py
 

@@ -32,7 +32,7 @@ layout: default
 
 ~~~bash
 python scripts/validate_internal_links.py
-python -m unittest -v tests.test_internal_links
+python -m unittest discover -s tests -p 'test_internal_links.py' -v
 ~~~
 
 GitHub Actions-এর **Validate and build static site** workflow প্রতিটি pull request-এ link validator চালায়—শুধু main-এ target করা PR নয়। Fail হলে missing source path ঠিক করতে হবে; checker দুর্বল বা skip করা যাবে না।

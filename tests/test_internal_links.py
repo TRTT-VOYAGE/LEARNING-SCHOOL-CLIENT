@@ -40,6 +40,10 @@ class InternalLinkValidationTests(unittest.TestCase):
         self.assertIsNone(resolve(source, "#heading", self.root))
         self.assertIsNone(resolve(source, "mailto:hello@example.com", self.root))
 
+    def test_markdown_links_are_extracted(self):
+        links = extract_links("[Target](/target.html) ![Image](/assets/image.png)")
+        self.assertEqual(links, ["/target.html", "/assets/image.png"])
+
     def test_liquid_relative_url_is_extracted(self):
         links = extract_links("[Home]({{ '/target.html' | relative_url }})")
         self.assertEqual(links, ["/target.html"])
