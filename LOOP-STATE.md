@@ -1793,3 +1793,33 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Final exact-head checks and review:** pending GitHub read-back; do not treat queued or unknown checks as PASS.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-SURJO — SURJO PROPOSED — 2027-01-01
+
+- **System:** TRTT-BONDU-SURJO — verified 114-Surah metadata catalogue and blank IQRA log-entry generator.
+- **Initiative:** `IQRA-001` — independent IQRA namespace; not a DAI Batch/Slot.
+- **Work Package:** `IQRA-001-WP03`.
+- **PR ID:** `IQRA-001-P003`.
+- **Owner-requested checkpoint marker:** `S022` (sequence marker only; no DAI Slot assignment).
+- **Parent:** Permanent Mother PR #53 (reference only; protected and unchanged).
+- **Branch:** `iqra-001-wp03-trtt-bondu-surjo` → `main`.
+- **Target base at branch creation:** `bb5a4fa4303887fdd9d8c70fc128eeaaed447416`.
+- **Status:** **SURJO PROPOSED** — PR review/merge pending; no system activation or publication is claimed.
+- **Catalogue:** `data/surahs.json` contains 114 contiguous records (1–114), each with a Surah number, Quran.com simple name and ayah count. Source: [Quran.com — Surah List](https://quran.com/surahs), verified 2027-01-01.
+- **Generated structure:** `docs/iqra/IQRA-LOG.md` now has Surah 001–040 entries. Surah 011–040 (30 entries) were generated from the JSON catalogue.
+- **Structure progress:** **40/114** — 40 Surah log-entry structures exist; this is not a completion or reading claim.
+- **Education-note progress:** **10/114** — learning/application notes are filled only for the first 10 entries. Surah 011–040 remain **NOT FILLED**; the generator does not invent lessons or applications.
+- **Personal reflection:** the `আমার নিজের ভাষায়` fields for Surah 011–040 remain blank for the Human Owner.
+- **Completed tracker:** existing `iqra.py` completion state remains unchanged at **1/114**. Structure and education-note counts are separate metrics; neither proves personal recitation, comprehension or practice.
+- **Generator:** `scripts/generate_iqra_log_entries.py` reads `data/surahs.json`, validates all 114 records, appends only Surah 011–040 placeholders, refuses partial/conflicting existing entries and is idempotent.
+- **Tests:** `test_iqra.py` adds catalogue, source, blank-placeholder, idempotence and conflict-rejection tests. Exact-head GitHub Actions results are to be read back after PR creation; until then CI is **NOT VERIFIED**.
+- **Exactly four sequential commits:** (1) birth certificate `docs/TRTT-BONDU-SURJO.md` — `6ccc798a101c2d70f662085577f7de09d8cd68d3`; (2) catalogue `data/surahs.json` — `2272ba85024327de9ac7bfe41f1eeeb0e9b7a9ba`; (3) generator + 30 blank entries + tests — `25cda86dea32bae15f45d1048f57ab7e64d0e038`; (4) this append-only checkpoint. PR metadata will record the final exact head after commit 4.
+- **Scope:** `docs/TRTT-BONDU-SURJO.md`, `data/surahs.json`, `scripts/generate_iqra_log_entries.py`, `docs/iqra/IQRA-LOG.md`, `test_iqra.py`, and this `LOOP-STATE.md` checkpoint only.
+- **Non-goals:** no DAI Slot allocation, no tafsir/fatwa, no invented learning content, no change to IQRA completed tracker, no production/runtime, deployment, release, external account, secret, setting or other-repository action.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepares and validates the PR; Human Owner alone reviews and merges. AI does not merge or enable auto-merge.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
