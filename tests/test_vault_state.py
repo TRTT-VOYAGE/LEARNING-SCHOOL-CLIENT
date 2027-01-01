@@ -28,7 +28,8 @@ class VaultStateRegressionTests(unittest.TestCase):
           let state=JSON.parse(v.exportVaultJSON());
           state.stats.total_solved=17;state.stats.current_streak=4;state.unlocked_badges=['DIAMOND_STARTER'];
           v.importVaultJSON(JSON.stringify(state));
-          const link=v.generateShareLink('https://example.test/vault.html');
+          const link=v.generateShareLink('https://example.test/vault.html?user=private#profile');
+          const parsedUrl=new URL(link);if([...parsedUrl.searchParams.keys()].join(',')!=='share'||parsedUrl.hash)process.exit(4);
           const payload=v.parseShareLink(new URL(link).search);
           if(JSON.stringify(Object.keys(payload).sort())!==JSON.stringify(['badges','score','streak'])) process.exit(1);
           if(payload.score!==17 || payload.streak!==4 || JSON.stringify(payload.badges)!=='["DIAMOND_STARTER"]') process.exit(2);
