@@ -154,16 +154,21 @@ This milestone records verified repository work only. It does not claim producti
 
 ### IQRA-0003 — সূরা আল-বাকারা, অধ্যয়ন-অগ্রগতি
 
-**Feature ID:** `IQRA-0003` · **Current Work Package:** `IQRA-0003-WP04` · **PR ID:** `IQRA-0003-P004` · independent IQRA namespace, outside DAI Slots.
+**Feature ID:** `IQRA-0003` · **Current Work Package:** `IQRA-0003-WP05` · **PR ID:** `IQRA-0003-P005` · independent IQRA namespace, outside DAI Slots.
 
 - Surah 2, Al-Baqarah: Madani, 286 verses.
-- Four bounded study segments: WP01 verses **1–20** (PR #170), WP02 verses **21–39** (PR #171), WP03 verses **40–61** (PR #172), and WP04 verses **62–82** (this review proposal).
-- WP03 / PR [#172](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/172) was merged by the Human Owner on 2027-01-01. Exact PR head: `be58678a66352de32328855d038254b42fa3e547`; merge commit / main read-back: `dbb1bf399d5967675bed91afc896667e32a161b5`; exact-head checks: **3/3 PASS**.
-- WP04 adds verses 62–82 with Arabic text, separate Bengali study renderings and learning notes. Arabic is checked against [Quran.com 62–68](https://quran.com/bn/al-baqarah/62-68), [Al-Baqarah starting at 69](https://quran.com/al-baqarah?startingVerse=69), and [79–82](https://quran.com/al-baqarah/79-82).
-- Study status: **in progress**. Combined documented range becomes **1–82**. Al-Baqarah is not complete.
+- Five bounded study segments: WP01 verses **1–20** (PR #170), WP02 **21–39** (#171), WP03 **40–61** (#172), WP04 **62–82** (#173), and WP05 **83–101** (current review PR).
+- WP04 / PR [#173](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/173) was merged by the Human Owner on 2027-01-01. Exact PR head: `ada67d88cbb3b845b06d52df5847e3d60345008d`; merge commit: `1a458f6925aff4b7a249c13985e8c0ec60ef4548`; exact-head checks: **2/2 PASS**.
+- WP05 adds verses 83–101 with Arabic text, separate Bengali study renderings and learning notes. Arabic is checked against [Quran.com 83–92](https://quran.com/al-baqarah?startingVerse=83), [94–96](https://quran.com/2%3A94-2%3A96), [97–99](https://quran.com/al-baqarah/97-99), and [100–101](https://quran.com/al-baqarah?startingVerse=100).
+- Study status: **in progress**. Combined documented range becomes **1–101**. Al-Baqarah is not complete.
 - Completed Surah progress remains **1 / 114 · 113 remaining · 0.88%**; in-progress ranges do not increase the completion count.
 - Bengali meanings are separately authored study renderings; learning notes are not Tafsir or religious rulings. This code does not prove personal recitation, comprehension or practice.
-- This WP04 branch is a review proposal until exact-head checks are verified. No deployment, release, publication or production activation is included.
+
+### AUTO-0001 — Kun-Mizan Gist Auto Ledger
+
+- [PR #174](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/174) was merged by the Human Owner on 2027-01-01; 3 commits; merge commit `66cd5200fe28fab227bfe98f2a90fa5cda98c3e4`.
+- Exact-head checks: **3/3 PASS**, including the Kun-Mizan Gist Auto Ledger workflow. The updater requires the Owner-created repository Actions secret `GIST_TOKEN`; workflow success is not by itself a read-back of the Gist contents.
+- [Kun-Mizan Loop Gist](https://gist.github.com/TRTT-VOYAGE/f837753ba2183b805ca469c761abdd68).
 
 ### Al-Amanah — repository trust and integrity
 

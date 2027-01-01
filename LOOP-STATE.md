@@ -1444,3 +1444,32 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - No deployment, release, publication, runtime activation or claim of personal recitation/comprehension is made.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 15. IQRA-0003-WP05 and AUTO-0001 merge-evidence reconciliation — 2027-01-01
+
+**Purpose:** Record verified Human Owner merges for Al-Baqarah WP04 / PR #173 and AUTO-0001 / PR #174, then checkpoint WP05. This section is append-only; earlier sections are preserved.
+
+### Verified merge — IQRA-0003-WP04 / PR #173
+- Title: `IQRA-0003-P004: Study Surah Al-Baqarah, verses 62–82`.
+- Exact PR head: `ada67d88cbb3b845b06d52df5847e3d60345008d`; 11 commits; 5 files.
+- Merged by Human Owner at `2027-01-01T04:50:21Z`; merge commit: `1a458f6925aff4b7a249c13985e8c0ec60ef4548`.
+- Exact-head checks: 2/2 PASS — Build and Validate Static Site; B001-S012 loop-check.
+
+### Verified merge — AUTO-0001 / PR #174
+- Title: `AUTO-0001-P001: Automate Kun-Mizan Gist ledger`.
+- Exact PR head: `6a362ffbd98816a75c27ada9f15ba3ffae2aef9c`; 3 commits; 3 files.
+- Merged by Human Owner at `2027-01-01T04:52:28Z`; merge commit / main read-back: `66cd5200fe28fab227bfe98f2a90fa5cda98c3e4`.
+- Exact-head checks: 3/3 PASS — Kun-Mizan Gist Auto Ledger; Build and Validate Static Site; B001-S012 loop-check.
+- The workflow run succeeded. Gist content itself is not asserted here without a separate Gist read-back. The Owner is responsible for adding `GIST_TOKEN` to repository Actions secrets.
+
+### Current review proposal — IQRA-0003-WP05
+- Work Package: `IQRA-0003-WP05` · PR ID: `IQRA-0003-P005` · Al-Baqarah verses 83–101.
+- Parent: permanent Mother PR #53; target: `main`; branch: `iqra-0003-al-baqarah-part-5`.
+- Twelve commits: segment declaration; ten verse-group additions (83; 84–85; 86; 87; 88–89; 90–91; 92–93; 94–96; 97–98; 99–101); final tracker/test/README/evidence update.
+- Progress range becomes 1–101. Al-Baqarah remains in progress, not complete. Completed Surahs remain **1/114 · 0.88%**; in-progress verses do not change completion count.
+- Arabic text checked against Quran.com Uthmani text; Bengali meanings are study renderings, and learning notes are not Tafsir or religious rulings.
+- This is a review proposal until the PR is opened and exact-head checks finish. No merge, deployment, release, publication or runtime activation is claimed.
+- Mother #53 remains OPEN / DRAFT / UNMERGED and is not modified.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
