@@ -488,6 +488,23 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 | PR-19 | Human-friendly TRTT-BONDU FAQ | [#209](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/209) | `iqra-001-wp21-human-faq-pr19` → `iqra-001-wp20-iqra-complete-page-pr18` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | — | 6 | OPEN / UNMERGED | PASS: public FAQ (5 tests), IQRA learning records, internal-link validation, loop-check |
 | PR-20 | CHAIN-LEDGER full PR-1–PR-20 accounting | [#210](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/210) | `iqra-001-wp22-chain-ledger-pr20` → `iqra-001-wp21-human-faq-pr19` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | SELF-REFERENTIAL — final checkpoint SHA is read from live PR metadata | — | 6 planned at checkpoint design; verify final GitHub count | OPEN / UNMERGED after PR creation | Exact-head checks are reported from live GitHub; do not infer PASS from this row |
 
+### 8.1 Merge timestamps and target-branch read-back
+
+| PR | GitHub merged_at (UTC) | Merge target |
+|---|---|---|
+| #191 | 2027-01-01 10:18:48 | main |
+| #192 | 2027-01-01 10:48:54 | main |
+| #193 | 2027-01-01 10:50:12 | main |
+| #194 | 2027-01-01 11:21:20 | main |
+| #195 | 2027-01-01 12:10:05 | main |
+| #196 | 2027-01-01 11:59:36 | iqra-001-wp07-bondu-public-pr5 |
+| #197 | 2027-01-01 11:59:00 | iqra-001-wp08-bondu-timeline-pr6 |
+| #198 | 2027-01-01 11:58:12 | iqra-001-wp09-reader-guide-pr7 |
+| #199 | 2027-01-01 11:58:04 | iqra-001-wp10-iqra-surah-031-040-pr8 |
+| #200 | 2027-01-01 11:58:04 | iqra-001-wp11-iqra-surah-041-050-pr9 |
+
+At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, which is PR #195's merge commit. The stacked PRs #196–#200 are GitHub-MERGED into their listed parent branches; that state alone does not mean each was separately integrated into `main`.
+
 ### 8.1 Reconciliation notes and historical discrepancies
 
 1. **PR-1 requested-versus-actual commits:** PR #191 requested six commits in its design, while live GitHub reports four actual commits. The table records four; it does not rewrite history to claim six.
