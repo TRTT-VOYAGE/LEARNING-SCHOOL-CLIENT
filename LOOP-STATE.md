@@ -2282,3 +2282,16 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Content provenance:** Idea origin Gemini; Meta AI check Owner-reported; no independent verification claimed. Owner-supplied JSON is authoritative; only the two expressly permitted corrections apply.
 - **Safety boundary:** no backend, production account, database, external service, deployment, release or Mother #53 change. Mistake Vault is browser-local only; challenge comparison is self-contained in the recipient browser and is not server-synchronized.
 
+
+
+---
+
+## CHAIN PR-21 — TRTT-BONDU-QUIZ Math Trap dataset — 2027-01-01
+
+- **Identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01 / B019-S001-P001.
+- **GitHub PR:** #212; branch `b019-s001-math-trap-dataset-pr21`; base branch `education-batches-b011-b028-allocation-pr`; base SHA `63fccfc8f2120f26a21adbbff2b920748d2b1205`.
+- **Scope:** `data/math-trap-questions.json`, data integrity test and dedicated validation workflow; no UI/backend.
+- **Content boundary:** preserve the Owner JSON exactly except the approved `math_01.trick` simplification.
+- **Commit count at checkpoint:** 3; final head and exact-head checks are read from live GitHub.
+- **State:** OPEN / UNMERGED; checks pending in this checkpoint.
+- **Next:** CHAIN PR-22 IQRA Al-Baqarah dataset, stacked on this PR's final head.

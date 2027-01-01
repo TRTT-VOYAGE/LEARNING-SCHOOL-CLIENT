@@ -92,3 +92,13 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Owner-approved sequence:** Math Trap dataset (PR-21), IQRA Al-Baqarah quiz dataset (PR-22), instant-feedback quiz page (PR-23), consolidated Trick Library (PR-24), browser-local 24-hour Mistake Vault (PR-25), and shareable side-by-side Trap Challenge (PR-26).
 - **Batch/Feature identities:** B019 / DAI-0901 and DAI-0902; B021 / DAI-1001; B016 / DAI-0751; B025 / DAI-1201; B028 / DAI-1351.
 - **Status:** APPROVED-QUEUED. Allocation PR #211 establishes IDs/contracts; each implementation is a separate stacked PR and remains unverified until exact-head checks pass.
+
+
+## CHAIN PR-21 — Math Trap dataset — 2027-01-01
+
+- **Feature:** DAI-0901 (origin Batch: B019) · **Work Package:** DAI-0901-WP01 · **PR ID:** B019-S001-P001.
+- **GitHub PR:** #212; stacked parent is allocation PR #211.
+- **Delivery:** ten-question Math Trap JSON source, stable IDs, four-option structure and dedicated integrity tests.
+- **Source of truth:** exact Owner-supplied JSON; only the approved plain-language correction to `math_01.trick`.
+- **Idea origin:** Gemini (Owner-reported). **Meta AI check:** Owner-reported; no independent verification claimed.
+- **State:** implementation opened for review; exact-head CI evidence is read back separately.
