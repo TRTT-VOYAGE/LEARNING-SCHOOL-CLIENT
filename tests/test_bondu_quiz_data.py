@@ -26,10 +26,10 @@ class BonduQuizDataTests(unittest.TestCase):
         self.assertEqual([row["id"] for row in rows], [f"math_{i:02d}" for i in range(1, 31)])
         self.assertEqual(rows[0]["trick"], "40 + 60 = 100, আর 4 + 6 = 10; তাই মোট 110।")
 
-    def test_iqra_dataset_uses_authorized_ids_and_thirty_questions(self):
+    def test_iqra_dataset_uses_authorized_ids_and_thirty_five_questions(self):
         rows = load_json("data/iqra-quiz.json")
-        self.assert_questions(rows, 30)
-        self.assertEqual([row["id"] for row in rows], [f"iqra_02_{i:02d}" for i in range(1, 31)])
+        self.assert_questions(rows, 35)
+        self.assertEqual([row["id"] for row in rows], [f"iqra_02_{i:02d}" for i in range(1, 36)])
         self.assertTrue(all(row["surah"].startswith("Al-Baqarah") for row in rows))
 
     def test_mistake_vault_sample_matches_question_ids_and_fields(self):
