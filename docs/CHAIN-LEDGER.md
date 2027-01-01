@@ -568,3 +568,10 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **PR #212:** final head `98a22731d846ac9121724995b63d2293a7a471d8`; **28 commits**, 28 changed files; OPEN / UNMERGED.
 - **Exact-head checks:** B001-S012 loop-check, TRTT-BONDU FAQ Validation, CHAIN Ledger Validation, IQRA Learning Validation and Site-wide Internal Link Validation all completed SUCCESS on this SHA (five workflows).
 - **Scope:** B019 / DAI-0901 / DAI-0901-WP01; Math Trap JSON and dark quiz core UI. Mother #53 unchanged.
+
+
+## CHAIN PR-22 exact-head verification — 2027-01-01
+
+- **PR #214:** final head `05b2f58f18ff83d636589d1a12397bd066c73024`; **7 commits**, 7 changed files; OPEN / UNMERGED.
+- **Exact-head checks:** TRTT-BONDU FAQ Validation, B001-S012 loop-check, CHAIN Ledger Validation, Site-wide Internal Link Validation and IQRA Learning Validation all completed SUCCESS on this SHA (five workflows).
+- **Identity:** B016 / DAI-0751 / DAI-0751-WP01; IQRA dataset and immediate feedback drawer.
