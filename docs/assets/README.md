@@ -1,6 +1,5 @@
 # Documentation Assets
 
-- `github-amar-ayna-b002-10of18.png` = আজকের সত্য, 10/18
-- `target-b002-18of18-ayna.png` = লক্ষ্য, TARGET, এখনো অর্জন না
+- `the-18-slots-fresh.jpeg` = The fresh-start image embedded at the bottom of the root `README.md`.
+- The previous TARGET image is not embedded in the README.
 
-আসল ছবি README-র একদম নিচে সিল হিসাবে বসবে।
