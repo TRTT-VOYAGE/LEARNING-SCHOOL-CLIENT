@@ -1388,3 +1388,30 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - Mother PR #53 remains OPEN / DRAFT / UNMERGED and is not modified.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 13. IQRA-0003-WP02 merge evidence and WP03 progress checkpoint — 2027-01-01
+
+**Purpose:** Record the verified Human Owner merge of WP02 / PR #171 and the current WP03 review proposal. This entry is append-only; earlier sections and proposal-time history remain unchanged.
+
+### Verified prior merge — IQRA-0003-WP02
+
+- **Work Package:** `IQRA-0003-WP02` · **PR ID:** `IQRA-0003-P002` · [PR #171](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/171).
+- **Title:** `IQRA-0003-P002: Study Surah Al-Baqarah, verses 21–39`.
+- **Branch / target:** `iqra-0003-al-baqarah-part-2` → `main`; parent Mother #53.
+- **Commit count / diff:** 9 commits; 5 files; +376/-11.
+- **Exact tested PR head:** `7be89b6ffab716c4b57cdb7f5161ef3d6b8ea059`.
+- **Exact-head checks:** 3/3 PASS — Validate and build static site; loop-check; loop-check.
+- **Merged by:** Human Owner. **Merged at:** `2027-01-01T03:58:14Z`.
+- **Merge commit / main read-back:** `fb31b7639bb607b6378c640b9a0394f424c2d8df`; live `main` ref read-back matched this SHA.
+
+### Current proposal — IQRA-0003-WP03
+
+- **Work Package:** `IQRA-0003-WP03` · **PR ID:** `IQRA-0003-P003`.
+- **Scope:** Al-Baqarah verses 40–61; third bounded segment after WP01 (1–20) and WP02 (21–39).
+- **Progress:** Al-Baqarah documented in-progress range becomes 1–61. It remains incomplete. The completed-Surah tracker remains **1/114 · 0.88%**; in-progress ranges do not increase completion.
+- **Source:** Quran.com Arabic text and Taisirul Quran Bengali translation pages linked in the surah file. Bengali meanings are study renderings; learning notes are not Tafsir or religious rulings.
+- **Parent / target:** Mother PR #53 / `main`. Mother #53 read-back at work start: OPEN / DRAFT / UNMERGED; head `6ad8e264c08becbde292a3e09495456bb403b786`. No Mother fields or content are changed.
+- This checkpoint is a proposal/evidence record only. No deployment, release, runtime activation or claim of personal recitation/comprehension is made.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

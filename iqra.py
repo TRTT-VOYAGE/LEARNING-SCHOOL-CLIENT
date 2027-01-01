@@ -138,9 +138,9 @@ TOTAL_SURAHS = 114
 SURAH_BY_NUMBER = {surah.number: surah for surah in SURAH_LIST}
 
 # Documented study segments do not count as completed Surahs.
-# Al-Baqarah (2), documented segments: verses 1–39, are in progress.
+# Al-Baqarah (2), documented segments: verses 1–61, are in progress.
 IN_PROGRESS_SURAH_RANGES: dict[int, tuple[tuple[int, int], ...]] = {
-    2: ((1, 39),),
+    2: ((1, 61),),
 }
 
 
