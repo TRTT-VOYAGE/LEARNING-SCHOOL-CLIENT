@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "initiative": "IQRA-001",
+  "foundations": [
+    {
+      "id": "A",
+      "purpose": "GitOps",
+      "pr": 270,
+      "status": "OPEN"
+    },
+    {
+      "id": "B",
+      "purpose": "Validator",
+      "pr": 271,
+      "status": "OPEN"
+    },
+    {
+      "id": "C",
+      "purpose": "Master Register",
+      "pr": 272,
+      "status": "OPEN"
+    }
+  ],
+  "merge_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "owner_merge_required": true,
+  "mother_pr": 53,
+  "mother_policy": "UNTOUCHED_OPEN_DRAFT_UNMERGED",
+  "ayah_work": {
+    "allowed": false,
+    "current_stage": 0,
+    "next_stage": 1,
+    "one_ayah_per_pr": true,
+    "growth_stage_caps": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "maximum_stage": 64,
+    "verified_ayahs": 0,
+    "blocker": "Owner must merge all three foundation PRs; then read back main and verify exact-head CI."
+  }
+}
