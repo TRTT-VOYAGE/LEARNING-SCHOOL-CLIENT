@@ -22,3 +22,25 @@ validation:
   metadata_source: "README.md and the .github/workflows inventory reviewed on 2027-01-01"
   workflow_status: "WORKFLOW_DEFINITIONS_PRESENT_IN_INSPECTED_INVENTORY"
   integration_status: "METADATA_ONLY_RUNTIME_NOT_TESTED"
+
+work_package_nodes:
+  - node_id: "DAI-1201-WP03"
+    batch_id: "B025"
+    slot_id: "DAI-1201 (origin Batch: B025)"
+    source_pr: 228
+    integration_pr: 238
+    base: "main"
+    status: "IMPLEMENTATION_PRESENT_ON_MAIN"
+    direct_parent: "TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM#53"
+    edge_type: "CHILD_OF"
+    runtime_integration: "NOT_CLAIMED"
+  - node_id: "DAI-1351-WP06"
+    batch_id: "B028"
+    slot_id: "DAI-1351 (origin Batch: B028)"
+    source_pr: 228
+    integration_pr: 238
+    base: "main"
+    status: "IMPLEMENTATION_PRESENT_ON_MAIN"
+    direct_parent: "TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM#53"
+    edge_type: "CHILD_OF"
+    runtime_integration: "NOT_CLAIMED"
