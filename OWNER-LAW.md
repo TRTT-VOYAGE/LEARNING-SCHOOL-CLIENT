@@ -56,3 +56,8 @@ Before implementation, every Child or Grandchild work package MUST satisfy the e
 For S017/S018 work involving marketing, audience acquisition, engagement or customer conversion, the separate **SEEN → REPLIED → CUSTOMER** evidence stages in `AGENTS.md` §9 are mandatory. Views, clicks or replies MUST NOT be reported as confirmed customers. Keep zero, unknown and not measured distinct; use privacy-safe, permissioned evidence references.
 
 This evidence requirement does not authorize outreach, advertising spend, tracking, publication or CRM/customer-data integration. Those activities require separate scope and authorization. This section establishes an operating requirement; it does not claim that CI or GitHub automatically enforces every packet or marketing-evidence field.
+
+
+## 10. Copy-friendly output
+
+For every user-facing DIAMOND AI project-chat response, follow [Copy-Friendly Output Law](docs/COPY-FRIENDLY-OUTPUT-LAW.md). Default to one genuine copy-ready fenced text block, especially for mobile users. Prefer concise plain-text lines/lists over tables. Apply the documented exceptions for code, practical writing artifacts, requested visual/interactive outputs and visible safety qualifications.
