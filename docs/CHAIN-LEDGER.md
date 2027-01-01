@@ -639,3 +639,17 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Exact-head check status:** pending read-back; no PASS claim is made here.
 - **Mother #53:** not modified.
 
+
+## TRTT-BONDU-QUIZ PR-27 — Batch 2 — 2027-01-01
+
+- **Workstream:** TRTT-BONDU-QUIZ; sequence PR-27.
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP02.
+- **GitHub PR:** #219 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/219
+- **Parent:** PR #218 (PR-26), merged head `b80d0193460b02cb23ea3dc355bde2759031326f`; merge commit `701049d7a2dc043187a0e78c023fb06b811893dd`.
+- **Branch:** `education-pr27-quiz-batch-2` → `education-pr26-trap-challenge`.
+- **Owner source of truth:** Math `math_11`–`math_20` and IQRA `iqra_02_06`–`iqra_02_10` appended from the Human Owner's supplied JSON; no question text was authored by AI.
+- **Dataset totals:** Math 20; IQRA 10.
+- **Vault / Challenge compatibility:** both continue resolving question IDs through the shared complete Math + IQRA datasets; new IDs are supported without a separate hard-coded catalogue.
+- **Initial implementation head:** `2dfb3362b30a3ee7ded6c86005640d0b7f33c4f7` (3 commits at PR opening; 3 changed files).
+- **Checks:** 7/7 GitHub Actions checks completed SUCCESS on verification head `8cfb09d5d6deb686d804cec2f5dcb46a18d77954`; the final head after this ledger-only correction is revalidated separately and recorded in PR #219.
+- **Boundary:** static browser demo only; no backend, deployment or production activation. Mother #53 untouched.
