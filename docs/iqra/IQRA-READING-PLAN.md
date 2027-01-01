@@ -1,0 +1,89 @@
+🔥🦅👑💎🤖🦅🔥
+# IQRA-001 — Reading & Learning Plan
+
+**উদ্দেশ্য:** কী পড়ব, কোন ক্রমে পড়ব, কীভাবে বুঝব এবং কখন build-এ যাব—তার ব্যবহারিক পথ।
+
+## শেখার ক্রম
+
+### 1. নিজের কাজের মানচিত্র
+পড়বে:
+- Repository `README.md` — উদ্দেশ্য, architecture, বর্তমান verified status ও কাজের ক্রম।
+- `docs/DIAMOND-AI-SYSTEM-MAP.md` — প্রধান অংশ ও তাদের সম্পর্ক।
+- `docs/START-WITH-THE-SYSTEM-MAP-EXECUTION-PLAN.md` — পরিকল্পনা, সীমা ও ধাপ।
+
+শিখবে: repository কী, কোন অংশ বাস্তব, কোনটি কেবল পরিকল্পনা।
+
+### 2. নিজের repository-র আইন
+পড়বে:
+- `AGENTS.md`
+- `OWNER-LAW.md`
+- `LOOP-STATE.md`
+- `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`
+- প্রাসঙ্গিক feature specification ও README-র linked documents।
+
+শিখবে: কে সিদ্ধান্ত নেয়, AI কী করতে পারে, PR কীভাবে review হয়, exact-head checks কেন জরুরি, Mother #53 কেন সুরক্ষিত। আইন না বুঝে কোনো পরিবর্তন নয়।
+
+### 3. Git ও GitHub-এর ভিত্তি
+এই ক্রমে শিখবে:
+1. Repository, file, folder ও default branch।
+2. Git-এর working tree, diff, staging ও commit।
+3. Branch কেন তৈরি হয়; branch ও commit-এর পার্থক্য।
+4. Pull Request, base/head, review ও conversation।
+5. GitHub Actions, workflow run, job, check এবং exact commit SHA।
+6. Merge কী, merge-এর পরে main read-back কেন দরকার।
+
+অনুশীলন: প্রথমে read-only পর্যবেক্ষণ; পরে অনুমোদিত ছোট documentation change। কোনো PR নিজে merge করার অনুমতি এই পরিকল্পনা দেয় না।
+
+### 4. AI সম্পর্কে শেখা
+পড়বে/অনুশীলন করবে:
+- AI-কে পরিষ্কার কাজ, scope ও acceptance criteria দেওয়া।
+- উত্তর, অনুমান, source evidence ও অজানা তথ্য আলাদা করা।
+- hallucination, stale context, ভুল tool result ও confidence-এর সীমা শনাক্ত করা।
+- private data, credential ও secret নিরাপদ রাখা।
+- AI-কে reviewer/Owner ভেবে নেওয়া যাবে না; GitHub evidence দিয়ে কাজ যাচাই করতে হবে।
+
+অনুশীলন: একটি ছোট প্রশ্নে AI-এর উত্তর repository source-এর সঙ্গে মিলিয়ে দেখা; ভুল বা অপ্রমাণিত অংশ লগ করা।
+
+### 5. নিজের DIAMOND AI repository পড়া
+এই ক্রমে:
+1. `IQRA.md` — বিদ্যমান IQRA উদ্দেশ্য ও namespace।
+2. `iqra.py` — বর্তমান in-memory tracker কী করে।
+3. `test_iqra.py` — কোন আচরণ পরীক্ষা করা হয়।
+4. প্রাসঙ্গিক IQRA feature files ও তাদের PR evidence।
+5. README-র project status এবং বর্তমান `LOOP-STATE.md`।
+
+শিখবে: documentation, source code, tests এবং GitHub evidence কীভাবে একে অন্যকে সমর্থন করে। কোনো বিদ্যমান IQRA Feature ID বা কাজ নীরবে বদলাবে না।
+
+### 6. ছোট অনুশীলন
+- একটি document পড়ে ৫–৭ বাক্যে নিজের ভাষায় সারাংশ লেখা।
+- একটি GitHub diff দেখে কোন লাইন কেন বদলেছে ব্যাখ্যা করা।
+- একটি workflow run খুলে commit SHA, job ও conclusion শনাক্ত করা।
+- একটি test পড়ে কী যাচাই করে এবং কী যাচাই করে না তা বলা।
+
+### 7. তারপর build
+শুধু তখনই build শুরু হবে যখন:
+- উদ্দেশ্য ও scope লিখিত;
+- acceptance criteria ও non-goals পরিষ্কার;
+- প্রাসঙ্গিক আইন/specification পড়া;
+- প্রয়োজনীয় Owner authorization আছে;
+- test ও evidence plan নির্ধারিত।
+
+প্রথম build ছোট, reversible এবং reviewable হবে। README → Specification → Code → Tests → Evidence ক্রম বজায় থাকবে।
+
+### 8. প্রতিদিনের reflection
+প্রতিদিন লিখবে:
+- কী পড়লাম?
+- নিজের ভাষায় কী বুঝলাম?
+- কী অনুশীলন করলাম?
+- কী যাচাই হলো, কী হলো না?
+- কোন প্রশ্ন বাকি?
+- পরের ছোট ধাপ কী?
+
+## সীমা ও উৎসনীতি
+
+- এই পরিকল্পনা শুধু `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM`-এর নিজস্ব repository-তে সীমাবদ্ধ।
+- অন্য repository বা account-এ প্রবেশ/পরিবর্তনের অনুমতি নয়।
+- শেখার জন্য public GitHub documentation বা নির্দিষ্ট official AI documentation পরে reference হিসেবে যোগ করা যেতে পারে; বর্তমান PR কোনো external service সংযুক্ত বা ব্যবহার করে না।
+- Gist-এর public content/synchronization এখনো **NOT VERIFIED**; এই learning plan সেটিকে PASS ঘোষণা করে না।
+
+**ক্রম মনে রাখো: GitHub → AI → নিজের repository → ছোট অনুশীলন → অনুমোদিত build।**
