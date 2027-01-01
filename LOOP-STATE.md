@@ -2358,3 +2358,12 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** OPEN / DRAFT / UNMERGED, unchanged; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 Vault feedback correction — 2027-01-01
+
+- **PR:** #218, branch `education-pr26-trap-challenge`.
+- **Correction:** correct Vault retest now renders the gold/green “ফাঁদ জয়! ব্যাংক থেকে মুক্ত ✅” banner after removing the item; repeated wrong retest renders the one-line `trap_reason` and displays the newly reset UTC unlock time in local browser time.
+- **Commit:** `23fa1912bb87ab80fc20b257ede161ea5edcb167`.
+- **No schema change:** existing sample data and localStorage keys remain unchanged.
+- **Exact-head checks:** rerun required after this correction and the evidence update below.
