@@ -17,7 +17,7 @@
 - **Idea — IN DELIVERY (IQRA PR-8 / CHAIN PR-8):** Add Surah 031–040 concise learning lines and application prompts, leaving each personal-language reflection blank for the learner. Owner direction received 2027-01-01; no tafsir/fatwa claim.
 - **Idea — IN DELIVERY (IQRA PR-9 / CHAIN PR-9):** Add Surah 041–050 concise learning lines and application prompts, leaving each personal-language reflection blank for the learner. Owner direction received 2027-01-01; no tafsir/fatwa claim.
 
-- **Idea — DELIVERED (CHAIN PR-10):** Build a single all-systems website index that groups the repository's major systems, learning areas, governance, and product documentation with clear internal links. Delivered in PR #200; the separate APPROVED-QUEUED line below was a duplicate record of this same idea.
+- **Idea — DELIVERED (CHAIN PR-10):** Build a single all-systems website index that groups the repository's major systems, learning areas, governance, and product documentation with clear internal links. Delivered in PR #200. A duplicate APPROVED-QUEUED record introduced during this PR was reconciled in corrective commit 6; no duplicate remains.
 
 
 

@@ -2003,7 +2003,7 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Sequence:** CHAIN PR-10; GitHub PR [#200](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/200).
 - **Parent:** PR #199 exact head `06d91a863647f54056746f7ca61d07bbc3d094d6`.
 - **Branch/base:** `iqra-001-wp12-all-systems-index-pr10` → `iqra-001-wp11-iqra-surah-041-050-pr9`.
-- **Five meaningful commits:** create all-systems index; homepage navigation; reader guide; IDEA-LEDGER delivery state; CHAIN/LOOP checkpoint.
+- **Seven commits total:** six substantive changes plus one no-op. Commit 2 had no tree changes despite its homepage-navigation message; commit 6 adds the missing homepage link and reconciles the duplicate idea record; commit 7 synchronizes CHAIN-LEDGER, IDEA-LEDGER and LOOP-STATE. The no-op is preserved but not counted as delivered work.
 - **Index scope:** onboarding, governance, CHAIN, IQRA, architecture, 26 product requirements, operations/licensing.
 - **Truth boundary:** product requirements are linked as specifications, not implemented product features. No deployment/publication/runtime activation is claimed.
 - **Checks:** NOT VERIFIED until read-back on final exact PR #200 head.

@@ -209,7 +209,7 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Parent:** PR #199 exact predecessor head `06d91a863647f54056746f7ca61d07bbc3d094d6`.
 - **Branch:** `iqra-001-wp12-all-systems-index-pr10`; base `iqra-001-wp11-iqra-surah-041-050-pr9`.
 - **Checkpoint predecessor:** `769f8dfb406e9082a00408fa45d1235eb49a2a1a`; final head is live PR #200 metadata after this commit.
-- **Commit accounting:** six commits total: five substantive changes plus one no-op commit (commit 2). Commit 2's message claimed homepage navigation but its tree changed no files; commit 6 adds the missing homepage link and records this correction.
+- **Commit accounting:** seven commits total: six substantive changes plus one no-op commit (commit 2). Commit 2's message claimed homepage navigation but its tree changed no files; commit 6 adds the missing homepage link and records that correction; commit 7 reconciles all three ledgers with the final commit accounting. The no-op remains visible in history and is not counted as delivered work.
 - **Coverage:** onboarding, CHAIN/evidence, IQRA, architecture, 26 product requirements, operations and licensing. Product requirement links are specifications, not proof of implementation.
 - **Status:** PR #200 OPEN / UNMERGED; exact-head checks to be read after this checkpoint.
 - **Mother #53:** protected and unchanged.
