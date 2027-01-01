@@ -136,11 +136,11 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(payload["source"]["url"], "https://quran.com/surahs")
         self.assertEqual(payload["total_surahs"], 114)
 
-    def test_surah_011_to_080_have_curated_notes(self) -> None:
+    def test_surah_011_to_090_have_curated_notes(self) -> None:
         surahs = load_catalogue()
-        self.assertEqual(len([s for s in surahs if 11 <= s["number"] <= 80]), 70)
+        self.assertEqual(len([s for s in surahs if 11 <= s["number"] <= 90]), 80)
         log_text = LOG_PATH.read_text(encoding="utf-8")
-        for number in range(11, 81):
+        for number in range(11, 91):
             match = re.search(
                 rf"(?ms)^## Surah {number:03d} — .*?(?=^## Surah |\Z)",
                 log_text,
