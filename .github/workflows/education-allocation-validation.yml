@@ -22,4 +22,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run allocation integrity tests
-        run: python -m unittest -v tests.test_education_batch_allocation
+        run: python -m unittest discover -s tests -p 'test_education_batch_allocation.py' -v

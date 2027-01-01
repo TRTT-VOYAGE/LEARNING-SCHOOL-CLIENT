@@ -64,7 +64,7 @@ class EducationBatchAllocationTests(unittest.TestCase):
     def test_b002_historical_gap_is_preserved(self):
         content = REGISTRY.read_text(encoding="utf-8")
         self.assertIn("S001–S009 remain HISTORICAL GAP", content)
-        self.assertIn("do not recreate", content)
+        self.assertIn("not recreated", content)
 
 if __name__ == "__main__":
     unittest.main()
