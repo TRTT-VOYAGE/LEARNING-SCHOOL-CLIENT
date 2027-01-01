@@ -43,3 +43,14 @@ Notify the Human Owner with concise facts, impact, safe evidence and the action 
 - If the repair expands scope, changes a release/security boundary, touches protected state or requires Owner-only action, stop and request authorization.
 - Preserve the original failure and record the repair as a new event.
 - Never rewrite shared history or delete evidence without explicit authorization.
+
+## 6. Re-test and close the incident
+
+After an authorized repair:
+1. Re-run the failing test/check and all affected relevant checks.
+2. Verify each result against the exact new head SHA; earlier green runs are stale.
+3. Re-inspect the complete diff and any affected dependency.
+4. Read back the GitHub state and confirm no unintended change occurred.
+5. Record PASS, FAIL, NOT TESTED, NOT VERIFIED or BLOCKED precisely.
+
+An incident may be marked RESOLVED only when the root cause, repair, exact-head verification and remaining risks are documented. If verification is unavailable, keep it NOT VERIFIED; if a required Owner decision or control is missing, keep it BLOCKED.
