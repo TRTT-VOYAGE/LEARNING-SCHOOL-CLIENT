@@ -26,3 +26,12 @@ STOP means pause the unsafe or uncertain action—not conceal the issue or aband
 ## 3. Preserve safe evidence
 
 Record the timestamp, command/action, expected result, actual result, exact error text, relevant run/PR/commit URL, head SHA and affected paths. Redact tokens, passwords, private keys, personal data and customer/student information. Never copy a secret into a log or report.
+
+## 4. Classify and notify the Owner
+
+Classify the event:
+- **LOW:** documentation typo or isolated non-destructive issue with clear correction.
+- **MEDIUM:** test failure, workflow failure, stale evidence, unexpected diff or recoverable branch/API error.
+- **HIGH:** possible secret exposure, data loss, unauthorized action, Mother #53 mutation, production/release action, security/privacy incident or unexplained state change.
+
+Notify the Human Owner with concise facts, impact, safe evidence and the action paused. HIGH events require immediate escalation through an approved private channel; do not disclose the sensitive value itself. If authority or impact is unclear, treat it as HIGH and remain stopped.
