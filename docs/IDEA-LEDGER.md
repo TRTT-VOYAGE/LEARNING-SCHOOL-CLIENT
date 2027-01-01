@@ -143,6 +143,6 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Meta AI check:** Owner-reported; no claim of independent verification.
 - **Approved work:** extend the existing Math Trap dataset with Owner-supplied `math_11`–`math_20` and the IQRA Al-Baqarah dataset with Owner-supplied `iqra_02_06`–`iqra_02_10`.
 - **Source-of-truth boundary:** the Human Owner's supplied JSON is authoritative; AI must not invent or rewrite question content.
-- **Delivery:** PR-27 / #219, B028 / DAI-1351 / DAI-1351-WP02, stacked on PR-26 / #218.
+- **Delivery:** PR-27 / #219, B028 / DAI-1351 / DAI-1351-WP02, based on the PR-26 merge target `iqra-001-chain-pr10-parent-20270101`; parent PR #218 merged head `b80d0193460b02cb23ea3dc355bde2759031326f`.
 - **Intended totals:** Math 20; IQRA 10. New question IDs remain available to Quiz, Mistake Vault and Trap Challenge via the shared JSON loader.
 - **Status:** IN REVIEW; 7/7 GitHub Actions checks completed SUCCESS on verification head `8cfb09d5d6deb686d804cec2f5dcb46a18d77954`; the final head after this ledger-only correction is revalidated separately and recorded in PR #219.
