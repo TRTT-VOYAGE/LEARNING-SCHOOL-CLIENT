@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0c10"><title>TRTT-DIAMOND · BONDU VAULT</title><link rel="stylesheet" href="assets/vault.css"></head>
+<body><main class="trtt-suite-container"><article class="trtt-card" id="trtt-vault-card">
+<header class="trtt-card-header"><h1 class="trtt-card-title">🔐 BONDU-VAULT</h1><span class="trtt-pill">Zero-PII · Local</span></header>
+<div class="trtt-stats-row"><div class="trtt-stat-box"><span class="trtt-stat-value" id="vault-solved">0</span><span class="trtt-stat-label">Solved</span></div><div class="trtt-stat-box"><span class="trtt-stat-value" id="vault-streak">0 🔥</span><span class="trtt-stat-label">Streak</span></div><div class="trtt-stat-box"><span class="trtt-stat-value" id="vault-gems-count">0</span><span class="trtt-stat-label">Saved Gems</span></div></div>
+<div class="trtt-badge-grid" id="vault-badges"></div><ul class="trtt-gem-list" id="vault-gem-list"><li>এখনো কোনো Gem সংরক্ষণ করা হয়নি।</li></ul>
+<div class="trtt-btn-group"><button class="trtt-btn trtt-btn-gold" id="btn-share-vault" type="button">🔗 Share Score (No-PII)</button><button class="trtt-btn trtt-btn-outline" id="btn-export-vault" type="button">💾 Backup JSON</button></div><input class="trtt-share-input" id="vault-share-link" aria-label="Share link" readonly placeholder="Share link কপি না হলে এখানে দেখাবে"></article>
+<section class="trtt-card shared-card" id="shared-achievement" hidden><h2 class="trtt-card-title">🏆 Shared Achievement Card</h2><p>Score: <strong id="shared-score">0</strong></p><p>Streak: <strong id="shared-streak">0</strong></p><p>Badges: <strong id="shared-badges"></strong></p><small>এটি শুধু read-only preview; তোমার Vault পরিবর্তন হবে না।</small></section></main>
+<script src="assets/vault.js"></script><script>window.TRTTVault.initVault();window.TRTTVault.mountVaultUI(document);</script></body></html>
