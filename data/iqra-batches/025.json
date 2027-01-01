@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_121",
+    "surah": "Al-Baqarah (2:93)",
+    "question": "আয়াত ২:৯৩-এ অঙ্গীকারের সময় তারা কী বলেছিল?",
+    "options": [
+      "আমরা শুনলাম ও অমান্য করলাম",
+      "আমরা শুনলাম ও মেনে চললাম",
+      "আমরা কিছু শুনিনি",
+      "আমরা কিতাব পড়িনি"
+    ],
+    "correct": "আয়াতে তাদের মুখে 'শুনলাম ও অমান্য করলাম' বলার কথা এসেছে।",
+    "trap_reason": "২:৯৩ = শুনলাম + অমান্য করলাম।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/93",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_122",
+    "surah": "Al-Baqarah (2:94)",
+    "question": "আয়াত ২:৯৪-এ সত্যবাদী হলে তাদের কী কামনা করতে বলা হয়েছিল?",
+    "options": [
+      "মৃত্যু কামনা করতে",
+      "দীর্ঘ জীবন কামনা করতে",
+      "সম্পদ কামনা করতে",
+      "রাজত্ব কামনা করতে"
+    ],
+    "correct": "আয়াতে আখিরাতের আবাস কেবল তাদের হলে সত্যবাদী অবস্থায় মৃত্যু কামনা করার চ্যালেঞ্জ এসেছে।",
+    "trap_reason": "২:৯৪ = দাবির সত্যতা হলে মৃত্যু কামনার চ্যালেঞ্জ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/94",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_123",
+    "surah": "Al-Baqarah (2:95)",
+    "question": "আয়াত ২:৯৫ অনুযায়ী তারা কেন মৃত্যু কামনা করবে না?",
+    "options": [
+      "তাদের হাত আগে যা পাঠিয়েছে তার কারণে",
+      "তারা মৃত্যু সম্পর্কে জানে না",
+      "তাদের কাছে সময় নেই",
+      "তারা ভ্রমণে আছে"
+    ],
+    "correct": "আয়াতে তাদের কৃতকর্মের কারণে মৃত্যু কামনা না করার কথা বলা হয়েছে।",
+    "trap_reason": "২:৯৫ = পূর্বকৃত কাজের কারণে মৃত্যু কামনা নয়।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/95",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_124",
+    "surah": "Al-Baqarah (2:96)",
+    "question": "আয়াত ২:৯৬-এ কেউ কত বছর বাঁচতে চাইবে বলে উল্লেখ আছে?",
+    "options": [
+      "এক হাজার বছর",
+      "একশ বছর",
+      "পাঁচশ বছর",
+      "দশ হাজার বছর"
+    ],
+    "correct": "আয়াতে এক হাজার বছর বেঁচে থাকার আকাঙ্ক্ষার কথা এসেছে।",
+    "trap_reason": "২:৯৬ = এক হাজার বছরও শাস্তি থেকে রক্ষা করে না।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/96",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_125",
+    "surah": "Al-Baqarah (2:97)",
+    "question": "আয়াত ২:৯৭ অনুযায়ী কে আল্লাহর অনুমতিতে কুরআন নবীর হৃদয়ে নাযিল করেছেন?",
+    "options": [
+      "জিবরীল (আ.)",
+      "মিকাঈল (আ.)",
+      "ইসরাফীল (আ.)",
+      "মালাকুল মাওত"
+    ],
+    "correct": "আয়াতে জিবরীলের মাধ্যমে আল্লাহর অনুমতিতে কুরআন নাযিলের কথা বলা হয়েছে।",
+    "trap_reason": "২:৯৭ = জিবরীল (আ.) কুরআন পৌঁছে দেন।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/97",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
