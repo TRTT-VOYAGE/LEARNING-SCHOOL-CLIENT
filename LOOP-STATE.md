@@ -1936,3 +1936,60 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepares and validates; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-READER-GUIDE — CHAIN PR-7 — 2027-01-01
+
+- **System:** reusable documentation reader guide.
+- **Identity:** `IQRA-001-P009`, `IQRA-001-WP09`; no DAI Batch/Feature/Slot ID.
+- **Sequence:** CHAIN PR-7; GitHub PR [#197](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/197).
+- **Parent:** PR #196 exact head `2293e25ca972d84daa6f88e82c4f5063f6d58355`.
+- **Branch/base:** `iqra-001-wp09-reader-guide-pr7` → `iqra-001-wp08-bondu-timeline-pr6`.
+- **Five meaningful commits:** shared include; reader routes for public/CHAIN pages; reader routes for governance/IQRA pages; homepage and PR-8/PR-9 idea queue; CHAIN/LOOP checkpoint.
+- **Coverage:** ten major docs pages and homepage. Each guide states what the page is, who it is for and what to read next.
+- **Next:** PR-8 Surah 031–040; PR-9 Surah 041–050. Personal reflection fields remain blank for the learner.
+- **Checks:** NOT VERIFIED until read-back on final exact PR #197 head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## IQRA SURAH 031–040 — CHAIN PR-8 — 2027-01-01
+
+- **Identity:** `IQRA-001-P010`, `IQRA-001-WP10`; independent IQRA namespace.
+- **Sequence:** CHAIN PR-8; GitHub PR [#198](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/198).
+- **Parent:** PR #197 exact head `2f5d2b874a1c5fb96a65daa2e1eef1a866bf07dd`.
+- **Branch/base:** `iqra-001-wp10-iqra-surah-031-040-pr8` → `iqra-001-wp09-reader-guide-pr7`.
+- **Five meaningful commits:** Surah 031–035 notes; Surah 036–040 notes; reading-source references; homepage and PR-9/PR-10 queue; CHAIN/LOOP checkpoint.
+- **Learning content:** each of Surah 031–040 has one learning line and one application line; learner reflection fields remain blank.
+- **Truth boundary:** reading aids only, not tafsir/fatwa or evidence of personal recitation/understanding/practice.
+- **Next:** Surah 041–050 — PR-9; All-systems website index — PR-10.
+- **Checks:** NOT VERIFIED until read-back on final exact PR #198 head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## IQRA SURAH 041–050 — CHAIN PR-9 — 2027-01-01
+
+- **Identity:** `IQRA-001-P011`, `IQRA-001-WP11`; independent IQRA namespace.
+- **Sequence:** CHAIN PR-9; GitHub PR [#199](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/199).
+- **Parent:** PR #198 exact head `901fedadec28609b696e13f645a391ff89781975`.
+- **Branch/base:** `iqra-001-wp11-iqra-surah-041-050-pr9` → `iqra-001-wp10-iqra-surah-031-040-pr8`.
+- **Five meaningful commits:** Surah 041–045 entries; Surah 046–050 entries; reading-source references; homepage and PR-10 queue; CHAIN/LOOP checkpoint.
+- **Learning content:** each of Surah 041–050 has one learning line and one application line; learner reflection fields remain blank.
+- **Truth boundary:** reading aids only, not tafsir/fatwa or evidence of personal recitation/understanding/practice.
+- **Next:** All-systems website index — PR-10.
+- **Checks:** NOT VERIFIED until read-back on final exact PR #199 head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

@@ -46,3 +46,6 @@ Each arrow means the next work branch is based on the exact preceding head. It d
 **Truth boundary:** this timeline is a read-only documentation view. It does not query GitHub dynamically. Before reporting a current check result, compare the PR's live head SHA with the SHA tested by its workflow run.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="CHAIN PR sequence, parent/head lineage এবং check-state পড়ার নির্দেশিকা।" audience="যারা PR ইতিহাস ও evidence route অনুসরণ করেন।" next_label="Append-only CHAIN-LEDGER" next_url="/CHAIN-LEDGER.html" %}
