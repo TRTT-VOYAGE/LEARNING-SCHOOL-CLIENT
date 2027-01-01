@@ -2133,3 +2133,24 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepares and validates; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-15 checkpoint and live reconciliation — 2027-01-01
+
+- **PR:** #205 — IQRA-001-P017, Surah 081–090 learning entries; CHAIN PR-15.
+- **Branch/base:** iqra-001-wp17-iqra-surah-081-090-pr15 → iqra-001-wp16-iqra-surah-071-080-pr14.
+- **Parent SHA:** 56f5cc92e23ced708ad50eb4dc0bb3cda735b7a1.
+- **Current checkpoint SHA before this ledger commit:** 3d6dff531667438495f42e306b4d008fb794fda4.
+- **Commit count:** 5 non-empty commits after this checkpoint (four functional implementation commits plus this three-ledger evidence commit).
+- **Scope:** Surah 081–090 learning/application lines, Quran.com reading plan, IQRA coverage test through Surah 090, CHAIN/IDEA/LOOP evidence.
+- **Tests:** exact-head GitHub Actions on the new checkpoint SHA pending; do not inherit an earlier SHA's PASS.
+- **Previous exact-head reconciliation:** #201 d22efede… (10 commits) PASS; #202 fa5dc487… (9 commits) PASS; #203 fd7edd82… (5 commits) PASS; #204 56f5cc92… (5 commits) PASS. Each has IQRA/internal-link/loop checks where applicable, all successful on its exact head.
+- **Public Gist:** direct read succeeded. Gist records #195 merged but omits #196–#200 (live GitHub says all five are closed/merged into stacked parent branches); #201–#204 remain open. Gist synchronization NOT VERIFIED. No Gist write, token access, or secret access.
+- **Main:** live main SHA b6e590fd6250f610771d28acf7ebaedff3aaade9; no change made to main.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+- **Next:** PR-16, Surah 091–100, stacked from PR #205's final head.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

@@ -344,3 +344,41 @@ This addendum supersedes the earlier provisional commit count and pending check 
 - **Next approved sequence:** IQRA Surah 081–090 — CHAIN PR-15.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## CHAIN PR-12–PR-15 live reconciliation and PR-15 checkpoint — 2027-01-01
+
+### Exact-head reconciliation of earlier open chain PRs
+
+| CHAIN | GitHub PR | Exact head | Actual commits | Exact-head checks |
+|---|---:|---|---:|---|
+| PR-11 — site-wide internal links | #201 | d22efede72ae36ae59866837afe7c95af0546810 | 10 | Validate internal documentation links PASS; loop-check PASS |
+| PR-12 — Surah 051–060 | #202 | fa5dc487b38ceacf5da3f10921a2d9141ff61a8b | 9 | Validate IQRA learning records PASS; internal links PASS; loop-check PASS |
+| PR-13 — Surah 061–070 | #203 | fd7edd827595d53efbc4b71210e474ec05aafe74 | 5 | Validate IQRA learning records PASS; internal links PASS; loop-check PASS |
+| PR-14 — Surah 071–080 | #204 | 56f5cc92e23ced708ad50eb4dc0bb3cda735b7a1 | 5 | Validate IQRA learning records PASS; internal links PASS; loop-check PASS |
+
+All results above were read from GitHub check-runs on the listed exact head SHAs. Each PR remains OPEN / UNMERGED; these are CI results, not review or merge verdicts.
+
+### Public Kun-Mizan Gist reconciliation
+
+- Direct public read succeeded on 2027-01-01.
+- The Gist lists PR #195 as Merged but does not yet list PR #196–#200. Live GitHub confirms #196, #197, #198, #199 and #200 are closed / merged into their respective stacked parent branches. This is a ledger synchronization discrepancy; status is **GIST SYNC NOT VERIFIED**.
+- The Gist currently records IQRA progress as 1/114 completed (0.88%). Repository study-note coverage is not personal reading completion; no conversion of documentation coverage into a personal-learning metric is made.
+- PR #201–#204 are open / unmerged in live GitHub and are not represented in the current Gist snapshot.
+- No Gist write, token access, secret read or workflow dispatch was performed. Preserve the discrepancy for the separately authorized Gist process.
+
+### CHAIN PR-15 — Surah 081–090
+
+- **IQRA identity:** IQRA-001-P017; work package IQRA-001-WP17; independent IQRA namespace.
+- **GitHub PR:** #205 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/205
+- **Parent:** PR #204 exact head 56f5cc92e23ced708ad50eb4dc0bb3cda735b7a1.
+- **Child branch:** iqra-001-wp17-iqra-surah-081-090-pr15.
+- **Commits at this checkpoint:** 5 substantive commits: entries 081–085; entries 086–090; reading-source plan; coverage-test extension; this CHAIN/IDEA/LOOP checkpoint. No empty commits.
+- **Coverage:** Surah 081–090 each have a concise learning line and application prompt; learner-owned reflection remains blank.
+- **Checks:** exact-head run on the checkpoint commit is pending; no PASS is claimed until read-back.
+- **Next:** PR-16, Surah 091–100.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
