@@ -85,11 +85,11 @@ The following catalogue names all 100 batches and defines their 50-slot coverage
 | B009 | Platform Core & SaaS | Localization & platform configuration | DAI-0401–DAI-0450 | Language preferences, locale resources, regional settings, configurable defaults and tenant-level settings. |
 | B010 | Platform Core & SaaS | Platform admin & support console | DAI-0451–DAI-0500 | Platform overview, tenant support tools, support cases, safe impersonation policy and admin activity. |
 
-**B010 slot allocation status — 2026-12-31 (recorded outcomes, not batch completion):**
+**B010 slot allocation status — 2027-01-01 (recorded outcomes, not batch completion):**
 - `DAI-0466` — Platform Licensing & Distribution Declaration; `DAI-0466-WP01` / PR #142 MERGED (README, LICENSE and NOTICE only).
 - `DAI-0467` — Batch–Slot Origin Traceability Contract; `DAI-0467-WP01` / current governance PR; remains proposed until its own merge and read-back are verified.
 - `DAI-0468` — Copy-Friendly Output Contract; `DAI-0468-WP01` / PR proposed as `B010-S018-P001`; response-presentation governance only, no product/runtime behavior change.
-- `DAI-0468–DAI-0500`: **Unspecified**. Do not invent requirements or treat this note as approval for other slots.
+- `DAI-0469–DAI-0500`: **Unspecified**. Do not invent requirements or treat this note as approval for other slots.
 
 | B011 | Education | Learner onboarding & access | DAI-0501–DAI-0550 | Student registration journey, onboarding checklist, age-appropriate consent flow and learner access states. |
 | B012 | Education | Learner profile & preferences | DAI-0551–DAI-0600 | Student profile, avatar, learning preferences, language, accessibility and account settings. |
