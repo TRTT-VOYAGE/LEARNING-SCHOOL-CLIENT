@@ -53,3 +53,6 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 **Website navigation rule:** এই homepage-এ এটিই একমাত্র external GitHub link। বাকি সব navigation link website-এর internal documentation page-এ সীমাবদ্ধ।
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="TRTT-BONDU website-এর নথি-নেভিগেশন ও পড়ার প্রবেশদ্বার।" audience="সব নতুন ও ফিরে আসা website পাঠক।" next_label="TRTT-BONDU-PUBLIC" next_url="/TRTT-BONDU-PUBLIC.html" %}

@@ -10,3 +10,9 @@
 ## Next approved idea
 
 - **Idea — APPROVED-QUEUED (CHAIN PR-7):** Add a concise reader guide to every major documentation page: what the page is, who it is for, and what to read next. Owner approval received 2027-01-01; queued for PR-7, not implemented in PR-6.
+
+
+## Next approved learning entries
+
+- **Idea — APPROVED-QUEUED (IQRA PR-8 / CHAIN PR-8):** Add Surah 031–040 concise learning lines and application prompts, leaving each personal-language reflection blank for the learner. Owner direction received 2027-01-01; no tafsir/fatwa claim.
+- **Idea — APPROVED-QUEUED (IQRA PR-9 / CHAIN PR-9):** Add Surah 041–050 concise learning lines and application prompts, leaving each personal-language reflection blank for the learner. Owner direction received 2027-01-01; no tafsir/fatwa claim.
