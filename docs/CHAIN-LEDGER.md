@@ -611,3 +611,20 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **PR #218:** follow-up correction preserves the success banner `ফাঁদ জয়! ব্যাংক থেকে মুক্ত ✅` after a correct retest and shows the one-line `trap_reason` after a repeated wrong retest while resetting the UTC 24-hour timer.
 - **Correction commit:** `23fa1912bb87ab80fc20b257ede161ea5edcb167`.
 - **Validation boundary:** this changes only browser-local Vault feedback presentation; no schema or backend change.
+
+
+---
+
+## TRTT-BONDU-QUIZ PR-27 — Batch 2 — 2027-01-01
+
+- **Workstream:** TRTT-BONDU-QUIZ; sequence PR-27.
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP02.
+- **GitHub PR:** #219 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/219
+- **Parent:** PR #218 (PR-26), exact parent head `82f58442e07bf820ee44d293846d70c3ff2aeac4`.
+- **Branch:** `education-pr27-quiz-batch-2` → `education-pr26-trap-challenge`.
+- **Owner source of truth:** Math `math_11`–`math_20` and IQRA `iqra_02_06`–`iqra_02_10` appended from the Human Owner's supplied JSON; no question text was authored by AI.
+- **Dataset totals:** Math 20; IQRA 10.
+- **Vault / Challenge compatibility:** both continue resolving question IDs through the shared complete Math + IQRA datasets; new IDs are supported without a separate hard-coded catalogue.
+- **Initial implementation head:** `2dfb3362b30a3ee7ded6c86005640d0b7f33c4f7` (3 commits at PR opening; 3 changed files).
+- **Checks:** exact-head workflow validation pending after the ledger checkpoint.
+- **Boundary:** static browser demo only; no backend, deployment or production activation. Mother #53 untouched.
