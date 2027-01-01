@@ -561,6 +561,13 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Commit count at opening:** 25 (GitHub read-back). Three append-only evidence commits follow this checkpoint; final count/head must be read from live GitHub.
 - **Checks:** exact-head results to be read from GitHub after final checkpoint; do not infer PASS from an earlier SHA.
 - **Merge:** OPEN / UNMERGED; Human Owner alone merges. Mother #53 untouched.
+
+
+## CHAIN PR-21 exact-head verification — 2027-01-01
+
+- **PR #212:** final head `98a22731d846ac9121724995b63d2293a7a471d8`; **28 commits**, 28 changed files; OPEN / UNMERGED.
+- **Exact-head checks:** B001-S012 loop-check, TRTT-BONDU FAQ Validation, CHAIN Ledger Validation, IQRA Learning Validation and Site-wide Internal Link Validation all completed SUCCESS on this SHA (five workflows).
+- **Scope:** B019 / DAI-0901 / DAI-0901-WP01; Math Trap JSON and dark quiz core UI. Mother #53 unchanged.
 ---
 
 ## Education Batch allocation prerequisite — PR #211 — 2027-01-01

@@ -2281,6 +2281,18 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Boundary:** static browser demo only; no backend, production, deployment or external account changes. Mother #53 unchanged. Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-22 checkpoint — IQRA Quiz and feedback drawer — 2027-01-01
+
+- **Identity:** B016 / DAI-0751 (origin Batch: B016) / DAI-0751-WP01.
+- **PR:** #214 — `education-pr22-iqra-feedback` → `education-pr21-math-trap`; parent PR #212 exact head `98a22731d846ac9121724995b63d2293a7a471d8`.
+- **Scope:** five Owner-provided Al-Baqarah questions in `data/iqra-quiz.json`; IDs changed to `iqra_02_01`–`iqra_02_05`, with supplied question text/options/answers/trap_reason/trick preserved. Quiz page now switches between Math Trap and IQRA and shows the two-line feedback drawer.
+- **Commits at PR opening:** 4; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending; do not report PASS until completed on the final SHA.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 ---
 
 ## Owner verdict — Education Batch generation and CHAIN PR-21–PR-26 — 2027-01-01

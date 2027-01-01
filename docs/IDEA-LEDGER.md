@@ -92,6 +92,9 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Identity allocations:** B019 / DAI-0901 / DAI-0901-WP01; B016 / DAI-0751 / DAI-0751-WP01; B021 / DAI-1001 / DAI-1001-WP01; B016 / DAI-0752 / DAI-0752-WP01; B025 / DAI-1201 / DAI-1201-WP01; B028 / DAI-1351 / DAI-1351-WP01.
 - **PR-21 / #212:** Math Trap JSON and core quiz UI opened for review; 25 commits at opening. Exact-head checks pending after evidence checkpoint.
 - **Attribution boundary:** Gemini is recorded as idea origin; Meta AI check is recorded only as Owner-reported. No independent verification is asserted.
+
+
+- **PR-22 / #214:** IN REVIEW; five Owner-supplied Al-Baqarah learning questions, IDs normalized to `iqra_02_01`–`iqra_02_05`, module switching and immediate trap_reason/trick feedback drawer. Exact-head workflows were queued/in progress at opening; final exact-head result pending.
 ## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
 
 - **Idea origin:** Gemini (Owner-reported).
