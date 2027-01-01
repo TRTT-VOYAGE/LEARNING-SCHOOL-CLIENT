@@ -413,3 +413,21 @@ A test result must identify command/workflow, commit SHA, outcome and known limi
 ---
 
 **Maintenance rule:** add, revise or supersede feature records with traceable IDs and dated rationale. Never delete an ID to hide a dropped requirement; mark it Deferred, Rejected or Superseded and link the replacement.
+
+
+## Owner-approved Education feature allocations — 2027-01-01
+
+The Human Owner authorized the following six distinct Feature IDs. All remaining IDs in these batches remain Unspecified.
+
+| CHAIN PR | Batch | Feature ID / origin | PR ID | Work Package | Specified outcome |
+|---|---|---|---|---|---|
+| PR-21 | B019 | DAI-0901 (origin Batch: B019) | B019-S001-P001 | DAI-0901-WP01 | Math Trap ten-question JSON dataset |
+| PR-22 | B019 | DAI-0902 (origin Batch: B019) | B019-S002-P001 | DAI-0902-WP01 | IQRA Al-Baqarah five-question JSON dataset |
+| PR-23 | B021 | DAI-1001 (origin Batch: B021) | B021-S001-P001 | DAI-1001-WP01 | Quiz question, option and instant-feedback web experience |
+| PR-24 | B016 | DAI-0751 (origin Batch: B016) | B016-S001-P001 | DAI-0751-WP01 | Consolidated Trick Library |
+| PR-25 | B025 | DAI-1201 (origin Batch: B025) | B025-S001-P001 | DAI-1201-WP01 | Browser-local mistake vault with 24-hour retry and streak |
+| PR-26 | B028 | DAI-1351 (origin Batch: B028) | B028-S001-P001 | DAI-1351-WP01 | Shareable question challenge and side-by-side comparison |
+
+**Provenance boundary:** Idea origin is recorded as Gemini based on the Owner's report. Meta AI check is recorded as Owner-reported; no independent verification is claimed. The authoritative JSON payloads are supplied by the Human Owner, subject only to the two expressly authorized corrections: simplify `math_01.trick` accurately and normalize IQRA IDs to `iqra_02_01`–`iqra_02_05`.
+
+**Implementation boundary:** these records are specified, not implemented or released by this allocation entry. Each implementation remains in its own stacked Child PR.

@@ -99,3 +99,11 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 - **PR-22 / #214:** exact-head verification completed: 7 commits, five named workflows SUCCESS on final head `05b2f58f18ff83d636589d1a12397bd066c73024`. OPEN / UNMERGED.
 - **PR-23 / #215:** IN REVIEW; category selector, scorecard after 5/10-question run, next-category and IQRA navigation. Exact-head checks pending.
+## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
+
+- **Idea origin:** Gemini (Owner-reported).
+- **Meta AI check:** Owner-reported; no independent verification is claimed.
+- **Authoritative content source:** JSON arrays supplied directly by the Human Owner. Preserve all supplied content and option order, applying only the two explicitly permitted changes: (1) simplify `math_01.trick` into accurate plain Bangla; (2) normalize IQRA IDs to `iqra_02_01`–`iqra_02_05`.
+- **Owner-approved sequence:** Math Trap dataset (PR-21), IQRA Al-Baqarah quiz dataset (PR-22), instant-feedback quiz page (PR-23), consolidated Trick Library (PR-24), browser-local 24-hour Mistake Vault (PR-25), and shareable side-by-side Trap Challenge (PR-26).
+- **Batch/Feature identities:** B019 / DAI-0901 and DAI-0902; B021 / DAI-1001; B016 / DAI-0751; B025 / DAI-1201; B028 / DAI-1351.
+- **Status:** APPROVED-QUEUED. Allocation PR #211 establishes IDs/contracts; each implementation is a separate stacked PR and remains unverified until exact-head checks pass.
