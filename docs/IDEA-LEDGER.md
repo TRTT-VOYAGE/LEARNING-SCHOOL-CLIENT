@@ -155,3 +155,15 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Delivery:** PR-28 / #220; B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP03; stacked on PR-27 / #219.
 - **Source asset:** existing repository asset assets/TRTT-DIAMOND-LOGO-01.png; no generated or substituted artwork.
 - **Status:** IN REVIEW; 7/7 exact-head GitHub Actions SUCCESS on `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU test suite passed 8 tests, including both header/logo regressions.
+
+
+---
+
+## README and Feature Planner attribution — PR-29 — 2027-01-01
+
+- **README author:** Gemini.
+- **Feature Planner credit:** Gemini is credited for planning the QUIZ, VAULT and CHALLENGE ideas.
+- **Meta AI check:** Owner-reported; no independent verification is claimed.
+- **Delivery:** PR-29, B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP04; stacked on PR-28 / #220.
+- **Scope:** replace the repository README with the Owner-supplied text, remove broken badge links, and retain only repository metrics that can be verified from GitHub. GitHub repository search returned 213 merged pull requests at the time of the check; the unverified 16,000 contributions and 230 commits claims were omitted.
+- **Status:** IN REVIEW; exact-head checks to be recorded after final validation.
