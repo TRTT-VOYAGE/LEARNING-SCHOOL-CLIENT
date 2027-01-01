@@ -667,3 +667,14 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Scope:** static HTML/CSS and a regression test only; no quiz data, backend, deployment or runtime activation changes.
 - **Checks:** 7/7 GitHub Actions SUCCESS on final verified head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation includes 8 passing Python tests, including both new branding regressions and the quiz JavaScript syntax check.
 - **Mother #53:** not modified.
+
+## DIAMOND AI cross-reference — WP-VAULT-CHALLENGE-02 (2027-01-01)
+
+This is a repository-local DAI education work package reference, **not an IQRA-001 CHAIN sequence entry**. No CHAIN PR number or IQRA sequence number is allocated by this note.
+
+- Integrated proposal: [DIAMOND AI PR #228](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/228), standalone branch wp-vault-challenge-02-standalone-20270101 → main.
+- Canonical identity tuple 1: Batch B025; Slot DAI-1201 (origin Batch: B025); Work Package DAI-1201-WP03.
+- Canonical identity tuple 2: Batch B028; Slot DAI-1351 (origin Batch: B028); Work Package DAI-1351-WP06.
+- Exact head at PR opening: dedb02848b040ab4434002aaa4b71bb776d5485d; checks and review pending at ledger insertion. Refresh live GitHub evidence before any status transition.
+- Gemini is credited as Feature Planner; Meta AI audit is Owner-reported, not independently verified; ChatGPT is Code Factory; Abu Taher is Architect and retains final merge seal.
+- Mother #53 is referenced by PR #228 but was not modified. PR #226 and #227 remain separate open proposals and must be reconciled before any overlapping merge.
