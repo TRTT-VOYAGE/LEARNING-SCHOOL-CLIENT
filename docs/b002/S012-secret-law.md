@@ -29,3 +29,17 @@ Protect repository credentials, tokens, private keys and other secrets from acci
 - A `.gitignore` rule is preventive, not proof: Git does not ignore a file that is already tracked. Check staged changes before every commit.
 - Never use `git add -f` to force-add a secret or credential file.
 - Do not commit credentials merely because a scanner reports PASS; automated detection is bounded and cannot guarantee absence of secrets.
+
+## 4. Exposure response — rotate immediately
+
+If a secret is committed, pushed, pasted, logged or otherwise exposed:
+
+1. Treat it as compromised immediately; do not wait for proof of misuse.
+2. Notify the Human Owner through an approved private channel without repeating the value.
+3. Revoke or rotate the exposed credential immediately at its issuing provider. Replace dependent configuration through the approved secret store.
+4. Identify affected systems, permissions, scopes and exposure window; inspect available access/audit logs.
+5. Remove the exposed value from the active code path and prevent further disclosure. History cleanup may be considered only as a separate Owner-authorized operation; never rewrite shared history unilaterally.
+6. Preserve safe evidence: affected path, commit/PR URL, credential type/provider, detection time, rotation/revocation confirmation and remediation status. Evidence MUST NOT contain the secret value.
+7. Verify the replacement works without displaying it, and record any remaining risk.
+
+Rotation is immediate containment. Deleting a file or editing a later commit does not make an exposed credential safe again.
