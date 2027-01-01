@@ -2367,3 +2367,13 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Commit:** `23fa1912bb87ab80fc20b257ede161ea5edcb167`.
 - **No schema change:** existing sample data and localStorage keys remain unchanged.
 - **Exact-head checks:** rerun required after this correction and the evidence update below.
+
+
+## CHAIN PR-21 Math Trap browser syntax correction — 2027-01-01
+
+- **Affected identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01; original implementation PR #212.
+- **Correction carried in:** PR #218, branch `education-pr26-trap-challenge` (stacked continuation containing the Math Trap implementation).
+- **Root cause:** unquoted numeric-leading category keys (`100_vs_110`, `1000_vs_1100`) made `assets/bondu-quiz.js` fail JavaScript parsing. Two literal `\\n` sequences also interrupted statement boundaries.
+- **Fix:** quote both category keys, restore real source line breaks, and preserve the Bengali digit regex. Add Node.js `node --check assets/bondu-quiz.js` to BONDU Quiz Data Validation.
+- **Verification:** final exact PR #218 head `19c4932d0fe528ecb70b6026f92b075162214e90`; BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation and B001-S012 loop-check all completed SUCCESS.
+- **Boundary:** static browser demo only; no deployment or runtime activation. Mother #53 was not modified.
