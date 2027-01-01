@@ -1656,3 +1656,36 @@ The public Kun-Mizan Gist reader previously failed. Per the Human Owner's explic
 **Evidence boundary:** the 18/18 merged status is proven by the individual merged PRs above and the fresh `main` read-back after PR #183. Gist remains NOT VERIFIED.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## IQRA — Learning workstream activated — 2027-01-01
+
+**Status:** IQRA ACTIVE.  
+**Initiative:** IQRA-001 — PROPOSED.  
+**Work Package:** IQRA-001-WP01.  
+**Parent:** Permanent Mother PR #53 (reference only; unchanged).  
+**Target:** `main` via an independent Child PR.
+
+### Authorization and scope
+
+The Human Owner explicitly authorized starting IQRA and requested one four-commit Child PR. The proposed scope is limited to:
+1. `docs/iqra/IQRA-CHARTER.md` — purpose, principles and boundaries.
+2. `docs/iqra/IQRA-READING-PLAN.md` — ordered learning path for GitHub, AI and this repository.
+3. `docs/iqra/IQRA-LOG.md` — daily learning record, beginning with the B002 18/18 completion milestone.
+4. This append-only IQRA activation and proposal checkpoint.
+
+### Starting evidence
+
+- B002 S001–S018: **18/18 MERGED**.
+- Closure PR [#184](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/184): MERGED by the Human Owner.
+- Merge commit / `main` head at this checkpoint: `03fb7e339ac54d3c6a95f6e083c371c52895bd34`.
+- IQRA-001 is a learning initiative identifier. Existing IQRA-0001, IQRA-0002 and IQRA-0003 feature records remain distinct and unchanged.
+- Public Kun-Mizan Gist content/synchronization: **NOT VERIFIED**; direct read-back follow-up remains open.
+
+### Boundaries
+
+This activation does not authorize work outside this repository, production/runtime changes, external account access, secret/settings changes, publication, deployment or any change to existing IQRA feature behavior. Build work must follow the reading plan and receive its own bounded scope and applicable authorization.
+
+Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner reviews and merges this Child PR personally; AI will not merge.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
