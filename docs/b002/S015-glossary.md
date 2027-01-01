@@ -23,3 +23,13 @@ This glossary defines the words used in DIAMOND AI governance, delivery, review 
 - **Slot:** one of the 18 bounded work areas in a Batch.
 - **Feature ID:** the canonical DAI identifier assigned to a Slot.
 - **Work Package (WP):** a bounded implementation/documentation unit under a Feature ID.
+
+## 3. Canonical identity
+
+Every work item carries the same identity tuple everywhere:
+- **Batch ID:** batch code only, e.g. `B002`.
+- **Slot ID:** Feature ID plus origin Batch, e.g. `DAI-0066 (origin Batch: B002)`.
+- **Work Package ID:** Feature ID plus WP number, e.g. `DAI-0066-WP01`.
+- **PR ID:** a human-readable work-package PR sequence, e.g. `B002-S015-P001`; GitHub's numeric PR number is a separate platform identifier.
+
+Do not swap IDs, infer a different origin Batch, or silently renumber a Slot.
