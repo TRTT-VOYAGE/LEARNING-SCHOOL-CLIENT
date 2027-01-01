@@ -208,5 +208,75 @@
     "correct": "who",
     "trap_reason": "“Who” is the subject relative pronoun for a person.",
     "trick": "Person as subject → who; thing → which."
+  },
+  {
+    "id": "english_16",
+    "category": "subject_verb_agreement",
+    "question": "Choose the correct verb: Neither the teacher nor the students ___ ready.",
+    "options": [
+      "is",
+      "are",
+      "was",
+      "be"
+    ],
+    "correct": "are",
+    "trap_reason": "With 'neither...nor', the verb commonly agrees with the nearer subject; 'students' is plural.",
+    "trick": "Neither A nor B → agree with the nearer subject: students are."
+  },
+  {
+    "id": "english_17",
+    "category": "past_perfect",
+    "question": "Choose the correct form: By the time we arrived, the film ___.",
+    "options": [
+      "starts",
+      "has started",
+      "had started",
+      "was start"
+    ],
+    "correct": "had started",
+    "trap_reason": "The film started before another past event, so the past perfect is appropriate.",
+    "trick": "Earlier past event → had + past participle."
+  },
+  {
+    "id": "english_18",
+    "category": "vocabulary",
+    "question": "Choose the closest meaning of 'benevolent'.",
+    "options": [
+      "Cruel",
+      "Kind and generous",
+      "Careless",
+      "Uncertain"
+    ],
+    "correct": "Kind and generous",
+    "trap_reason": "'Benevolent' describes someone who is well-meaning and kindly.",
+    "trick": "benevolent ≈ kind-hearted / generous."
+  },
+  {
+    "id": "english_19",
+    "category": "third_conditional",
+    "question": "Choose the correct completion: If she had studied harder, she ___ the exam.",
+    "options": [
+      "will pass",
+      "would pass",
+      "would have passed",
+      "had passed"
+    ],
+    "correct": "would have passed",
+    "trap_reason": "The third conditional describes an unreal past condition and its imagined past result.",
+    "trick": "If + had + V3 → would have + V3."
+  },
+  {
+    "id": "english_20",
+    "category": "gerund_after_preposition",
+    "question": "Choose the correct form: I look forward to ___ from you.",
+    "options": [
+      "hear",
+      "hearing",
+      "heard",
+      "have heard"
+    ],
+    "correct": "hearing",
+    "trap_reason": "In 'look forward to', 'to' is a preposition and is followed by a noun or gerund.",
+    "trick": "look forward to + -ing form."
   }
 ]
