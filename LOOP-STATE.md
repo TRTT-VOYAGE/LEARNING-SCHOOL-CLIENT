@@ -1936,3 +1936,22 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepares and validates; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-READER-GUIDE — CHAIN PR-7 — 2027-01-01
+
+- **System:** reusable documentation reader guide.
+- **Identity:** `IQRA-001-P009`, `IQRA-001-WP09`; no DAI Batch/Feature/Slot ID.
+- **Sequence:** CHAIN PR-7; GitHub PR [#197](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/197).
+- **Parent:** PR #196 exact head `2293e25ca972d84daa6f88e82c4f5063f6d58355`.
+- **Branch/base:** `iqra-001-wp09-reader-guide-pr7` → `iqra-001-wp08-bondu-timeline-pr6`.
+- **Five meaningful commits:** shared include; reader routes for public/CHAIN pages; reader routes for governance/IQRA pages; homepage and PR-8/PR-9 idea queue; CHAIN/LOOP checkpoint.
+- **Coverage:** ten major docs pages and homepage. Each guide states what the page is, who it is for and what to read next.
+- **Next:** PR-8 Surah 031–040; PR-9 Surah 041–050. Personal reflection fields remain blank for the learner.
+- **Checks:** NOT VERIFIED until read-back on final exact PR #197 head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

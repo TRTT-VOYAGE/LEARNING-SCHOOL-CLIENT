@@ -136,3 +136,22 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 
 
 {% include reader-guide.html what="CHAIN sequence-এর append-only PR ও evidence register।" audience="Owner, reviewer এবং sequence auditor।" next_label="TRTT-BONDU-TIMELINE" next_url="/TRTT-BONDU-TIMELINE.html" %}
+
+
+---
+
+## 9. Owner sequence ruling — TRTT-BONDU-READER-GUIDE / CHAIN PR-7
+
+- **System:** shared reader guide for major TRTT-BONDU documentation pages.
+- **IQRA PR identity:** `IQRA-001-P009`; work package `IQRA-001-WP09`.
+- **CHAIN sequence:** PR-7.
+- **Parent:** PR #196 exact predecessor head `2293e25ca972d84daa6f88e82c4f5063f6d58355`.
+- **Child branch:** `iqra-001-wp09-reader-guide-pr7`; PR [#197](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/197) targets PR-6 branch.
+- **Checkpoint predecessor:** `d86609996f8a60c6645e16f50fc8acac2714fcfe`; final head is live PR #197 metadata after this commit.
+- **Commits:** four feature commits (shared include; five reader routes; five more reader routes; homepage and approved next-learning queue) plus this fifth evidence checkpoint.
+- **Reader Guide:** reusable include `docs/_includes/reader-guide.html` presents page purpose, intended reader and next reading link on ten major pages plus homepage.
+- **Next approved learning sequence:** PR-8 Surah 031–040 and PR-9 Surah 041–050, both with concise learning/application lines and blank personal-language reflection.
+- **Status:** PR #197 OPEN / UNMERGED; exact-head CI must be checked after this checkpoint commit. No deployment/publication/runtime activation is claimed.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
