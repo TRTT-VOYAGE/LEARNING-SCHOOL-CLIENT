@@ -115,3 +115,6 @@ These are planning capacities, not completed-work counts or PR quotas. The 15-wo
 - Mermaid source: this Markdown file.
 - Rendered vector visual: [`assets/diamond-ai-system-map.svg`](../assets/diamond-ai-system-map.svg).
 - Changes to this map are reviewed and preserved through Git commits and pull requests.
+
+
+{% include reader-guide.html what="DIAMOND AI platform layer, authority ও evidence flow-এর মানচিত্র।" audience="platform architecture বোঝার জন্য নতুন ও অভিজ্ঞ পাঠক।" next_label="Local Bridge / Spider Web / LOOP Contract" next_url="/DIAMOND-AI-LOCAL-BRIDGE-SPIDER-LOOP-GPU-CONTRACT.html" %}

@@ -34,10 +34,13 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 
 <a href="{{ '/TRTT-BONDU-DAKPIYON.html' | relative_url }}"><img src="{{ '/assets/trtt-bondu-dakpiyon-ashes-king.png' | relative_url }}" alt="ডাকপিয়ন সিস্টেম, তিনজনের কারখানা" width="180"></a>
 
+- [TRTT-BONDU-TIMELINE — CHAIN সময়রেখা]({{ '/TRTT-BONDU-TIMELINE.html' | relative_url }})
+
 ### IQRA — পড়া, শেখা, তারপর build
 
 - [IQRA-001 Learning Charter]({{ '/iqra/IQRA-CHARTER.html' | relative_url }})
-- [IQRA-001 Learning Log — 10/114 PROPOSED]({{ '/iqra/IQRA-LOG.html' | relative_url }})
+- [IQRA-001 Learning Log — Surah 001–050 (PROPOSED)]({{ '/iqra/IQRA-LOG.html' | relative_url }})
+- [IQRA-001 Reading Plan]({{ '/iqra/IQRA-READING-PLAN.html' | relative_url }})
 
 ### Platform documentation
 
@@ -51,3 +54,6 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 **Website navigation rule:** এই homepage-এ এটিই একমাত্র external GitHub link। বাকি সব navigation link website-এর internal documentation page-এ সীমাবদ্ধ।
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="TRTT-BONDU website-এর নথি-নেভিগেশন ও পড়ার প্রবেশদ্বার।" audience="সব নতুন ও ফিরে আসা website পাঠক।" next_label="TRTT-BONDU-PUBLIC" next_url="/TRTT-BONDU-PUBLIC.html" %}

@@ -1,0 +1,8 @@
+<!-- Shared navigation aid: include once at the end of a major documentation page. -->
+<aside class="reader-guide" aria-label="পাঠ-নির্দেশনা">
+  <hr>
+  <h2>পাঠ-নির্দেশনা</h2>
+  <p><strong>এই পৃষ্ঠা কী:</strong> {{ include.what }}</p>
+  <p><strong>কার জন্য:</strong> {{ include.audience }}</p>
+  <p><strong>এরপর পড়ুন:</strong> <a href="{{ include.next_url | relative_url }}">{{ include.next_label }}</a></p>
+</aside>

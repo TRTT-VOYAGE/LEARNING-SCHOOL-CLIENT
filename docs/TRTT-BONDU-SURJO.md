@@ -62,3 +62,6 @@ TRTT-BONDU-SURJO হলো IQRA-র ১১৪ সূরার কাঠামো
 Documentation, metadata JSON, generator ও tests ছাড়া অন্য কোনো product/runtime, database, authentication, deployment, Pages settings, release, external account, secret বা অন্য repository পরিবর্তন হবে না। IQRA-র independent namespace বজায় থাকবে; DAI Slot/Batch identity বরাদ্দ বা পরিবর্তন হবে না।
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="IQRA Surah catalogue ও blank learning-log generator-এর পরিচয়।" audience="IQRA contributor এবং catalogue structure যাচাইকারীদের জন্য।" next_label="IQRA Learning Charter" next_url="/iqra/IQRA-CHARTER.html" %}

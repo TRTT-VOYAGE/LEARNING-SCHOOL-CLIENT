@@ -77,3 +77,6 @@ DAKPIYON is the operating rule for the CHAIN sequence, Spider Web lineage, hand-
 This is a persistent operating instruction for this CHAIN governance protocol. It does not authorize new Batch/Feature allocation, production actions, secrets changes, external account changes or any action prohibited by repository law.
 
 **Compounding principle:** each verified, meaningful delivery leaves reusable evidence, tests and process improvements so the next cycle can build on proven work. Compounding means accumulated capability and traceability—not inflated metrics or empty commits.
+
+
+{% include reader-guide.html what="Human-in-the-Loop DAKPIYON relay protocol এবং তিন ভূমিকার সীমা।" audience="যারা Owner, Meta AI ও ChatGPT-এর দায়িত্ব বুঝতে চান।" next_label="TRTT-BONDU-CHAIN ledger" next_url="/CHAIN-LEDGER.html" %}
