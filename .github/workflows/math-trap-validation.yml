@@ -4,7 +4,9 @@ on:
   pull_request:
     paths:
       - "data/math-trap-questions.json"
+      - "data/math-trap.json"
       - "tests/test_math_trap_data.py"
+      - "tests/test_math_batch_03.py"
       - ".github/workflows/math-trap-validation.yml"
 
 permissions:
@@ -19,5 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Validate Math Trap JSON
+      - name: Validate original Math Trap sample
         run: python -m unittest discover -s tests -p 'test_math_trap_data.py' -v
+      - name: Validate full Math Trap bank and Batch 3
+        run: python -m unittest discover -s tests -p 'test_math_batch_03.py' -v
