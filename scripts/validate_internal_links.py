@@ -38,7 +38,8 @@ def extract_links(text: str) -> list[str]:
     """Collect Markdown, HTML and statically-resolvable Liquid links."""
     text = INLINE.sub("", FENCE.sub("", text))
     values = [match.group(2) for match in LIQUID.finditer(text)]
-    values.extend(match.group(1).strip("<>") for match in MD_LINK.finditer(text))
+    markdown_links = [match.group(1).strip("<>") for match in MD_LINK.finditer(text)]
+    values.extend(link for link in markdown_links if not link.startswith(("{{", "{%")))
     parser = Links()
     try:
         parser.feed(text)
