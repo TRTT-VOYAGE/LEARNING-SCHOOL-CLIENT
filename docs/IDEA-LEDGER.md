@@ -117,3 +117,16 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 
 - **PR-26 correction:** Mistake Vault now visibly retains the success/retry feedback banner after state re-render; wrong retries show `trap_reason` while the 24-hour lock is reset. Browser-local behavior only.
+
+
+---
+
+## Owner-directed TRTT-BONDU-QUIZ batch 2 — PR-27 — 2027-01-01
+
+- **Idea origin:** Gemini (Owner-reported origin).
+- **Meta AI check:** Owner-reported; no claim of independent verification.
+- **Approved work:** extend the existing Math Trap dataset with Owner-supplied `math_11`–`math_20` and the IQRA Al-Baqarah dataset with Owner-supplied `iqra_02_06`–`iqra_02_10`.
+- **Source-of-truth boundary:** the Human Owner's supplied JSON is authoritative; AI must not invent or rewrite question content.
+- **Delivery:** PR-27 / #219, B028 / DAI-1351 / DAI-1351-WP02, stacked on PR-26 / #218.
+- **Intended totals:** Math 20; IQRA 10. New question IDs remain available to Quiz, Mistake Vault and Trap Challenge via the shared JSON loader.
+- **Status:** IN REVIEW; exact-head checks to be recorded after the final ledger checkpoint.
