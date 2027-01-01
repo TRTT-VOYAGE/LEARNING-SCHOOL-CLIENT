@@ -1,7 +1,7 @@
 # IDEA-LEDGER
 
-**Purpose:** hold optional ideas separately from authorized work. A PROPOSED idea is not a task, commitment, PR or permission to implement.
+**Purpose:** hold optional ideas separately from authorized work. An APPROVED-QUEUED idea is authorized for its named future sequence, not yet implemented or verified.
 
 ## First idea
 
-- **Idea — PROPOSED:** Build a read-only CHAIN timeline that visualizes each PR's parent, exact head SHA, child link and verified check state directly from the append-only CHAIN-LEDGER.
+- **Idea — APPROVED-QUEUED (CHAIN PR-6):** Build a read-only CHAIN timeline that visualizes each PR's parent, exact head SHA, child link and verified check state directly from the append-only CHAIN-LEDGER. Owner approval received 2027-01-01; queued for PR-6, not implemented in this PR.
