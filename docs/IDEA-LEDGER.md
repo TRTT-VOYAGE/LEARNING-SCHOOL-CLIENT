@@ -39,3 +39,6 @@
 - **APPROVED-QUEUED — PR-20:** reconcile the append-only CHAIN-LEDGER into a full PR-1–PR-20 register using live GitHub evidence and truthful commit/check states.
 
 These are Owner-authorized sequence tasks, not claims of implementation or completion. Quran learning prompts remain reading aids, not tafsir or fatwa.
+
+
+- **PR-12 validation evidence:** added a dedicated IQRA Learning Validation workflow so stacked pull requests execute the learning tests rather than relying only on the main-targeted site build. Included in PR #202; exact-head result pending.

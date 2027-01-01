@@ -284,3 +284,11 @@ This append-only correction supersedes the earlier PR-11 paragraph's provisional
 - **Next approved sequence:** IQRA Surah 061–070 — CHAIN PR-13.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-12 commit-accounting addendum — 2027-01-01
+
+- **Correction:** the PR-12 initial checkpoint paragraph described five commits before the IQRA CI workflow was added. The final planned implementation now has seven substantive commits: two note batches, reading-source plan, coverage-test update, dedicated IQRA validation workflow, and this ledger checkpoint (six functional changes plus one evidence commit).
+- **New workflow:** .github/workflows/iqra-validation.yml runs test_iqra.py and the existing IQRA generator --check on every pull request and main push.
+- **No empty commits:** every commit changes source, tests, workflow or evidence files.
+- **Exact-head checks:** pending read-back on the final PR #202 head.

@@ -2077,3 +2077,10 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepares and validates; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-12 validation workflow and commit accounting correction — 2027-01-01
+
+- Added .github/workflows/iqra-validation.yml to run test_iqra.py and scripts/generate_iqra_log_entries.py --check on every PR and main push.
+- Final implementation is six functional commits plus one non-empty CHAIN/IDEA/LOOP checkpoint commit (7 commits total); no empty commits.
+- Exact-head GitHub Actions remain pending; do not claim PASS until the final SHA is read back.
