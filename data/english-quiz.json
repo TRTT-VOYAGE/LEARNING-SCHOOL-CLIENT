@@ -68,5 +68,75 @@
     "correct": "in",
     "trap_reason": "The standard collocation is “interested in”.",
     "trick": "interested in + noun / gerund."
+  },
+  {
+    "id": "english_06",
+    "category": "plural_nouns",
+    "question": "What is the correct plural form of “child”?",
+    "options": [
+      "childs",
+      "childes",
+      "children",
+      "childrens"
+    ],
+    "correct": "children",
+    "trap_reason": "“Child” has an irregular plural form.",
+    "trick": "child → children (not childs)."
+  },
+  {
+    "id": "english_07",
+    "category": "passive_voice",
+    "question": "Choose the correct passive form: “They built the bridge in 1990.”",
+    "options": [
+      "The bridge is built in 1990.",
+      "The bridge was built in 1990.",
+      "The bridge has build in 1990.",
+      "The bridge built in 1990."
+    ],
+    "correct": "The bridge was built in 1990.",
+    "trap_reason": "The active sentence is past simple, so the passive uses was/were + past participle.",
+    "trick": "Past simple passive = was/were + V3."
+  },
+  {
+    "id": "english_08",
+    "category": "antonyms",
+    "question": "Choose the antonym of “expand”.",
+    "options": [
+      "extend",
+      "increase",
+      "contract",
+      "enlarge"
+    ],
+    "correct": "contract",
+    "trap_reason": "“Contract” means to become smaller, the opposite of “expand”.",
+    "trick": "expand ↔ contract."
+  },
+  {
+    "id": "english_09",
+    "category": "conditionals",
+    "question": "Choose the correct word: If I ___ rich, I would travel around the world.",
+    "options": [
+      "am",
+      "was",
+      "were",
+      "be"
+    ],
+    "correct": "were",
+    "trap_reason": "In this hypothetical second conditional, “were” is the standard subjunctive form.",
+    "trick": "Hypothetical condition: If I were…, I would…"
+  },
+  {
+    "id": "english_10",
+    "category": "subject_verb_agreement",
+    "question": "Choose the grammatically correct sentence.",
+    "options": [
+      "Neither of the answers are correct.",
+      "Neither of the answers is correct.",
+      "Neither answers is correct.",
+      "Neither of answers are correct."
+    ],
+    "correct": "Neither of the answers is correct.",
+    "trap_reason": "“Neither” is treated as singular in this construction, so it takes “is”.",
+    "trick": "Neither + singular verb: Neither answer is…"
   }
 ]
