@@ -239,7 +239,7 @@ Start here to discover the published TRTT project websites from one place. These
 
 | Project | Open site | Directory description |
 |---|---|---|
-| DIAMOND AI Platform | **Owner will insert the verified TRTT-BONDU-PAGES URL after Pages activation** | Repository README is the project landing page; `docs/index.md` is the proposed Pages homepage |
+| DIAMOND AI Platform | [Open TRTT-BONDU website](https://trtt-voyage.github.io/TRTT-DIAMOND-AI-PLATFORM/) | Owner-confirmed live; GitHub Pages source `main /docs`; deployment workflow #193 succeeded; independent URL/content read-back by AI remains NOT VERIFIED |
 | LOOP BOSS CORE | [Open LOOP BOSS CORE](https://trtt-voyage.github.io/TRTT-LOOP-BOSS-CORE/) | Core project portal |
 | TheRules | [Open TheRules](https://trtt-voyage.github.io/TheRules/) | Rules and standards portal |
 | ABU TAHER | [Open ABU TAHER](https://trtt-voyage.github.io/ABU-TAHER/) | Owner / project hub |
