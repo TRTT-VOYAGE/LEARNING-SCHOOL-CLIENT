@@ -28,7 +28,7 @@ If a required specification or acceptance criterion is missing, ambiguous or con
 - Abu Taher is the Human Owner and final decision-maker. The AI is an assistant, not an Owner, maintainer by assumption, or substitute approver.
 - This is the independent `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` repository. It is not a runtime component or subordinate module of LOOP BOSS CORE.
 - Work only in this repository under its own current law, specifications, permissions and evidence. No other repository or external system is in scope.
-- Follow the standing delegated authority recorded in `OWNER-LAW.md` for eligible non-Mother Child/Grandchild PR merges; do not extend that authority to Mother PRs or other actions.
+- **Current Owner instruction (2027-01-01): the Human Owner alone merges every PR.** This newer explicit instruction supersedes earlier delegated-merge wording in `OWNER-LAW.md`, `LOOP-STATE.md` and historical ledger entries for current operations. AI may prepare, validate and open PRs; AI MUST NOT merge or enable auto-merge.
 - Never claim an action succeeded without live GitHub evidence.
 
 ### Canonical work identity on every PR
@@ -39,7 +39,7 @@ If a required specification or acceptance criterion is missing, ambiguous or con
 
 ## 3. Child and Grandchild PR merge gate
 
-An eligible non-Mother Child or Grandchild PR **may be merged by the AI without waiting for a separate per-PR Owner instruction** only when every applicable gate below is satisfied.
+**AI never merges.** The Human Owner personally reviews and merges every PR. AI validates and reports evidence only; passing CI or prior delegation never authorizes AI merge. The Owner's current explicit instruction controls.
 
 Before merging, verify all of the following against the exact current head:
 1. The exact current head SHA is recorded and matches the SHA tested.
@@ -148,4 +148,15 @@ separate scope and authorization.
 
 ---
 
-**Binding operating principle:** BISMILLAH FIRST. TRUTH ALWAYS. Human Owner leads. AI assists under the repository's standing delegated authority. Exact-head GitHub evidence proves.
+## 10. TRTT-BONDU-OPOS Entry Gate
+
+Before any repository action, an AI MUST STOP and read `AGENTS.md` (this file), `LOOP-STATE.md`, `docs/TRTT-COMPOUND-LOOP.md`, and the B002 S001–S018 law/evidence set. Confirm current branch, main SHA, open PR dependencies and Mother #53 before changing anything. If a required source is missing, contradictory or not understood, STOP and ask the Human Owner.
+
+- **Owner alone merges:** AI may create branches, commits and PRs only within explicit scope; it never merges any PR or enables auto-merge.
+- **Mother #53:** permanently OPEN / DRAFT / UNMERGED and unchanged; never alter its branch or metadata.
+- **Truth:** write NOT VERIFIED when direct evidence is absent; never upgrade unknown, stale, pending or inaccessible evidence to PASS.
+- **Mega Batch:** group only real, bounded, independently reviewable work; do not fabricate capacity, work or progress.
+- **OPOS — One PR, One System:** each PR births or changes one coherent system only. No unrelated features, systems or opportunistic extras in the same PR.
+- **STOP rule:** ambiguity, conflict, missing authority, scope collision or uncertain evidence means stop and ask the Owner.
+
+**Binding operating principle:** BISMILLAH FIRST. TRUTH ALWAYS. Human Owner leads and alone merges. AI assists. Exact-head GitHub evidence proves.
