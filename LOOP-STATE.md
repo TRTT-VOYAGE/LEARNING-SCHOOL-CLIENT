@@ -1415,3 +1415,32 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - This checkpoint is a proposal/evidence record only. No deployment, release, runtime activation or claim of personal recitation/comprehension is made.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 14. IQRA-0003-WP03 merge evidence and WP04 progress checkpoint — 2027-01-01
+
+**Purpose:** Reconcile the Human Owner's merge of WP03 / PR #172 and record the next bounded study segment. This entry is append-only; earlier sections and proposal-time history remain unchanged.
+
+### Verified prior merge — IQRA-0003-WP03
+
+- **Work Package:** `IQRA-0003-WP03` · **PR ID:** `IQRA-0003-P003` · [PR #172](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/172).
+- **Title:** `IQRA-0003-P003: Study Surah Al-Baqarah, verses 40–61`.
+- **Branch / target:** `iqra-0003-al-baqarah-part-3` → `main`; parent Mother #53.
+- **Commit count / diff:** 10 commits; 5 files; +451/-12.
+- **Exact tested PR head:** `be58678a66352de32328855d038254b42fa3e547`.
+- **Exact-head checks:** **3/3 PASS** — Validate and build static site; B001-S012 loop-check; B001-S012 loop-check.
+- **Merged by:** Human Owner. **Merged at:** `2027-01-01T04:31:29Z`.
+- **Merge commit / main read-back:** `dbb1bf399d5967675bed91afc896667e32a161b5`; live `main` ref read-back matched this SHA.
+
+### Current review proposal — IQRA-0003-WP04
+
+- **Work Package:** `IQRA-0003-WP04` · **PR ID:** `IQRA-0003-P004`.
+- **Scope:** Al-Baqarah verses 62–82; fourth bounded segment after WP01 (1–20), WP02 (21–39) and WP03 (40–61).
+- **Branch / target:** `iqra-0003-al-baqarah-part-4` → `main`; permanent parent Mother #53.
+- **Commit plan:** 11 commits — one segment declaration, nine verse-group commits, one tracker/test/README/evidence commit.
+- **Progress:** Al-Baqarah documented in-progress range becomes **1–82**. It remains incomplete. Completed-Surah tracker remains **1/114 · 0.88%**; in-progress ranges do not increase completion.
+- **Source:** Quran.com Uthmani Arabic pages for Al-Baqarah 62–68, 69 onward and 79–82; Bengali text is a separately authored study rendering. Learning notes are not Tafsir or religious rulings.
+- **Parent / target:** Mother PR #53 / `main`. Mother #53 remains **OPEN / DRAFT / UNMERGED**; its head and content are not changed.
+- No deployment, release, publication, runtime activation or claim of personal recitation/comprehension is made.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

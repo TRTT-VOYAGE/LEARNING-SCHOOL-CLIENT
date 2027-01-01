@@ -126,7 +126,7 @@ Read the full document: [DIAMOND KING Permanent Compounding Execution Constituti
 | S009 / DAI-0060 | Al-Amanah — repository trust and integrity checks | [#168](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/168) · `9a440877aeaf0e4f240250d901d8787494f80270` |
 
 **Latest merged DAI Slot Child PR:** #168. **Merge commit:** `9a440877aeaf0e4f240250d901d8787494f80270`.  
-**Latest merged independent IQRA Feature PR:** [IQRA #171](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/171), merged at `fb31b7639bb607b6378c640b9a0394f424c2d8df`.
+**Latest merged independent IQRA Feature PR:** [IQRA #172](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/172), merged at `dbb1bf399d5967675bed91afc896667e32a161b5`.
 
 This milestone records verified repository work only. It does not claim production deployment, runtime activation, complete secret absence, enforced branch protection, marketing reach or customer conversion.
 
@@ -154,13 +154,16 @@ This milestone records verified repository work only. It does not claim producti
 
 ### IQRA-0003 — সূরা আল-বাকারা, অধ্যয়ন-অগ্রগতি
 
-**Feature ID:** `IQRA-0003` · **Work Package:** `IQRA-0003-WP01` · independent IQRA namespace, outside DAI Slots.
+**Feature ID:** `IQRA-0003` · **Current Work Package:** `IQRA-0003-WP04` · **PR ID:** `IQRA-0003-P004` · independent IQRA namespace, outside DAI Slots.
 
 - Surah 2, Al-Baqarah: Madani, 286 verses.
-- The study record now contains three bounded segments: WP01 verses **1–20** (PR #170), WP02 verses **21–39** (PR #171), and WP03 verses **40–61** in [surahs/002-al-baqarah.md](surahs/002-al-baqarah.md).
-- Study status: **in progress**. This segment does not mark Al-Baqarah complete.
-- The combined documented in-progress range is **1–61**. Al-Baqarah is not complete. Completed Surah progress remains **1 / 114 · 113 remaining · 0.88%**; in-progress study ranges are tracked separately and do not increase the completion count.
-- Arabic text and Surah metadata are checked against [Quran.com — Al-Baqarah 1–20](https://quran.com/al-baqarah/1-20) and [Surah information](https://quran.com/al-baqarah/info). The second segment, verses 21–39, is checked against [Quran.com — Al-Baqarah 21–30](https://quran.com/al-baqarah?startingVerse=21), [31–37](https://quran.com/al-baqarah/31-37), and [38–39](https://quran.com/al-baqarah?startingVerse=31). The third segment, verses 40–61, is checked against [Quran.com — Al-Baqarah 40–42](https://quran.com/bn/al-baqarah/40-42), [43–61](https://quran.com/bn/al-baqarah/43-61), [51–54](https://quran.com/bn/al-baqarah/51-54), and [58–61](https://quran.com/bn/al-baqarah/58-61).
+- Four bounded study segments: WP01 verses **1–20** (PR #170), WP02 verses **21–39** (PR #171), WP03 verses **40–61** (PR #172), and WP04 verses **62–82** (this review proposal).
+- WP03 / PR [#172](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/172) was merged by the Human Owner on 2027-01-01. Exact PR head: `be58678a66352de32328855d038254b42fa3e547`; merge commit / main read-back: `dbb1bf399d5967675bed91afc896667e32a161b5`; exact-head checks: **3/3 PASS**.
+- WP04 adds verses 62–82 with Arabic text, separate Bengali study renderings and learning notes. Arabic is checked against [Quran.com 62–68](https://quran.com/bn/al-baqarah/62-68), [Al-Baqarah starting at 69](https://quran.com/al-baqarah?startingVerse=69), and [79–82](https://quran.com/al-baqarah/79-82).
+- Study status: **in progress**. Combined documented range becomes **1–82**. Al-Baqarah is not complete.
+- Completed Surah progress remains **1 / 114 · 113 remaining · 0.88%**; in-progress ranges do not increase the completion count.
+- Bengali meanings are separately authored study renderings; learning notes are not Tafsir or religious rulings. This code does not prove personal recitation, comprehension or practice.
+- This WP04 branch is a review proposal until exact-head checks are verified. No deployment, release, publication or production activation is included.
 
 ### Al-Amanah — repository trust and integrity
 
