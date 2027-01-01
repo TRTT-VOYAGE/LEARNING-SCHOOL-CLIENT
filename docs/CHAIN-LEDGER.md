@@ -582,3 +582,10 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **PR #215:** final head `ce00d4fcffe33743ac309202c5b2defea802b6c4`; **6 commits**, 6 changed files; OPEN / UNMERGED.
 - **Exact-head checks:** CHAIN Ledger Validation, B001-S012 loop-check, IQRA Learning Validation, Site-wide Internal Link Validation and TRTT-BONDU FAQ Validation all completed SUCCESS on this SHA (five workflows).
 - **Identity:** B021 / DAI-1001 / DAI-1001-WP01; guided category scorecard and next-step loop.
+
+
+## CHAIN PR-24 exact-head verification — 2027-01-01
+
+- **PR #216:** final head `4172886bb74862eb7a0f3e1705d909566199040b`; **9 commits**, 9 changed files; OPEN / UNMERGED.
+- **Exact-head checks:** Site-wide Internal Link Validation, IQRA Learning Validation, B001-S012 loop-check, CHAIN Ledger Validation and TRTT-BONDU FAQ Validation all completed SUCCESS on this SHA (five workflows).
+- **Identity:** B016 / DAI-0752 / DAI-0752-WP01; validated JSON loader and Trick library.
