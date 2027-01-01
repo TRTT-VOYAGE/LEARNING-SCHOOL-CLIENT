@@ -1,0 +1,40 @@
+name: Kun-Mizan Gist Auto Ledger
+
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: kun-mizan-gist-ledger-${{ github.event.pull_request.number }}
+  cancel-in-progress: false
+
+jobs:
+  update-gist-ledger:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Checkout merged repository revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update Kun-Mizan Gist ledger
+        env:
+          GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GIST_ID: f837753ba2183b805ca469c761abdd68
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+          EXPECTED_REPOSITORY: TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM
+        run: python scripts/update_gist_ledger.py
