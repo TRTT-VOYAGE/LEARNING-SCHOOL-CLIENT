@@ -195,3 +195,21 @@
 - 090 Al-Balad — https://quran.com/al-balad
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 15. Surah 091–100 — IQRA PR-16
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 091 Ash-Shams — https://quran.com/ash-shams
+- 092 Al-Layl — https://quran.com/al-layl
+- 093 Ad-Duha — https://quran.com/ad-duha
+- 094 Ash-Sharh — https://quran.com/ash-sharh
+- 095 At-Tin — https://quran.com/at-tin
+- 096 Al-Alaq — https://quran.com/al-alaq
+- 097 Al-Qadr — https://quran.com/al-qadr
+- 098 Al-Bayyinah — https://quran.com/al-bayyinah
+- 099 Az-Zalzalah — https://quran.com/az-zalzalah
+- 100 Al-Adiyat — https://quran.com/al-adiyat
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
