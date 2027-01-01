@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে পিতা-মাতা, আত্মীয়, এতিম ও অভাবীদের প্রতি সদ্ব্যবহারের কথা আছে।",
     "trap_reason": "২:৮৩ = পরিবার + আত্মীয় + এতিম + অভাবী; সদ্ব্যবহার।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/83",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_112",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে রক্তপাত এবং নিজেদের লোকদের ঘর থেকে বের না করার অঙ্গীকার এসেছে।",
     "trap_reason": "২:৮৪ = রক্তপাত নয় + উচ্ছেদ নয়।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/84",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_113",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে দুনিয়ার লাঞ্ছনা ও আখিরাতের শাস্তির কথা এসেছে।",
     "trap_reason": "২:৮৫ = দুনিয়ার লাঞ্ছনা + আখিরাতের শাস্তি।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/85",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_114",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে শাস্তি হালকা না করা ও সাহায্য না পাওয়ার কথা বলা হয়েছে।",
     "trap_reason": "২:৮৬ = শাস্তি কমবে না, সাহায্যও নেই।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/86",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_115",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে মারইয়ামের পুত্র ঈসা (আ.)-কে সুস্পষ্ট নিদর্শন দেওয়ার কথা এসেছে।",
     "trap_reason": "২:৮৭ = মারইয়ামের পুত্র ঈসা (আ.) + সুস্পষ্ট নিদর্শন।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/87",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
