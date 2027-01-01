@@ -30,7 +30,7 @@
 
 - **IN REVIEW — PR-12:** IQRA Surah 051–060 concise learning and application entries; implementation is on stacked branch iqra-001-wp14-iqra-surah-051-060-pr12; exact-head checks pending.
 - **IN REVIEW — PR-13:** IQRA Surah 061–070 concise learning and application entries; implementation is on stacked branch iqra-001-wp15-iqra-surah-061-070-pr13; exact-head checks pending.
-- **APPROVED-QUEUED — PR-14:** IQRA Surah 071–080 concise learning and application entries; personal-language reflections remain blank.
+- **IN REVIEW — PR-14:** IQRA Surah 071–080 concise learning and application entries; implementation is on stacked branch iqra-001-wp16-iqra-surah-071-080-pr14; exact-head checks pending.
 - **APPROVED-QUEUED — PR-15:** IQRA Surah 081–090 concise learning and application entries; personal-language reflections remain blank.
 - **APPROVED-QUEUED — PR-16:** IQRA Surah 091–100 concise learning and application entries; personal-language reflections remain blank.
 - **APPROVED-QUEUED — PR-17:** IQRA Surah 101–114 concise learning and application entries, including Surah 114; personal-language reflections remain blank.

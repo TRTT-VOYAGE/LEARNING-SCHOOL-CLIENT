@@ -325,3 +325,22 @@ This addendum supersedes the earlier provisional commit count and pending check 
 - **Next approved sequence:** IQRA Surah 071–080 — CHAIN PR-14.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 16. IQRA Surah 071–080 learning entries — CHAIN PR-14
+
+- **System:** concise Bengali learning and application prompts for Surah 071–080.
+- **Identity:** IQRA-001-P016; work package IQRA-001-WP16; independent IQRA namespace; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** pending creation; child branch iqra-001-wp16-iqra-surah-071-080-pr14.
+- **Parent:** PR #203 final head fd7edd827595d53efbc4b71210e474ec05aafe74; parent branch iqra-001-wp15-iqra-surah-061-070-pr13.
+- **Commits:** five substantive commits: entries 071–075; entries 076–080; reading-source plan; coverage-test update; this CHAIN/IDEA/LOOP checkpoint.
+- **Coverage:** Surah 071–080 each have one concise learning line and one application prompt; personal-language reflection remains blank.
+- **Sources:** chapter reading links in docs/iqra/IQRA-READING-PLAN.md point to Quran.com.
+- **Verification boundary:** reading aids only, not tafsir/fatwa and not proof of personal reading, understanding, recitation or practice.
+- **Tests:** test_iqra.py verifies curated learning/application fields for Surah 011–080 and blank personal-language fields; exact-head checks pending.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next approved sequence:** IQRA Surah 081–090 — CHAIN PR-15.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

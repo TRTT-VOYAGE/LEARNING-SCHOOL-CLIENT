@@ -159,3 +159,21 @@
 - 070 Al-Ma'arij — https://quran.com/al-maarij
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 13. Surah 071–080 — IQRA PR-14
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 071 Nuh — https://quran.com/nuh
+- 072 Al-Jinn — https://quran.com/al-jinn
+- 073 Al-Muzzammil — https://quran.com/al-muzzammil
+- 074 Al-Muddaththir — https://quran.com/al-muddaththir
+- 075 Al-Qiyamah — https://quran.com/al-qiyamah
+- 076 Al-Insan — https://quran.com/al-insan
+- 077 Al-Mursalat — https://quran.com/al-mursalat
+- 078 An-Naba — https://quran.com/an-naba
+- 079 An-Nazi'at — https://quran.com/an-naziat
+- 080 Abasa — https://quran.com/abasa
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
