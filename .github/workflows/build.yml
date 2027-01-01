@@ -2,7 +2,6 @@ name: Build and Validate Static Site
 
 on:
   pull_request:
-    branches: [main]
   push:
     branches: [main]
   workflow_dispatch:
@@ -46,6 +45,9 @@ jobs:
 
       - name: Run Al-Amanah three-light check
         run: python amanah_check.py
+
+      - name: Validate site-wide internal documentation links
+        run: python scripts/validate_internal_links.py
 
       - name: Validate and build
         run: python scripts/build_site.py
