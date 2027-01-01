@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_116",
+    "surah": "Al-Baqarah (2:88)",
+    "question": "আয়াত ২:৮৮-এ তারা নিজেদের হৃদয় সম্পর্কে কী বলেছিল?",
+    "options": [
+      "আমাদের হৃদয় আচ্ছাদিত",
+      "আমাদের হৃদয় দুর্বল",
+      "আমাদের হৃদয় অসুস্থ",
+      "আমাদের হৃদয় আনন্দিত"
+    ],
+    "correct": "আয়াতে তাদের হৃদয় আচ্ছাদিত—এমন দাবির উল্লেখ আছে।",
+    "trap_reason": "২:৮৮ = হৃদয় আচ্ছাদিত—তাদের দাবি।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/88",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_117",
+    "surah": "Al-Baqarah (2:89)",
+    "question": "আয়াত ২:৮৯-এ নতুন কিতাবটি আগের কোন বিষয়কে সত্যায়ন করেছিল?",
+    "options": [
+      "তাদের কাছে থাকা কিতাবকে",
+      "তাদের ব্যবসাকে",
+      "তাদের রাজত্বকে",
+      "তাদের ভাষাকে"
+    ],
+    "correct": "আয়াতে আল্লাহর পক্ষ থেকে আসা কিতাব পূর্ববর্তী কিতাবকে সত্যায়ন করার কথা বলা হয়েছে।",
+    "trap_reason": "২:৮৯ = নতুন কিতাব পূর্ববর্তী কিতাবকে সত্যায়ন করে।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/89",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_118",
+    "surah": "Al-Baqarah (2:90)",
+    "question": "আয়াত ২:৯০-এ তারা কী কারণে আল্লাহর নাযিল করা বিষয় অস্বীকার করেছিল?",
+    "options": [
+      "আল্লাহ তাঁর বান্দাদের যাকে ইচ্ছা অনুগ্রহ দেন—এ কারণে হিংসা করে",
+      "তারা আয়াত শুনতে পায়নি",
+      "তাদের কাছে কোনো কিতাব ছিল না",
+      "তারা ভ্রমণে ছিল"
+    ],
+    "correct": "আয়াতে আল্লাহর অনুগ্রহ যাকে ইচ্ছা দেন—এ নিয়ে বিদ্বেষের কথা আছে।",
+    "trap_reason": "২:৯০ = অনুগ্রহ নিয়ে হিংসা।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/90",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_119",
+    "surah": "Al-Baqarah (2:91)",
+    "question": "আয়াত ২:৯১-এ তারা কোন কিতাবে বিশ্বাসের দাবি করেছিল?",
+    "options": [
+      "তাদের ওপর যা নাযিল হয়েছিল শুধু তাতে",
+      "সব কিতাবে সমানভাবে",
+      "কোনো কিতাবেই নয়",
+      "শুধু মানুষের লেখা বইয়ে"
+    ],
+    "correct": "আয়াতে তাদের নিজেদের ওপর নাযিল হওয়া কিতাবে বিশ্বাসের দাবির উল্লেখ আছে।",
+    "trap_reason": "২:৯১ = শুধু নিজেদের ওপর নাযিল হওয়া কিতাবের দাবি।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/91",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_120",
+    "surah": "Al-Baqarah (2:92)",
+    "question": "আয়াত ২:৯২-এ মূসা (আ.) সুস্পষ্ট নিদর্শন নিয়ে আসার পর তারা কী করেছিল?",
+    "options": [
+      "তাঁর অনুপস্থিতিতে বাছুরকে উপাস্য করেছিল",
+      "নতুন কিতাব লিখেছিল",
+      "সমুদ্র পার হয়েছিল",
+      "শহর ছেড়ে চলে গিয়েছিল"
+    ],
+    "correct": "আয়াতে মূসা (আ.)-এর পর বাছুর গ্রহণ করার কথা এসেছে।",
+    "trap_reason": "২:৯২ = নিদর্শনের পরও বাছুর গ্রহণ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/92",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
