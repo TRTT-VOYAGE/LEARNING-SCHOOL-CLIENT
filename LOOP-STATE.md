@@ -1850,3 +1850,25 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** Human Owner reviews and merges personally. AI has not merged or enabled auto-merge.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-DAKPIYON — PROPOSED — 2027-01-01
+
+- **Protocol:** TRTT-BONDU-DAKPIYON — Human-in-the-Loop Multi-Agent Relay and CHAIN governance.
+- **Nature:** governance protocol only. It is not B003, not a new Batch, and not a Feature ID. No Batch or Feature allocation is created.
+- **IQRA PR ID:** `IQRA-001-P005` — next sequential IQRA PR identity.
+- **Work package:** `IQRA-001-WP05`.
+- **CHAIN sequence:** PR-3.
+- **Owner-requested checkpoint marker:** S024 — sequence marker only; not a DAI Slot ID.
+- **Parent:** PR #192 branch `iqra-001-wp04-bondu-chain-pr2`, exact parent head `eb664d24e13873799ef308be451374758e877f0c`.
+- **Child branch:** `iqra-001-wp05-bondu-dakpiyon-pr3`.
+- **ID conflict resolution:** the earlier proposed B003 / DAI-0101 assignment is rejected for DAKPIYON. DAKPIYON receives no DAI Batch ID, Feature ID or Slot ID. The next IQRA sequence is P005 only.
+- **B003 boundary:** B003 and DAI-0101 remain unchanged and untouched. No BATCH-REGISTRY entry, blueprint allocation or DAI Feature record is created or modified by this protocol PR.
+- **Spider Web:** preserve the exact PR #192 → DAKPIYON PR-3 parent/child relationship and continue the CHAIN from the preceding exact head.
+- **Factory rule:** persistent FACTORY MODE, meaningful commits only, no empty commits, no repeated questions about settled Owner decisions; see `docs/TRTT-BONDU-DAKPIYON.md`.
+- **Status:** **DAKPIYON PROPOSED** — implementation PR pending exact-head checks; no merge or activation is claimed.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
