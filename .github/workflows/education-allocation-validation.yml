@@ -1,0 +1,25 @@
+name: Education Batch Allocation Validation
+
+on:
+  pull_request:
+    paths:
+      - "BATCH-REGISTRY.md"
+      - "docs/DIAMOND-AI-5000-FEATURE-BLUEPRINT.md"
+      - "docs/work-packages/B0*/**"
+      - "tests/test_education_batch_allocation.py"
+      - ".github/workflows/education-allocation-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  allocation:
+    name: Validate batch lineage and feature IDs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run allocation integrity tests
+        run: python -m unittest -v tests.test_education_batch_allocation
