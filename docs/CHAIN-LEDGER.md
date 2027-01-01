@@ -113,3 +113,23 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 8. Owner sequence ruling — TRTT-BONDU-TIMELINE / CHAIN PR-6
+
+- **System:** TRTT-BONDU-TIMELINE — read-only documentation timeline sourced from this append-only ledger.
+- **IQRA PR identity:** `IQRA-001-P008`; work package `IQRA-001-WP08`.
+- **CHAIN sequence:** PR-6.
+- **Parent:** PR #195, exact predecessor head `88efdbe37138527f7b13b150a9b4c8cfc2da79e5`.
+- **Child branch:** `iqra-001-wp08-bondu-timeline-pr6`; PR [#196](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/196) targets the PR-5 branch.
+- **Checkpoint commit predecessor:** `75b62500a9003036e615cef2181e1a8b348dcaa8`; the final PR head is the live PR #196 metadata value after this ledger commit.
+- **Commits before checkpoint:** four meaningful commits: Entry Gate ruling, timeline page, homepage navigation, and PR-7 idea queue. This is commit 5, the sequence evidence checkpoint.
+- **Timeline:** `docs/TRTT-BONDU-TIMELINE.md` records PR-1 through PR-6, parent/predecessor heads, child route and historical/current check-state distinction. It is a static read-only view, not a live GitHub API integration.
+- **Entry Gate:** Owner ruling applied in `AGENTS.md §10`: S001–S009 are HISTORICAL GAP; S010–S018 are the current evidence set. No missing S001–S009 documents were created or searched for.
+- **Next approved idea:** Reader Guide for CHAIN PR-7 is APPROVED-QUEUED in `docs/IDEA-LEDGER.md`.
+- **Status:** PR #196 OPEN / UNMERGED; exact-head checks must be read from GitHub after this commit. No merge, publication or runtime activation is claimed.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

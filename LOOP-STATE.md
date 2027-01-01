@@ -1916,3 +1916,23 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepared the PR; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-TIMELINE — CHAIN PR-6 — 2027-01-01
+
+- **System:** read-only CHAIN timeline, sourced from append-only `docs/CHAIN-LEDGER.md`.
+- **Initiative / identity:** `IQRA-001-P008`, `IQRA-001-WP08`; no DAI Batch/Feature/Slot ID.
+- **Sequence:** CHAIN PR-6; GitHub PR [#196](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/196).
+- **Parent:** PR #195 exact head `88efdbe37138527f7b13b150a9b4c8cfc2da79e5`.
+- **Branch:** `iqra-001-wp08-bondu-timeline-pr6` → `iqra-001-wp07-bondu-public-pr5`.
+- **Five meaningful commits:** (1) AGENTS §10 Entry Gate ruling; (2) timeline page; (3) homepage link; (4) Reader Guide queued for PR-7; (5) CHAIN/LOOP checkpoint.
+- **Entry Gate:** S001–S009 = HISTORICAL GAP; S010–S018 = current evidence set. Owner's 2027-01-01 decision and reason are recorded in AGENTS.md §10. No S001–S009 files were created or searched for.
+- **Timeline truth boundary:** historical check success is labelled historical; current check state is PASS only after matching the exact live PR head SHA to completed GitHub runs. The page does not claim live API integration.
+- **Next:** Owner-approved Reader Guide — CHAIN PR-7, queued in IDEA-LEDGER.
+- **Checks:** NOT VERIFIED until read-back on the final exact PR #196 head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; protected and unchanged.
+- **Authority:** AI prepares and validates; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
