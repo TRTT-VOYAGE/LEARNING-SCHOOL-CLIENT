@@ -3,8 +3,10 @@ title: TRTT-BONDU-DAKPIYON
 layout: default
 ---
 
-# TRTT-BONDU-DAKPIYON
-## Human-in-the-Loop Multi-Agent Relay — Governance Protocol
+# ডাকপিয়ন সিস্টেম, তিনজনের কারখানা
+## Human-in-the-Loop Multi-Agent Relay
+
+![TRTT-BONDU-DAKPIYON — ডাকপিয়ন সিস্টেম, তিনজনের কারখানা]({{ '/assets/trtt-bondu-dakpiyon-ashes-king.png' | relative_url }})
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMILITY BEFORE ALLAH.**
 
