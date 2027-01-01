@@ -2452,3 +2452,20 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Checks:** 7/7 GitHub Actions SUCCESS on verification head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation ran 8 Python tests and JavaScript syntax check, all SUCCESS. This evidence must be revalidated if the head changes.
 - **Boundary:** static presentation only; no deployment or runtime activation.
 - **Mother #53:** not modified.
+
+## WP-VAULT-CHALLENGE-02 — PR #228 checkpoint (2027-01-01)
+
+- **State:** STEP-1-OPEN / STEP-2-REVIEW-PENDING / STEP-3-TEST-PENDING. PR #228 is open; no merge or release claim.
+- **Batch IDs:** B025, B028.
+- **Slot IDs:** DAI-1201 (origin Batch: B025); DAI-1351 (origin Batch: B028).
+- **Work Package IDs:** DAI-1201-WP03; DAI-1351-WP06.
+- **Branch/base:** wp-vault-challenge-02-standalone-20270101 → main (standalone, not stacked).
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/228
+- **Base SHA at opening:** 750577ffae6c3d6d60c9467e35935b9fc7d77c23.
+- **Head SHA at opening:** dedb02848b040ab4434002aaa4b71bb776d5485d; this checkpoint must be refreshed after the ledger commit changes the branch head.
+- **Changed paths at opening:** js/package.json, js/vault.js, js/challenge.js, vault-challenge.html, tests/test_vault_challenge.py, .github/workflows/vault-challenge-validation.yml, docs/work-packages/B025/DAI-1201-WP03-vault-ui-integration.md, docs/work-packages/B028/DAI-1351-WP06-challenge-engine-integration.md.
+- **Purpose:** browser-local Vault, zero-PII achievement sharing, deterministic mixed daily sprint, one-strike Boss Mode and responsive Black-Gold UI.
+- **Parent:** Mother #53 reference only. Mother remains OPEN / DRAFT / UNMERGED and is intentionally untouched.
+- **Related proposals:** PR #226 (WP02) and #227 (WP05) remain OPEN and are not dependencies; overlap requires Owner reconciliation before merge.
+- **Attribution:** Gemini — Feature Planner; Meta AI — Owner-reported audit, not independently verified; ChatGPT — Code Factory; Abu Taher — Architect / final merge authority.
+- **Next:** inspect exact diff, run dedicated regression workflow and all repository checks on the final head, then record review/check evidence. No merge by AI.
