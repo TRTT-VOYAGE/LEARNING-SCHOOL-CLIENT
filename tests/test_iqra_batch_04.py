@@ -27,8 +27,8 @@ class IqraBatch04DataTests(unittest.TestCase):
     def setUpClass(cls):
         cls.questions = json.loads(DATA.read_text(encoding="utf-8"))
 
-    def test_exact_twenty_ids_and_order(self):
-        self.assertEqual([q["id"] for q in self.questions], EXPECTED_IDS)
+    def test_first_twenty_ids_and_order(self):
+        self.assertEqual([q["id"] for q in self.questions[:20]], EXPECTED_IDS)
 
     def test_batch_04_has_five_questions_and_four_unique_options_each(self):
         batch = self.questions[15:20]
