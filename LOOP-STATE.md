@@ -1709,3 +1709,20 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Next:** Owner review/merge-এর পর পরবর্তী 10-সূরার bounded PR আলাদা অনুমোদন ও evidence-সহ প্রস্তুত হবে।
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+---
+
+## TRTT-BONDU-OPOS Entry Gate — PROPOSED (2027-01-01)
+
+- **System:** TRTT-BONDU-OPOS — One PR, One System.
+- **Batch / Slot / Work Package:** B002 · DAI-0070 (origin Batch: B002) · DAI-0070-WP01; next unused B002 feature slot after S018, subject to Owner review.
+- **PR:** B002-S019-P001 — five-commit Entry Gate proposal, targeting `main`.
+- **Entry Gate:** before acting, read `AGENTS.md`, this `LOOP-STATE.md`, `docs/TRTT-COMPOUND-LOOP.md`, and B002 S001–S018 laws/evidence. Stop and ask the Owner if anything is missing or unclear.
+- **Authority:** the Human Owner alone merges. This current explicit Owner instruction supersedes older delegated-merge text preserved in historical records and older policy documents. AI does not merge or enable auto-merge.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and permanently protected.
+- **Truth boundary:** Gist content/synchronization remain **NOT VERIFIED** until direct read-back; no inference from workflow or PR status.
+- **Mega Batch:** only real, bounded, independently reviewable work; no fabricated counts or duplicate PRs.
+- **OPOS:** exactly one coherent system per PR; unrelated systems/features are split into separate PRs.
+- **Branch protection:** Owner will configure GitHub settings separately. Proposed steps are recorded in the PR body; no repository settings were changed by this PR.
+- **Status:** PROPOSED only. Effective status requires Owner review/merge and fresh `main` read-back; PR creation or green checks alone do not activate it.
+

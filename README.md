@@ -1,3 +1,5 @@
+> **TRTT-BONDU-OPOS Entry Gate:** যেকোনো AI বা contributor কাজের আগে root `AGENTS.md` পড়বে; তারপর `LOOP-STATE.md`, `docs/TRTT-COMPOUND-LOOP.md` ও প্রাসঙ্গিক আইন। **One PR, One System. Owner alone merges. Mother #53 untouched.**
+
 
 **🔥🦅👑💎🤖🦅🔥**
 
