@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে গরুর একটি অংশ দিয়ে আঘাত করার নির্দেশ এসেছে।",
     "trap_reason": "২:৭৩ = গরুর অংশ দিয়ে আঘাত।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/73",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_102",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে হৃদয়কে পাথরের মতো বা তার চেয়েও কঠিন বলা হয়েছে।",
     "trap_reason": "২:৭৪ = পাথরের মতো বা আরও কঠিন।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/74",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_103",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে বোঝার পর জেনেশুনে বাণী বিকৃত করার কথা আছে।",
     "trap_reason": "২:৭৫ = বুঝে-শুনে বিকৃতি।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/75",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_104",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে মুমিনদের সঙ্গে দেখা হলে ঈমানের কথা বলার উল্লেখ আছে।",
     "trap_reason": "২:৭৬ = প্রকাশ্যে এক কথা, নির্জনে অন্য কথা।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/76",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_105",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে গোপন ও প্রকাশ—উভয় বিষয় আল্লাহর জানা থাকার কথা বলা হয়েছে।",
     "trap_reason": "২:৭৭ = গোপন + প্রকাশ—সবই জানা।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/77",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
