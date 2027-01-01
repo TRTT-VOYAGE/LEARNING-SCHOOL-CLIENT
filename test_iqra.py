@@ -137,6 +137,7 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(payload["total_surahs"], 114)
 
     def test_surah_011_to_114_have_curated_notes(self) -> None:
+    def test_surah_011_to_040_have_curated_notes(self) -> None:
         surahs = load_catalogue()
         self.assertEqual(len([s for s in surahs if 11 <= s["number"] <= 114]), 104)
         log_text = LOG_PATH.read_text(encoding="utf-8")
@@ -174,6 +175,10 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(len(re.findall(r'href="https://quran\.com/\d+"', page_text)), 114)
         self.assertIn("114/114 CATALOGUE + LEARNING-NOTE COVERAGE", page_text)
         self.assertIn("ব্যক্তিগত", page_text)
+            self.assertTrue(education.group(1).strip())
+            self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
+            self.assertTrue(application.group(1).strip())
+            self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
 
     def test_generator_is_idempotent_and_preserves_curated_notes(self) -> None:
         surahs = load_catalogue()
