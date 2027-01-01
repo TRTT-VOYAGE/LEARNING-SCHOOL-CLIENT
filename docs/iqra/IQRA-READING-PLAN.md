@@ -105,3 +105,21 @@
 - 040 Ghafir — https://quran.com/ghafir
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 10. Surah 041–050 — IQRA PR-9
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 041 Fussilat — https://quran.com/fussilat
+- 042 Ash-Shura — https://quran.com/ash-shura
+- 043 Az-Zukhruf — https://quran.com/az-zukhruf
+- 044 Ad-Dukhan — https://quran.com/ad-dukhan
+- 045 Al-Jathiyah — https://quran.com/al-jathiyah
+- 046 Al-Ahqaf — https://quran.com/al-ahqaf
+- 047 Muhammad — https://quran.com/muhammad
+- 048 Al-Fath — https://quran.com/al-fath
+- 049 Al-Hujurat — https://quran.com/al-hujurat
+- 050 Qaf — https://quran.com/qaf
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
