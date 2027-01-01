@@ -596,3 +596,11 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **PR #217:** final head `3f2e8714ce74c7174555856463dc3e087794dc69`; **11 commits**, 7 changed files; OPEN / UNMERGED.
 - **Exact-head checks:** IQRA Learning Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, B001-S012 loop-check and TRTT-BONDU FAQ Validation all completed SUCCESS on this SHA (five workflows).
 - **Identity:** B025 / DAI-1201 / DAI-1201-WP01; local 24-hour Mistake Vault.
+
+
+## CHAIN PR-26 exact-head verification — 2027-01-01
+
+- **PR #218:** implementation head `987f2a556390186cffcf1147bbb83427419898ba`; **13 commits**, 12 changed files; OPEN / UNMERGED before this final evidence checkpoint.
+- **Exact-head checks:** BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation and B001-S012 loop-check all completed SUCCESS on this SHA (six workflows).
+- **Data assertions:** Math 10/10; IQRA 5/5 with IDs `iqra_02_01`–`iqra_02_05`; Vault and Challenge sample schemas valid; six Feature IDs unique; B011–B028 Batch records present.
+- **Identity:** B028 / DAI-1351 / DAI-1351-WP01; friend challenge face-off and counter-challenge.
