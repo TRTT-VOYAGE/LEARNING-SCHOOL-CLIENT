@@ -159,6 +159,22 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
             self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
             self.assertEqual(personal.group(1).strip(), "")
 
+    def test_complete_iqra_page_lists_all_114_surahs_from_catalogue(self) -> None:
+        page_path = Path(__file__).resolve().parent / "docs" / "iqra" / "IQRA-114.html"
+        page_text = page_path.read_text(encoding="utf-8")
+        records = re.findall(
+            r'<tr data-surah="(\\d+)" data-name="([^"]+)" data-ayah-count="(\\d+)">',
+            page_text,
+        )
+        expected = [
+            (str(item["number"]), item["name"], str(item["ayah_count"]))
+            for item in load_catalogue()
+        ]
+        self.assertEqual(records, expected)
+        self.assertEqual(len(re.findall(r'href="https://quran\\.com/\\d+"', page_text)), 114)
+        self.assertIn("114/114 CATALOGUE + LEARNING-NOTE COVERAGE", page_text)
+        self.assertIn("ব্যক্তিগত", page_text)
+
     def test_generator_is_idempotent_and_preserves_curated_notes(self) -> None:
         surahs = load_catalogue()
         log_text = LOG_PATH.read_text(encoding="utf-8")
