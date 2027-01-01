@@ -155,3 +155,15 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Delivery:** PR-28 / #220; B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP03; stacked on PR-27 / #219.
 - **Source asset:** existing repository asset assets/TRTT-DIAMOND-LOGO-01.png; no generated or substituted artwork.
 - **Status:** IN REVIEW; 7/7 exact-head GitHub Actions SUCCESS on `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU test suite passed 8 tests, including both header/logo regressions.
+
+
+---
+
+## README and Feature Planner attribution — PR-29 — 2027-01-01
+
+- **README author:** Gemini.
+- **Feature Planner credit:** Gemini is credited for planning the QUIZ, VAULT and CHALLENGE ideas.
+- **Meta AI check:** Owner-reported; no independent verification is claimed.
+- **Delivery:** PR-29, B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP04; stacked on PR-28 / #220.
+- **Scope:** replace the repository README with the Owner-supplied text, remove broken badge links, and retain only repository metrics that can be verified from GitHub. GitHub repository search returned 47 pull requests merged on 2027-01-01; the 16,000 contributions and 230 commits claims were not verified as repository metrics and were omitted.
+- **Status:** IN REVIEW; validation head `69521a0753cdca021312a3b72ca3b22965deab52` passed all six GitHub Actions workflows: CHAIN Ledger Validation (#53155271549), IQRA Learning Validation (#53155271503), BONDU Quiz Data Validation (#53155271554), Site-wide Internal Link Validation (#53155271579), B001-S012 loop-check (#53155271517), and TRTT-BONDU FAQ Validation (#53155271505). The evidence commit below requires its own fresh exact-head checks.
