@@ -16,10 +16,14 @@ This is the append-only sequence ledger for the TRTT-BONDU-CHAIN workstream in t
 ## 2. Chain register
 
 | Sequence | Workstream / PR ID | GitHub PR | Branch lineage | Planned commits | Actual commits | Merge state |
-|---|---|---:|---|---:|---:|---|
-| PR-1 | TRTT-BONDU-SURJO / IQRA-001-P003 | To be recorded in Commit 2 | Prior SURJO branch | 6 | To be read back | To be read back |
-| PR-2 | TRTT-BONDU-CHAIN / IQRA-001-P004 | To be recorded in Commit 2 | From prior SURJO head | 5 | Pending | OPEN / UNMERGED after PR creation |
-| PR-3 | PUBLIC | Planned only | Depends on PR-2 | Not set | Not created | PLANNED — NOT OPEN |
+|---|---|---|---|---:|---:|---|
+| PR-1 | TRTT-BONDU-SURJO / IQRA-001-P003 | [#191](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/191) | iqra-001-wp03-trtt-bondu-surjo → main | 6 requested | **4** | **MERGED** by Human Owner; merge 2027-01-01T10:18:48Z; merge SHA ae92cdcabcf30e8d7c33580394619240a9266578; PR head 8b99e1a4e0a456856cef140c185e8aa26dae4db8 |
+| PR-2 | TRTT-BONDU-CHAIN / IQRA-001-P004 | [#192](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/192) | from PR-1 former head 8b99e1a4e0a456856cef140c185e8aa26dae4db8 → main | 5 | Pending final read-back | **OPEN / UNMERGED** |
+| PR-3 | PUBLIC | Planned only | Depends on PR-2 | Not set | Not created | **PLANNED — NOT OPEN** |
+
+### PR-1 historical discrepancy
+
+The requested design specified six commits, but GitHub records four commits on PR #191. The Owner merged the four-commit PR. This ledger records the actual history and does not claim the six-commit design was delivered. The former branch ref has been deleted; PR-2 was created from its exact final head SHA, which is the second parent of the PR-1 merge commit.
 
 ## 3. Evidence rules
 
