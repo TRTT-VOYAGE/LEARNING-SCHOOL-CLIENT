@@ -265,3 +265,44 @@ This append-only correction supersedes the earlier PR-11 paragraph's provisional
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
 - **Next sequence:** PR-12, Surah 051–060.
 
+
+
+---
+
+## 14. IQRA Surah 051–060 learning entries — CHAIN PR-12
+
+- **System:** concise Bengali learning and application prompts for Surah 051–060.
+- **Identity:** IQRA-001-P014; work package IQRA-001-WP14; independent IQRA namespace; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** pending creation; child branch iqra-001-wp14-iqra-surah-051-060-pr12.
+- **Parent:** PR #201 final head d22efede72ae36ae59866837afe7c95af0546810; parent branch iqra-001-wp13-sitewide-link-validation-pr11.
+- **Commits:** five substantive commits: entries 051–055; entries 056–060; reading-source plan; coverage-test update; this CHAIN/IDEA/LOOP checkpoint.
+- **Coverage:** Surah 051–060 have one concise learning line and one application prompt each; personal-language reflection remains blank.
+- **Sources:** chapter reading links in docs/iqra/IQRA-READING-PLAN.md point to Quran.com.
+- **Verification boundary:** reading aids only, not tafsir/fatwa and not proof of personal reading, understanding, recitation or practice.
+- **Tests:** test_iqra.py now verifies curated education/application fields for Surah 011–060 and blank personal-language fields; full CI results pending exact PR head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next approved sequence:** IQRA Surah 061–070 — CHAIN PR-13.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-12 commit-accounting addendum — 2027-01-01
+
+- **Correction:** the PR-12 initial checkpoint paragraph described five commits before the IQRA CI workflow was added. The final planned implementation now has seven substantive commits: two note batches, reading-source plan, coverage-test update, dedicated IQRA validation workflow, and this ledger checkpoint (six functional changes plus one evidence commit).
+- **New workflow:** .github/workflows/iqra-validation.yml runs test_iqra.py and the existing IQRA generator --check on every pull request and main push.
+- **No empty commits:** every commit changes source, tests, workflow or evidence files.
+- **Exact-head checks:** pending read-back on the final PR #202 head.
+
+
+### PR-12 exact-head correction — test repair and final accounting — 2027-01-01
+
+This addendum supersedes the earlier provisional commit count and pending check statement while retaining them as historical checkpoints.
+
+- **PR:** #202 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/202
+- **Final verified head before this ledger correction:** f286daea1f27260cc8cf155e302702b9e58404fb
+- **Commits before this correction:** 8 non-empty commits. Commit 8 repairs over-escaped regex patterns in the new Surah coverage test after the first IQRA validation run failed.
+- **Exact-head checks on f286daea1f27260cc8cf155e302702b9e58404fb:** Validate IQRA learning records — PASS; Validate internal documentation links — PASS; loop-check — PASS (two completed successful runs).
+- **IQRA test log:** 21 tests ran; all passed. Generator check: Surah 011–040 structure matches catalogue; curated notes preserved.
+- **Final commit count after this evidence correction:** 9, including this substantive ledger correction; no empty commits.
+- **Coverage:** Surah 051–060 learning and application prompts present; learner-owned reflection fields blank; existing 011–050 content preserved.
+- **Next:** CHAIN PR-13, Surah 061–070.

@@ -28,7 +28,7 @@
 
 ## Owner-approved CHAIN PR-12–PR-20 queue — 2027-01-01
 
-- **APPROVED-QUEUED — PR-12:** IQRA Surah 051–060 concise learning and application entries; personal-language reflections remain blank.
+- **IN REVIEW — PR-12:** IQRA Surah 051–060 concise learning and application entries; implementation is on stacked branch iqra-001-wp14-iqra-surah-051-060-pr12; exact-head checks pending.
 - **APPROVED-QUEUED — PR-13:** IQRA Surah 061–070 concise learning and application entries; personal-language reflections remain blank.
 - **APPROVED-QUEUED — PR-14:** IQRA Surah 071–080 concise learning and application entries; personal-language reflections remain blank.
 - **APPROVED-QUEUED — PR-15:** IQRA Surah 081–090 concise learning and application entries; personal-language reflections remain blank.
@@ -39,3 +39,9 @@
 - **APPROVED-QUEUED — PR-20:** reconcile the append-only CHAIN-LEDGER into a full PR-1–PR-20 register using live GitHub evidence and truthful commit/check states.
 
 These are Owner-authorized sequence tasks, not claims of implementation or completion. Quran learning prompts remain reading aids, not tafsir or fatwa.
+
+
+- **PR-12 validation evidence:** added a dedicated IQRA Learning Validation workflow so stacked pull requests execute the learning tests rather than relying only on the main-targeted site build. Included in PR #202; exact-head result pending.
+
+
+- **PR-12 verification addendum:** exact-head SHA f286daea1f27260cc8cf155e302702b9e58404fb passed IQRA tests (21/21), internal-link validation and loop-check (two runs). The first IQRA test run failed due to over-escaped regex in the new assertion; corrective commit 8 fixed it and the subsequent exact-head run passed. PR #202 remains OPEN / UNMERGED.

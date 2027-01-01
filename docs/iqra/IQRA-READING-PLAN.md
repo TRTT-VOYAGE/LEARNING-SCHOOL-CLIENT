@@ -123,3 +123,21 @@
 - 050 Qaf — https://quran.com/qaf
 
 প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
+
+
+## 11. Surah 051–060 — IQRA PR-12
+
+পড়ার ক্রম ও মূল পাঠ:
+
+- 051 Adh-Dhariyat — https://quran.com/adh-dhariyat
+- 052 At-Tur — https://quran.com/at-tur
+- 053 An-Najm — https://quran.com/an-najm
+- 054 Al-Qamar — https://quran.com/al-qamar
+- 055 Ar-Rahman — https://quran.com/ar-rahman
+- 056 Al-Waqi'ah — https://quran.com/al-waqiah
+- 057 Al-Hadid — https://quran.com/al-hadid
+- 058 Al-Mujadila — https://quran.com/al-mujadila
+- 059 Al-Hashr — https://quran.com/al-hashr
+- 060 Al-Mumtahanah — https://quran.com/al-mumtahanah
+
+প্রতিটি সূরার জন্য IQRA-LOG-এ একটি সংক্ষিপ্ত পড়ার-সারাংশ ও একটি প্রয়োগ-ভাবনা যোগ করা হয়েছে। এগুলো শিক্ষামূলক পাঠ-সহায়তা; তাফসির, ফতোয়া বা ব্যক্তিগত আমলের প্রমাণ নয়। **আমার নিজের ভাষায়** ঘরগুলো শিক্ষার্থীর জন্য ফাঁকা থাকবে।
