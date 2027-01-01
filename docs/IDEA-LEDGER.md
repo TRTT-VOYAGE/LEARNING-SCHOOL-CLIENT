@@ -165,5 +165,5 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Feature Planner credit:** Gemini is credited for planning the QUIZ, VAULT and CHALLENGE ideas.
 - **Meta AI check:** Owner-reported; no independent verification is claimed.
 - **Delivery:** PR-29, B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP04; stacked on PR-28 / #220.
-- **Scope:** replace the repository README with the Owner-supplied text, remove broken badge links, and retain only repository metrics that can be verified from GitHub. GitHub repository search returned 213 merged pull requests at the time of the check; the unverified 16,000 contributions and 230 commits claims were omitted.
+- **Scope:** replace the repository README with the Owner-supplied text, remove broken badge links, and retain only repository metrics that can be verified from GitHub. GitHub repository search returned 47 pull requests merged on 2027-01-01; the 16,000 contributions and 230 commits claims were not verified as repository metrics and were omitted.
 - **Status:** IN REVIEW; exact-head checks to be recorded after final validation.
