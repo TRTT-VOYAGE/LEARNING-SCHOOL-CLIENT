@@ -30,6 +30,8 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 - [TRTT-BONDU-LINKS — Website navigation contract]({{ '/TRTT-BONDU-LINKS.html' | relative_url }})
 - [TRTT-BONDU-DAKPIYON — Human-in-the-Loop CHAIN governance protocol]({{ '/TRTT-BONDU-DAKPIYON.html' | relative_url }})
 
+<a href="{{ '/TRTT-BONDU-DAKPIYON.html' | relative_url }}"><img src="{{ '/assets/trtt-bondu-dakpiyon-ashes-king.png' | relative_url }}" alt="ডাকপিয়ন সিস্টেম, তিনজনের কারখানা" width="180"></a>
+
 ### IQRA — পড়া, শেখা, তারপর build
 
 - [IQRA-001 Learning Charter]({{ '/iqra/IQRA-CHARTER.html' | relative_url }})

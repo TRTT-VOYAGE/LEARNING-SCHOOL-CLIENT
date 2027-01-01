@@ -1872,3 +1872,23 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-DAKPIYON VISUAL — PROPOSED — 2027-01-01
+
+- **Workstream:** DAKPIYON visual identity and documentation presentation.
+- **CHAIN sequence:** PR-4.
+- **IQRA PR ID:** `IQRA-001-P006`; work package `IQRA-001-WP06`.
+- **Parent:** PR #193, merged at commit `0c92c9efd19172da49073db079067a9570376b8e`.
+- **Child branch:** `iqra-001-wp06-bondu-dakpiyon-visual-pr4`.
+- **Image:** exact existing blob `4699f2daa81584d9107f20434f9728c9a177a942` copied without editing to `docs/assets/trtt-bondu-dakpiyon-ashes-king.png`. Source bytes are JPEG; destination suffix is the exact Owner-requested `.png` name. No image conversion or recompression is claimed.
+- **Page:** title “ডাকপিয়ন সিস্টেম, তিনজনের কারখানা”; subtitle “Human-in-the-Loop Multi-Agent Relay”; image embedded.
+- **Homepage:** small linked thumbnail opens the DAKPIYON page.
+- **Idea ledger:** born with one line of AI-generated idea; state **PROPOSED** only. It is not authorized for implementation or a PR until the Owner says so.
+- **Sequence history:** PR-3 DAKPIYON remains recorded; PR-4 is this visual package; PUBLIC is deferred to PR-5 by this later Owner sequence ruling.
+- **Overall state:** **PROPOSED** pending checks and review. No publication or runtime activation is claimed.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
