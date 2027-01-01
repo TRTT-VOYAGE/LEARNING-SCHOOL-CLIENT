@@ -1,0 +1,34 @@
+name: Vault Regression Validation
+
+on:
+  pull_request:
+    paths:
+      - "assets/vault.js"
+      - "tests/test_vault_regressions.py"
+      - ".github/workflows/vault-validation.yml"
+      - "docs/work-packages/B025/**"
+      - "docs/IDEA-LEDGER.md"
+      - "docs/CHAIN-LEDGER.md"
+      - "LOOP-STATE.md"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  vault-regressions:
+    name: Validate Vault ref IDs and privacy-safe sharing
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check Vault JavaScript syntax
+        run: node --check assets/vault.js
+      - name: Run required Vault regression tests
+        run: python -m unittest discover -s tests -p 'test_vault_regressions.py' -v
