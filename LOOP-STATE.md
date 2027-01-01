@@ -2011,3 +2011,11 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** AI prepares and validates; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+### PR-10 corrective read-back — commit 6
+
+- **Correction:** commit 2's message said homepage navigation was updated, but its Git tree contained no changed files. The omission is corrected by commit 6, which adds the direct homepage link to `TRTT-BONDU-ALL-SYSTEMS-INDEX.html`.
+- **Commit accounting:** six commits total: five substantive changes plus one no-op commit (commit 2). The no-op is preserved in history and is not counted as delivered work.
+- **Idea ledger:** the duplicated PR-10 queue record is reconciled into one DELIVERED entry; a separate future link-validation idea is PROPOSED only.
+- **Final head/checks:** read the live PR #200 head and exact-head workflow result; do not reuse an earlier SHA's check.
