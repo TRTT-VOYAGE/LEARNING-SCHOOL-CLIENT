@@ -1892,3 +1892,27 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** protected and unchanged.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## TRTT-BONDU-PUBLIC — CHAIN PR-5 — PROPOSED — 2027-01-01
+
+- **System:** TRTT-BONDU-PUBLIC — plain-language introduction and reading guide for new visitors.
+- **Initiative:** `IQRA-001`; no DAI Batch, Feature or Slot allocation.
+- **IQRA PR ID:** `IQRA-001-P007`.
+- **Work Package:** `IQRA-001-WP07`.
+- **CHAIN sequence:** PR-5.
+- **Checkpoint marker:** S025 — sequence marker only; not a DAI Slot ID.
+- **Parent:** PR #194, branch `iqra-001-wp06-bondu-dakpiyon-visual-pr4`, exact parent head `a28b89aa2a6fd282cb05cdbbc84b8297619a634d`.
+- **Child branch:** `iqra-001-wp07-bondu-public-pr5`; PR #195 is stacked on the predecessor branch.
+- **GitHub PR:** [#195](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/195), OPEN / UNMERGED at checkpoint creation.
+- **Exactly five commits:** (1) PUBLIC birth certificate and first-reader introduction; (2) homepage PUBLIC link at the very top; (3) plain-language DAKPIYON three-role explanation and reuse of the existing artwork; (4) Timeline idea marked APPROVED-QUEUED for PR-6; (5) this CHAIN/LOOP-STATE checkpoint.
+- **PUBLIC page:** explains what the documentation platform is, what it contains, how a newcomer should read it, and how to distinguish PROPOSED, OPEN, PASS and NOT VERIFIED.
+- **Role truth boundary:** Meta AI prepares design/verification guidance; ChatGPT builds and prepares evidence; Human Owner carries messages between sessions and retains final decision authority. No automatic Meta AI ↔ ChatGPT channel is claimed.
+- **Idea queue:** CHAIN Timeline is **APPROVED-QUEUED — PR-6**. PR-5 does not implement the timeline.
+- **Status:** **PUBLIC PROPOSED**. The page and navigation are proposed documentation changes pending review and exact-head checks. No website publication or runtime activation is claimed.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+- **Authority:** AI prepared the PR; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

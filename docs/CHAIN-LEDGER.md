@@ -93,3 +93,23 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Status:** visual asset and documentation changes **PROPOSED** until review; no publication/activation is claimed.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 7. Owner sequence ruling — TRTT-BONDU-PUBLIC / CHAIN PR-5
+
+- **CHAIN sequence:** PR-5 — TRTT-BONDU-PUBLIC, the plain-language public entry point for first-time readers.
+- **IQRA PR identity:** `IQRA-001-P007`; work package `IQRA-001-WP07`.
+- **Parent:** PR #194, exact predecessor head `a28b89aa2a6fd282cb05cdbbc84b8297619a634d`.
+- **Child branch:** `iqra-001-wp07-bondu-public-pr5`, based on that exact predecessor head; PR #195 targets the predecessor branch to preserve CHAIN lineage.
+- **GitHub PR:** [#195](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/195), OPEN / UNMERGED at checkpoint creation.
+- **Commits:** exactly five planned and delivered sequential commits. Commit 5 is this ledger/state checkpoint; final exact head is available from PR #195 GitHub metadata after the checkpoint commit.
+- **PUBLIC page:** `docs/TRTT-BONDU-PUBLIC.md`; explains the platform, first-reader route, truth labels and the three DAKPIYON roles in plain Bengali. Existing DAKPIYON artwork is reused without modification.
+- **Homepage:** `docs/index.md` places the PUBLIC page link before the homepage heading and other navigation.
+- **Timeline idea:** Owner-approved and queued as **APPROVED-QUEUED — CHAIN PR-6** in `docs/IDEA-LEDGER.md`. It is not implemented by PR-5.
+- **Status:** **PUBLIC PROPOSED** — documentation proposal pending review and exact-head verification; no publication or runtime activation is claimed.
+- **Identity boundary:** no DAI Batch, Feature or Slot ID is created or changed.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
