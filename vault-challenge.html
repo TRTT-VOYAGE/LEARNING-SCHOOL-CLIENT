@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c10">
+  <title>TRTT-DIAMOND · BONDU-VAULT & CHALLENGE</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0c10;--card:#14161f;--border:#2a2e3d;--gold:#f5b942;--cyan:#00d2ff;--danger:#ff4757;--text:#f1f2f6;--muted:#a4b0be}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .trtt-suite-container{max-width:1000px;margin:24px auto;padding:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:22px}
+    .trtt-card{min-width:0;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:0 10px 30px #0008}
+    .trtt-card:hover{border-color:var(--gold)}.trtt-card-header,.trtt-mode-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .trtt-card-header{border-bottom:1px solid var(--border);padding-bottom:14px;margin-bottom:18px}
+    .trtt-card-title{margin:0;color:var(--gold);font-size:1.2rem}.trtt-pill{border:1px solid var(--gold);border-radius:999px;padding:4px 10px;color:var(--gold);font-size:.72rem}
+    .trtt-stats-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-bottom:18px}
+    .trtt-stat-box{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:12px 6px;text-align:center;min-width:0}
+    .trtt-stat-value{display:block;color:var(--cyan);font-size:1.3rem;font-weight:800;overflow-wrap:anywhere}.trtt-stat-label{color:var(--muted);font-size:.68rem}
+    .trtt-badge-grid,.trtt-btn-group,.trtt-options{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+    .trtt-badge{border:1px solid var(--gold);border-radius:8px;padding:6px 9px;color:var(--gold);font-size:.72rem}.trtt-badge.locked{border-color:var(--border);color:var(--muted);opacity:.55}
+    .trtt-gem-list{list-style:none;padding:0;margin:0 0 16px;max-height:160px;overflow:auto}.trtt-gem-item{display:flex;justify-content:space-between;gap:10px;padding:9px;background:var(--bg);border-left:3px solid var(--cyan);border-radius:6px;margin-bottom:7px;font-size:.82rem}.trtt-gem-id{color:var(--gold);font-family:monospace;white-space:nowrap}
+    .trtt-mode-box{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:15px;margin:12px 0}.trtt-mode-box.boss{border-color:#ff475780}
+    .trtt-mode-name{font-weight:700}.trtt-mode-desc{color:var(--muted);font-size:.82rem;line-height:1.5}
+    .trtt-timer{color:var(--cyan);font-family:monospace;font-weight:800}.trtt-btn,.trtt-option{border:0;border-radius:8px;padding:10px 13px;font-weight:700;cursor:pointer}
+    .trtt-btn{background:var(--gold);color:#0b0c10}.trtt-btn-outline{background:transparent;color:var(--text);border:1px solid var(--border)}
+    .trtt-btn-boss{width:100%;background:var(--danger);color:#fff}.trtt-option{background:#242838;color:var(--text);border:1px solid var(--border)}.trtt-option:hover{border-color:var(--cyan)}
+    .trtt-status{min-height:1.5em;color:var(--muted);font-size:.85rem}.trtt-share-banner{display:none;max-width:960px;margin:16px auto;padding:14px 18px;border:1px solid var(--gold);border-radius:12px;background:var(--card);text-align:center;overflow-wrap:anywhere}
+    .trtt-share-banner strong{color:var(--gold)}.trtt-share-banner span{color:var(--cyan);font-weight:800}
+    @media(max-width:420px){.trtt-suite-container{padding:10px}.trtt-card{padding:15px}.trtt-stats-row{gap:5px}.trtt-stat-value{font-size:1.05rem}.trtt-gem-item{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div id="trtt-share-banner" class="trtt-share-banner" role="status">
+    🏆 <strong>Shared Achievement Card</strong> · Score: <span id="shared-score">0</span> · Streak: <span id="shared-streak">0</span> 🔥 · Badges: <strong id="shared-badges">None</strong>
+  </div>
+  <main id="trtt-vault-challenge-root" class="trtt-suite-container" aria-label="TRTT Vault and Challenge Hub">
+    <article class="trtt-card" id="trtt-vault-card">
+      <header class="trtt-card-header"><h1 class="trtt-card-title">🔐 BONDU-VAULT</h1><span class="trtt-pill">Zero-PII Local</span></header>
+      <div class="trtt-stats-row">
+        <div class="trtt-stat-box"><span id="vault-solved" class="trtt-stat-value">0</span><span class="trtt-stat-label">Solved</span></div>
+        <div class="trtt-stat-box"><span id="vault-streak" class="trtt-stat-value">0 🔥</span><span class="trtt-stat-label">Streak</span></div>
+        <div class="trtt-stat-box"><span id="vault-gems-count" class="trtt-stat-value">0</span><span class="trtt-stat-label">Saved Gems</span></div>
+      </div>
+      <div id="vault-badges" class="trtt-badge-grid" aria-label="Badges"></div>
+      <ul id="vault-gem-list" class="trtt-gem-list"></ul>
+      <div class="trtt-btn-group"><button id="btn-share-vault" class="trtt-btn" type="button">🔗 Share Score (No-PII)</button><button id="btn-export-vault" class="trtt-btn trtt-btn-outline" type="button">💾 Backup JSON</button></div>
+    </article>
+    <article class="trtt-card" id="trtt-challenge-card">
+      <header class="trtt-card-header"><h2 class="trtt-card-title">⚔️ BONDU-CHALLENGE</h2><span class="trtt-pill">Deterministic</span></header>
+      <section class="trtt-mode-box">
+        <div class="trtt-mode-top"><strong class="trtt-mode-name">⚡ Daily 5-Min Sprint</strong><span id="sprint-timer-display" class="trtt-timer">05:00</span></div>
+        <p class="trtt-mode-desc">প্রতিদিন নির্ধারিত পাঁচটি MATH + IQRA প্রশ্ন। কমপক্ষে চারটি সঠিক হলে দৈনিক স্ট্রিক বাড়বে।</p>
+        <button id="btn-start-sprint" class="trtt-btn" type="button">▶ Start Daily Sprint</button>
+        <h3 id="sprint-question"></h3><div id="sprint-options" class="trtt-options"></div><p id="sprint-status" class="trtt-status" aria-live="polite"></p>
+      </section>
+      <section class="trtt-mode-box boss">
+        <div class="trtt-mode-top"><strong class="trtt-mode-name">👑 Boss Mode (1-Strike)</strong><span class="trtt-pill">1 Life</span></div>
+        <p class="trtt-mode-desc">একটি ভুল মানেই খেলা শেষ। টানা দশটি সঠিক উত্তর দিলে TRTT_CROWN ব্যাজ।</p>
+        <button id="btn-start-boss" class="trtt-btn trtt-btn-boss" type="button">🔥 Enter Boss Arena</button>
+        <h3 id="boss-question"></h3><div id="boss-options" class="trtt-options"></div><p id="boss-status" class="trtt-status" aria-live="polite"></p>
+      </section>
+    </article>
+  </main>
+  <script>
+    globalThis.TRTT_QUESTION_POOL = [
+      {id:"math_03_24",category:"MATH",prompt:"১২ × ৩ = কত?",options:["২৪","৩৬","৪২","৪৮"],correct:"৩৬"},
+      {id:"math_03_25",category:"MATH",prompt:"২৫ + ১৭ = কত?",options:["৪০","৪১","৪২","৪৩"],correct:"৪২"},
+      {id:"math_03_26",category:"MATH",prompt:"৯০-এর ১০% কত?",options:["৫","৯","১০","১৫"],correct:"৯"},
+      {id:"iqra_02_01",category:"IQRA",prompt:"সূরা আল-বাকারা কোন আয়াত দিয়ে শুরু?",options:["قُلْ هُوَ اللَّهُ أَحَدٌ","الم","الْحَمْدُ لِلَّهِ","قُلْ أَعُوذُ بِرَبِّ النَّاسِ"],correct:"الم"},
+      {id:"iqra_03_01",category:"IQRA",prompt:"সূরা আলে ইমরানের শুরুতে কোন হরফগুলো আছে?",options:["يس","طه","الم","حم"],correct:"الم"},
+      {id:"iqra_29_01",category:"IQRA",prompt:"সূরা আল-আনকাবুতের শুরুতে কোন হরফগুলো আছে?",options:["الم","الر","كهيعص","ص"],correct:"الم"}
+    ];
+  </script>
+  <script type="module">
+    import { initVault, bindVaultUI, parseShareLink } from "./js/vault.js";
+    import { bindChallengeUI } from "./js/challenge.js";
+    const shared = parseShareLink(window.location.search);
+    if (shared) {
+      document.getElementById("trtt-vault-challenge-root").hidden = true;
+      document.getElementById("shared-score").textContent = String(shared.score);
+      document.getElementById("shared-streak").textContent = String(shared.streak);
+      document.getElementById("shared-badges").textContent = shared.badges.length ? shared.badges.join(", ") : "None";
+      document.getElementById("trtt-share-banner").style.display = "block";
+    } else {
+      initVault();
+      bindVaultUI();
+      bindChallengeUI();
+    }
+  </script>
+</body>
+</html>
