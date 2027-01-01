@@ -568,3 +568,16 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **PR #212:** final head `98a22731d846ac9121724995b63d2293a7a471d8`; **28 commits**, 28 changed files; OPEN / UNMERGED.
 - **Exact-head checks:** B001-S012 loop-check, TRTT-BONDU FAQ Validation, CHAIN Ledger Validation, IQRA Learning Validation and Site-wide Internal Link Validation all completed SUCCESS on this SHA (five workflows).
 - **Scope:** B019 / DAI-0901 / DAI-0901-WP01; Math Trap JSON and dark quiz core UI. Mother #53 unchanged.
+---
+
+## Education Batch allocation prerequisite — PR #211 — 2027-01-01
+
+- **Purpose:** register the missing Education parent/child batches B011–B028 in generation order and allocate six canonical DAI Feature IDs for the next six CHAIN work packages.
+- **Owner authority:** explicit Human Owner verdict received 2027-01-01.
+- **Existing state reconciled:** B002 already exists with S010–S018 evidence; B003–B010 already have work-package directories. They are preserved, not recreated. B002 S001–S009 remain HISTORICAL GAP under AGENTS.md §10.
+- **New generation records:** B011–B016 (Gen 4, parents B006–B008) are registered before B017–B028 (Gen 5, parents B009–B014). Exact parent links are in BATCH-REGISTRY.md and each batch record.
+- **Feature allocations:** PR-21 DAI-0901 / B019; PR-22 DAI-0902 / B019; PR-23 DAI-1001 / B021; PR-24 DAI-0751 / B016; PR-25 DAI-1201 / B025; PR-26 DAI-1351 / B028.
+- **Provenance:** Idea origin Gemini; Meta AI check Owner-reported. This is Owner-reported attribution only; no independent verification is claimed. The JSON payloads are Owner-supplied source of truth.
+- **State:** registration and feature contracts are submitted in PR #211 for review; no batch or feature is described as merged, implemented or released by this ledger note.
+- **Mother #53:** not modified.
+
