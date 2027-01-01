@@ -265,3 +265,22 @@ This append-only correction supersedes the earlier PR-11 paragraph's provisional
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
 - **Next sequence:** PR-12, Surah 051–060.
 
+
+
+---
+
+## 14. IQRA Surah 051–060 learning entries — CHAIN PR-12
+
+- **System:** concise Bengali learning and application prompts for Surah 051–060.
+- **Identity:** IQRA-001-P014; work package IQRA-001-WP14; independent IQRA namespace; no DAI Batch/Feature/Slot allocation.
+- **GitHub PR:** pending creation; child branch iqra-001-wp14-iqra-surah-051-060-pr12.
+- **Parent:** PR #201 final head d22efede72ae36ae59866837afe7c95af0546810; parent branch iqra-001-wp13-sitewide-link-validation-pr11.
+- **Commits:** five substantive commits: entries 051–055; entries 056–060; reading-source plan; coverage-test update; this CHAIN/IDEA/LOOP checkpoint.
+- **Coverage:** Surah 051–060 have one concise learning line and one application prompt each; personal-language reflection remains blank.
+- **Sources:** chapter reading links in docs/iqra/IQRA-READING-PLAN.md point to Quran.com.
+- **Verification boundary:** reading aids only, not tafsir/fatwa and not proof of personal reading, understanding, recitation or practice.
+- **Tests:** test_iqra.py now verifies curated education/application fields for Surah 011–060 and blank personal-language fields; full CI results pending exact PR head.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged.
+- **Next approved sequence:** IQRA Surah 061–070 — CHAIN PR-13.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

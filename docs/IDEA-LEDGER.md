@@ -28,7 +28,7 @@
 
 ## Owner-approved CHAIN PR-12–PR-20 queue — 2027-01-01
 
-- **APPROVED-QUEUED — PR-12:** IQRA Surah 051–060 concise learning and application entries; personal-language reflections remain blank.
+- **IN REVIEW — PR-12:** IQRA Surah 051–060 concise learning and application entries; implementation is on stacked branch iqra-001-wp14-iqra-surah-051-060-pr12; exact-head checks pending.
 - **APPROVED-QUEUED — PR-13:** IQRA Surah 061–070 concise learning and application entries; personal-language reflections remain blank.
 - **APPROVED-QUEUED — PR-14:** IQRA Surah 071–080 concise learning and application entries; personal-language reflections remain blank.
 - **APPROVED-QUEUED — PR-15:** IQRA Surah 081–090 concise learning and application entries; personal-language reflections remain blank.
