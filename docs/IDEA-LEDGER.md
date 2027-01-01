@@ -74,3 +74,7 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **PR-18 / #208:** DELIVERED FOR REVIEW; complete 114-row catalogue page, homepage/reading-plan navigation and catalogue consistency test. Exact-head IQRA, internal-link and loop-checks PASS at 122273a456bd6e4b2b434f38b7ffd58e52356b1e.
 - **PR-19 / #209:** IN REVIEW; Bengali plain-language FAQ, homepage/public guide navigation, truth-boundary tests and dedicated FAQ validation workflow. Exact-head checks pending after the ledger checkpoint.
 - **PR-20 / next:** reconcile CHAIN-LEDGER into a live-evidence PR-1–PR-20 register; preserve historical discrepancies and distinguish OPEN, MERGED, check PASS and NOT VERIFIED.
+
+
+- **PR-19 / #209:** DELIVERED FOR REVIEW; plain-language FAQ, navigation, five FAQ tests and dedicated workflow. Exact-head FAQ (5/5), IQRA, internal-link and loop-check runs PASS at 41355d0cf2b832a4baa53909fb4d6b473664b139.
+- **PR-20 / #210:** IN REVIEW; live-evidence PR-1–PR-20 ledger, historical lineage reconciliation, five register integrity tests and dedicated validation workflow. Exact-head checks pending after the final checkpoint.

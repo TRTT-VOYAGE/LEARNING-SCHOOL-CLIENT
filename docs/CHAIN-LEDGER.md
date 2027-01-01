@@ -486,7 +486,7 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 | PR-17 | IQRA Surah 101–114 | [#207](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/207) | `iqra-001-wp19-iqra-surah-101-114-pr17` → `iqra-001-wp18-iqra-surah-091-100-pr16` | `b642676373fdd60f82206f1269a84abe3e992b42` | `3121fc158bb915266ad8d64a3ce67ddf48a12dca` | — | 5 | OPEN / UNMERGED | PASS: IQRA learning records, internal-link validation, loop-check |
 | PR-18 | IQRA complete 114-Surah catalogue page | [#208](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/208) | `iqra-001-wp20-iqra-complete-page-pr18` → `iqra-001-wp19-iqra-surah-101-114-pr17` | `3121fc158bb915266ad8d64a3ce67ddf48a12dca` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | — | 5 | OPEN / UNMERGED | PASS: IQRA learning records, internal-link validation, loop-check |
 | PR-19 | Human-friendly TRTT-BONDU FAQ | [#209](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/209) | `iqra-001-wp21-human-faq-pr19` → `iqra-001-wp20-iqra-complete-page-pr18` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | — | 6 | OPEN / UNMERGED | PASS: public FAQ (5 tests), IQRA learning records, internal-link validation, loop-check |
-| PR-20 | CHAIN-LEDGER full PR-1–PR-20 accounting | [#210](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/210) | `iqra-001-wp22-chain-ledger-pr20` → `iqra-001-wp21-human-faq-pr19` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | SELF-REFERENTIAL — final checkpoint SHA is read from live PR metadata | — | 6 planned at checkpoint design; verify final GitHub count | OPEN / UNMERGED after PR creation | Exact-head checks are reported from live GitHub; do not infer PASS from this row |
+| PR-20 | CHAIN-LEDGER full PR-1–PR-20 accounting | [#210](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/210) | `iqra-001-wp22-chain-ledger-pr20` → `iqra-001-wp21-human-faq-pr19` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | SELF-REFERENTIAL — final checkpoint SHA is read from live PR metadata | — | 5 (verified after checkpoint) | OPEN / UNMERGED | Exact-head checks pending at this checkpoint; live GitHub read-back controls final verdict |
 
 ### 8.1 Merge timestamps and target-branch read-back
 
@@ -524,3 +524,17 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - Exact-head check status is not inferred from prior PRs, prior SHAs, branch names, or the Mother PR.
 - Mother #53 remains a separate protected planning record and is not a CHAIN child PR.
 
+
+
+### 8.3 PR-19 and PR-20 checkpoint — 2027-01-01
+
+- **PR-19 / #209:** exact head `41355d0cf2b832a4baa53909fb4d6b473664b139`; 6 non-empty commits; FAQ test 5/5 PASS; IQRA learning validation PASS; site-wide internal-link validation PASS; loop-check PASS. All named runs completed successfully on this exact SHA.
+- **PR-20 / #210:** branch `iqra-001-wp22-chain-ledger-pr20`, base `iqra-001-wp21-human-faq-pr19`, parent SHA `41355d0cf2b832a4baa53909fb4d6b473664b139`; five non-empty commits after this checkpoint (four register/test/workflow commits plus this CHAIN/IDEA/LOOP checkpoint).
+- **PR-20 current head before checkpoint:** `0142df7e24c10e750911566a48dc56fa72ad0130`. The final checkpoint SHA is intentionally self-referential and must be read from live PR #210 metadata after this commit.
+- **PR-20 tests:** the new ledger validator checks exactly 20 sequential PR rows, mapping #191–#210, honest stacked-merge labels and the self-reference boundary. Exact-head workflow results pending.
+- **Register status:** PR #191–#195 MERGED to main; #196–#200 GitHub-MERGED to stacked target branches; #201–#210 OPEN / UNMERGED at this checkpoint.
+- **Main read-back:** `b6e590fd6250f610771d28acf7ebaedff3aaade9`.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head `6ad8e264c08becbde292a3e09495456bb403b786`; unchanged.
+- **Next:** no further PR in the authorized PR-11–PR-20 batch; final exact-head validation and evidence read-back only.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
