@@ -28,8 +28,8 @@ class BonduQuizDataTests(unittest.TestCase):
 
     def test_iqra_dataset_uses_authorized_ids_and_fifty_questions(self):
         rows = load_json("data/iqra-quiz.json")
-        self.assert_questions(rows, 55)
-        self.assertEqual([row["id"] for row in rows], [f"iqra_02_{i:02d}" for i in range(1, 56)])
+        self.assert_questions(rows, 60)
+        self.assertEqual([row["id"] for row in rows], [f"iqra_02_{i:02d}" for i in range(1, 61)])
         self.assertTrue(all(row["surah"].startswith("Al-Baqarah") for row in rows))
 
     def test_mistake_vault_sample_matches_question_ids_and_fields(self):
