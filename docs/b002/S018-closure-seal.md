@@ -73,3 +73,17 @@ After the Human Owner reviews and merges the B002 closure PR, the next planned w
 No IQRA work is started by this closure PR. No outreach, advertising, tracking, customer acquisition or conversion activity is performed; marketing evidence is NOT STARTED / NOT MEASURED.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+## 6. Closure conditions and authority
+
+- **Slot coverage:** 18/18 Slots are specified and accounted for in this closure proposal.
+- **Merged status at the base of this PR:** 14/18 (S001–S014). S015–S018 are included in this PR and remain pending Owner review and merge.
+- **Final 18/18 merged seal:** may be recorded only after GitHub confirms this Child PR is merged and a fresh `main` read-back verifies all four S015–S018 documents and this checkpoint.
+- **Gist:** remains NOT VERIFIED until a direct read-back and reconciliation are completed. Do not silently convert it to PASS.
+- **Mother:** PR #53 must remain OPEN / DRAFT / UNMERGED, with its existing head and content unchanged.
+- **Authority:** the AI prepares and opens this Child PR. The Human Owner reviews and merges personally. The AI does not merge.
+- **No release:** no version tag, GitHub Release, package publication, Pages publication or deployment is created or authorized by this closure work.
+
+This seal records an honest completion boundary: all 18 Slots are accounted for; 14 are already merged; the final four await the Human Owner's review.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
