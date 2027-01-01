@@ -604,3 +604,10 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Exact-head checks:** BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation and B001-S012 loop-check all completed SUCCESS on this SHA (six workflows).
 - **Data assertions:** Math 10/10; IQRA 5/5 with IDs `iqra_02_01`–`iqra_02_05`; Vault and Challenge sample schemas valid; six Feature IDs unique; B011–B028 Batch records present.
 - **Identity:** B028 / DAI-1351 / DAI-1351-WP01; friend challenge face-off and counter-challenge.
+
+
+## CHAIN PR-26 Vault feedback correction — 2027-01-01
+
+- **PR #218:** follow-up correction preserves the success banner `ফাঁদ জয়! ব্যাংক থেকে মুক্ত ✅` after a correct retest and shows the one-line `trap_reason` after a repeated wrong retest while resetting the UTC 24-hour timer.
+- **Correction commit:** `23fa1912bb87ab80fc20b257ede161ea5edcb167`.
+- **Validation boundary:** this changes only browser-local Vault feedback presentation; no schema or backend change.
