@@ -146,3 +146,12 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Delivery:** PR-27 / #219, B028 / DAI-1351 / DAI-1351-WP02, based on the PR-26 merge target `iqra-001-chain-pr10-parent-20270101`; parent PR #218 merged head `b80d0193460b02cb23ea3dc355bde2759031326f`.
 - **Intended totals:** Math 20; IQRA 10. New question IDs remain available to Quiz, Mistake Vault and Trap Challenge via the shared JSON loader.
 - **Status:** IN REVIEW; 7/7 GitHub Actions checks completed SUCCESS on verification head `8cfb09d5d6deb686d804cec2f5dcb46a18d77954`; the final head after this ledger-only correction is revalidated separately and recorded in PR #219.
+
+
+## Owner-directed TRTT-BONDU-QUIZ branding — PR-28 — 2027-01-01
+
+- **Approved work:** place the existing TRTT-DIAMOND logo in the main website and BONDU Quiz headers.
+- **Design constraints:** black background, gold identity, recognizable crown/diamond mark at compact mobile dimensions, descriptive alt text.
+- **Delivery:** PR-28 / #220; B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP03; stacked on PR-27 / #219.
+- **Source asset:** existing repository asset assets/TRTT-DIAMOND-LOGO-01.png; no generated or substituted artwork.
+- **Status:** IN REVIEW; 7/7 exact-head GitHub Actions SUCCESS on `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU test suite passed 8 tests, including both header/logo regressions.

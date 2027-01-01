@@ -653,3 +653,17 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Initial implementation head:** `2dfb3362b30a3ee7ded6c86005640d0b7f33c4f7` (3 commits at PR opening; 3 changed files).
 - **Checks:** 7/7 GitHub Actions checks completed SUCCESS on verification head `8cfb09d5d6deb686d804cec2f5dcb46a18d77954`; the final head after this ledger-only correction is revalidated separately and recorded in PR #219.
 - **Boundary:** static browser demo only; no backend, deployment or production activation. Mother #53 untouched.
+
+
+---
+
+## TRTT-BONDU-QUIZ PR-28 — TRTT DIAMOND header branding — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP03.
+- **GitHub PR:** #220 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/220.
+- **Parent:** PR #219 (PR-27), exact predecessor head e31ee3ae3f7144dc9496a35650ffab5c19b520b4.
+- **Branch/base:** education-pr28-diamond-logo → education-pr27-quiz-batch-2.
+- **Change:** use the repository existing assets/TRTT-DIAMOND-LOGO-01.png in the website and BONDU Quiz headers; preserve black/gold contrast and a compact mobile size with accessible alt text.
+- **Scope:** static HTML/CSS and a regression test only; no quiz data, backend, deployment or runtime activation changes.
+- **Checks:** 7/7 GitHub Actions SUCCESS on final verified head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation includes 8 passing Python tests, including both new branding regressions and the quiz JavaScript syntax check.
+- **Mother #53:** not modified.
