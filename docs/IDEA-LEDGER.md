@@ -107,3 +107,7 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 - **PR-24 / #216:** exact-head verification completed: 9 commits, five named workflows SUCCESS on final head `4172886bb74862eb7a0f3e1705d909566199040b`. OPEN / UNMERGED.
 - **PR-25 / #217:** IN REVIEW; local Mistake Vault with UTC 24-hour retry, local-time display, previous-wrong-option mark and streak. Exact-head checks pending.
+
+
+- **PR-25 / #217:** exact-head verification completed: 11 commits, five named workflows SUCCESS on final head `3f2e8714ce74c7174555856463dc3e087794dc69`. OPEN / UNMERGED.
+- **PR-26 / #218:** IN REVIEW; shareable one-question challenge, sender/receiver comparison, counter-challenge and full-quiz path. Exact-head checks pending.
