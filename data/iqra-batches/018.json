@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_86",
+    "surah": "Al-Baqarah (2:58)",
+    "question": "আয়াত ২:৫৮-এ জনপদে প্রবেশের সময় কী নির্দেশ দেওয়া হয়েছিল?",
+    "options": [
+      "নতশিরে প্রবেশ করে ক্ষমা প্রার্থনার কথা বলতে",
+      "উল্লাস করে প্রবেশ করতে",
+      "দরজা বন্ধ করে দিতে",
+      "শহর ছেড়ে চলে যেতে"
+    ],
+    "correct": "নতশিরে প্রবেশ ও ক্ষমা প্রার্থনার নির্দেশই আয়াতে আছে।",
+    "trap_reason": "২:৫৮ = বিনয় + ক্ষমা প্রার্থনা।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/58",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_87",
+    "surah": "Al-Baqarah (2:59)",
+    "question": "আয়াত ২:৫৯-এ সীমালঙ্ঘনকারীরা কী পরিবর্তন করেছিল?",
+    "options": [
+      "তাদের বলা কথাটি",
+      "শহরের নাম",
+      "পাহাড়ের অবস্থান",
+      "খাবারের তালিকা"
+    ],
+    "correct": "আয়াতে বলা হয়েছে, তারা নির্দেশিত কথার বদলে অন্য কথা বলেছিল।",
+    "trap_reason": "২:৫৯ = নির্দেশিত কথা বদলানো।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/59",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_88",
+    "surah": "Al-Baqarah (2:60)",
+    "question": "মূসা (আ.) পাথরে লাঠি দিয়ে আঘাত করার পর কয়টি ঝরনা বের হয়েছিল?",
+    "options": [
+      "বারোটি",
+      "সাতটি",
+      "দশটি",
+      "চল্লিশটি"
+    ],
+    "correct": "আয়াত ২:৬০-এ বারোটি ঝরনার কথা স্পষ্টভাবে আছে।",
+    "trap_reason": "২:৬০ = বারো ঝরনা।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/60",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_89",
+    "surah": "Al-Baqarah (2:61)",
+    "question": "আয়াত ২:৬১-এ বনী ইসরাঈল কোন খাদ্যগুলোর কথা চেয়েছিল?",
+    "options": [
+      "শাক, শসা, রসুন, মসুর ও পেঁয়াজ",
+      "খেজুর, আঙুর, ডুমুর ও জলপাই",
+      "মধু, দুধ, মাছ ও মাংস",
+      "গম, যব, চাল ও ডাল"
+    ],
+    "correct": "এই পাঁচটি খাদ্যই আয়াতের তালিকায় এসেছে।",
+    "trap_reason": "২:৬১ = শাক + শসা + রসুন + মসুর + পেঁয়াজ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/61",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_90",
+    "surah": "Al-Baqarah (2:62)",
+    "question": "আয়াত ২:৬২-এ পুরস্কারের সঙ্গে কোন দুটি বিশ্বাস ও কাজের কথা যুক্ত হয়েছে?",
+    "options": [
+      "আল্লাহ ও শেষ দিবসে ঈমান এবং সৎকর্ম",
+      "শুধু বংশপরিচয়",
+      "শুধু সম্পদ দান",
+      "শুধু মুখে দাবি"
+    ],
+    "correct": "আয়াতে আল্লাহ ও শেষ দিবসে বিশ্বাস এবং সৎকর্মের কথা আছে।",
+    "trap_reason": "২:৬২ = ঈমান + সৎকর্ম।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/62",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
