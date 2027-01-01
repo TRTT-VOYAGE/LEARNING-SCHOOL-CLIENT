@@ -461,7 +461,7 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 
 ---
 
-## 8. Consolidated CHAIN PR-1–PR-20 register — live GitHub read-back — 2027-01-01
+## 8. Consolidated CHAIN PR-1–PR-21 register — live GitHub read-back — 2027-01-01
 
 **Evidence basis:** GitHub PR metadata and exact-head check-runs were read live for PR #191–#209. Commit counts below are the actual GitHub PR commit counts at this read-back, not requested or estimated counts. “MERGED” is the GitHub PR state; the target branch column distinguishes merges to `main` from merges to a stacked parent branch. Check names shown are the exact-head runs returned by GitHub; only completed `success` runs are marked PASS.
 
@@ -487,6 +487,7 @@ All results above were read from GitHub check-runs on the listed exact head SHAs
 | PR-18 | IQRA complete 114-Surah catalogue page | [#208](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/208) | `iqra-001-wp20-iqra-complete-page-pr18` → `iqra-001-wp19-iqra-surah-101-114-pr17` | `3121fc158bb915266ad8d64a3ce67ddf48a12dca` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | — | 5 | OPEN / UNMERGED | PASS: IQRA learning records, internal-link validation, loop-check |
 | PR-19 | Human-friendly TRTT-BONDU FAQ | [#209](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/209) | `iqra-001-wp21-human-faq-pr19` → `iqra-001-wp20-iqra-complete-page-pr18` | `122273a456bd6e4b2b434f38b7ffd58e52356b1e` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | — | 6 | OPEN / UNMERGED | PASS: public FAQ (5 tests), IQRA learning records, internal-link validation, loop-check |
 | PR-20 | CHAIN-LEDGER full PR-1–PR-20 accounting | [#210](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/210) | `iqra-001-wp22-chain-ledger-pr20` → `iqra-001-wp21-human-faq-pr19` | `41355d0cf2b832a4baa53909fb4d6b473664b139` | SELF-REFERENTIAL — final checkpoint SHA is read from live PR metadata | — | 6 | OPEN / UNMERGED | PASS: CHAIN ledger (5 tests), IQRA learning (22 tests), FAQ (5 tests), internal links (9 tests; 115 pages/138 links), loop-check |
+| PR-21 | TRTT-BONDU-QUIZ Math Trap ten-question JSON dataset | [#212](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/212) | `b019-s001-math-trap-dataset-pr21` → `education-batches-b011-b028-allocation-pr` | `63fccfc8f2120f26a21adbbff2b920748d2b1205` | SELF-REFERENTIAL — final checkpoint SHA read from live PR metadata | — | 3 | OPEN / UNMERGED | Exact-head Math Trap validation pending; inherited checks run on this PR head |
 
 ### 8.1 Merge timestamps and target-branch read-back
 
@@ -589,3 +590,30 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **PR #216:** final head `4172886bb74862eb7a0f3e1705d909566199040b`; **9 commits**, 9 changed files; OPEN / UNMERGED.
 - **Exact-head checks:** Site-wide Internal Link Validation, IQRA Learning Validation, B001-S012 loop-check, CHAIN Ledger Validation and TRTT-BONDU FAQ Validation all completed SUCCESS on this SHA (five workflows).
 - **Identity:** B016 / DAI-0752 / DAI-0752-WP01; validated JSON loader and Trick library.
+---
+
+## Education Batch allocation prerequisite — PR #211 — 2027-01-01
+
+- **Purpose:** register the missing Education parent/child batches B011–B028 in generation order and allocate six canonical DAI Feature IDs for the next six CHAIN work packages.
+- **Owner authority:** explicit Human Owner verdict received 2027-01-01.
+- **Existing state reconciled:** B002 already exists with S010–S018 evidence; B003–B010 already have work-package directories. They are preserved, not recreated. B002 S001–S009 remain HISTORICAL GAP under AGENTS.md §10.
+- **New generation records:** B011–B016 (Gen 4, parents B006–B008) are registered before B017–B028 (Gen 5, parents B009–B014). Exact parent links are in BATCH-REGISTRY.md and each batch record.
+- **Feature allocations:** PR-21 DAI-0901 / B019; PR-22 DAI-0902 / B019; PR-23 DAI-1001 / B021; PR-24 DAI-0751 / B016; PR-25 DAI-1201 / B025; PR-26 DAI-1351 / B028.
+- **Provenance:** Idea origin Gemini; Meta AI check Owner-reported. This is Owner-reported attribution only; no independent verification is claimed. The JSON payloads are Owner-supplied source of truth.
+- **State:** registration and feature contracts are submitted in PR #211 for review; no batch or feature is described as merged, implemented or released by this ledger note.
+- **Mother #53:** not modified.
+
+
+
+### 8.4 CHAIN PR-21 checkpoint — 2027-01-01
+
+- **Work package:** B019-S001-P001 / DAI-0901-WP01 — TRTT-BONDU-QUIZ Math Trap dataset.
+- **GitHub PR:** #212; branch `b019-s001-math-trap-dataset-pr21`; parent allocation PR #211.
+- **Base:** `education-batches-b011-b028-allocation-pr` at `63fccfc8f2120f26a21adbbff2b920748d2b1205`.
+- **Dataset:** `data/math-trap-questions.json`; exactly ten Owner-supplied records, stable IDs math_01–math_10, four options per question.
+- **Permitted correction:** only `math_01.trick` was simplified into accurate plain Bangla; every other supplied field and order is preserved.
+- **Provenance:** Idea origin Gemini; Meta AI check Owner-reported; no independent verification claimed.
+- **Commit count:** 3 at this checkpoint; exact final head is read from live PR metadata because this ledger commit is part of the PR itself.
+- **Exact-head check status:** pending read-back; no PASS claim is made here.
+- **Mother #53:** not modified.
+

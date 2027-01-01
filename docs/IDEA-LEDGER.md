@@ -107,3 +107,21 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 - **PR-24 / #216:** exact-head verification completed: 9 commits, five named workflows SUCCESS on final head `4172886bb74862eb7a0f3e1705d909566199040b`. OPEN / UNMERGED.
 - **PR-25 / #217:** IN REVIEW; local Mistake Vault with UTC 24-hour retry, local-time display, previous-wrong-option mark and streak. Exact-head checks pending.
+## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
+
+- **Idea origin:** Gemini (Owner-reported).
+- **Meta AI check:** Owner-reported; no independent verification is claimed.
+- **Authoritative content source:** JSON arrays supplied directly by the Human Owner. Preserve all supplied content and option order, applying only the two explicitly permitted changes: (1) simplify `math_01.trick` into accurate plain Bangla; (2) normalize IQRA IDs to `iqra_02_01`–`iqra_02_05`.
+- **Owner-approved sequence:** Math Trap dataset (PR-21), IQRA Al-Baqarah quiz dataset (PR-22), instant-feedback quiz page (PR-23), consolidated Trick Library (PR-24), browser-local 24-hour Mistake Vault (PR-25), and shareable side-by-side Trap Challenge (PR-26).
+- **Batch/Feature identities:** B019 / DAI-0901 and DAI-0902; B021 / DAI-1001; B016 / DAI-0751; B025 / DAI-1201; B028 / DAI-1351.
+- **Status:** APPROVED-QUEUED. Allocation PR #211 establishes IDs/contracts; each implementation is a separate stacked PR and remains unverified until exact-head checks pass.
+
+
+## CHAIN PR-21 — Math Trap dataset — 2027-01-01
+
+- **Feature:** DAI-0901 (origin Batch: B019) · **Work Package:** DAI-0901-WP01 · **PR ID:** B019-S001-P001.
+- **GitHub PR:** #212; stacked parent is allocation PR #211.
+- **Delivery:** ten-question Math Trap JSON source, stable IDs, four-option structure and dedicated integrity tests.
+- **Source of truth:** exact Owner-supplied JSON; only the approved plain-language correction to `math_01.trick`.
+- **Idea origin:** Gemini (Owner-reported). **Meta AI check:** Owner-reported; no independent verification claimed.
+- **State:** implementation opened for review; exact-head CI evidence is read back separately.

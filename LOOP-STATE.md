@@ -2332,3 +2332,28 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** untouched; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+---
+
+## Owner verdict — Education Batch generation and CHAIN PR-21–PR-26 — 2027-01-01
+
+- **Authorization:** Owner approved registering the necessary parent batches from B002 onward in generation order and allocating six Education Feature IDs.
+- **Reconciliation:** B002 and B003–B010 already exist in repository evidence. No recreation. B002 S001–S009 remain HISTORICAL GAP; S010–S018 are the applicable evidence set.
+- **New batches:** B011–B016 (Gen 4) then B017–B028 (Gen 5), with exact parent mapping recorded in BATCH-REGISTRY.md and per-batch records.
+- **Feature allocation:** DAI-0901 (B019), DAI-0902 (B019), DAI-1001 (B021), DAI-0751 (B016), DAI-1201 (B025), DAI-1351 (B028).
+- **PR lineage:** allocation prerequisite PR #211; CHAIN PR-21–PR-26 follow as six distinct stacked Child PRs. Each PR carries one coherent outcome and updates CHAIN-LEDGER, IDEA-LEDGER and this checkpoint.
+- **Content provenance:** Idea origin Gemini; Meta AI check Owner-reported; no independent verification claimed. Owner-supplied JSON is authoritative; only the two expressly permitted corrections apply.
+- **Safety boundary:** no backend, production account, database, external service, deployment, release or Mother #53 change. Mistake Vault is browser-local only; challenge comparison is self-contained in the recipient browser and is not server-synchronized.
+
+
+
+---
+
+## CHAIN PR-21 — TRTT-BONDU-QUIZ Math Trap dataset — 2027-01-01
+
+- **Identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01 / B019-S001-P001.
+- **GitHub PR:** #212; branch `b019-s001-math-trap-dataset-pr21`; base branch `education-batches-b011-b028-allocation-pr`; base SHA `63fccfc8f2120f26a21adbbff2b920748d2b1205`.
+- **Scope:** `data/math-trap-questions.json`, data integrity test and dedicated validation workflow; no UI/backend.
+- **Content boundary:** preserve the Owner JSON exactly except the approved `math_01.trick` simplification.
+- **Commit count at checkpoint:** 3; final head and exact-head checks are read from live GitHub.
+- **State:** OPEN / UNMERGED; checks pending in this checkpoint.
+- **Next:** CHAIN PR-22 IQRA Al-Baqarah dataset, stacked on this PR's final head.
