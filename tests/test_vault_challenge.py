@@ -37,13 +37,14 @@ class VaultChallengeRegressionTests(unittest.TestCase):
           const c=require('./assets/challenge.js');
           const pool=[];
           for(let i=1;i<=8;i++){pool.push({id:'math_'+String(i).padStart(2,'0'),module:'math',correct:'A'});pool.push({id:'iqra_02_'+String(i).padStart(2,'0'),module:'iqra',correct:'B'});}
-          const a=c.getDailySprintQuestions(pool,'2027-01-01').map(q=>q.id);
+          const selected=c.getDailySprintQuestions(pool,'2027-01-01');
+          const a=selected.map(q=>q.id);
           const b=c.getDailySprintQuestions(pool,'2027-01-01').map(q=>q.id);
           if(a.length!==5||JSON.stringify(a)!==JSON.stringify(b)||!a.some(x=>x.startsWith('math_'))||!a.some(x=>x.startsWith('iqra_')))process.exit(1);
           const v=require('./assets/vault.js');
           global.localStorage={data:{},getItem(k){return this.data[k]||null},setItem(k,x){this.data[k]=x}};
           global.TRTTVault=v;v.initVault();
-          const answers=a.map(q=>q.correct);
+          const answers=selected.map(q=>q.correct);
           const first=c.evaluateSprintResult(answers,c.getDailySprintQuestions(pool,'2027-01-01'),'2027-01-01');
           const second=c.evaluateSprintResult(answers,c.getDailySprintQuestions(pool,'2027-01-01'),'2027-01-01');
           if(!first.passed||!first.streakUpdated||second.streakUpdated||v.initVault().stats.current_streak!==1)process.exit(2);
