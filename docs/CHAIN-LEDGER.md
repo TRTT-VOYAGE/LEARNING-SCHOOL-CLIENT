@@ -93,3 +93,107 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Status:** visual asset and documentation changes **PROPOSED** until review; no publication/activation is claimed.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 7. Owner sequence ruling — TRTT-BONDU-PUBLIC / CHAIN PR-5
+
+- **CHAIN sequence:** PR-5 — TRTT-BONDU-PUBLIC, the plain-language public entry point for first-time readers.
+- **IQRA PR identity:** `IQRA-001-P007`; work package `IQRA-001-WP07`.
+- **Parent:** PR #194, exact predecessor head `a28b89aa2a6fd282cb05cdbbc84b8297619a634d`.
+- **Child branch:** `iqra-001-wp07-bondu-public-pr5`, based on that exact predecessor head; PR #195 targets the predecessor branch to preserve CHAIN lineage.
+- **GitHub PR:** [#195](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/195), OPEN / UNMERGED at checkpoint creation.
+- **Commits:** exactly five planned and delivered sequential commits. Commit 5 is this ledger/state checkpoint; final exact head is available from PR #195 GitHub metadata after the checkpoint commit.
+- **PUBLIC page:** `docs/TRTT-BONDU-PUBLIC.md`; explains the platform, first-reader route, truth labels and the three DAKPIYON roles in plain Bengali. Existing DAKPIYON artwork is reused without modification.
+- **Homepage:** `docs/index.md` places the PUBLIC page link before the homepage heading and other navigation.
+- **Timeline idea:** Owner-approved and queued as **APPROVED-QUEUED — CHAIN PR-6** in `docs/IDEA-LEDGER.md`. It is not implemented by PR-5.
+- **Status:** **PUBLIC PROPOSED** — documentation proposal pending review and exact-head verification; no publication or runtime activation is claimed.
+- **Identity boundary:** no DAI Batch, Feature or Slot ID is created or changed.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 8. Owner sequence ruling — TRTT-BONDU-TIMELINE / CHAIN PR-6
+
+- **System:** TRTT-BONDU-TIMELINE — read-only documentation timeline sourced from this append-only ledger.
+- **IQRA PR identity:** `IQRA-001-P008`; work package `IQRA-001-WP08`.
+- **CHAIN sequence:** PR-6.
+- **Parent:** PR #195, exact predecessor head `88efdbe37138527f7b13b150a9b4c8cfc2da79e5`.
+- **Child branch:** `iqra-001-wp08-bondu-timeline-pr6`; PR [#196](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/196) targets the PR-5 branch.
+- **Checkpoint commit predecessor:** `75b62500a9003036e615cef2181e1a8b348dcaa8`; the final PR head is the live PR #196 metadata value after this ledger commit.
+- **Commits before checkpoint:** four meaningful commits: Entry Gate ruling, timeline page, homepage navigation, and PR-7 idea queue. This is commit 5, the sequence evidence checkpoint.
+- **Timeline:** `docs/TRTT-BONDU-TIMELINE.md` records PR-1 through PR-6, parent/predecessor heads, child route and historical/current check-state distinction. It is a static read-only view, not a live GitHub API integration.
+- **Entry Gate:** Owner ruling applied in `AGENTS.md §10`: S001–S009 are HISTORICAL GAP; S010–S018 are the current evidence set. No missing S001–S009 documents were created or searched for.
+- **Next approved idea:** Reader Guide for CHAIN PR-7 is APPROVED-QUEUED in `docs/IDEA-LEDGER.md`.
+- **Status:** PR #196 OPEN / UNMERGED; exact-head checks must be read from GitHub after this commit. No merge, publication or runtime activation is claimed.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="CHAIN sequence-এর append-only PR ও evidence register।" audience="Owner, reviewer এবং sequence auditor।" next_label="TRTT-BONDU-TIMELINE" next_url="/TRTT-BONDU-TIMELINE.html" %}
+
+
+---
+
+## 9. Owner sequence ruling — TRTT-BONDU-READER-GUIDE / CHAIN PR-7
+
+- **System:** shared reader guide for major TRTT-BONDU documentation pages.
+- **IQRA PR identity:** `IQRA-001-P009`; work package `IQRA-001-WP09`.
+- **CHAIN sequence:** PR-7.
+- **Parent:** PR #196 exact predecessor head `2293e25ca972d84daa6f88e82c4f5063f6d58355`.
+- **Child branch:** `iqra-001-wp09-reader-guide-pr7`; PR [#197](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/197) targets PR-6 branch.
+- **Checkpoint predecessor:** `d86609996f8a60c6645e16f50fc8acac2714fcfe`; final head is live PR #197 metadata after this commit.
+- **Commits:** four feature commits (shared include; five reader routes; five more reader routes; homepage and approved next-learning queue) plus this fifth evidence checkpoint.
+- **Reader Guide:** reusable include `docs/_includes/reader-guide.html` presents page purpose, intended reader and next reading link on ten major pages plus homepage.
+- **Next approved learning sequence:** PR-8 Surah 031–040 and PR-9 Surah 041–050, both with concise learning/application lines and blank personal-language reflection.
+- **Status:** PR #197 OPEN / UNMERGED; exact-head CI must be checked after this checkpoint commit. No deployment/publication/runtime activation is claimed.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 10. Owner sequence ruling — IQRA Surah 031–040 / CHAIN PR-8
+
+- **System:** IQRA concise learning and application prompts for Surah 031–040.
+- **Identity:** `IQRA-001-P010`; work package `IQRA-001-WP10`; no DAI Batch/Feature/Slot ID.
+- **CHAIN sequence:** PR-8; GitHub PR [#198](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/198).
+- **Parent:** PR #197 exact predecessor head `2f5d2b874a1c5fb96a65daa2e1eef1a866bf07dd`.
+- **Branch:** `iqra-001-wp10-iqra-surah-031-040-pr8`; base `iqra-001-wp09-reader-guide-pr7`.
+- **Checkpoint predecessor:** `707db94587945e744e836bd487171ce4e05e0fc0`; final head is live PR #198 metadata after this commit.
+- **Commits:** four feature commits (031–035 notes; 036–040 notes; reading-source plan; homepage/idea queue) plus this fifth checkpoint.
+- **Coverage:** Surah 031–040 each has one concise learning line and one application prompt in `docs/iqra/IQRA-LOG.md`. The personal-language reflection fields remain blank.
+- **Sources:** chapter reading links in `docs/iqra/IQRA-READING-PLAN.md` point to Quran.com.
+- **Boundary:** notes are learning aids, not tafsir/fatwa or proof of personal reading, understanding or practice.
+- **Next:** IQRA Surah 041–050 — CHAIN PR-9, queued in IDEA-LEDGER.
+- **Status:** PR #198 OPEN / UNMERGED; exact-head checks to be read after this checkpoint.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 11. Owner sequence ruling — IQRA Surah 041–050 / CHAIN PR-9
+
+- **System:** IQRA concise learning and application prompts for Surah 041–050.
+- **Identity:** `IQRA-001-P011`; work package `IQRA-001-WP11`; no DAI Batch/Feature/Slot ID.
+- **CHAIN sequence:** PR-9; GitHub PR [#199](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/199).
+- **Parent:** PR #198 exact predecessor head `901fedadec28609b696e13f645a391ff89781975`.
+- **Branch:** `iqra-001-wp11-iqra-surah-041-050-pr9`; base `iqra-001-wp10-iqra-surah-031-040-pr8`.
+- **Checkpoint predecessor:** `521bf580aabfb0936a62ce08bcb4382543023f8f`; final head is live PR #199 metadata after this commit.
+- **Commits:** four feature commits (041–045 notes; 046–050 notes; reading-source plan; homepage/idea queue) plus this fifth checkpoint.
+- **Coverage:** Surah 041–050 each has one concise learning line and one application prompt; personal-language reflection fields remain blank.
+- **Sources:** chapter reading links in `docs/iqra/IQRA-READING-PLAN.md` point to Quran.com.
+- **Boundary:** notes are learning aids, not tafsir/fatwa or proof of personal reading, understanding or practice.
+- **Next:** all-systems website index — CHAIN PR-10, approved and queued in IDEA-LEDGER.
+- **Status:** PR #199 OPEN / UNMERGED; exact-head checks to be read after this checkpoint.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

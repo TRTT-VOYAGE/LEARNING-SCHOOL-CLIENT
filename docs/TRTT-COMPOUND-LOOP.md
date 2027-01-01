@@ -31,3 +31,6 @@
 এই জন্মসনদ শুধু বর্তমান repository-র documentation ও IQRA learning log-এ প্রযোজ্য। এটি অন্য repository, production/runtime, external account, deployment, secret/settings, Gist write বা Mother PR পরিবর্তনের অনুমতি দেয় না। বিদ্যমান IQRA-001 learning initiative এবং IQRA-0001/0002/0003 feature ID অপরিবর্তিত থাকবে; এই কাজটি একই initiative-এর পরবর্তী work package।
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="আইন, bounded batch, evidence, learning ও পুনরাবৃত্তির compound operating cycle।" audience="নতুন contributor ও কাজের ধাপ জানতে চাওয়া reviewer।" next_label="Bridge–Staircase Governance" next_url="/BRIDGE-STAIRCASE-GOVERNANCE.html" %}

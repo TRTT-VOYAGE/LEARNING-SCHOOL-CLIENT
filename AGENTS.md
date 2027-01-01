@@ -150,7 +150,12 @@ separate scope and authorization.
 
 ## 10. TRTT-BONDU-OPOS Entry Gate
 
-Before any repository action, an AI MUST STOP and read `AGENTS.md` (this file), `LOOP-STATE.md`, `docs/TRTT-COMPOUND-LOOP.md`, and the B002 S001–S018 law/evidence set. Confirm current branch, main SHA, open PR dependencies and Mother #53 before changing anything. If a required source is missing, contradictory or not understood, STOP and ask the Human Owner.
+Before any repository action, an AI MUST STOP and read `AGENTS.md` (this file), `LOOP-STATE.md`, `docs/TRTT-COMPOUND-LOOP.md`, and the current B002 evidence set **S010–S018**. Confirm current branch, main SHA, open PR dependencies and Mother #53 before changing anything.
+
+- **Historical gap:** B002 S001–S009 are not present in the current repository evidence set. Record them as `HISTORICAL GAP`; do not create, reconstruct, search for, or treat them as prerequisites. Their absence is a known historical gap, not a blocker for the current Entry Gate.
+- **Current evidence set:** S010–S018 are the applicable, present evidence set for this gate. Read and evaluate these existing sources; do not imply that missing S001–S009 were reviewed.
+- **Reason for this ruling:** the Human Owner explicitly determined on 2027-01-01 that S001–S009 remain historical gaps and that the existing S010–S018 set is sufficient for the current gate. This dated Owner decision supersedes the former S001–S018 prerequisite.
+- If one of S010–S018 is itself missing, contradictory or not understood, record the precise defect and stop only the affected work for Owner direction; do not reinstate S001–S009 as a prerequisite.
 
 - **Owner alone merges:** AI may create branches, commits and PRs only within explicit scope; it never merges any PR or enables auto-merge.
 - **Mother #53:** permanently OPEN / DRAFT / UNMERGED and unchanged; never alter its branch or metadata.

@@ -145,3 +145,6 @@ A Bridge is not complete merely because its PRs are open or linked. Its parts, r
 **🔥🦅👑💎🤖🦅🔥**
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+{% include reader-guide.html what="প্রতিটি PR-এর review, test, eligibility ও evidence gate।" audience="PR author, reviewer এবং Owner।" next_label="PR Merge Authority & Evidence Ledger" next_url="/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.html" %}
