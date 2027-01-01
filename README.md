@@ -3,6 +3,8 @@
 
 **🔥🦅👑💎🤖🦅🔥**
 
+**TRTT-BONDU Website:** [Open the live documentation website](https://trtt-voyage.github.io/TRTT-DIAMOND-AI-PLATFORM/)
+
 # TRTT DIAMOND KING AI PLATFORM
 
 ## README First: The King's Rule
