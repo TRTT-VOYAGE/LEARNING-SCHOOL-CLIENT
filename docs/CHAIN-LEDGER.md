@@ -155,3 +155,45 @@ The earlier PR-3 PUBLIC row above is preserved as the original plan. The Human O
 - **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged and protected.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 10. Owner sequence ruling — IQRA Surah 031–040 / CHAIN PR-8
+
+- **System:** IQRA concise learning and application prompts for Surah 031–040.
+- **Identity:** `IQRA-001-P010`; work package `IQRA-001-WP10`; no DAI Batch/Feature/Slot ID.
+- **CHAIN sequence:** PR-8; GitHub PR [#198](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/198).
+- **Parent:** PR #197 exact predecessor head `2f5d2b874a1c5fb96a65daa2e1eef1a866bf07dd`.
+- **Branch:** `iqra-001-wp10-iqra-surah-031-040-pr8`; base `iqra-001-wp09-reader-guide-pr7`.
+- **Checkpoint predecessor:** `707db94587945e744e836bd487171ce4e05e0fc0`; final head is live PR #198 metadata after this commit.
+- **Commits:** four feature commits (031–035 notes; 036–040 notes; reading-source plan; homepage/idea queue) plus this fifth checkpoint.
+- **Coverage:** Surah 031–040 each has one concise learning line and one application prompt in `docs/iqra/IQRA-LOG.md`. The personal-language reflection fields remain blank.
+- **Sources:** chapter reading links in `docs/iqra/IQRA-READING-PLAN.md` point to Quran.com.
+- **Boundary:** notes are learning aids, not tafsir/fatwa or proof of personal reading, understanding or practice.
+- **Next:** IQRA Surah 041–050 — CHAIN PR-9, queued in IDEA-LEDGER.
+- **Status:** PR #198 OPEN / UNMERGED; exact-head checks to be read after this checkpoint.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## 11. Owner sequence ruling — IQRA Surah 041–050 / CHAIN PR-9
+
+- **System:** IQRA concise learning and application prompts for Surah 041–050.
+- **Identity:** `IQRA-001-P011`; work package `IQRA-001-WP11`; no DAI Batch/Feature/Slot ID.
+- **CHAIN sequence:** PR-9; GitHub PR [#199](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/199).
+- **Parent:** PR #198 exact predecessor head `901fedadec28609b696e13f645a391ff89781975`.
+- **Branch:** `iqra-001-wp11-iqra-surah-041-050-pr9`; base `iqra-001-wp10-iqra-surah-031-040-pr8`.
+- **Checkpoint predecessor:** `521bf580aabfb0936a62ce08bcb4382543023f8f`; final head is live PR #199 metadata after this commit.
+- **Commits:** four feature commits (041–045 notes; 046–050 notes; reading-source plan; homepage/idea queue) plus this fifth checkpoint.
+- **Coverage:** Surah 041–050 each has one concise learning line and one application prompt; personal-language reflection fields remain blank.
+- **Sources:** chapter reading links in `docs/iqra/IQRA-READING-PLAN.md` point to Quran.com.
+- **Boundary:** notes are learning aids, not tafsir/fatwa or proof of personal reading, understanding or practice.
+- **Next:** all-systems website index — CHAIN PR-10, approved and queued in IDEA-LEDGER.
+- **Status:** PR #199 OPEN / UNMERGED; exact-head checks to be read after this checkpoint.
+- **Mother #53:** protected and unchanged.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
