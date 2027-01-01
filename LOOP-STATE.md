@@ -2212,3 +2212,22 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Authority:** Human Owner alone merges; AI prepares and validates.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+---
+
+## PR-19 checkpoint — Human-friendly TRTT-BONDU FAQ — 2027-01-01
+
+- **PR:** #209 — IQRA-001-P021; CHAIN PR-19.
+- **Branch/base:** iqra-001-wp21-human-faq-pr19 → iqra-001-wp20-iqra-complete-page-pr18.
+- **Parent SHA:** 122273a456bd6e4b2b434f38b7ffd58e52356b1e.
+- **Current head before checkpoint:** 8b96aabbbcdab275199e55cfb49e898a56243a81.
+- **Commit count after checkpoint:** 6 non-empty commits: five substantive FAQ implementation/test/workflow commits plus this evidence checkpoint.
+- **Page:** docs/TRTT-BONDU-FAQ.md; 16 question sections in plain Bengali; linked from homepage and first-reader PUBLIC page.
+- **Validation:** tests/test_public_faq.py checks question structure, Owner/AI authority, IQRA completion boundary, tafsir/fatwa boundary and production/secret truth; faq-validation.yml runs it. Exact-head checks pending.
+- **PR-18 read-back:** #208 exact head 122273a456bd6e4b2b434f38b7ffd58e52356b1e; 5 commits; IQRA validation, internal-link validation and loop-check PASS.
+- **Next:** PR-20, full PR-1–PR-20 CHAIN-LEDGER register.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; head 6ad8e264c08becbde292a3e09495456bb403b786; unchanged.
+- **Authority:** Human Owner alone merges; AI prepares and validates.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
