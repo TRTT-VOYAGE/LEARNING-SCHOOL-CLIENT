@@ -21,5 +21,7 @@ jobs:
           python-version: "3.12"
       - name: Run IQRA tests
         run: python -m unittest -v test_iqra.py
+      - name: Validate IQRA quiz dataset
+        run: python -m unittest discover -s tests -p "test_iqra_batch_03.py" -v
       - name: Check generated IQRA structure
         run: python scripts/generate_iqra_log_entries.py --check
