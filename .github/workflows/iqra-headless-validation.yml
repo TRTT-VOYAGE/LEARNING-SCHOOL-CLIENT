@@ -1,0 +1,35 @@
+name: IQRA Headless Ayah Validation
+on:
+  pull_request:
+    paths:
+      - "data/iqra-ayahs/**"
+      - "scripts/validate_iqra_ayahs.py"
+      - "tests/test_iqra_ayah_validator.py"
+      - ".github/workflows/iqra-headless-validation.yml"
+      - "data/iqra-master-register.json"
+      - "scripts/validate_iqra_master_register.py"
+      - "tests/test_iqra_master_register.py"
+  push:
+    branches: [main]
+    paths:
+      - "data/iqra-ayahs/**"
+      - "scripts/validate_iqra_ayahs.py"
+      - "tests/test_iqra_ayah_validator.py"
+      - "data/iqra-master-register.json"
+      - "scripts/validate_iqra_master_register.py"
+      - "tests/test_iqra_master_register.py"
+permissions:
+  contents: read
+jobs:
+  iqra-headless:
+    name: IQRA headless validation
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prove invalid answer-key fixture is rejected
+        run: python -m unittest discover -s tests -p "test_iqra_ayah_validator.py" -v
+      - name: Validate all ayah records
+        run: python scripts/validate_iqra_ayahs.py
