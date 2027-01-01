@@ -1,0 +1,38 @@
+name: Vault and Challenge Validation
+
+on:
+  pull_request:
+    paths:
+      - "js/**"
+      - "vault-challenge.html"
+      - "tests/test_vault_challenge.py"
+      - ".github/workflows/vault-challenge-validation.yml"
+  push:
+    branches: [main]
+    paths:
+      - "js/**"
+      - "vault-challenge.html"
+      - "tests/test_vault_challenge.py"
+      - ".github/workflows/vault-challenge-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  vault-challenge:
+    name: Vault and Challenge regression tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate ES module syntax
+        run: |
+          node --check js/vault.js
+          node --check js/challenge.js
+      - name: Run Python regression suite
+        run: python -m unittest discover -s tests -p 'test_vault_challenge.py' -v
