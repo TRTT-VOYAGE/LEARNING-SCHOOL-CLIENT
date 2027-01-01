@@ -1,0 +1,72 @@
+[
+  {
+    "id": "science_01",
+    "category": "plant_biology",
+    "question": "সবুজ উদ্ভিদের কোষে সালোকসংশ্লেষণ প্রধানত কোন অঙ্গাণুতে ঘটে?",
+    "options": [
+      "ক্লোরোপ্লাস্ট",
+      "মাইটোকন্ড্রিয়া",
+      "নিউক্লিয়াস",
+      "রাইবোসোম"
+    ],
+    "correct": "ক্লোরোপ্লাস্ট",
+    "trap_reason": "মাইটোকন্ড্রিয়া কোষীয় শ্বসনের সঙ্গে যুক্ত; সালোকসংশ্লেষণের প্রধান স্থান ক্লোরোপ্লাস্ট।",
+    "trick": "Chloro = সবুজ; chloroplast-এ chlorophyll থাকে এবং সালোকসংশ্লেষণ হয়।"
+  },
+  {
+    "id": "science_02",
+    "category": "chemistry",
+    "question": "পানির রাসায়নিক সংকেত কোনটি?",
+    "options": [
+      "CO₂",
+      "H₂O",
+      "O₂",
+      "NaCl"
+    ],
+    "correct": "H₂O",
+    "trap_reason": "পানির প্রতিটি অণুতে দুটি হাইড্রোজেন পরমাণু ও একটি অক্সিজেন পরমাণু থাকে।",
+    "trick": "H₂O = 2 Hydrogen + 1 Oxygen."
+  },
+  {
+    "id": "science_03",
+    "category": "astronomy",
+    "question": "কোন গ্রহটি 'লাল গ্রহ' নামে পরিচিত?",
+    "options": [
+      "শুক্র",
+      "বৃহস্পতি",
+      "মঙ্গল",
+      "বুধ"
+    ],
+    "correct": "মঙ্গল",
+    "trap_reason": "মঙ্গলের পৃষ্ঠের ধুলা ও শিলায় লৌহের অক্সাইডের কারণে লালচে দেখায়।",
+    "trick": "Red Planet = Mars = মঙ্গল।"
+  },
+  {
+    "id": "science_04",
+    "category": "physics_units",
+    "question": "বলের SI একক কোনটি?",
+    "options": [
+      "জুল",
+      "নিউটন",
+      "ওয়াট",
+      "পাস্কাল"
+    ],
+    "correct": "নিউটন",
+    "trap_reason": "জুল কাজ/শক্তির, ওয়াট ক্ষমতার এবং পাস্কাল চাপের একক; বলের একক নিউটন।",
+    "trick": "Force → Newton (N) = kg·m/s²."
+  },
+  {
+    "id": "science_05",
+    "category": "human_biology",
+    "question": "মানুষের হৃদপিণ্ডে মোট কয়টি প্রকোষ্ঠ (chamber) রয়েছে?",
+    "options": [
+      "২টি",
+      "৩টি",
+      "৪টি",
+      "৫টি"
+    ],
+    "correct": "৪টি",
+    "trap_reason": "হৃদপিণ্ডে দুটি অলিন্দ (atria) ও দুটি নিলয় (ventricles) থাকে।",
+    "trick": "Right atrium + right ventricle + left atrium + left ventricle = 4."
+  }
+]
