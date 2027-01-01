@@ -9,7 +9,7 @@
 
 ## 1. Mandatory reading and execution order
 
-Every AI agent working in this repository MUST read this file before acting, together with the current `OWNER-LAW.md`, `LOOP-STATE.md`, and relevant repository policies.
+Every AI agent working in this repository MUST read this file before acting, together with the current `OWNER-LAW.md`, `LOOP-STATE.md`, `docs/COPY-FRIENDLY-OUTPUT-LAW.md`, and relevant repository policies.
 
 For every task, follow this work sequence without skipping or reversing steps:
 
