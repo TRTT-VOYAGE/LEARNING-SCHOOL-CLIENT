@@ -1354,3 +1354,18 @@ This Child PR changes **only LOOP-STATE.md**. Direct Parent: Mother PR #682. Mot
 - No subsequent Slot is authorized by this checkpoint.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 11. IQRA permanent merge-evidence reconciliation — 2027-01-01
+
+**Purpose:** Record the verified merge history for the independent IQRA Features #167–#169. This entry is append-only; earlier checkpoint history is preserved.
+
+- **IQRA-0001 / PR #167 — Begin the 114-Surah journey:** 5 commits; 6 changed files; exact PR head `2738ea8d70117c930f4fc42a83c7e5e5239a48d6`; merged by the Human Owner on 2026-12-31; merge commit `88435a825e90b1474646aff5c55be7f029e682c7`; checks 3/3 PASS on the exact head.
+- **B002-S009 / DAI-0060 / Al-Amanah / PR #168:** 6 commits; 8 changed files; exact PR head `7b8b6112a10ec8d9e8ea8de19547cff951cc81a5`; merged by the Human Owner on 2026-12-31; merge commit `9a440877aeaf0e4f240250d901d8787494f80270`; checks 3/3 PASS on the exact head.
+- **IQRA-0002 / PR #169 — Surah Al-Fatihah:** 7 commits; 4 changed files; exact PR head `f676327f238eb6d348b16c148e00c65e247b062c`; merged by the Human Owner on 2026-12-31; merge commit `219a0fe575d36dd85e0408e043d3817d1c35ffc0`; checks 2/2 PASS on the exact head.
+- IQRA is an independent Feature namespace. These PRs do not consume or renumber DAI Batch/Slot IDs. B002-S009 / DAI-0060 remains Al-Amanah.
+- Main read-back at the start of IQRA-0003 was `219a0fe575d36dd85e0408e043d3817d1c35ffc0`. The current IQRA completed count remains 1/114 (0.88%); a documented in-progress segment is not counted as a completed Surah.
+- Mother PR #53 remains OPEN / DRAFT / UNMERGED; it is the permanent parent ledger, not a merge target.
+- This reconciliation records GitHub merge evidence only. It does not claim that code status independently proves anyone's recitation, comprehension or practice.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**

@@ -1,7 +1,14 @@
 """Unit tests for the IQRA 114-surah progress tracker."""
 import unittest
 
-from iqra import ProgressTracker, SURAH_BY_NUMBER, SURAH_LIST, TOTAL_SURAHS
+from iqra import (
+    IN_PROGRESS_SURAH_RANGES,
+    ProgressTracker,
+    SURAH_BY_NUMBER,
+    SURAH_LIST,
+    TOTAL_SURAHS,
+    get_in_progress_verses,
+)
 
 
 class SurahCatalogueTests(unittest.TestCase):
@@ -16,6 +23,28 @@ class SurahCatalogueTests(unittest.TestCase):
     def test_first_and_last_surahs_are_in_order(self) -> None:
         self.assertEqual(SURAH_LIST[0].name, "Al-Fatihah")
         self.assertEqual(SURAH_LIST[-1].name, "An-Nas")
+
+
+class InProgressStudyTests(unittest.TestCase):
+    def test_al_baqarah_first_twenty_verses_are_in_progress(self) -> None:
+        self.assertEqual(get_in_progress_verses(2), ((1, 20),))
+        self.assertEqual(IN_PROGRESS_SURAH_RANGES[2], ((1, 20),))
+
+    def test_in_progress_does_not_increase_completed_progress(self) -> None:
+        tracker = ProgressTracker()
+        self.assertEqual(tracker.completed_count, 1)
+        self.assertEqual(tracker.remaining_count, 113)
+        self.assertEqual(tracker.progress_percent, 0.88)
+        self.assertNotIn(2, tracker.completed_numbers)
+
+    def test_surahs_without_documented_segments_return_empty(self) -> None:
+        self.assertEqual(get_in_progress_verses(1), ())
+
+    def test_invalid_in_progress_surah_number_is_rejected(self) -> None:
+        for invalid in (0, 115, -1, True):
+            with self.subTest(invalid=invalid):
+                with self.assertRaises(ValueError):
+                    get_in_progress_verses(invalid)
 
 
 class ProgressTrackerTests(unittest.TestCase):

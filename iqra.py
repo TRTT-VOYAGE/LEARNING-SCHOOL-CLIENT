@@ -137,6 +137,19 @@ SURAH_LIST: tuple[Surah, ...] = (
 TOTAL_SURAHS = 114
 SURAH_BY_NUMBER = {surah.number: surah for surah in SURAH_LIST}
 
+# Documented study segments do not count as completed Surahs.
+# Al-Baqarah (2), first segment: verses 1–20, is in progress.
+IN_PROGRESS_SURAH_RANGES: dict[int, tuple[tuple[int, int], ...]] = {
+    2: ((1, 20),),
+}
+
+
+def get_in_progress_verses(surah_number: int) -> tuple[tuple[int, int], ...]:
+    """Return documented verse ranges without changing completed progress."""
+    if type(surah_number) is not int or surah_number not in SURAH_BY_NUMBER:
+        raise ValueError(f"Invalid surah number: {surah_number!r}")
+    return IN_PROGRESS_SURAH_RANGES.get(surah_number, ())
+
 # Owner-directed initial journey state: the first Surah entry is complete.
 # Pass () explicitly to start a fresh tracker at 0/114.
 DEFAULT_COMPLETED_NUMBERS: tuple[int, ...] = (1,)
