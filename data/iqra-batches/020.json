@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে গরুটিকে বৃদ্ধ ও অল্পবয়সীর মাঝামাঝি বলা হয়েছে।",
     "trap_reason": "২:৬৮ = মাঝামাঝি বয়স।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/68",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_97",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে উজ্জ্বল হলুদ রঙের গরুর কথা বলা হয়েছে।",
     "trap_reason": "২:৬৯ = উজ্জ্বল হলুদ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/69",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_98",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে তারা গরুগুলোকে একই রকম মনে হওয়ার কথা বলে আরও স্পষ্ট পরিচয় চেয়েছিল।",
     "trap_reason": "২:৭০ = গরু শনাক্ত করতে আরও ব্যাখ্যা চাওয়া।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/70",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_99",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে বলা হয়েছে, গরুটি জমি চাষ বা ক্ষেতে পানি সেচের কাজে ব্যবহৃত হয়নি।",
     "trap_reason": "২:৭১ = চাষ নয়, সেচ নয়; ত্রুটিমুক্ত।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/71",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_100",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে হত্যার ঘটনা নিয়ে তাদের পারস্পরিক বিরোধের কথা আছে।",
     "trap_reason": "২:৭২ = হত্যা + পারস্পরিক বিরোধ; গোপন বিষয় প্রকাশিত।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/72",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
