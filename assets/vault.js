@@ -112,6 +112,18 @@
       return Object.freeze({ score: payload.score, streak: payload.streak, badges: Object.freeze(payload.badges.slice()) });
     } catch (_) { return null; }
   }
+  function updateStats(patch) {
+    if (!patch || typeof patch !== "object" || Array.isArray(patch)) throw new TypeError("Stats patch is required");
+    const state = current();
+    ["total_solved", "current_streak", "best_streak"].forEach(key => {
+      if (Object.prototype.hasOwnProperty.call(patch, key)) {
+        const value = patch[key];
+        if (!Number.isSafeInteger(value) || value < 0) throw new TypeError("Invalid stat: " + key);
+        state.stats[key] = value;
+      }
+    });
+    return persist(state);
+  }
   function exportVaultJSON() { return JSON.stringify(current(), null, 2); }
   function importVaultJSON(jsonStr) {
     let parsed;
@@ -170,5 +182,5 @@
     return true;
   }
   return { STORAGE_KEY, REF_ID_RE, BADGES: Array.from(BADGES), initVault, saveGem, unlockBadge,
-    generateShareLink, parseShareLink, exportVaultJSON, importVaultJSON, mountVaultUI };
+    generateShareLink, parseShareLink, updateStats, exportVaultJSON, importVaultJSON, mountVaultUI };
 });
