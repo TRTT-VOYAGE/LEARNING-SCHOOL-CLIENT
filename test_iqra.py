@@ -136,7 +136,7 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
         self.assertEqual(payload["source"]["url"], "https://quran.com/surahs")
         self.assertEqual(payload["total_surahs"], 114)
 
-    def test_surah_011_to_030_have_curated_notes_and_031_to_040_remain_blank(self) -> None:
+    def test_surah_011_to_040_have_curated_notes(self) -> None:
         surahs = load_catalogue()
         self.assertEqual(len([s for s in surahs if FIRST_SURAH <= s["number"] <= LAST_SURAH]), 30)
         log_text = LOG_PATH.read_text(encoding="utf-8")
@@ -154,14 +154,10 @@ class SurahMetadataAndLogGenerationTests(unittest.TestCase):
             self.assertIsNotNone(application)
             self.assertIsNotNone(personal)
             self.assertEqual(personal.group(1).strip(), "")
-            if number <= 30:
-                self.assertTrue(education.group(1).strip())
-                self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
-                self.assertTrue(application.group(1).strip())
-                self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
-            else:
-                self.assertEqual(education.group(1).strip(), NOT_FILLED)
-                self.assertEqual(application.group(1).strip(), NOT_FILLED)
+            self.assertTrue(education.group(1).strip())
+            self.assertNotEqual(education.group(1).strip(), NOT_FILLED)
+            self.assertTrue(application.group(1).strip())
+            self.assertNotEqual(application.group(1).strip(), NOT_FILLED)
 
     def test_generator_is_idempotent_and_preserves_curated_notes(self) -> None:
         surahs = load_catalogue()
