@@ -42,3 +42,11 @@ A review is stale when its reviewed head differs from the current head. Re-revie
 - Approval to create or update a PR is not merge authorization.
 - No merge is inferred from silence, green checks, mergeability, a review comment or a previous PR's approval.
 - Mother PR #53 is permanently excluded: it remains OPEN / DRAFT / UNMERGED and must never be merged, closed, marked ready, retargeted or altered.
+
+## 5. Merge decision record and post-merge read-back
+
+The PR evidence record must state PASS / FAIL / NOT VERIFIED for every gate and identify the exact head reviewed. If any required gate is not PASS, the merge verdict is **BLOCKED**.
+
+After the Human Owner merges, verify the live PR state, merge actor/time, merge commit SHA and target branch read-back. Record post-merge file/commit evidence. If read-back differs from the expected result, report the discrepancy; do not silently repair it.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
