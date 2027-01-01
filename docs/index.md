@@ -28,6 +28,7 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 - [TRTT-BONDU-OPOS — One PR, One System]({{ '/TRTT-BONDU-OPOS.html' | relative_url }})
 - [TRTT-BONDU-PAGES — Website foundation]({{ '/TRTT-BONDU-PAGES.html' | relative_url }})
 - [TRTT-BONDU-LINKS — Website navigation contract]({{ '/TRTT-BONDU-LINKS.html' | relative_url }})
+- [TRTT-BONDU-DAKPIYON — Human-in-the-Loop CHAIN governance protocol]({{ '/TRTT-BONDU-DAKPIYON.html' | relative_url }})
 
 ### IQRA — পড়া, শেখা, তারপর build
 
