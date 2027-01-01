@@ -807,4 +807,8 @@ Diamond AI Platform is licensed under Apache-2.0.
 See [LICENSE](LICENSE) and [NOTICE](NOTICE) files.
 
 Copyright 2027 Abu Taher.
+## TARGET Mirror: B002 18/18
 
+এইটা লক্ষ্য, এখনো অর্জন না। বর্তমান অগ্রগতি 10/18। S011-S018 বাকি। আইন শেষ, তারপর IQRA।
+
+![TARGET Mirror: B002 18/18](docs/assets/target-b002-18of18-ayna.jpeg)
