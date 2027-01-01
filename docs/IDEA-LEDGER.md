@@ -92,3 +92,11 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **Identity allocations:** B019 / DAI-0901 / DAI-0901-WP01; B016 / DAI-0751 / DAI-0751-WP01; B021 / DAI-1001 / DAI-1001-WP01; B016 / DAI-0752 / DAI-0752-WP01; B025 / DAI-1201 / DAI-1201-WP01; B028 / DAI-1351 / DAI-1351-WP01.
 - **PR-21 / #212:** Math Trap JSON and core quiz UI opened for review; 25 commits at opening. Exact-head checks pending after evidence checkpoint.
 - **Attribution boundary:** Gemini is recorded as idea origin; Meta AI check is recorded only as Owner-reported. No independent verification is asserted.
+## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
+
+- **Idea origin:** Gemini (Owner-reported).
+- **Meta AI check:** Owner-reported; no independent verification is claimed.
+- **Authoritative content source:** JSON arrays supplied directly by the Human Owner. Preserve all supplied content and option order, applying only the two explicitly permitted changes: (1) simplify `math_01.trick` into accurate plain Bangla; (2) normalize IQRA IDs to `iqra_02_01`–`iqra_02_05`.
+- **Owner-approved sequence:** Math Trap dataset (PR-21), IQRA Al-Baqarah quiz dataset (PR-22), instant-feedback quiz page (PR-23), consolidated Trick Library (PR-24), browser-local 24-hour Mistake Vault (PR-25), and shareable side-by-side Trap Challenge (PR-26).
+- **Batch/Feature identities:** B019 / DAI-0901 and DAI-0902; B021 / DAI-1001; B016 / DAI-0751; B025 / DAI-1201; B028 / DAI-1351.
+- **Status:** APPROVED-QUEUED. Allocation PR #211 establishes IDs/contracts; each implementation is a separate stacked PR and remains unverified until exact-head checks pass.
