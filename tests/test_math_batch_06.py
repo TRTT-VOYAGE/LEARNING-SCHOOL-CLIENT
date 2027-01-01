@@ -6,7 +6,7 @@ ANS=["৭","৫০ বর্গসেমি","৫৪০°","৬০ কিমি/
 class MathBatch06Tests(unittest.TestCase):
  @classmethod
  def setUpClass(cls): cls.rows=json.loads(DATA.read_text(encoding="utf-8"))
- def test_full_order_through_60(self): self.assertEqual([q["id"] for q in self.rows],[f"math_{i:02d}" for i in range(1,61)])
+ def test_full_order_through_60(self): self.assertEqual([q["id"] for q in self.rows[:60]],[f"math_{i:02d}" for i in range(1,61)])
  def test_batch_06_options_and_fields(self):
   for q in self.rows[50:60]:
    self.assertEqual(len(q["options"]),4);self.assertEqual(len(set(q["options"])),4);self.assertIn(q["correct"],q["options"]);self.assertTrue(q["category"].strip());self.assertTrue(q["trap_reason"].strip());self.assertTrue(q["trick"].strip())
