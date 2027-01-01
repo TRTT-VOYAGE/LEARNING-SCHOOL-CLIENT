@@ -108,5 +108,57 @@ class ProgressTrackerTests(unittest.TestCase):
             ProgressTracker([1, 115])
 
 
+
+from pathlib import Path
+import json
+
+from scripts.generate_iqra_log_entries import (
+    DATA_PATH,
+    LOG_PATH,
+    LAST_SURAH,
+    FIRST_SURAH,
+    NOT_FILLED,
+    append_entries,
+    load_catalogue,
+    render_entries,
+)
+
+
+class SurahMetadataAndLogGenerationTests(unittest.TestCase):
+    def test_json_catalogue_has_114_contiguous_valid_records(self) -> None:
+        surahs = load_catalogue()
+        self.assertEqual(len(surahs), 114)
+        self.assertEqual([item["number"] for item in surahs], list(range(1, 115)))
+        self.assertTrue(all(item["name"].strip() for item in surahs))
+        self.assertTrue(all(item["ayah_count"] > 0 for item in surahs))
+
+    def test_quran_com_source_is_recorded(self) -> None:
+        payload = json.loads(DATA_PATH.read_text(encoding="utf-8"))
+        self.assertEqual(payload["source"]["url"], "https://quran.com/surahs")
+        self.assertEqual(payload["total_surahs"], 114)
+
+    def test_surah_011_to_040_are_present_as_blank_placeholders(self) -> None:
+        surahs = load_catalogue()
+        selected = [item for item in surahs if FIRST_SURAH <= item["number"] <= LAST_SURAH]
+        self.assertEqual(len(selected), 30)
+        rendered = render_entries(surahs)
+        log_text = LOG_PATH.read_text(encoding="utf-8")
+        self.assertIn(rendered.strip(), log_text)
+        self.assertEqual(rendered.count(NOT_FILLED), 60)
+        self.assertEqual(rendered.count("আমার নিজের ভাষায়:** \n"), 30)
+
+    def test_generator_is_idempotent(self) -> None:
+        surahs = load_catalogue()
+        log_text = LOG_PATH.read_text(encoding="utf-8")
+        self.assertEqual(append_entries(log_text, surahs), log_text)
+
+    def test_partial_existing_target_entry_fails_closed(self) -> None:
+        surahs = load_catalogue()
+        log_text = LOG_PATH.read_text(encoding="utf-8")
+        partial = log_text + "\n## Surah 011 — conflicting entry\n"
+        with self.assertRaises(ValueError):
+            append_entries(partial, surahs)
+
+
 if __name__ == "__main__":
     unittest.main()
