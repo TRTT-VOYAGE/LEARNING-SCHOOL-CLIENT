@@ -1,0 +1,87 @@
+[
+  {
+    "id": "iqra_02_96",
+    "surah": "Al-Baqarah (2:68)",
+    "question": "আয়াত ২:৬৮-এ গরুটির বয়স কেমন হতে বলা হয়েছিল?",
+    "options": [
+      "বৃদ্ধও নয়, অল্পবয়সীও নয়—মাঝামাঝি",
+      "অতি বৃদ্ধ",
+      "একেবারে বাছুর",
+      "যে কোনো বয়স"
+    ],
+    "correct": "আয়াতে গরুটিকে বৃদ্ধ ও অল্পবয়সীর মাঝামাঝি বলা হয়েছে।",
+    "trap_reason": "২:৬৮ = মাঝামাঝি বয়স।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/68",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_97",
+    "surah": "Al-Baqarah (2:69)",
+    "question": "আয়াত ২:৬৯-এ গরুটির রং কী বলা হয়েছে?",
+    "options": [
+      "উজ্জ্বল হলুদ",
+      "গাঢ় কালো",
+      "সাদা",
+      "লাল"
+    ],
+    "correct": "আয়াতে উজ্জ্বল হলুদ রঙের গরুর কথা বলা হয়েছে।",
+    "trap_reason": "২:৬৯ = উজ্জ্বল হলুদ।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/69",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_98",
+    "surah": "Al-Baqarah (2:70)",
+    "question": "আয়াত ২:৭০-এ তারা আবার কী জানতে চেয়েছিল?",
+    "options": [
+      "গরুটির নির্দিষ্ট পরিচয়, কারণ গরুগুলো তাদের কাছে একই রকম মনে হচ্ছিল",
+      "গরুটির খাবারের দাম",
+      "গরুটির মালিকের নাম",
+      "গরুটি কোথায় জন্মেছে"
+    ],
+    "correct": "আয়াতে তারা গরুগুলোকে একই রকম মনে হওয়ার কথা বলে আরও স্পষ্ট পরিচয় চেয়েছিল।",
+    "trap_reason": "২:৭০ = গরু শনাক্ত করতে আরও ব্যাখ্যা চাওয়া।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/70",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_99",
+    "surah": "Al-Baqarah (2:71)",
+    "question": "আয়াত ২:৭১ অনুযায়ী গরুটি কোন কাজে ব্যবহৃত হয়নি?",
+    "options": [
+      "জমি চাষ বা ক্ষেতে পানি সেচে",
+      "দুধ দানে",
+      "বাছুর জন্ম দিতে",
+      "ঘাস খেতে"
+    ],
+    "correct": "আয়াতে বলা হয়েছে, গরুটি জমি চাষ বা ক্ষেতে পানি সেচের কাজে ব্যবহৃত হয়নি।",
+    "trap_reason": "২:৭১ = চাষ নয়, সেচ নয়; ত্রুটিমুক্ত।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/71",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  },
+  {
+    "id": "iqra_02_100",
+    "surah": "Al-Baqarah (2:72)",
+    "question": "আয়াত ২:৭২-এ হত্যার ঘটনার পর লোকেরা কী করছিল?",
+    "options": [
+      "একে অন্যের প্রতি দোষারোপ ও বিরোধ করছিল",
+      "একসঙ্গে ভ্রমণ করছিল",
+      "নতুন শহর গড়ছিল",
+      "খাদ্য ভাগ করছিল"
+    ],
+    "correct": "আয়াতে হত্যার ঘটনা নিয়ে তাদের পারস্পরিক বিরোধের কথা আছে।",
+    "trap_reason": "২:৭২ = হত্যা + পারস্পরিক বিরোধ; গোপন বিষয় প্রকাশিত।",
+    "verified": false,
+    "source_url": "https://quran.com/bn/al-baqarah/72",
+    "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
+    "verified_at": null
+  }
+]
