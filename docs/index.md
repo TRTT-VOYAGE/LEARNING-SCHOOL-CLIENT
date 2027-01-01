@@ -41,7 +41,8 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 ### IQRA — পড়া, শেখা, তারপর build
 
 - [IQRA-001 Learning Charter]({{ '/iqra/IQRA-CHARTER.html' | relative_url }})
-- [IQRA-001 Learning Log — Surah 001–050 (PROPOSED)]({{ '/iqra/IQRA-LOG.html' | relative_url }})
+- [IQRA — Complete 114 Surah Catalogue]({{ '/iqra/IQRA-114.html' | relative_url }})
+- [IQRA-001 Learning Log — Surah 001–114]({{ '/iqra/IQRA-LOG.html' | relative_url }})
 - [IQRA-001 Reading Plan]({{ '/iqra/IQRA-READING-PLAN.html' | relative_url }})
 
 ### Platform documentation
