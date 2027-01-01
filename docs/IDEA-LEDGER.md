@@ -55,3 +55,7 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 - **PR-14 / #204:** OPEN / UNMERGED; exact-head IQRA, internal-link and loop checks PASS.
 - **PR-15 / #205:** IN REVIEW; Surah 081–090 notes, Quran.com reading links and coverage-test extension; exact-head checks pending after the ledger checkpoint.
 - **Public Gist discrepancy:** live Gist was read; it omits GitHub-merged stacked PRs #196–#200 and open PRs #201–#204. Gist synchronization remains NOT VERIFIED; no Gist write or token access is authorized or performed.
+
+
+- **PR-15 / #205:** implementation delivered for review; exact-head IQRA (21/21 tests), internal-link validation and loop-check PASS at 069a49e726f43108fe0fd8b962112194351c11eb.
+- **PR-16 / #206:** IN REVIEW; Surah 091–100 learning/application entries and coverage test through Surah 100; exact-head checks pending after the ledger checkpoint.
