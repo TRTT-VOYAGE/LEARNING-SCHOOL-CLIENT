@@ -138,5 +138,75 @@
     "correct": "Neither of the answers is correct.",
     "trap_reason": "“Neither” is treated as singular in this construction, so it takes “is”.",
     "trick": "Neither + singular verb: Neither answer is…"
+  },
+  {
+    "id": "english_11",
+    "category": "present_perfect",
+    "question": "Choose the correct word: I have lived here ___ 2018.",
+    "options": [
+      "for",
+      "since",
+      "from",
+      "during"
+    ],
+    "correct": "since",
+    "trap_reason": "“Since” introduces the starting point of a period continuing to the present.",
+    "trick": "since + starting point; for + duration."
+  },
+  {
+    "id": "english_12",
+    "category": "comparatives",
+    "question": "Choose the correct comparative form: This book is ___ than that one.",
+    "options": [
+      "good",
+      "best",
+      "better",
+      "more good"
+    ],
+    "correct": "better",
+    "trap_reason": "“Good” has the irregular comparative form “better”.",
+    "trick": "good → better → best."
+  },
+  {
+    "id": "english_13",
+    "category": "reported_speech",
+    "question": "Choose the correct reported speech: He said, “I am tired.”",
+    "options": [
+      "He said that I am tired.",
+      "He said that he was tired.",
+      "He says that he was tired.",
+      "He said he is tiring."
+    ],
+    "correct": "He said that he was tired.",
+    "trap_reason": "With a past reporting verb, the present simple “am” normally backshifts to “was”.",
+    "trick": "Direct am/is/are → reported was/were after a past reporting verb."
+  },
+  {
+    "id": "english_14",
+    "category": "word_formation",
+    "question": "Choose the correct adjective form of “success”.",
+    "options": [
+      "successive",
+      "successfully",
+      "successful",
+      "successor"
+    ],
+    "correct": "successful",
+    "trap_reason": "“Successful” is the adjective; “successfully” is an adverb.",
+    "trick": "success (noun) → successful (adjective) → successfully (adverb)."
+  },
+  {
+    "id": "english_15",
+    "category": "relative_pronouns",
+    "question": "Choose the correct relative pronoun: The woman ___ lives next door is a doctor.",
+    "options": [
+      "which",
+      "whose",
+      "who",
+      "whom"
+    ],
+    "correct": "who",
+    "trap_reason": "“Who” is the subject relative pronoun for a person.",
+    "trick": "Person as subject → who; thing → which."
   }
 ]
