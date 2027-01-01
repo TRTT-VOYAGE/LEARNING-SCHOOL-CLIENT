@@ -103,6 +103,10 @@ These are Owner-authorized sequence tasks, not claims of implementation or compl
 
 - **PR-23 / #215:** exact-head verification completed: 6 commits, five named workflows SUCCESS on final head `ce00d4fcffe33743ac309202c5b2defea802b6c4`. OPEN / UNMERGED.
 - **PR-24 / #216:** IN REVIEW; shared validated JSON loader and Math/IQRA Trick library. Exact-head checks pending.
+
+
+- **PR-24 / #216:** exact-head verification completed: 9 commits, five named workflows SUCCESS on final head `4172886bb74862eb7a0f3e1705d909566199040b`. OPEN / UNMERGED.
+- **PR-25 / #217:** IN REVIEW; local Mistake Vault with UTC 24-hour retry, local-time display, previous-wrong-option mark and streak. Exact-head checks pending.
 ## Owner-authorized TRTT-BONDU-QUIZ idea — CHAIN PR-21–PR-26 — 2027-01-01
 
 - **Idea origin:** Gemini (Owner-reported).

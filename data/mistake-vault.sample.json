@@ -1,0 +1,22 @@
+{
+  "streak_days": 3,
+  "last_cleared_date": "2027-01-01",
+  "vault_items": [
+    {
+      "question_id": "math_01",
+      "source_module": "math_trap",
+      "wrong_picked": "100",
+      "fail_count": 1,
+      "unlock_at": "2027-01-02T13:45:00Z",
+      "status": "locked"
+    },
+    {
+      "question_id": "iqra_02_03",
+      "source_module": "iqra_quiz",
+      "wrong_picked": "আদেশটি বাতিল হয়ে গিয়েছিল",
+      "fail_count": 2,
+      "unlock_at": "2027-01-02T14:00:00Z",
+      "status": "locked"
+    }
+  ]
+}

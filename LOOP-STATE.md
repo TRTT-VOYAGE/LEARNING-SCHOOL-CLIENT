@@ -2319,6 +2319,19 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** untouched; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-25 checkpoint — TRTT-MISTAKE-VAULT — 2027-01-01
+
+- **Identity:** B025 / DAI-1201 (origin Batch: B025) / DAI-1201-WP01.
+- **PR:** #217 — `education-pr25-mistake-vault` → `education-pr24-json-loader-tricks-seq`; parent PR #216 exact head `4172886bb74862eb7a0f3e1705d909566199040b`.
+- **Scope:** auto-capture incorrect quiz answers to browser-local storage; UTC 24-hour unlock; local timezone rendering; retest UI; remove-on-correct and streak update; reset timer on repeated error; sample JSON schema uses `iqra_02_03`.
+- **Commits at PR opening:** 8; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-24:** #216 final head `4172886bb74862eb7a0f3e1705d909566199040b`, 9 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** untouched; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 ---
 
 ## Owner verdict — Education Batch generation and CHAIN PR-21–PR-26 — 2027-01-01
