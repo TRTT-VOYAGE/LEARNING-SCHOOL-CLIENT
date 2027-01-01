@@ -20,4 +20,4 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run FAQ structure and truth-boundary tests
-        run: python -m unittest -v tests.test_public_faq
+        run: python -m unittest discover -s tests -p 'test_public_faq.py' -v
