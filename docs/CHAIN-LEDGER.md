@@ -667,3 +667,16 @@ At this live read-back, `main` is `b6e590fd6250f610771d28acf7ebaedff3aaade9`, wh
 - **Scope:** static HTML/CSS and a regression test only; no quiz data, backend, deployment or runtime activation changes.
 - **Checks:** 7/7 GitHub Actions SUCCESS on final verified head `d0b2bc7f1e7c179273afc6dcacb6aa16830a3302`; BONDU validation includes 8 passing Python tests, including both new branding regressions and the quiz JavaScript syntax check.
 - **Mother #53:** not modified.
+
+
+## CHAIN PR-30 — TRTT BONDU Vault State & Privacy Share Engine — 2027-01-01
+
+- **Work package:** DAI-1201-WP02; **Identity:** B025 / DAI-1201 (origin Batch: B025) / DAI-1201-WP02.
+- **GitHub PR:** #226 — https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/226.
+- **Branch:** `education-pr30-vault-state-engine` → `main`; predecessor PR #217.
+- **Scope:** `assets/vault.js`, `assets/vault.css`, `vault.html`, Vault contract, Python Node-backed tests and BONDU validation workflow.
+- **Storage:** new local-only `trtt_diamond_vault_v1`; existing Mistake Vault key remains untouched.
+- **Privacy:** share schema exactly `{score, streak, badges}`; incoming share is read-only and never mutates local storage.
+- **Attribution:** Gemini (Owner-reported feature origin); Meta AI check Owner-reported, not independently verified; ChatGPT Code Factory; Abu Taher Architect.
+- **Checks:** exact final-head status NOT VERIFIED at this ledger checkpoint; do not infer PASS from workflow creation.
+- **State:** OPEN / UNMERGED; Human Owner review/merge required. Mother #53 untouched.
