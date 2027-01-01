@@ -46,6 +46,8 @@ TRTT-BONDU website-এর লক্ষ্য হলো GitHub repository browser
 
 ### Platform documentation
 
+- [Site-wide internal-link validation]({{ '/TRTT-BONDU-LINK-VALIDATION.html' | relative_url }})
+
 - [DIAMOND AI System Map]({{ '/DIAMOND-AI-SYSTEM-MAP.html' | relative_url }})
 - [Bridge & Staircase Governance]({{ '/BRIDGE-STAIRCASE-GOVERNANCE.html' | relative_url }})
 

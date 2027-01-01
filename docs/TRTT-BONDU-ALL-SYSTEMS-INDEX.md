@@ -23,6 +23,7 @@ layout: default
 
 - [TRTT-BONDU-CHAIN — CHAIN-LEDGER](CHAIN-LEDGER.html)
 - [TRTT-BONDU-TIMELINE — PR sequence timeline](TRTT-BONDU-TIMELINE.html)
+- [Site-wide internal-link validation](TRTT-BONDU-LINK-VALIDATION.html)
 - [Bridge–Staircase Governance](BRIDGE-STAIRCASE-GOVERNANCE.html)
 - [PR Merge Authority & Evidence Ledger](PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.html)
 - [Open PR Register & Resume Guide](OPEN-PR-REGISTER-AND-RESUME-GUIDE.html)
