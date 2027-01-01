@@ -1,0 +1,23 @@
+name: TRTT-BONDU FAQ Validation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  faq-tests:
+    name: Validate public FAQ
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run FAQ structure and truth-boundary tests
+        run: python -m unittest -v tests.test_public_faq
