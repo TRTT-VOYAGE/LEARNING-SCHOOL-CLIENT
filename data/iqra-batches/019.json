@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে কিতাব দৃঢ়ভাবে ধারণ ও তার বিষয় স্মরণ করার নির্দেশ আছে।",
     "trap_reason": "২:৬৩ = দৃঢ়ভাবে ধারণ + স্মরণ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/63",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_92",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে আল্লাহর অনুগ্রহ ও রহমতের কথা বলা হয়েছে।",
     "trap_reason": "২:৬৪ = আল্লাহর অনুগ্রহ ও রহমত।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/64",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_93",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে তাদেরকে লাঞ্ছিত বানর হওয়ার নির্দেশের কথা এসেছে।",
     "trap_reason": "২:৬৫ = সাবাথ লঙ্ঘনকারীদের দৃষ্টান্ত।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/65",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_94",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে দৃষ্টান্ত ও মুত্তাকিদের জন্য উপদেশ—দুটিই উল্লেখ আছে।",
     "trap_reason": "২:৬৬ = দৃষ্টান্ত + উপদেশ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/66",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_95",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াত ২:৬৭-এ গরু জবাইয়ের নির্দেশের কথা আছে।",
     "trap_reason": "২:৬৭ = গরু জবাইয়ের নির্দেশ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/67",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
