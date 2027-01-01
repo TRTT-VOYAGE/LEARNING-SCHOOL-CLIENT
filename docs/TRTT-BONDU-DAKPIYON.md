@@ -54,3 +54,24 @@ DAKPIYON is the operating rule for the CHAIN sequence, Spider Web lineage, hand-
 **Status at birth:** PROPOSED. This document records the protocol design; its operation is not claimed to be activated or independently automated.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 6. Compounding rule and permanent FACTORY MODE
+
+**Standing Owner instruction — FACTORY MODE:**
+
+- Continue the CHAIN factory in the next sequential work package without repeatedly asking the Owner to restate an already-issued decision.
+- Use the next authorized sequence number; do not invent, recycle or repurpose Batch IDs, Feature IDs, Slot IDs or IQRA PR IDs.
+- Read the law, current loop state, chain ledger and predecessor PR before each batch. Inspect existing work first and avoid duplicate delivery.
+- Build one bounded, meaningful PR at a time. Each PR must have a clear purpose, acceptance criteria, tests and evidence.
+- Use stacked branches when the Owner specifies a predecessor branch; preserve exact parent SHA and Spider Web lineage.
+- Every commit must contain a real, reviewable change. Empty commits, placeholder commits and commit-count padding are prohibited.
+- Run relevant tests, inspect the final diff, verify the exact PR head and read back required checks. Repair own defects where safe; never hide failed or superseded evidence.
+- If one work item is blocked, continue only with an independent, already-authorized item. Do not cross a governance, identity or scope boundary by guessing.
+- Ask the Owner only when a genuinely new authority decision is required, a destructive/high-risk action is involved, or truth cannot be verified. Do not ask again about a decision already made.
+- AI prepares and validates; Human Owner carries cross-agent messages, gives final verdict and performs the merge. AI never merges.
+- Mother PR #53 remains protected, unchanged, OPEN / DRAFT / UNMERGED.
+
+This is a persistent operating instruction for this CHAIN governance protocol. It does not authorize new Batch/Feature allocation, production actions, secrets changes, external account changes or any action prohibited by repository law.
+
+**Compounding principle:** each verified, meaningful delivery leaves reusable evidence, tests and process improvements so the next cycle can build on proven work. Compounding means accumulated capability and traceability—not inflated metrics or empty commits.
