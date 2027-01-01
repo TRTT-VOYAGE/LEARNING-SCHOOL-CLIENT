@@ -84,6 +84,18 @@
       "ayah_end": 92,
       "source": "Quran.com Bengali Quran text/translation",
       "verified_questions": 5
+    },
+    {
+      "batch": 25,
+      "path": "data/iqra-batches/025.json",
+      "first_id": 121,
+      "last_id": 125,
+      "surah": "Al-Baqarah",
+      "surah_number": 2,
+      "ayah_start": 93,
+      "ayah_end": 97,
+      "source": "Quran.com Bengali Quran text/translation",
+      "verified_questions": 5
     }
   ]
 }

@@ -11,10 +11,10 @@
     ],
     "correct": "আয়াতে তাদের মুখে 'শুনলাম ও অমান্য করলাম' বলার কথা এসেছে।",
     "trap_reason": "২:৯৩ = শুনলাম + অমান্য করলাম।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/93",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_122",
@@ -28,10 +28,10 @@
     ],
     "correct": "আয়াতে আখিরাতের আবাস কেবল তাদের হলে সত্যবাদী অবস্থায় মৃত্যু কামনা করার চ্যালেঞ্জ এসেছে।",
     "trap_reason": "২:৯৪ = দাবির সত্যতা হলে মৃত্যু কামনার চ্যালেঞ্জ।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/94",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_123",
@@ -45,10 +45,10 @@
     ],
     "correct": "আয়াতে তাদের কৃতকর্মের কারণে মৃত্যু কামনা না করার কথা বলা হয়েছে।",
     "trap_reason": "২:৯৫ = পূর্বকৃত কাজের কারণে মৃত্যু কামনা নয়।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/95",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_124",
@@ -62,10 +62,10 @@
     ],
     "correct": "আয়াতে এক হাজার বছর বেঁচে থাকার আকাঙ্ক্ষার কথা এসেছে।",
     "trap_reason": "২:৯৬ = এক হাজার বছরও শাস্তি থেকে রক্ষা করে না।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/96",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   },
   {
     "id": "iqra_02_125",
@@ -79,9 +79,9 @@
     ],
     "correct": "আয়াতে জিবরীলের মাধ্যমে আল্লাহর অনুমতিতে কুরআন নাযিলের কথা বলা হয়েছে।",
     "trap_reason": "২:৯৭ = জিবরীল (আ.) কুরআন পৌঁছে দেন।",
-    "verified": false,
+    "verified": true,
     "source_url": "https://quran.com/bn/al-baqarah/97",
     "source_translation": "Quran.com Bengali translation (Taisirul Quran where shown)",
-    "verified_at": null
+    "verified_at": "2027-01-01"
   }
 ]
