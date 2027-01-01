@@ -46,3 +46,14 @@ Do not swap IDs, infer a different origin Batch, or silently renumber a Slot.
 - **Review:** human inspection of the exact diff and head, including findings and unresolved conversations.
 - **Merge:** GitHub's integration of a Child PR into its target branch. Under the current Owner instruction, the Human Owner performs the merge.
 - **Read-back:** a fresh read of GitHub state after an operation to confirm the actual result.
+
+## 5. Verdicts and evidence
+
+- **PASS:** the named requirement/check completed successfully on the exact current head, within its stated scope.
+- **FAIL:** the requirement/check ran and did not meet its acceptance criteria.
+- **BLOCKED:** work cannot safely proceed because a required decision, permission, review, dependency, policy or evidence item is missing or prohibited.
+- **NOT VERIFIED:** the required evidence is absent, unavailable, stale or not independently read back. It is not PASS.
+- **NOT TESTED:** no test was run for the named behavior; do not imply success.
+- **Exact-head:** evidence whose tested/reviewed commit SHA equals the PR's current full head SHA. A result from an earlier head is stale.
+- **Evidence:** inspectable records such as commit SHAs, diffs, check runs, review states, timestamps and post-merge reads.
+- **Acceptance criteria:** observable conditions that must be met before a work item is accepted.
