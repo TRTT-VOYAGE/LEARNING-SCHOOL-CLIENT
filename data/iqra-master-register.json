@@ -1,0 +1,2091 @@
+{
+  "schema_version": 1,
+  "initiative": "IQRA-001",
+  "title": "Quran 114-Surah Ayah Master Register",
+  "source": {
+    "metadata_file": "data/surahs.json",
+    "metadata_source": "Quran.com — Surah List",
+    "metadata_url": "https://quran.com/surahs",
+    "metadata_verified_at": "2027-01-01",
+    "note": "Counts mirror the repository's existing catalogue. Confirm source edition/count convention before first ayah content PR."
+  },
+  "policy": {
+    "one_ayah_per_pr": true,
+    "growth_stages": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "max_stage": 64,
+    "next_stage_requires_owner_instruction": true,
+    "verified_requires_human_source_review": true,
+    "open_prs_count_as_verified": false,
+    "legacy_quiz_counted_as_verified": false
+  },
+  "totals": {
+    "surahs": 114,
+    "ayahs": 6236,
+    "merged_ayahs": 0,
+    "verified_ayahs": 0,
+    "remaining_ayahs": 6236,
+    "ready_ayahs": 0
+  },
+  "surahs": [
+    {
+      "number": 1,
+      "name": "Al-Fatihah",
+      "total_ayahs": 7,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 7,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 2,
+      "name": "Al-Baqarah",
+      "total_ayahs": 286,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 286,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          286
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 3,
+      "name": "Ali 'Imran",
+      "total_ayahs": 200,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 200,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          200
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 4,
+      "name": "An-Nisa",
+      "total_ayahs": 176,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 176,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          176
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 5,
+      "name": "Al-Ma'idah",
+      "total_ayahs": 120,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 120,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 6,
+      "name": "Al-An'am",
+      "total_ayahs": 165,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 165,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          165
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 7,
+      "name": "Al-A'raf",
+      "total_ayahs": 206,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 206,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          206
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 8,
+      "name": "Al-Anfal",
+      "total_ayahs": 75,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 75,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          75
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 9,
+      "name": "At-Tawbah",
+      "total_ayahs": 129,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 129,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          129
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 10,
+      "name": "Yunus",
+      "total_ayahs": 109,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 109,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          109
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 11,
+      "name": "Hud",
+      "total_ayahs": 123,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 123,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          123
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 12,
+      "name": "Yusuf",
+      "total_ayahs": 111,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 111,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          111
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 13,
+      "name": "Ar-Ra'd",
+      "total_ayahs": 43,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 43,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          43
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 14,
+      "name": "Ibrahim",
+      "total_ayahs": 52,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 52,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 15,
+      "name": "Al-Hijr",
+      "total_ayahs": 99,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 99,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          99
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 16,
+      "name": "An-Nahl",
+      "total_ayahs": 128,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 128,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          128
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 17,
+      "name": "Al-Isra",
+      "total_ayahs": 111,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 111,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          111
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 18,
+      "name": "Al-Kahf",
+      "total_ayahs": 110,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 110,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          110
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 19,
+      "name": "Maryam",
+      "total_ayahs": 98,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 98,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          98
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 20,
+      "name": "Taha",
+      "total_ayahs": 135,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 135,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          135
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 21,
+      "name": "Al-Anbiya",
+      "total_ayahs": 112,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 112,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          112
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 22,
+      "name": "Al-Hajj",
+      "total_ayahs": 78,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 78,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          78
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 23,
+      "name": "Al-Mu'minun",
+      "total_ayahs": 118,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 118,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          118
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 24,
+      "name": "An-Nur",
+      "total_ayahs": 64,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 64,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          64
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 25,
+      "name": "Al-Furqan",
+      "total_ayahs": 77,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 77,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          77
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 26,
+      "name": "Ash-Shu'ara",
+      "total_ayahs": 227,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 227,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          227
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 27,
+      "name": "An-Naml",
+      "total_ayahs": 93,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 93,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          93
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 28,
+      "name": "Al-Qasas",
+      "total_ayahs": 88,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 88,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 29,
+      "name": "Al-'Ankabut",
+      "total_ayahs": 69,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 69,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          69
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 30,
+      "name": "Ar-Rum",
+      "total_ayahs": 60,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 60,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          60
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 31,
+      "name": "Luqman",
+      "total_ayahs": 34,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 34,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          34
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 32,
+      "name": "As-Sajdah",
+      "total_ayahs": 30,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 30,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 33,
+      "name": "Al-Ahzab",
+      "total_ayahs": 73,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 73,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          73
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 34,
+      "name": "Saba",
+      "total_ayahs": 54,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 54,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          54
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 35,
+      "name": "Fatir",
+      "total_ayahs": 45,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 45,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          45
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 36,
+      "name": "Ya-Sin",
+      "total_ayahs": 83,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 83,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          83
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 37,
+      "name": "As-Saffat",
+      "total_ayahs": 182,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 182,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          182
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 38,
+      "name": "Sad",
+      "total_ayahs": 88,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 88,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 39,
+      "name": "Az-Zumar",
+      "total_ayahs": 75,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 75,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          75
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 40,
+      "name": "Ghafir",
+      "total_ayahs": 85,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 85,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          85
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 41,
+      "name": "Fussilat",
+      "total_ayahs": 54,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 54,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          54
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 42,
+      "name": "Ash-Shura",
+      "total_ayahs": 53,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 53,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          53
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 43,
+      "name": "Az-Zukhruf",
+      "total_ayahs": 89,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 89,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          89
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 44,
+      "name": "Ad-Dukhan",
+      "total_ayahs": 59,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 59,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          59
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 45,
+      "name": "Al-Jathiyah",
+      "total_ayahs": 37,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 37,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          37
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 46,
+      "name": "Al-Ahqaf",
+      "total_ayahs": 35,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 35,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          35
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 47,
+      "name": "Muhammad",
+      "total_ayahs": 38,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 38,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          38
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 48,
+      "name": "Al-Fath",
+      "total_ayahs": 29,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 29,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 49,
+      "name": "Al-Hujurat",
+      "total_ayahs": 18,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 18,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 50,
+      "name": "Qaf",
+      "total_ayahs": 45,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 45,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          45
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 51,
+      "name": "Adh-Dhariyat",
+      "total_ayahs": 60,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 60,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          60
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 52,
+      "name": "At-Tur",
+      "total_ayahs": 49,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 49,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          49
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 53,
+      "name": "An-Najm",
+      "total_ayahs": 62,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 62,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          62
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 54,
+      "name": "Al-Qamar",
+      "total_ayahs": 55,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 55,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 55,
+      "name": "Ar-Rahman",
+      "total_ayahs": 78,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 78,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          78
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 56,
+      "name": "Al-Waqi'ah",
+      "total_ayahs": 96,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 96,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          96
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 57,
+      "name": "Al-Hadid",
+      "total_ayahs": 29,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 29,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 58,
+      "name": "Al-Mujadila",
+      "total_ayahs": 22,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 22,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 59,
+      "name": "Al-Hashr",
+      "total_ayahs": 24,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 24,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          24
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 60,
+      "name": "Al-Mumtahanah",
+      "total_ayahs": 13,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 13,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          13
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 61,
+      "name": "As-Saf",
+      "total_ayahs": 14,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 14,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          14
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 62,
+      "name": "Al-Jumu'ah",
+      "total_ayahs": 11,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 11,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 63,
+      "name": "Al-Munafiqun",
+      "total_ayahs": 11,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 11,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 64,
+      "name": "At-Taghabun",
+      "total_ayahs": 18,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 18,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          18
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 65,
+      "name": "At-Talaq",
+      "total_ayahs": 12,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 12,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 66,
+      "name": "At-Tahrim",
+      "total_ayahs": 12,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 12,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          12
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 67,
+      "name": "Al-Mulk",
+      "total_ayahs": 30,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 30,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 68,
+      "name": "Al-Qalam",
+      "total_ayahs": 52,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 52,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 69,
+      "name": "Al-Haqqah",
+      "total_ayahs": 52,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 52,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 70,
+      "name": "Al-Ma'arij",
+      "total_ayahs": 44,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 44,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          44
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 71,
+      "name": "Nuh",
+      "total_ayahs": 28,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 28,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 72,
+      "name": "Al-Jinn",
+      "total_ayahs": 28,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 28,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 73,
+      "name": "Al-Muzzammil",
+      "total_ayahs": 20,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 20,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 74,
+      "name": "Al-Muddaththir",
+      "total_ayahs": 56,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 56,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 75,
+      "name": "Al-Qiyamah",
+      "total_ayahs": 40,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 40,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          40
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 76,
+      "name": "Al-Insan",
+      "total_ayahs": 31,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 31,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          31
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 77,
+      "name": "Al-Mursalat",
+      "total_ayahs": 50,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 50,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 78,
+      "name": "An-Naba",
+      "total_ayahs": 40,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 40,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          40
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 79,
+      "name": "An-Nazi'at",
+      "total_ayahs": 46,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 46,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 80,
+      "name": "Abasa",
+      "total_ayahs": 42,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 42,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          42
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 81,
+      "name": "At-Takwir",
+      "total_ayahs": 29,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 29,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          29
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 82,
+      "name": "Al-Infitar",
+      "total_ayahs": 19,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 19,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 83,
+      "name": "Al-Mutaffifin",
+      "total_ayahs": 36,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 36,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          36
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 84,
+      "name": "Al-Inshiqaq",
+      "total_ayahs": 25,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 25,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          25
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 85,
+      "name": "Al-Buruj",
+      "total_ayahs": 22,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 22,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          22
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 86,
+      "name": "At-Tariq",
+      "total_ayahs": 17,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 17,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          17
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 87,
+      "name": "Al-A'la",
+      "total_ayahs": 19,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 19,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 88,
+      "name": "Al-Ghashiyah",
+      "total_ayahs": 26,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 26,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          26
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 89,
+      "name": "Al-Fajr",
+      "total_ayahs": 30,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 30,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 90,
+      "name": "Al-Balad",
+      "total_ayahs": 20,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 20,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          20
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 91,
+      "name": "Ash-Shams",
+      "total_ayahs": 15,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 15,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 92,
+      "name": "Al-Layl",
+      "total_ayahs": 21,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 21,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 93,
+      "name": "Ad-Duhaa",
+      "total_ayahs": 11,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 11,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 94,
+      "name": "Ash-Sharh",
+      "total_ayahs": 8,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 8,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 95,
+      "name": "At-Tin",
+      "total_ayahs": 8,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 8,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 96,
+      "name": "Al-'Alaq",
+      "total_ayahs": 19,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 19,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 97,
+      "name": "Al-Qadr",
+      "total_ayahs": 5,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 5,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 98,
+      "name": "Al-Bayyinah",
+      "total_ayahs": 8,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 8,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 99,
+      "name": "Az-Zalzalah",
+      "total_ayahs": 8,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 8,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 100,
+      "name": "Al-'Adiyat",
+      "total_ayahs": 11,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 11,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 101,
+      "name": "Al-Qari'ah",
+      "total_ayahs": 11,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 11,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          11
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 102,
+      "name": "At-Takathur",
+      "total_ayahs": 8,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 8,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          8
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 103,
+      "name": "Al-'Asr",
+      "total_ayahs": 3,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 3,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 104,
+      "name": "Al-Humazah",
+      "total_ayahs": 9,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 9,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          9
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 105,
+      "name": "Al-Fil",
+      "total_ayahs": 5,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 5,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 106,
+      "name": "Quraysh",
+      "total_ayahs": 4,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 4,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 107,
+      "name": "Al-Ma'un",
+      "total_ayahs": 7,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 7,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          7
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 108,
+      "name": "Al-Kawthar",
+      "total_ayahs": 3,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 3,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 109,
+      "name": "Al-Kafirun",
+      "total_ayahs": 6,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 6,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 110,
+      "name": "An-Nasr",
+      "total_ayahs": 3,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 3,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          3
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 111,
+      "name": "Al-Masad",
+      "total_ayahs": 5,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 5,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 112,
+      "name": "Al-Ikhlas",
+      "total_ayahs": 4,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 4,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 113,
+      "name": "Al-Falaq",
+      "total_ayahs": 5,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 5,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          5
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    },
+    {
+      "number": 114,
+      "name": "An-Nas",
+      "total_ayahs": 6,
+      "merged_ayahs": 0,
+      "verified_ayahs": 0,
+      "remaining_ayahs": 6,
+      "ready_ayahs": [],
+      "remaining_ayah_ranges": [
+        [
+          1,
+          6
+        ]
+      ],
+      "next_ayah_number": 1,
+      "status": "not_started",
+      "merged_ayah_prs": []
+    }
+  ]
+}
