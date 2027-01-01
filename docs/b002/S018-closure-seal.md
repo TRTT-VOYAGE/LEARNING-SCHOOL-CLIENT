@@ -36,3 +36,24 @@ This document is the final planned Slot of B002. It inventories all 18 Slots, re
 | S016 | DAI-0067 | DAI-0067-WP01 | Error protocol |
 | S017 | DAI-0068 | DAI-0068-WP01 | Release law |
 | S018 | DAI-0069 | DAI-0069-WP01 | Batch closure seal |
+
+## 3. Verified merged PR register — S001–S014
+
+The following PRs are recorded as merged in the live repository history at the base of this Child PR:
+
+| Slot(s) | PR | Outcome |
+|---|---|---|
+| S001 | [#159](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/159) | AI operating law |
+| S002 | [#160](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/160) | README verified milestone |
+| S003 | [#161](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/161) | Apache-2.0 reconciliation |
+| S004 | [#162](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/162) | Owner Law binding |
+| S005 | [#163](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/163) | Canonical ID standard |
+| S006 | [#164](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/164) | B002 checkpoint |
+| S007 | [#165](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/165) | Kun-Mizan Loop |
+| S008 | [#166](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/166) | Evidence reconciliation |
+| S009 | [#168](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/168) | Al-Amanah |
+| S010 | [#177](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/177) | AI handover law |
+| S011 | [#178](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/178) | Backup and recovery law |
+| S012–S014 | [#182](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/182) | Secret, merge and decision laws |
+
+S015–S018 are delivered together in this 16-commit Child PR. Their GitHub PR number is assigned when this PR is opened; their state remains OPEN / UNMERGED until the Human Owner decides otherwise.
