@@ -2332,6 +2332,51 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Mother #53:** untouched; Human Owner alone merges.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 checkpoint — TRTT-TRAP-CHALLENGE — 2027-01-01
+
+- **Identity:** B028 / DAI-1351 (origin Batch: B028) / DAI-1351-WP01.
+- **PR:** #218 — `education-pr26-trap-challenge` → `education-pr25-mistake-vault`; parent PR #217 exact head `3f2e8714ce74c7174555856463dc3e087794dc69`.
+- **Scope:** question challenge URL with question ID/sender/pick/module; receiver gets one question and four options; face-off result compares sender/receiver picks and pass/fail; counter-challenge link and full-quiz action; sample session schema.
+- **Commits at PR opening:** 7; evidence checkpoint commits are additional.
+- **Checks:** exact final-head workflows pending.
+- **PR-25:** #217 final head `3f2e8714ce74c7174555856463dc3e087794dc69`, 11 commits; five exact-head workflows SUCCESS.
+- **Mother #53:** OPEN / DRAFT / UNMERGED; unchanged. Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 final evidence checkpoint — TRTT-TRAP-CHALLENGE — 2027-01-01
+
+- **PR:** #218 — B028 / DAI-1351 / DAI-1351-WP01; branch `education-pr26-trap-challenge` → `education-pr25-mistake-vault`.
+- **Parent:** PR #217 exact head `3f2e8714ce74c7174555856463dc3e087794dc69`.
+- **Implementation validation head:** `987f2a556390186cffcf1147bbb83427419898ba`; 13 commits, 12 changed files.
+- **Exact-head checks on implementation SHA:** six completed SUCCESS — BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation, B001-S012 loop-check.
+- **Dedicated data tests:** passed six unittest cases covering Math/IQRA dataset structure, authorized IDs, Vault/Challenge schema, six unique Feature allocations and B011–B028 parent Batch records.
+- **Final ledger checkpoint:** this commit records the preceding verified implementation SHA. GitHub final head and exact-head workflows must be read back again after all three evidence commits.
+- **Mother #53:** OPEN / DRAFT / UNMERGED, unchanged; Human Owner alone merges.
+
+**BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## PR-26 Vault feedback correction — 2027-01-01
+
+- **PR:** #218, branch `education-pr26-trap-challenge`.
+- **Correction:** correct Vault retest now renders the gold/green “ফাঁদ জয়! ব্যাংক থেকে মুক্ত ✅” banner after removing the item; repeated wrong retest renders the one-line `trap_reason` and displays the newly reset UTC unlock time in local browser time.
+- **Commit:** `23fa1912bb87ab80fc20b257ede161ea5edcb167`.
+- **No schema change:** existing sample data and localStorage keys remain unchanged.
+- **Exact-head checks:** rerun required after this correction and the evidence update below.
+
+
+## CHAIN PR-21 Math Trap browser syntax correction — 2027-01-01
+
+- **Affected identity:** B019 / DAI-0901 (origin Batch: B019) / DAI-0901-WP01; original implementation PR #212.
+- **Correction carried in:** PR #218, branch `education-pr26-trap-challenge` (stacked continuation containing the Math Trap implementation).
+- **Root cause:** unquoted numeric-leading category keys (`100_vs_110`, `1000_vs_1100`) made `assets/bondu-quiz.js` fail JavaScript parsing. Two literal `\\n` sequences also interrupted statement boundaries.
+- **Fix:** quote both category keys, restore real source line breaks, and preserve the Bengali digit regex. Add Node.js `node --check assets/bondu-quiz.js` to BONDU Quiz Data Validation.
+- **Verification:** final exact PR #218 head `19c4932d0fe528ecb70b6026f92b075162214e90`; BONDU Quiz Data Validation, CHAIN Ledger Validation, Site-wide Internal Link Validation, IQRA Learning Validation, TRTT-BONDU FAQ Validation and B001-S012 loop-check all completed SUCCESS.
+- **Boundary:** static browser demo only; no deployment or runtime activation. Mother #53 was not modified.
 ---
 
 ## Owner verdict — Education Batch generation and CHAIN PR-21–PR-26 — 2027-01-01
