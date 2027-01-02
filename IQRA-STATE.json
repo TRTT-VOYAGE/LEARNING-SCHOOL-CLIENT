@@ -72,15 +72,19 @@
     "growth_unit": "surahs",
     "current_stage_ceiling_surahs": 4,
     "batch_002": {
-      "pr": 282,
-      "status": "EXACT_HEAD_CI_RECHECK",
+      "pr": 283,
+      "superseded_pr": 282,
+      "status": "MERGED_READBACK_PASS",
       "surahs": [
         "Al-Asr",
         "Al-Kawthar"
       ],
       "ayahs": 6,
       "verified": false,
-      "quiz_questions": "NOT_CREATED"
+      "quiz_questions": "NOT_CREATED",
+      "exact_head_sha": "85e4eb2127a2970e4cb071eb85a669158f739ec4",
+      "merge_commit_sha": "e0e292119cfb2deb6c90325bfa9bafc1c1edbc08",
+      "source_branch": "iqra/batch-002-asr-kawthar-ci-refresh-20270102"
     },
     "growth_stage_caps_legacy_note": "Deprecated compatibility field for the existing GitOps validation workflow only; authoritative growth stages are growth_stage_caps_surahs.",
     "growth_stage_caps_surahs": [
