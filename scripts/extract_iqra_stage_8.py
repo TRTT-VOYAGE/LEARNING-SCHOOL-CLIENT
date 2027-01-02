@@ -66,7 +66,8 @@ def build_records(raw,targets=TARGETS):
    "source":{"publisher":"Tanzil Project","edition":EDITION,"version":VERSION,"url":TANZIL_URL,"reference":key,"text_sha256":hashlib.sha256(arabic.encode("utf-8")).hexdigest(),"artifact_sha256":EXPECTED_SHA256,"cross_check_publisher":"Quran.com","cross_check_url":f"https://quran.com/en/{SLUGS[surah]}","cross_check":"Quran.com Uthmani reference recorded; human review pending."},
    "text_arabic":arabic,"translation":TRANSLATION,"verification":{"verified":False,"reviewed_by":"","reviewed_at":"","evidence_url":""},"evidence_ledger_paths":["LOOP-STATE.md","docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"]}
    records[f"{surah:03d}-{ayah:03d}.json"]=json.dumps(record,ensure_ascii=False,indent=2)+"\n"
- if len(records)!=57:raise ValueError(f"Expected 57 ayah records, built {len(records)}")
+ expected_total=sum(count for _,count in targets.values())
+ if len(records)!=expected_total:raise ValueError(f"Expected {expected_total} ayah records, built {len(records)}")
  return records
 def write_records(records,output_dir):
  output_dir.mkdir(parents=True,exist_ok=True)
