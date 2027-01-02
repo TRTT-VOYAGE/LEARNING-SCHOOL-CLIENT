@@ -37,6 +37,23 @@ def parse_tanzil_rows(raw,targets=TARGETS):
   if ayah in parsed[surah]:raise ValueError(f"Duplicate Tanzil row at {surah}:{ayah}")
   parsed[surah][ayah]=parts[2]
  return parsed
+def validate_catalogue(catalogue_path, targets=TARGETS):
+    catalogue = json.loads(catalogue_path.read_text(encoding="utf-8"))
+    rows = catalogue.get("surahs")
+    if not isinstance(rows, list):
+        raise ValueError("data/surahs.json has no Surah list")
+    by_number = {}
+    for row in rows:
+        number = row.get("number")
+        if number in by_number:
+            raise ValueError(f"Duplicate Surah catalogue entry: {number}")
+        by_number[number] = row
+    for number, (name, count) in targets.items():
+        row = by_number.get(number)
+        if not isinstance(row, dict) or row.get("name") != name or row.get("ayah_count") != count:
+            raise ValueError(f"Surah catalogue mismatch for {number}: expected {name}/{count}")
+
+
 def build_records(raw,targets=TARGETS):
  parsed=parse_tanzil_rows(raw,targets);records={}
  for surah,(name,count) in targets.items():
@@ -66,7 +83,7 @@ def main():
  try:
   raw,final=download_source();actual=hashlib.sha256(raw).hexdigest();ev.update({"final_url":final,"actual_sha256":actual,"actual_byte_size":len(raw)})
   # Fail closed: parsing is unreachable until pinned hash and byte size match.
-  verify_source_bytes(raw);records=build_records(raw);written=write_records(records,args.output_dir)
+  verify_source_bytes(raw);validate_catalogue(pathlib.Path('data/surahs.json'));records=build_records(raw);written=write_records(records,args.output_dir)
   ev.update({"status":"VERIFIED","extraction_performed":True,"surahs":{str(n):{"name":name,"ayahs":count} for n,(name,count) in TARGETS.items()},"expected_ayah_count":57,"records_generated":len(records),"records_written":len(written),"record_filenames":sorted(records),"raw_source_committed":False,"verification_default":False,"quiz_questions":"NOT_CREATED"})
  except Exception as exc:ev.update({"error":f"{type(exc).__name__}: {exc}","status":"BLOCKED","extraction_performed":False,"records_written":0})
  args.evidence.parent.mkdir(parents=True,exist_ok=True);args.evidence.write_text(json.dumps(ev,ensure_ascii=False,indent=2)+"\n",encoding="utf-8");print(json.dumps(ev,ensure_ascii=False,indent=2))
