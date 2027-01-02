@@ -6,19 +6,25 @@
       "id": "A",
       "purpose": "GitOps",
       "pr": 270,
-      "status": "OPEN"
+      "status": "MERGED",
+      "merged_at": "2027-01-01T23:36:20Z",
+      "merge_commit_sha": "cf6ae7291ae0e2d1cce1aef386337ffef384eedc"
     },
     {
       "id": "B",
       "purpose": "Validator",
       "pr": 271,
-      "status": "OPEN"
+      "status": "MERGED",
+      "merged_at": "2027-01-01T23:43:10Z",
+      "merge_commit_sha": "1a39028193cad82aeb6b0f6f94f6536fa45eff31"
     },
     {
       "id": "C",
       "purpose": "Master Register",
       "pr": 272,
-      "status": "OPEN"
+      "status": "MERGED",
+      "merged_at": "2027-01-01T23:42:13Z",
+      "merge_commit_sha": "90de264e755767506f50bda5d5c0063cb55f0898"
     }
   ],
   "merge_order": [
@@ -45,6 +51,6 @@
     ],
     "maximum_stage": 64,
     "verified_ayahs": 0,
-    "blocker": "Owner must merge all three foundation PRs; then read back main and verify exact-head CI."
+    "blocker": "Quran source artifact byte-integrity verification and provenance checks remain pending; no ayah records are imported or verified."
   }
 }
