@@ -51,6 +51,14 @@
     ],
     "maximum_stage": 64,
     "verified_ayahs": 0,
-    "blocker": "Quran source artifact byte-integrity verification and provenance checks remain pending; no ayah records are imported or verified."
+    "blocker": "Source byte-integrity and provenance checks are VERIFIED by merged PR #273. Ayah import remains blocked: Bengali translation redistribution permission is NOT APPROVED, and no first-ayah record PR has been authorized. No Arabic/Bengali ayah records are present in main; verified_ayahs remains 0."
+  },
+  "source_lock": {
+    "pr": 273,
+    "status": "MERGED",
+    "merged_at": "2027-01-02T00:40:30Z",
+    "merge_commit_sha": "6aee434cc7d919527f42bdf714bc4b8085a23f17",
+    "integrity_status": "VERIFIED",
+    "note": "Pinned Tanzil Uthmani 1.1 and QuranEnc Bengali Abu Bakr Zakaria 1.1.1 source downloads passed repeated byte/hash checks; no source payloads or ayah records were imported."
   }
 }
