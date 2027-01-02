@@ -15,9 +15,20 @@
   let openRequested = false;
 
   function clearDeepLink() {
-    if (window.location.hash) {
-      window.history.replaceState(null, "", window.location.pathname + window.location.search);
-    }
+    const url = new URL(window.location.href);
+    let changed = Boolean(url.hash);
+    url.hash = "";
+    ["surah", "ayah", "bookmark", "notification", "restore", "restored", "search", "q"].forEach((key) => {
+      if (url.searchParams.has(key)) {
+        url.searchParams.delete(key);
+        changed = true;
+      }
+    });
+    if (changed) window.history.replaceState(null, "", url.pathname + url.search);
+  }
+
+  function isIqraAppActive() {
+    return Boolean(document.querySelector("#page-iqra.active"));
   }
 
   function updateEndState() {
@@ -93,5 +104,7 @@
   }
 
   window.addEventListener("iqra:gate:open", showGate);
+  window.addEventListener("hashchange", () => { if (isIqraAppActive()) showGate(); });
+  window.addEventListener("popstate", () => { if (isIqraAppActive()) showGate(); });
   loadGate();
 })();
