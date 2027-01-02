@@ -1,19 +1,24 @@
 {
   "schema_version": 1,
   "id": "iqra-001-001",
+  "verse_key": "001:001",
   "surah_number": 1,
   "ayah_number": 1,
   "source": {
     "edition": "Fixture-only source label",
     "url": "https://quran.com/1/1",
-    "reference": "1:1",
+    "reference": "001:001",
     "text_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
   },
   "text_arabic": "Fixture Arabic text",
   "translation": {
+    "mode": "runtime",
     "language": "bn",
-    "edition": "Fixture translation",
-    "text": "Fixture translation text"
+    "publisher": "QuranEnc.com",
+    "translator": "Abu Bakr Zakaria",
+    "version": "1.1.1",
+    "translation_key": "bengali_zakaria",
+    "api_url_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"
   },
   "question": {
     "prompt": "Fixture-only negative test",
