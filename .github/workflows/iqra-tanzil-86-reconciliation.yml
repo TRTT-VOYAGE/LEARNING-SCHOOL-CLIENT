@@ -1,0 +1,30 @@
+name: IQRA 86-Ayah Owner-Boundary Reconciliation
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/reconcile_iqra_tanzil_86.py"
+      - ".github/workflows/iqra-tanzil-86-reconciliation.yml"
+      - "data/iqra-ayahs/**"
+      - "docs/iqra/source-evidence/20270102/SOURCE-MANIFEST.json"
+      - "docs/iqra/source-evidence/20270102/tanzil-uthmani-v1.1.txt"
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reconcile all 86 records against the already-pinned source and Owner Basmala boundary
+        run: python scripts/reconcile_iqra_tanzil_86.py
+      - name: Upload full Unicode reconciliation evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-86-owner-boundary-reconciliation
+          path: iqra-reconciliation-output/86-AYAH-RECONCILIATION-OWNER-BOUNDARY.json
+          if-no-files-found: error
+          retention-days: 90
