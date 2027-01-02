@@ -61,7 +61,7 @@
   async function loadGate() {
     try {
       if (!source) throw new Error("IQRA Gate content source is not configured.");
-      const response = await fetch(source, { cache: "no-cache" });
+      const response = await fetch(source);
       if (!response.ok) throw new Error("IQRA Gate content could not be loaded.");
       const html = await response.text();
       mount.innerHTML = html;
