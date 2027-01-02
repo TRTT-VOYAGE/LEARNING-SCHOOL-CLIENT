@@ -7,7 +7,7 @@
 **PR ID:** B002-S008-P002 (GitHub PR number assigned on opening)  
 **Parent:** Permanent Mother PR #53 (reference only; not accessed or changed)  
 **Target:** `main`  
-**Status:** PARTIAL RECONCILIATION — read-only evidence; not a full Gist synchronization claim.
+**Status:** 88/88 LISTED PRs RECONCILED AGAINST GITHUB — all listed PR states, commit counts and available merge dates checked; six date cells remain blank in the external Gist because no Gist write was authorized.
 
 ## 1. Purpose and bounded scope
 
@@ -46,15 +46,40 @@ Non-goals:
   - #170 — 2027-01-01 (8 commits; exact PR metadata checked)
   - #171 — 2027-01-01 (9 commits; exact PR metadata checked)
   - #172 — 2027-01-01 (10 commits; exact PR metadata checked)
-- **67/88 commit-count cells** were independently checked against individual GitHub PR metadata; all 67 matched, including PR #300 (55 commits).
-- **21/88 commit-count cells remain NOT VERIFIED:** #278, #279, #280, #281, #283, #284, #285, #286, #287, #288, #289, #290, #291, #292, #293, #294, #295, #296, #297, #298, #299.
+- **88/88 commit-count cells** are now independently checked against individual GitHub PR metadata; all 88 match the public Gist values, including PR #300 (55 commits).
+- The final 21 previously unchecked rows were individually read from GitHub PR metadata and match the Gist:
+
+| PR | Gist commits | GitHub commits | Result |
+|---:|---:|---:|---|
+| #278 | 1 | 1 | MATCH |
+| #279 | 5 | 5 | MATCH |
+| #280 | 3 | 3 | MATCH |
+| #281 | 12 | 12 | MATCH |
+| #283 | 21 | 21 | MATCH |
+| #284 | 3 | 3 | MATCH |
+| #285 | 1 | 1 | MATCH |
+| #286 | 12 | 12 | MATCH |
+| #287 | 1 | 1 | MATCH |
+| #288 | 2 | 2 | MATCH |
+| #289 | 2 | 2 | MATCH |
+| #290 | 3 | 3 | MATCH |
+| #291 | 3 | 3 | MATCH |
+| #292 | 3 | 3 | MATCH |
+| #293 | 3 | 3 | MATCH |
+| #294 | 3 | 3 | MATCH |
+| #295 | 3 | 3 | MATCH |
+| #296 | 3 | 3 | MATCH |
+| #297 | 1 | 1 | MATCH |
+| #298 | 14 | 14 | MATCH |
+| #299 | 23 | 23 | MATCH |
+
 - PR #300 is confirmed MERGED; the Gist row matches its title, 55-commit count and UTC merge date. Its merge commit is `3d41a96d2c0e8a5126f961b50078f09b157cddbe`.
 
 ## 4. Verdict and remaining boundary
 
-**PARTIAL RECONCILIATION / NOT VERIFIED as a complete ledger.**
+**GITHUB RECONCILIATION: PASS for all 88 rows present in the Gist. GIST CONTENT SYNCHRONIZATION: NOT COMPLETE because six date cells remain blank.**
 
-The listed PR existence/merged-state and populated dates reconcile. Six missing dates are identified and 21 commit counts remain unchecked. No Gist content was changed by this PR, so those six Gist cells remain blank and the 21 unchecked values remain unverified.
+All 88 listed PR numbers exist and are merged; all 88 commit-count cells match individual GitHub PR metadata; all 82 populated date cells match GitHub UTC merge dates; and the six blank date cells have been resolved to exact GitHub dates above. The Gist itself remains unchanged, so its six date cells are still blank. This report does not claim the Gist is exhaustive of every merged repository PR, nor that its public contents are fully synchronized.
 
 A future Gist content update is a separate external write. It requires its own explicit authorization and must use the approved secret-handling process; this PR does not read or request `GIST_TOKEN`.
 
@@ -63,8 +88,8 @@ A future Gist content update is a separate external write. It requires its own e
 - Public Gist read-back evidence is recorded.
 - All 88 currently listed PR numbers are reconciled to merged GitHub PR state.
 - Existing date cells are checked; all six blank dates are enumerated with exact GitHub dates.
-- Verified and unverified commit-count populations are distinguished.
-- No unsupported full-sync/PASS claim is made.
+- All 88 commit-count cells are individually verified and match GitHub PR metadata.
+- The remaining six blank external Gist date cells are clearly distinguished from the GitHub-resolved dates; no Gist write or unsupported full-sync claim is made.
 - No Gist write, secret access, workflow dispatch, Mother operation or Quran/IQRA content change occurs.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
