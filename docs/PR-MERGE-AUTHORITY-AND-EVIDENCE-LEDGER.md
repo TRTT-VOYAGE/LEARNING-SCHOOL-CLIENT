@@ -150,3 +150,30 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 - **Gist:** NOT VERIFIED for this one Owner-authorized cycle. No Gist verification claim is made.
 - **Lifecycle:** OPEN / DRAFT / UNMERGED. Merge commit: none. Deployment/release: none.
 - **Mother #53:** re-read live as OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge actions performed.
+
+
+## IQRA-MASTER-001 — PR #299 — DESIGN MERGE READ-BACK — 2027-01-02
+
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/299.
+- **Exact PR head:** `2ebb1194d18f0b4966b43e9e4828b3ca5d289dc1`.
+- **Merge commit:** `98dd715b165abf663af7fa0eb62861a702ff8ecb`; merged `2027-01-02T15:43:03Z`.
+- **Changed paths:** `docs/iqra/FEATURE-REGISTER.md`; `docs/iqra/IQRA-MASTER-BLUEPRINT.md`.
+- **Boundary:** design/specification only. It does not prove Section 23.5 runtime implementation or Quran-content verification.
+
+## IQRA-MASTER-001 — PR #300 — INITIAL IMPLEMENTATION OPEN — 2027-01-02
+
+- **Identity:** Batch `IQRA-MASTER-001` / Feature `IQRA-0014` / Work Package `IQRA-0014-WP01`. IQRA namespace is independent; no DAI Slot mapping.
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/300 — `[IQRA GATE] Implement the first-screen Kun-Mizan Bridge`.
+- **Branch/base:** `iqra/kun-mizan-gate-implementation-20270102` → `main`.
+- **Base SHA:** `98dd715b165abf663af7fa0eb62861a702ff8ecb`.
+- **Initial head:** `ab05d74bfe864351971974390b6396ae2e024aab`.
+- **Initial changed paths:** `.github/workflows/build.yml`; `assets/app.js`; `assets/iqra-gate-content.html`; `assets/iqra-gate.css`; `assets/iqra-gate.js`; `assets/iqra-reader.js`; `docs/iqra/IQRA-114.html`; `docs/iqra/IQRA-GATE-SOURCES.md`; `index.html`; `scripts/build_site.py`; `service-worker.js`; `tests/test_iqra_gate.py`; `tests/test_iqra_offline_browser.py`.
+- **Scope:** first-screen Gate, four Global Dimensions with sources/uncertainty, scroll-to-end action, offline precache and browser/static regression tests.
+- **Quran-content boundary:** no Ayah data/corpus changes; no Arabic text alteration; no verification flag promotion; no new verified relationship, naskh ruling or scientific-prediction claim.
+- **Initial CI snapshot:** pending/in-progress on the initial head; final CI must be checked on the final head after all evidence/ledger commits.
+- **Review / lifecycle:** OPEN / DRAFT / UNMERGED; implementation review pending. No self-approval, merge, deployment, release or publication.
+- **Branch protection:** NOT VERIFIED. No bypass attempted.
+- **Gist:** NOT VERIFIED; no write attempted.
+- **Mother #53:** excluded. No write/comment/branch/file action; no Mother body/branch/file read in this work. An open-PR inventory response surfaced its metadata once during preflight; no mutation occurred.
+- **Operating seal:** 🔥🦅👑💎🤖🦅🔥
+
