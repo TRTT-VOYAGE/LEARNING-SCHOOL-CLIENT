@@ -19,6 +19,27 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Verify official Quran source bytes (double download)
+        id: source-integrity
+        continue-on-error: true
+        run: python scripts/verify_iqra_source_integrity.py
+      - name: Upload source integrity evidence (no source text)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-source-integrity-evidence
+          path: iqra-source-evidence/source-integrity.json
+          if-no-files-found: error
+          retention-days: 90
+      - name: Require both publisher downloads to be VERIFIED
+        if: always()
+        env:
+          SOURCE_INTEGRITY_OUTCOME: ${{ steps.source-integrity.outcome }}
+        run: |
+          if [ "$SOURCE_INTEGRITY_OUTCOME" != "success" ]; then
+            echo "BLOCKED: official source download/version/hash verification did not pass."
+            exit 1
+          fi
       - name: Run IQRA tests
         run: python -m unittest -v test_iqra.py
       - name: Validate IQRA quiz dataset
