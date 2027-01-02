@@ -956,7 +956,23 @@ The future implementation must prove on its exact tested head:
 - Progress advances only when the reader explicitly completes the current Ayah's reading step. Background page opening, prefetching, caching or downloading does not count.
 - Offline progress preserves the same canonical order. Any future sync requires separate authorization and must not skip, duplicate or overwrite canonical coordinates.
 
-### 27.5 Acceptance tests and fail-closed rules
+### 27.5 Owner-only written exception
+
+- Any exception to the canonical Surah order, Ayah order, forward lock or progress sequence requires the Human Owner's explicit written authorization in advance.
+- The written authorization must identify the exact exception, affected Surah/Ayah coordinates, reason and permitted scope. Silence, implication, verbal recollection, convenience or an AI recommendation is not authorization.
+- No exception may silently rewrite canonical Mushaf numbering, alter Arabic source bytes, fabricate or omit an Ayah, or change any verification flag.
+- Record an authorized exception transparently in the relevant project evidence/ledger before applying it. Without that written record, the normal sequence remains mandatory.
+
+### 27.6 Public 114-Surah progress register
+
+- Provide a progress register visible to every reader, listing all 114 Surahs in canonical order from 1 Al-Fatihah through 114 An-Nas.
+- The register must show the total number of Surahs completed out of 114, the one currently in progress (if any), and the remaining Surahs. The visible summary must be consistent with the individual 114 entries.
+- Each Surah entry must have a clear state: NOT STARTED, IN PROGRESS or COMPLETE. A Surah is COMPLETE only after all of its Ayahs have been completed in canonical order and its Surah-end step has been recorded. Opening, downloading, caching or jumping to a Surah does not count.
+- At most the next permitted Surah may be IN PROGRESS in the forward journey. Later Surahs remain NOT STARTED/forward-locked until every Ayah and the end step of the current Surah are completed.
+- The register is a navigation/progress aid, not a religious-verification claim. It must not expose private reader notes or scores, and it must never change source verification, dimension review or any Ayah's `verified=false` flag.
+- If progress is stored per reader, each reader sees their own progress; any shared/public aggregate must not reveal an individual's identity or reading history. The 114-Surah canonical order itself is visible to everyone.
+
+### 27.7 Acceptance tests and fail-closed rules
 
 The future implementation must prove:
 
@@ -965,17 +981,19 @@ The future implementation must prove:
 3. Forward-next never skips an Ayah or Surah.
 4. Surah N+1 remains forward-locked until the current Surah's final Ayah and sequential reading step are completed.
 5. The Surah-end review follows the final Ayah; a pending review is reported honestly and never fabricated.
-6. Revisit, search, bookmarks, direct links, notifications, prefetch and offline cache cannot bypass the forward gate.
-7. Resume/offline navigation preserve the exact last valid Surah/Ayah coordinate.
-8. Reading progress never changes source verification, dimension review, quiz eligibility or any Ayah verified flag.
-9. No coordinate is missing, duplicated, reordered or assigned a guessed count.
+6. The public progress register lists all 114 Surahs in order and displays an accurate completed/114 count, current Surah and individual states.
+7. No later Surah is marked IN PROGRESS or unlocked before the current Surah's full sequential completion.
+8. Only a specific prior written Owner authorization can permit an exception; its scope and evidence are recorded.
+9. Revisit, search, bookmarks, direct links, notifications, prefetch and offline cache cannot bypass the forward gate.
+10. Resume/offline navigation preserve the exact last valid Surah/Ayah coordinate.
+11. Reading progress never changes source verification, dimension review, quiz eligibility or any Ayah verified flag.
+12. No coordinate is missing, duplicated, reordered or assigned a guessed count.
 
-**Fail-closed:** Any missing/duplicate coordinate, sequence mismatch, premature next-Surah access or ambiguous progress state blocks forward progression and must be reported for repair. Never auto-skip a gap or infer a missing Ayah.
+**Fail-closed:** Any missing/duplicate coordinate, sequence mismatch, premature next-Surah access, unauthorized exception or ambiguous progress state blocks forward progression and must be reported for repair. Never auto-skip a gap or infer a missing Ayah.
 
-**Current instruction boundary for System Update 6:** Add this Mushaf-order and sequential-progression specification only. Do not reorder/edit the Quran corpus, create Ayah content, change verification flags, implement UI/runtime navigation, publish or release.
+**Current instruction boundary for System Update 6:** Add this Mushaf-order, Owner-exception and public-progress specification only. Do not reorder/edit the Quran corpus, create Ayah content, change verification flags, implement UI/runtime navigation, publish or release.
 
 ---
-
 ## 28. DEFERRED LEDGER RECONCILIATION — OWNER-AUTHORIZED EXCEPTION
 
 **Owner instruction:** For System Updates 5 and 6 only, the Owner explicitly authorized writing to the existing PR #299 branch while public Gist read-back remains unverified, on these strict conditions:
