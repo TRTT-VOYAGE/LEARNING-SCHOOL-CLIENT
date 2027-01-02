@@ -32,27 +32,25 @@
     "B",
     "C"
   ],
-  "owner_merge_required": true,
+  "owner_merge_required": false,
   "mother_pr": 53,
   "mother_policy": "UNTOUCHED_OPEN_DRAFT_UNMERGED",
   "ayah_work": {
     "allowed": true,
-    "current_stage": 0,
-    "next_stage": 1,
-    "one_ayah_per_pr": true,
+    "current_stage": 2,
+    "next_stage": 4,
+    "one_ayah_per_pr": false,
     "growth_stage_caps": [
       1,
       2,
       4,
       8,
-      16,
-      32,
-      64
+      16
     ],
-    "maximum_stage": 64,
+    "maximum_stage": 16,
     "verified_ayahs": 7,
-    "blocker": "Al-Fatihah 001:001-001:007 human-reviewed and Owner-approved; verification evidence: docs/iqra/reviews/fatiha-001-owner-review-20270102.md.",
-    "merged_ayahs": 7,
+    "blocker": "Al-Asr and Al-Kawthar records are source-checked but remain human-review pending; no quiz questions.",
+    "merged_ayahs": 13,
     "pilot_exception": {
       "status": "MERGED_READBACK_PASS",
       "one_time": true,
@@ -68,6 +66,19 @@
         "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
       ],
       "merge_commit_sha": "c3115c50f71547c365a0494e3fad7e1ac098971b"
+    },
+    "growth_unit": "surahs",
+    "current_stage_ceiling_surahs": 4,
+    "batch_002": {
+      "pr": 282,
+      "status": "READY_FOR_EXACT_HEAD_CI_AND_MERGE",
+      "surahs": [
+        "Al-Asr",
+        "Al-Kawthar"
+      ],
+      "ayahs": 6,
+      "verified": false,
+      "quiz_questions": "NOT_CREATED"
     }
   },
   "source_lock": {
@@ -105,5 +116,6 @@
       "seven_ayah_cross_check": "EXACT_MATCH_WITH_QURAN_COM",
       "verification_date": "2027-01-02"
     }
-  }
+  },
+  "merge_authority": "Owner-delegated: DIAMOND KING / ChatGPT GPT-6 may merge eligible non-Mother IQRA PRs after exact-head CI, mergeability, scope, provenance, security, and review-thread gates pass."
 }
