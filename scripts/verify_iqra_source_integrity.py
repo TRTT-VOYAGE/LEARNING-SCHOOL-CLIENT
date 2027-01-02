@@ -101,15 +101,19 @@ def parse_dashboard_row(raw: bytes) -> list[str]:
 def quranenc_metadata(directory: pathlib.Path) -> dict:
     first = fetch(QURANENC_DASHBOARD_URL, directory / "quranenc-dashboard-1.html")
     second = fetch(QURANENC_DASHBOARD_URL, directory / "quranenc-dashboard-2.html")
-    if first["sha256"] != second["sha256"] or first["byte_size"] != second["byte_size"]:
-        raise RuntimeError("QuranEnc dashboard changed between metadata downloads")
-    raw = (directory / "quranenc-dashboard-1.html").read_bytes()
-    row = parse_dashboard_row(raw)
-    row_text = " | ".join(row)
-    if QURANENC_VERSION not in row_text or QURANENC_RELEASE_DATE not in row_text:
-        raise RuntimeError(
-            f"QuranEnc dashboard row does not confirm {QURANENC_VERSION}/{QURANENC_RELEASE_DATE}: {row_text}"
-        )
+    row_first = parse_dashboard_row(
+        (directory / "quranenc-dashboard-1.html").read_bytes()
+    )
+    row_second = parse_dashboard_row(
+        (directory / "quranenc-dashboard-2.html").read_bytes()
+    )
+    row_first_text = " | ".join(row_first)
+    row_second_text = " | ".join(row_second)
+    for row_text in (row_first_text, row_second_text):
+        if QURANENC_VERSION not in row_text or QURANENC_RELEASE_DATE not in row_text:
+            raise RuntimeError(
+                f"QuranEnc dashboard row does not confirm {QURANENC_VERSION}/{QURANENC_RELEASE_DATE}: {row_text}"
+            )
     return {
         "publisher": "QuranEnc.com",
         "translator": "Abu Bakr Zakaria",
@@ -117,10 +121,12 @@ def quranenc_metadata(directory: pathlib.Path) -> dict:
         "version": QURANENC_VERSION,
         "release_date": QURANENC_RELEASE_DATE,
         "metadata_url": QURANENC_DASHBOARD_URL,
-        "metadata_row": row,
+        "metadata_row_download_1": row_first,
+        "metadata_row_download_2": row_second,
         "metadata_download_1": first,
         "metadata_download_2": second,
-        "metadata_sha256_match": True,
+        "metadata_version_identity_match": True,
+        "metadata_note": "Dashboard page contains dynamic counters; compare the exact key/version/release-date row, not whole-page bytes.",
     }
 
 def compare_downloads(url: str, directory: pathlib.Path, stem: str) -> dict:
