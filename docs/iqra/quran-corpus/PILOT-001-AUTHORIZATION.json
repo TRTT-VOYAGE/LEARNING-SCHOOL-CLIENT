@@ -1,0 +1,22 @@
+{
+  "schema": "trtt-iqra-pilot-authorization/v1",
+  "owner_authorized_date": "2027-01-02",
+  "one_time": true,
+  "scope": "001:001-001:007",
+  "record_count": 7,
+  "files": [
+    "data/iqra-ayahs/001-001.json",
+    "data/iqra-ayahs/001-002.json",
+    "data/iqra-ayahs/001-003.json",
+    "data/iqra-ayahs/001-004.json",
+    "data/iqra-ayahs/001-005.json",
+    "data/iqra-ayahs/001-006.json",
+    "data/iqra-ayahs/001-007.json"
+  ],
+  "exception": "This single Surah Al-Fatihah pilot is the only multi-ayah PR exception. After it, one ayah per PR resumes.",
+  "human_merge_required": true,
+  "human_source_review_required_before_verified_true": true,
+  "translation_storage": "RUNTIME_ONLY",
+  "mother_pr": 53,
+  "mother_policy": "UNTOUCHED_OPEN_DRAFT_UNMERGED"
+}

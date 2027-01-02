@@ -16,4 +16,4 @@ Specify deterministic checks for imported Arabic and Bengali corpus artifacts.
 Passing structural and checksum tests proves consistency with the pinned input artifact; it does not independently prove that the input is the correct Quran edition or that a translation is semantically accurate. Source review and human approval remain required.
 
 ## Current status
-Validation specification only. Executable validator and fixtures will be added in a follow-up commit to this PR after the data schemas and approved source contract are available.
+The executable validator now checks canonical `SSS:AAA` keys, source hashes, runtime-only Bengali metadata, optional quiz fields, verification evidence and duplicate/missing records. Regression tests cover the seven-record pilot and malformed-answer-key negative fixture. Exact-head CI must pass before Owner review.

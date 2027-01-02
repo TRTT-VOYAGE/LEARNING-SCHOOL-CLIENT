@@ -1,7 +1,7 @@
 ## IQRA Ayah PR
 
-- [ ] Exactly one ayah is added or corrected.
-- Surah:Ayah:
+- [ ] Exactly one ayah is added or corrected, OR the one-time Owner-authorized pilot contains exactly `001:001`–`001:007`.
+- Surah:Ayah / canonical `SSS:AAA` key(s):
 - Source edition/version:
 - Source URL:
 - Arabic text source hash:
@@ -18,6 +18,6 @@
 - [ ] Human review is complete before setting `verified=true`.
 
 ### Scope
-- [ ] Only the one ayah record and directly required tests/register updates changed.
+- [ ] Only the authorized ayah record(s) and directly required runtime, attribution, validator, tests and state updates changed.
 - [ ] Mother #53 untouched.
 - [ ] No merge, deployment, release or runtime action performed by AI.

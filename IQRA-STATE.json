@@ -36,7 +36,7 @@
   "mother_pr": 53,
   "mother_policy": "UNTOUCHED_OPEN_DRAFT_UNMERGED",
   "ayah_work": {
-    "allowed": false,
+    "allowed": true,
     "current_stage": 0,
     "next_stage": 1,
     "one_ayah_per_pr": true,
@@ -51,7 +51,18 @@
     ],
     "maximum_stage": 64,
     "verified_ayahs": 0,
-    "blocker": "Source byte-integrity and provenance checks are VERIFIED by merged PR #273. Ayah import remains blocked: Bengali translation redistribution permission is NOT APPROVED, and no first-ayah record PR has been authorized. No Arabic/Bengali ayah records are present in main; verified_ayahs remains 0."
+    "blocker": "Pilot PR is open for Owner review. No ayah is merged or verified; all seven records remain verified=false until Human Owner source review.",
+    "merged_ayahs": 0,
+    "pilot_exception": {
+      "status": "AUTHORIZED_PENDING_MERGE",
+      "one_time": true,
+      "owner_authorized_date": "2027-01-02",
+      "scope": "001:001-001:007",
+      "record_count": 7,
+      "rule": "This single Surah Al-Fatihah pilot is the only multi-ayah PR exception; after it, one ayah per PR resumes.",
+      "human_source_review_required": true,
+      "verified_default": false
+    }
   },
   "source_lock": {
     "pr": 273,
@@ -59,6 +70,34 @@
     "merged_at": "2027-01-02T00:40:30Z",
     "merge_commit_sha": "6aee434cc7d919527f42bdf714bc4b8085a23f17",
     "integrity_status": "VERIFIED",
-    "note": "Pinned Tanzil Uthmani 1.1 and QuranEnc Bengali Abu Bakr Zakaria 1.1.1 source downloads passed repeated byte/hash checks; no source payloads or ayah records were imported."
+    "note": "Pinned Tanzil Uthmani 1.1 and QuranEnc Bengali Abu Bakr Zakaria 1.1.1 source downloads passed repeated byte/hash checks; no source payloads or ayah records were imported.",
+    "quranenc_api_pilot": {
+      "translation_key": "bengali_zakaria",
+      "version": "1.1.1",
+      "endpoint_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}",
+      "tested_scope": "001:001-001:007",
+      "http_statuses": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "returned_coordinates_match": true,
+      "nonempty_translation_for_all": true,
+      "status": "VERIFIED",
+      "verification_date": "2027-01-02"
+    },
+    "tanzil_pilot": {
+      "publisher": "Tanzil Project",
+      "edition": "Uthmani 1.1",
+      "redistribution": "VERBATIM_ONLY_WITH_REQUIRED_NOTICE_AND_ATTRIBUTION",
+      "source_artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+      "double_download_integrity": "VERIFIED",
+      "seven_ayah_cross_check": "EXACT_MATCH_WITH_QURAN_COM",
+      "verification_date": "2027-01-02"
+    }
   }
 }

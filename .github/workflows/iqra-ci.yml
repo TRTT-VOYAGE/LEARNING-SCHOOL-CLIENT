@@ -29,7 +29,7 @@ jobs:
           python-version: "3.12"
       - name: Validate persisted state and handover files
         run: |
-          python -c "import json,pathlib; s=json.loads(pathlib.Path('IQRA-STATE.json').read_text()); assert s['merge_order']==['A','B','C']; assert s['ayah_work']['growth_stage_caps']==[1,2,4,8,16,32,64]; assert s['ayah_work']['allowed'] is False"
+          python -c "import json,pathlib; s=json.loads(pathlib.Path('IQRA-STATE.json').read_text()); assert s['merge_order']==['A','B','C']; assert s['ayah_work']['growth_stage_caps']==[1,2,4,8,16,32,64]; assert s['ayah_work']['allowed'] is True; p=s['ayah_work']['pilot_exception']; assert p['one_time'] is True; assert p['scope']=='001:001-001:007'; assert p['record_count']==7; assert s['ayah_work']['verified_ayahs']==0"
           test -s IQRA-GITOPS.md
           test -s IQRA-HANDOVER.md
           test -s IQRA-MERGE-QUEUE.md

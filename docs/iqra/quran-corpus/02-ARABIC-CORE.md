@@ -4,7 +4,7 @@
 Specify the canonical data shape and integrity rules for the Arabic Quran text.
 
 ## Data identity
-- Stable verse key: `SSS:AAA` (three-digit Surah and Ayah numbers).
+- Stable verse key: `SSS:AAA` (three-digit Surah and Ayah numbers), stored in `verse_key` and kept consistent with the `SSS-AAA.json` filename.
 - Surah metadata must be checked against an approved 114-Surah register.
 - Verse order is canonical and immutable within a pinned source edition.
 
@@ -21,4 +21,4 @@ Specify the canonical data shape and integrity rules for the Arabic Quran text.
 - File and source checksums must be reproducible.
 
 ## Current status
-Schema contract only. No Arabic verse text is included yet. Import remains blocked until QURAN-001 source and licence approval.
+The one-time Owner-authorized pilot adds seven unchanged Tanzil Uthmani 1.1 records for `001:001`–`001:007`. The full source notice and source-artifact hash are retained. All seven records remain unverified pending Human Owner review.

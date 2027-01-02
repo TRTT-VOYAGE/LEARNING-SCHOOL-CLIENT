@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "iqra-001-003",
+  "verse_key": "001:003",
+  "surah_number": 1,
+  "ayah_number": 3,
+  "source": {
+    "publisher": "Tanzil Project",
+    "edition": "Tanzil Quran Text — Uthmani",
+    "version": "1.1",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
+    "reference": "001:003",
+    "text_sha256": "29fdcd850fbbaf0e4b6bb93077b4fb2c6cdbcc2d8d1826a3b8f24131bc7621c5",
+    "artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "cross_check_publisher": "Quran.com",
+    "cross_check_url": "https://api.quran.com/api/v4/verses/by_chapter/1?fields=text_uthmani&per_page=10",
+    "cross_check": "EXACT_MATCH"
+  },
+  "text_arabic": "ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+  "translation": {
+    "mode": "runtime",
+    "language": "bn",
+    "publisher": "QuranEnc.com",
+    "translator": "Abu Bakr Zakaria",
+    "version": "1.1.1",
+    "translation_key": "bengali_zakaria",
+    "api_url_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"
+  },
+  "verification": {
+    "verified": false,
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "evidence_url": ""
+  }
+}

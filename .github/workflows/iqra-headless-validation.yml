@@ -5,6 +5,12 @@ on:
       - "data/iqra-ayahs/**"
       - "scripts/validate_iqra_ayahs.py"
       - "tests/test_iqra_ayah_validator.py"
+      - "iqra_translation.py"
+      - "tests/test_iqra_translation.py"
+      - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
+      - "iqra_translation.py"
+      - "tests/test_iqra_translation.py"
+      - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
       - ".github/workflows/iqra-headless-validation.yml"
       - "data/iqra-master-register.json"
       - "scripts/validate_iqra_master_register.py"
@@ -33,6 +39,8 @@ jobs:
           python-version: "3.12"
       - name: Run validator regression tests
         run: python -m unittest discover -s tests -p "test_iqra_ayah_validator.py" -v
+      - name: Run runtime translation client tests
+        run: python -m unittest discover -s tests -p "test_iqra_translation.py" -v
       - name: Prove invalid answer-key fixture exits FAIL
         shell: bash
         run: |
@@ -44,25 +52,41 @@ jobs:
           test "$status" -eq 1
           grep -Fq "question.correct_option must exactly match one option" <<< "$output"
           echo "PASS: deliberately invalid fixture was rejected with expected FAIL"
-      - name: Enforce at most one ayah record per PR
+      - name: Enforce one-ayah rule and the single authorized Al-Fatihah pilot exception
         shell: bash
         run: |
           git fetch origin main
           python - <<'PY'
-          import re
+          import json
           import subprocess
           import sys
+          marker = "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
           changed = subprocess.check_output(
               ["git", "diff", "--name-only", "origin/main...HEAD", "--", "data/iqra-ayahs/*.json"],
               text=True,
           ).splitlines()
-          if len(changed) > 1:
-              print(f"FAIL: one ayah record per PR; found {len(changed)} files: {changed}")
-              sys.exit(1)
-          if changed and not re.fullmatch(r"data/iqra-ayahs/[0-9]{3}-[0-9]{3}[.]json", changed[0]):
-              print(f"FAIL: invalid ayah record path: {changed[0]}")
-              sys.exit(1)
-          print(f"PASS: {len(changed)} ayah record file(s) in this PR")
+          added = subprocess.check_output(
+              ["git", "diff", "--diff-filter=A", "--name-only", "origin/main...HEAD", "--", marker],
+              text=True,
+          ).splitlines()
+          expected = [f"data/iqra-ayahs/001-00{i}.json" for i in range(1, 8)]
+          if added == [marker]:
+              payload = json.loads(open(marker, encoding="utf-8").read())
+              if payload.get("scope") != "001:001-001:007" or payload.get("one_time") is not True:
+                  print("FAIL: pilot authorization marker does not match the approved scope")
+                  sys.exit(1)
+              if sorted(changed) != expected:
+                  print(f"FAIL: pilot must contain exactly {expected}; found {sorted(changed)}")
+                  sys.exit(1)
+              print("PASS: one-time Owner-authorized seven-ayah Al-Fatihah pilot")
+          else:
+              if len(changed) > 1:
+                  print(f"FAIL: one ayah record per PR outside the one-time pilot; found {len(changed)}")
+                  sys.exit(1)
+              if changed and not changed[0].startswith("data/iqra-ayahs/"):
+                  print(f"FAIL: invalid ayah record path: {changed[0]}")
+                  sys.exit(1)
+              print(f"PASS: {len(changed)} ayah record file(s) under the default one-ayah rule")
           PY
       - name: Validate all ayah records
         run: python scripts/validate_iqra_ayahs.py

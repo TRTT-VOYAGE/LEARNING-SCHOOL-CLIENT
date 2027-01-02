@@ -1,7 +1,7 @@
 # QURAN-001 — Source and Edition Lock
 
 **Decision state: SOURCE/EDITION APPROVED BY HUMAN OWNER on 2027-01-02.**
-**Corpus import: BLOCKED until byte-exact publisher artifacts are captured and independently SHA-256 verified.**
+**Pilot corpus import: AUTHORIZED for Surah Al-Fatihah `001:001`–`001:007` only. Source integrity and seven-ayah cross-check are VERIFIED; all other corpus imports remain separately gated.**
 
 ## 1. Arabic master text — recommended candidate
 
@@ -74,7 +74,8 @@ Before corpus import, the Owner must approve:
 - [x] QuranEnc Bengali Translation — Abu Bakr Zakaria, V1.1.1 approved by Owner.
 - [x] Acceptance of Tanzil's no-modification requirement and attribution notice.
 - [x] Acceptance of QuranEnc's no-modification, attribution, versioning, notification, and update conditions.
-- [ ] The public repository's intended distribution and the ongoing obligation to monitor source updates.
+- [x] Owner explicitly authorized verbatim public-repository storage for this seven-ayah pilot on 2027-01-02; the complete required notice is in `data/iqra-ayahs/TANZIL-NOTICE.md`.
+- [x] Update-monitoring obligation accepted: CI re-downloads the pinned source and records hashes; before any later expansion, re-check the official Tanzil release/update page. CI hash consistency alone does not prove that the pinned version is still the latest.
 
 If either source's terms change, conflict with the intended distribution, or cannot be met, stop that source import and seek a different explicitly permitted edition. Do not infer permission from an API being publicly reachable.
 
@@ -104,3 +105,13 @@ If either source's terms change, conflict with the intended distribution, or can
 - QuranEnc official API documentation: https://quranenc.com/bn/home/api
 
 **Current status:** both official source checks returned VERIFIED on exact head `7eee4d4bd0d8fa34adebf2dc548a9314fb559107`; Tanzil SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` (1,396,684 bytes); QuranEnc V1.1.1 / 2021-05-22, all 114 Surah endpoints downloaded twice, 30,607,538 bytes per pass, ordered manifest SHA-256 `a532b251aec1fbe8e0201bc96e35df356de9e673fb99079e3d95868a3a2cc458`. Hash-only summary and full Actions evidence are recorded; no raw source payload committed; no derived text or ayah content imported. Every later head reruns the gate.
+
+
+## 6. Owner-authorized seven-ayah pilot — 2027-01-02
+
+- Only `001:001` through `001:007` are imported, verbatim, as separate JSON records keyed by `SSS:AAA`.
+- The full Tanzil copyright/licence notice is preserved in `data/iqra-ayahs/TANZIL-NOTICE.md`; source URL and SHA-256 provenance are recorded in every record.
+- No normalization, punctuation change, diacritic change, whitespace change, transliteration, or translation is applied to the Arabic strings.
+- Bengali translation text is not stored. It is fetched on demand from the live QuranEnc verse API, with publisher/translator/version attribution metadata returned to the caller.
+- The API terms still apply to display: preserve translation wording, name QuranEnc.com, show version 1.1.1, notify QuranEnc of remarks, monitor updates, and avoid inappropriate ads.
+- All seven records remain `verification.verified: false` until Human Owner source review. Source comparison and CI do not substitute for that human review.
