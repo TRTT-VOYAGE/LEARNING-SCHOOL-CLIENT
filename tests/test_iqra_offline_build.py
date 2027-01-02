@@ -33,6 +33,8 @@ class OfflineCorpusBuildTests(unittest.TestCase):
     def test_raw_tanzil_verse_text_is_preserved_verbatim(self):
         raw = {}
         for line in (ROOT / "docs/iqra/source-evidence/20270102/tanzil-uthmani-v1.1.txt").read_text(encoding="utf-8").splitlines():
+            if not line or line.startswith("#"):
+                continue
             surah, ayah, text = line.split("|", 2)
             raw[(int(surah), int(ayah))] = text
         with tempfile.TemporaryDirectory() as temp:

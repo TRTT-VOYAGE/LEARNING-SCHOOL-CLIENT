@@ -27,6 +27,8 @@ def build_corpus(source_path: Path, surah_metadata_path: Path, output_path: Path
         raise ValueError("BLOCKED: Surah metadata numbering/counts are invalid")
     rows = {number: [] for number in range(1, 115)}
     for line_number, line in enumerate(raw.decode("utf-8").splitlines(), start=1):
+        if not line or line.startswith("#"):
+            continue
         parts = line.split("|", 2)
         if len(parts) != 3:
             raise ValueError(f"BLOCKED: malformed Tanzil row at line {line_number}")
