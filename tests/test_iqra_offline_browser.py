@@ -9,6 +9,7 @@ REPORT = ROOT / "reports" / "iqra-offline-browser-report.json"
 
 def pass_iqra_gate(page):
     page.locator("[data-iqra-gate]").wait_for(state="visible")
+    page.wait_for_function("""() => { const s = document.querySelector("[data-iqra-gate-scroll]"); const b = document.querySelector("[data-iqra-gate-start]"); return !!s && s.scrollTop === 0 && !!b && b.disabled; }""")
     if not page.locator("#iqra-reader-workspace").is_hidden():
         raise AssertionError("Reader/index became visible before the Gate was completed")
     button = page.locator("[data-iqra-gate-start]")
