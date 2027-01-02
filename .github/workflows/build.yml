@@ -15,6 +15,45 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  pwa-install-icons:
+    name: Validate PWA 192px and 512px install icons
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate manifest icon declarations and source assets
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const manifest = JSON.parse(fs.readFileSync('manifest.webmanifest', 'utf8'));
+          const required = new Map([
+            ['192x192', 'assets/icons/iqra-icon-192.svg'],
+            ['512x512', 'assets/icons/iqra-icon-512.svg']
+          ]);
+          for (const [size, expectedPath] of required) {
+            const icon = (manifest.icons || []).find(item =>
+              item.sizes.split(/\\s+/).includes(size) &&
+              item.src.replace(/^\.\//, '') === expectedPath &&
+              item.type === 'image/svg+xml' &&
+              item.purpose.split(/\\s+/).includes('maskable')
+            );
+            if (!icon) throw new Error(`Missing manifest icon declaration: ${size}`);
+            const svg = fs.readFileSync(expectedPath, 'utf8');
+            const dimension = Number(size.split('x')[0]);
+            if (!new RegExp(`<svg[^>]*width=["']${dimension}["'][^>]*height=["']${dimension}["']`).test(svg)) {
+              throw new Error(`SVG dimensions do not match ${size}: ${expectedPath}`);
+            }
+            if (!/viewBox=["']0 0 512 512["']/.test(svg)) {
+              throw new Error(`Expected scalable 512 viewBox: ${expectedPath}`);
+            }
+            console.log(`PASS: ${size} manifest icon -> ${expectedPath}`);
+          }
+          NODE
+
   build:
     name: Validate and build static site
     runs-on: ubuntu-latest
