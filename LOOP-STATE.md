@@ -2486,3 +2486,14 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Lifecycle:** OPEN / READY FOR REVIEW / UNMERGED. Merge commit: none. Post-merge read-back: pending.
 - **Verification boundary:** all seven records remain `verification.verified: false`; human source review is required before any true transition.
 - **Mother #53:** re-read live as OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge actions performed.
+
+
+## IQRA-PILOT-001 — PR #279 — POST-MERGE READ-BACK — 2027-01-02
+
+- **Lifecycle:** MERGED at `2027-01-02T01:20:08Z`; merge commit `c3115c50f71547c365a0494e3fad7e1ac098971b`.
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/279
+- **Exact PR head:** `2a3477634a7d6a5a18853d9d3750768da50f0616`; exact-head CI: 10/10 SUCCESS.
+- **Read-back:** all seven files `data/iqra-ayahs/001-001.json` through `001-007.json` fetched from `main`; canonical keys, coordinates, Arabic text and runtime translation mode present.
+- **Verification:** all seven remain `verification.verified=false`; human source review is still required. No semantic verification is claimed.
+- **Commit identity:** author `TRTT-VOYAGE`; committer `web-flow`; co-author trailer `Abu Taher <engrtaher2017@gmail.com>` present.
+- **Mother #53:** verified OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge.
