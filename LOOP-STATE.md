@@ -2497,3 +2497,24 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Verification:** all seven remain `verification.verified=false`; human source review is still required. No semantic verification is claimed.
 - **Commit identity:** author `TRTT-VOYAGE`; committer `web-flow`; co-author trailer `Abu Taher <engrtaher2017@gmail.com>` present.
 - **Mother #53:** verified OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge.
+
+
+---
+
+## IQRA KUN-MIZAN GATE — PR #300 — 2027-01-02
+
+- **Identity:** Batch `IQRA-MASTER-001` / Feature `IQRA-0014` / Work Package `IQRA-0014-WP01`; IQRA namespace, no DAI Slot mapping.
+- **Design parent:** PR #299 merged at `98dd715b165abf663af7fa0eb62861a702ff8ecb` (head `2ebb1194d18f0b4966b43e9e4828b3ca5d289dc1`). The merge is design-only.
+- **Child PR:** [#300 — First-screen Kun-Mizan Bridge](https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/300).
+- **Branch/base:** `iqra/kun-mizan-gate-implementation-20270102` → `main`; base SHA `98dd715b165abf663af7fa0eb62861a702ff8ecb`.
+- **Initial implementation head:** `ab05d74bfe864351971974390b6396ae2e024aab`.
+- **Initial changed paths (13):** `.github/workflows/build.yml`; `assets/app.js`; `assets/iqra-gate-content.html`; `assets/iqra-gate.css`; `assets/iqra-gate.js`; `assets/iqra-reader.js`; `docs/iqra/IQRA-114.html`; `docs/iqra/IQRA-GATE-SOURCES.md`; `index.html`; `scripts/build_site.py`; `service-worker.js`; `tests/test_iqra_gate.py`; `tests/test_iqra_offline_browser.py`.
+- **Implementation:** first-screen Gate before the offline reader and direct 114-Surah catalogue; four Global Dimensions with sources and uncertainty; scroll-to-end action; Gate reappears on each IQRA entry/fresh load; no persisted completion state; Gate assets cached offline; failure to load keeps reader/index hidden.
+- **Quran safety:** no Ayah record/corpus file changed; no Arabic Ayah text altered; no `verification.verified` promotion; no verified Ayah relationship edges, naskh rulings or scientific prediction claims added.
+- **Initial GitHub check snapshot:** checks were still running on `ab05d74bfe864351971974390b6396ae2e024aab`; do not treat pending/in-progress checks as PASS. Final evidence must be appended against the final head after all ledger updates.
+- **Review:** PR #300 remains OPEN / DRAFT / UNMERGED; independent implementation review pending. No self-approval.
+- **Gist:** NOT VERIFIED; no Gist write. Branch protection read-back NOT VERIFIED; no bypass.
+- **Mother #53:** excluded from this Child PR. No write/comment/branch/file action. Preflight open-PR inventory surfaced metadata once; no body/branch/file was opened and no mutation occurred. No further access.
+- **Deployment/release/publication:** none.
+
+**🔥🦅👑💎🤖🦅🔥**
