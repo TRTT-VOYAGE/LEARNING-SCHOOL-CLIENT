@@ -52,12 +52,13 @@ jobs:
           test "$status" -eq 1
           grep -Fq "question.correct_option must exactly match one option" <<< "$output"
           echo "PASS: deliberately invalid fixture was rejected with expected FAIL"
-      - name: Enforce one-ayah rule and the single authorized Al-Fatihah pilot exception
+      - name: Enforce ayah batch authorization and human-review-only updates
         shell: bash
         run: |
           git fetch origin main
           python - <<'PY'
           import json
+          import pathlib
           import subprocess
           import sys
           marker = "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
@@ -76,16 +77,33 @@ jobs:
               if payload.get("scope") != "001:001-001:007" or payload.get("one_time") is not True:
                   print("FAIL: pilot authorization marker does not match the approved scope")
                   sys.exit(1)
-              if payload.get("files") != expected:
-                  print("FAIL: pilot authorization marker file list is not exact")
-                  sys.exit(1)
-              if sorted(changed) != expected:
+              if payload.get("files") != expected or sorted(changed) != expected:
                   print(f"FAIL: pilot must contain exactly {expected}; found {sorted(changed)}")
                   sys.exit(1)
               print("PASS: one-time Owner-authorized seven-ayah Al-Fatihah pilot")
+          elif sorted(changed) == expected and not added:
+              evidence = pathlib.Path("docs/iqra/reviews/fatiha-001-owner-review-20270102.md")
+              if not evidence.is_file() or "আমি ফাতিহার 7 আয়াত নিজে যাচাই করলাম, ঠিক আছে।" not in evidence.read_text(encoding="utf-8"):
+                  print("FAIL: exact Human Owner approval evidence is missing")
+                  sys.exit(1)
+              for path in expected:
+                  base = json.loads(subprocess.check_output(["git", "show", f"origin/main:{path}"], text=True))
+                  current = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+                  old_verification = base.pop("verification", None)
+                  new_verification = current.pop("verification", None)
+                  if base != current or not isinstance(old_verification, dict) or old_verification.get("verified") is not False:
+                      print(f"FAIL: verification-only update changed non-verification data: {path}")
+                      sys.exit(1)
+                  if not isinstance(new_verification, dict) or new_verification.get("verified") is not True:
+                      print(f"FAIL: human review did not approve {path}")
+                      sys.exit(1)
+                  if not all(isinstance(new_verification.get(k), str) and new_verification[k].strip() for k in ("reviewed_by", "reviewed_at", "evidence_url")):
+                      print(f"FAIL: review evidence fields are incomplete: {path}")
+                      sys.exit(1)
+              print("PASS: seven-record Al-Fatihah human-review-only promotion with Owner evidence")
           else:
               if len(changed) > 1:
-                  print(f"FAIL: one ayah record per PR outside the one-time pilot; found {len(changed)}")
+                  print(f"FAIL: one ayah record per PR outside authorized exceptions; found {len(changed)}")
                   sys.exit(1)
               if changed and not changed[0].startswith("data/iqra-ayahs/"):
                   print(f"FAIL: invalid ayah record path: {changed[0]}")
