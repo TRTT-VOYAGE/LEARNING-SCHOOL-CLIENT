@@ -36,10 +36,10 @@ jobs:
           ]);
           for (const [size, expectedPath] of required) {
             const icon = (manifest.icons || []).find(item =>
-              item.sizes.split(/\\s+/).includes(size) &&
+              item.sizes.split(/\s+/).includes(size) &&
               item.src.replace(/^\.\//, '') === expectedPath &&
               item.type === 'image/svg+xml' &&
-              item.purpose.split(/\\s+/).includes('maskable')
+              item.purpose.split(/\s+/).includes('maskable')
             );
             if (!icon) throw new Error(`Missing manifest icon declaration: ${size}`);
             const svg = fs.readFileSync(expectedPath, 'utf8');
