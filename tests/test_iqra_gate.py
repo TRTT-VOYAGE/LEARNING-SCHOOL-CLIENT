@@ -45,6 +45,7 @@ class IqraGateTests(unittest.TestCase):
         self.assertIn("scrollTop + scrollArea.clientHeight >= scrollArea.scrollHeight - 3", self.script)
         self.assertIn("scrollArea.clientHeight === 0", self.script)
         self.assertIn("requestAnimationFrame", self.script)
+        self.assertIn("startButton.disabled = true;", self.script)
         self.assertIn("if (!loaded || startButton?.disabled) return;", self.script)
 
     def test_gate_is_the_first_iqra_destination_in_app(self):
