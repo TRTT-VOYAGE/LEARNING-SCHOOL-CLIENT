@@ -140,24 +140,48 @@ def main() -> int:
                 **compare_downloads(TANZIL_URL, work, "tanzil-uthmani-v1.1"),
             }
 
-            qmeta_first = quranenc_metadata()
-            qmeta_second = quranenc_metadata()
-            if qmeta_first["version"] != qmeta_second["version"]:
-                raise RuntimeError("QuranEnc version changed between metadata reads")
-            if qmeta_first["database_url"] != qmeta_second["database_url"]:
-                raise RuntimeError("QuranEnc database_url changed between metadata reads")
-            qurl = qmeta_first["database_url"]
-            evidence["sources"]["quranenc_bengali_zakaria"] = {
-                "publisher": "QuranEnc.com",
-                "translator": "Abu Bakr Zakaria",
-                "version": qmeta_first["version"],
-                "translation_key": QURANENC_KEY,
-                "metadata_url": QURANENC_LIST_URL,
-                "metadata_last_update": qmeta_first.get("last_update"),
-                "title": qmeta_first.get("title"),
-                "url": qurl,
-                **compare_downloads(qurl, work, "quranenc-bengali-zakaria-v1.1.1"),
-            }
+            try:
+                qmeta_first = quranenc_metadata()
+                qmeta_second = quranenc_metadata()
+                if qmeta_first["version"] != qmeta_second["version"]:
+                    raise RuntimeError("QuranEnc version changed between metadata reads")
+                if qmeta_first["database_url"] != qmeta_second["database_url"]:
+                    raise RuntimeError("QuranEnc database_url changed between metadata reads")
+                qurl = qmeta_first["database_url"]
+                evidence["sources"]["quranenc_bengali_zakaria"] = {
+                    "publisher": "QuranEnc.com",
+                    "translator": "Abu Bakr Zakaria",
+                    "version": qmeta_first["version"],
+                    "translation_key": QURANENC_KEY,
+                    "metadata_url": QURANENC_LIST_URL,
+                    "metadata_last_update": qmeta_first.get("last_update"),
+                    "title": qmeta_first.get("title"),
+                    "url": qurl,
+                    **compare_downloads(qurl, work, "quranenc-bengali-zakaria-v1.1.1"),
+                }
+            except Exception as metadata_error:
+                probe_url = (
+                    f"https://quranenc.com/api/v1/translation/sura/{QURANENC_KEY}/1"
+                )
+                blocked = {
+                    "publisher": "QuranEnc.com",
+                    "translator": "Abu Bakr Zakaria",
+                    "translation_key": QURANENC_KEY,
+                    "expected_version": QURANENC_VERSION,
+                    "metadata_url": QURANENC_LIST_URL,
+                    "version": "NOT CONFIRMED",
+                    "url": probe_url,
+                    "status": "BLOCKED",
+                    "reason": str(metadata_error),
+                }
+                try:
+                    blocked["api_probe_downloads"] = compare_downloads(
+                        probe_url, work, "quranenc-bengali-zakaria-sura-001-probe"
+                    )
+                    blocked["api_probe_status"] = blocked["api_probe_downloads"]["status"]
+                except Exception as probe_error:
+                    blocked["api_probe_error"] = f"{type(probe_error).__name__}: {probe_error}"
+                evidence["sources"]["quranenc_bengali_zakaria"] = blocked
 
         statuses = [item["status"] for item in evidence["sources"].values()]
         evidence["overall_status"] = (
