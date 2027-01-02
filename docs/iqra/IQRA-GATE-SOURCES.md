@@ -14,13 +14,13 @@
 - [Sahih al-Bukhari 4987](https://sunnah.com/bukhari:4987) — transmitted account of the Uthmanic copies and standardization.
 - [Fred Leemhuis, “From Palm Leaves to the Internet,” *The Cambridge Companion to the Qur'an*](https://www.cambridge.org/core/books/abs/cambridge-companion-to-the-quran/from-palm-leaves-to-the-internet/0102CCC5E7694DC92EB58572FA55E58E) — academic overview of oral and written transmission and codification.
 - [An Introduction to 'Ulum al-Qur'an, Yaqeen Institute](https://yaqeeninstitute.org.my/read/paper/an-introduction-to-ulum-al-quran-the-field-of-quranic-studies) — overview of Makki/Madani classification and the different bases discussed in Qur'anic studies.
-- [The Oxford Handbook of Qur'anic Studies](https://almuslih.org/wp-content/uploads/2024/12/Shah-M-and-Abdel-Haleem-M-edd-%E2%80%93-The-Oxford-Handbook-of-Quranic-Studies-.pdf) — chapter on Qur'anic arrangement and chronology.
+- [The Oxford Handbook of Qur'anic Studies](https://academic.oup.com/edited-volume/34388) — Oxford University Press reference volume; see the chapters on inner-Qur'anic chronology and Qur'anic structure.
 
 **Evidence boundary:** The Gate presents only a short, source-linked outline. It does not claim a complete verse-by-verse revelation chronology or a definitive place for every Ayah. Makki/Madani labels must not be treated as proof of the exact location of each verse. Traditional transmitted accounts and modern academic reconstructions are identified as different source types; historical details and chronologies require qualified review.
 
 ## 2. নাসিখ-মানসুখ
 
-- [The Oxford Handbook of Qur'anic Studies, “Naskh”](https://almuslih.org/wp-content/uploads/2024/12/Shah-M-and-Abdel-Haleem-M-edd-%E2%80%93-The-Oxford-Handbook-of-Quranic-Studies-.pdf#page=864) — outlines the terminology, modes and relationship between naskh and chronology.
+- [The Oxford Handbook of Qur'anic Studies, “Naskh”](https://academic.oup.com/edited-volume/34388) — broad Qur'anic-studies reference; used alongside the focused KU Leuven and journal research below, not as a verse-specific ruling.
 - [KU Leuven, “Abrogation in Modern and Contemporary Islamic Thought”](https://research.kuleuven.be/portal/en/project/3H120588) — research project describing the contested and non-univocal character of the concept.
 - [Reguibi and Badache, “Abrogation in the Qur'an and Its Relation to Contemporary Interpretation,” *El-Wahat Journal* (2025)](https://journals.univ-ghardaia.edu.dz/elwahat/en/article/view/1744) — a contemporary study explicitly discussing disagreement over the presence and application of abrogation.
 
@@ -29,7 +29,7 @@
 ## 3. আয়াত-আয়াত সংযোগ জাল
 
 - [“Guiding the Relationships between Surahs and Verses: Principles and Controls,” Al-Qasimia University Journal](https://journals.alqasimia.ac.ae/index.php/ssis/en/article/view/375) — describes munasabat as a reasoned field of inquiry with linguistic, contextual and scholarly controls; a proposed connection is not a definitive claim about divine intent.
-- [Oxford Bibliographies, “The Qur'an and the Bible”](https://academic.oup.com/reference/62361/reference-article-abstract/554578687) — reference overview of intertextual approaches and the need to distinguish different kinds of textual relationships.
+- [The Oxford Handbook of Qur'anic Studies](https://academic.oup.com/edited-volume/34388) — includes research on inner-Qur'anic chronology and Qur'anic structure; this is background methodology, not a list of verified Ayah-to-Ayah links.
 
 **Evidence boundary:** No Ayah-to-Ayah edge is declared verified by this introductory Gate. A future network record must include source Ayah, target Ayah, relationship type (lexical, thematic, contextual or tafsir-supported), direction where relevant, exact bibliographic source, evidence note, reviewer and verification state. Inferred or unreviewed edges remain unverified and must not be represented as certain.
 
