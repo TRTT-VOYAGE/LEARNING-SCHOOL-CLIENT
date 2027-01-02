@@ -57,11 +57,24 @@ def fetch_json(url: str) -> dict:
 
 def quranenc_metadata() -> dict:
     payload = fetch_json(QURANENC_LIST_URL)
-    translations = payload.get("translations", [])
-    matches = [item for item in translations if item.get("key") == QURANENC_KEY]
+    translations = payload.get("translations", payload.get("data", []))
+    if isinstance(translations, dict):
+        translations = list(translations.values())
+    if not isinstance(translations, list):
+        raise RuntimeError(f"Unexpected QuranEnc list response shape: keys={list(payload)[:20]}")
+    matches = [
+        item for item in translations
+        if isinstance(item, dict)
+        and item.get("key", item.get("translation_key")) == QURANENC_KEY
+    ]
     if len(matches) != 1:
+        sample = [
+            {k: item.get(k) for k in ("key", "translation_key", "version", "title")}
+            for item in translations[:8] if isinstance(item, dict)
+        ]
         raise RuntimeError(
-            f"Expected exactly one {QURANENC_KEY} record; found {len(matches)}"
+            f"Expected exactly one {QURANENC_KEY} record; found {len(matches)}; "
+            f"response_keys={list(payload)[:20]}; sample={sample}"
         )
     item = matches[0]
     version = str(item.get("version", "")).strip()
