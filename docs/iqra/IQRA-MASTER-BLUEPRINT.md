@@ -850,3 +850,142 @@ The implementation PR must demonstrate, on its exact tested head:
 **Fail-closed rule:** If a dimension file, substantive commit, exact commit permalink, evidence, review or progress-state proof is missing or mismatched, that card remains incomplete and its dot cannot be COMPLETE. Never fabricate a source, commit link, dimension result or verification status.
 
 **Current instruction boundary for System Update 4:** Add this page-layout and traceability specification only. Do not create the 26 files, cards, commits, progress dots, UI, Ayah content, translations, transliterations or research. Do not start any Ayah PR, change Arabic corpus/source data, change any verification flag, implement runtime behavior, publish or release.
+
+
+---
+
+## 26. AYAH-END AND SURAH-END MCQ — TWO-TIER VERIFIED LEARNING
+
+**Purpose:** Specify the free Ayah-end quiz, optional deep check and whole-Surah review. Documentation only; no questions, question bank, UI, runtime logic or Ayah content are created by this update.
+
+### 26.1 Public Ayah-end set — exactly five questions
+
+At the end of each Ayah, provide exactly five questions for every reader, one from each category:
+
+1. **অর্থ (Meaning):** grounded in a verified meaning/translation dimension and its permitted source.
+2. **শব্দ (Word):** grounded in verified word-by-word meaning or root evidence.
+3. **তাজবিদ (Tajwid):** grounded in verified recitation/Qira'at or reading-accuracy evidence; never infer a rule from appearance alone.
+4. **শিক্ষা (Lesson):** grounded in a verified life-lesson, application or evidence-based-learning dimension.
+5. **অন্য আয়াতের মিল (Relation to another Ayah):** grounded in a verified Quran-to-Quran relationship, with exact coordinates and evidence for both Ayahs.
+
+All five are free to every reader. No account, payment, subscription, premium tier, advertising gate or usage restriction may withhold them.
+
+### 26.2 “গভীর যাচাই” — exactly 26 questions
+
+- The “গভীর যাচাই” action opens a separate set of exactly 26 questions: one mapped one-to-one to each of the 26 Section 21 dimensions.
+- Preserve the original dimension identity and order. Each question identifies its dimension number/name and links to that exact dimension card.
+- A dimension without a suitable reviewed, source-backed question is not replaced by a guessed or generic question. The complete 26-question set remains pending until all 26 slots are eligible.
+- Dimensions 25 (“আমার খাতা”) and 26 (“ভুলের খাতা”) may contain private reader material. Private notes, mistakes, identity, reading history or personal data must never be copied into shared/public question banks. Only independently verified, approved non-private evidence may be used. Otherwise the dimension question is unavailable and the full set remains pending.
+
+### 26.3 Surah-end review — exactly 20 questions
+
+- At the end of a Surah, provide a whole-Surah review of exactly 20 questions.
+- Questions must be grounded in verified material from that Surah, with correct Surah/Ayah coordinates and evidence links. Do not pad with repetition, trivia, unsupported inference or fabricated distractors.
+- If approved verified evidence cannot support 20 distinct, clear and fair questions, keep the review pending/unavailable. Never lower the evidence standard to reach the count.
+
+### 26.4 Question eligibility and evidence contract
+
+1. A question may be used only from a dimension explicitly marked verified/reviewed for question use, with a named permitted source and retrievable evidence. Dimension-level question-use review is separate from the Ayah-level verified flag and must record reviewer, date and evidence.
+2. No guessing, unsupported inference, invented wording, fabricated citations or AI-only religious interpretation. If evidence does not settle the question and correct answer, omit/defer it.
+3. Every option set must have one defensible correct answer under the cited source. Distractors must not introduce false Quranic claims or misquote Arabic.
+4. Immediately after every answer—correct or incorrect—show an explanation and a direct evidence/source link. The link must resolve to the supporting passage/stable reference; also link to the relevant dimension card where applicable.
+5. A wrong answer receives respectful, non-shaming wording and a link to the relevant dimension card. Never ridicule, shame, punish or publicly expose the reader.
+6. A question attempt, answer, explanation view or score must not mark a dimension complete, verified, read or understood, and must not change any Ayah verification flag.
+7. Private notebook/error-log content must never enter shared quiz content. Personal reflections remain private unless a separate explicit privacy design and authorization permits otherwise.
+
+### 26.5 Private scores — no ranking or comparison
+
+- Scores and answer history are private to the individual reader and, by default, stored locally on that reader's device.
+- No leaderboard, rank, public score, comparative profile, cohort ranking, public badge or social comparison is permitted.
+- Do not upload answer history or identify readers for analytics. Future sync or aggregate analytics requires a separate privacy/security specification and explicit Owner authorization.
+- A score is a learning aid only; it is not a measure of faith, piety, religious authority, intelligence or personal worth.
+
+### 26.6 Acceptance tests and fail-closed rules
+
+The future implementation must prove on its exact tested head:
+
+1. The public Ayah-end set has exactly five questions, one per required category, and is free for all.
+2. The deep-check set has exactly 26 questions, one-to-one with Section 21; it is not presented as complete if any dimension lacks an eligible question.
+3. The Surah-end set has exactly 20 distinct evidence-backed questions; insufficient verified evidence leaves it pending/unavailable.
+4. Every question and correct answer maps to an eligible reviewed dimension and permitted source/evidence.
+5. Every answer, right or wrong, reveals an explanation and working evidence link; wrong answers also link to the relevant card with respectful wording.
+6. No fabricated source, unsupported answer, guessed relation, repeated padding question or misleading distractor exists.
+7. Private notebook/error-log data never enters shared question sets or public views.
+8. Scores and answer history remain private; no rank, leaderboard or comparison surface exists.
+9. Quiz activity never changes dimension completion, human-verification state or any Ayah verified flag.
+10. No quiz gate restricts free Quran reading or access to the five-layer Ayah text.
+
+**Fail-closed:** If a question, answer, dimension review, source permission, explanation or evidence link is missing, ambiguous or mismatched, do not show it as eligible. If an exact-count set cannot be fully supported, keep the entire set pending rather than guessing or filling gaps.
+
+**Current instruction boundary for System Update 5:** Add this MCQ system specification only. Do not create questions, answers, distractors, question-bank files, UI, quiz logic, scoring code, personal records or Ayah content. Do not alter the Arabic corpus, source hashes or any Ayah verification flag. No publication or release.
+
+---
+
+## 27. CANONICAL MUSHAF ORDER — STRICT 114-SURAH AND AYAH SEQUENCE
+
+**Purpose:** Specify canonical sequential reading without skipping ahead. Documentation only; this does not authorize reordering or rewriting the existing corpus.
+
+### 27.1 Surah order is fixed: 1 through 114
+
+- The primary Surah index and sequential reading journey MUST use canonical Mushaf order: exactly 114 Surahs numbered 1, 2, 3, …, 114.
+- Surah 1 is first and Surah 114 is final. No alphabetical, popularity, topic, recently-added, random, reverse or date-based order may replace canonical order in the primary journey.
+- Displayed Surah number, canonical identity and underlying corpus key must agree. Never renumber to match a display sort.
+- Search may help locate a Surah but must not bypass the forward-progression gate.
+
+### 27.2 Ayahs remain in canonical order inside each Surah
+
+- Within a Surah, Ayahs must be presented and progressed in canonical order: 1, 2, 3, … through that Surah's actual final Ayah number.
+- No randomization, reverse order, topic order, omission, duplication or premature jump to a later Ayah is allowed in the primary sequential journey.
+- Use the pinned corpus's actual Ayah count for each Surah. Do not assume equal counts or fabricate a missing coordinate.
+- The canonical Surah/Ayah coordinate remains stable in display, progress, references, offline packages and future question links.
+
+### 27.3 Finish the current Surah before advancing
+
+- Forward progression begins at Surah 1, Ayah 1.
+- Advance through the current Surah one Ayah at a time. The next Ayah cannot be skipped.
+- Surah N+1 cannot be entered as the next forward destination until every Ayah in Surah N has been visited/completed in canonical order and its Surah-end step has been reached.
+- The Surah-end 20-question review follows the final Ayah. If it is not eligible under Section 26 evidence rules, show it as pending; never fabricate it. Reading progression and quiz availability are separate states.
+- After the current Surah's sequential reading journey is complete and its end step recorded, the next forward destination is exactly the first Ayah of the immediately following Surah. No Surah may be skipped.
+- Readers may revisit already reached Ayahs/Surahs. Revisit does not reset prior progress. Search, bookmarks, direct links and notifications cannot unlock forward progression beyond the next permitted coordinate.
+- Resume returns to the last valid sequential position; it must not silently jump ahead.
+
+### 27.4 Progress integrity — reading is not verification
+
+- Sequential reading progress is separate from source status, dimension completion, question eligibility and human verification.
+- “Visited/read in sequence” is a navigation state only. It does not claim comprehension, memorisation, acceptance, religious completion or human verification.
+- Progress advances only when the reader explicitly completes the current Ayah's reading step. Background page opening, prefetching, caching or downloading does not count.
+- Offline progress preserves the same canonical order. Any future sync requires separate authorization and must not skip, duplicate or overwrite canonical coordinates.
+
+### 27.5 Acceptance tests and fail-closed rules
+
+The future implementation must prove:
+
+1. Exactly 114 Surahs appear in canonical numeric order 1–114.
+2. Every Surah's Ayahs appear in canonical numeric order from 1 to its actual final Ayah.
+3. Forward-next never skips an Ayah or Surah.
+4. Surah N+1 remains forward-locked until the current Surah's final Ayah and sequential reading step are completed.
+5. The Surah-end review follows the final Ayah; a pending review is reported honestly and never fabricated.
+6. Revisit, search, bookmarks, direct links, notifications, prefetch and offline cache cannot bypass the forward gate.
+7. Resume/offline navigation preserve the exact last valid Surah/Ayah coordinate.
+8. Reading progress never changes source verification, dimension review, quiz eligibility or any Ayah verified flag.
+9. No coordinate is missing, duplicated, reordered or assigned a guessed count.
+
+**Fail-closed:** Any missing/duplicate coordinate, sequence mismatch, premature next-Surah access or ambiguous progress state blocks forward progression and must be reported for repair. Never auto-skip a gap or infer a missing Ayah.
+
+**Current instruction boundary for System Update 6:** Add this Mushaf-order and sequential-progression specification only. Do not reorder/edit the Quran corpus, create Ayah content, change verification flags, implement UI/runtime navigation, publish or release.
+
+---
+
+## 28. DEFERRED LEDGER RECONCILIATION — OWNER-AUTHORIZED EXCEPTION
+
+**Owner instruction:** For System Updates 5 and 6 only, the Owner explicitly authorized writing to the existing PR #299 branch while public Gist read-back remains unverified, on these strict conditions:
+
+1. This exception applies only to Sections 26 and 27 in this existing PR #299 branch. It does not waive or rewrite the general S010 handover law for any other task.
+2. Mother PR #53 and its branch must remain untouched during this exception and remain OPEN / DRAFT / UNMERGED.
+3. Public Gist read-back is still NOT VERIFIED at authoring time. Do not claim that its ledger is synchronized.
+4. As soon as the public Gist is readable and reconciled against live GitHub PR/commit outcomes, add explicit ledger entries for **System Update 5 (Section 26)** and **System Update 6 (Section 27)**, including their commit/PR/head/check evidence and reconciliation date.
+5. Only after that Gist read-back/reconciliation, create the byte-identical Mother #53 mirror of the updated canonical blueprint and verify both blob hashes. Until then, do not access or modify the Mother #53 branch for mirroring.
+6. Record Gist reconciliation and the later Mother mirror as separate auditable steps. A PR #299 commit or CI run does not itself satisfy either deferred step.
+7. This exception does not authorize merge, Ready conversion, close, retarget, publication, release, runtime changes, MCQ content creation or Ayah implementation.
+
+**Current state at authoring:** Sections 26–28 are documentation-only additions to PR #299's existing feature branch. Public Gist read-back, ledger entries and Mother mirror remain pending. Mother #53 has not been modified by this update.
