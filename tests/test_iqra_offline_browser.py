@@ -22,7 +22,8 @@ def main():
         "server": "local static HTTP", "offline_mode_enabled": False,
         "service_worker_controlled": False, "all_114_surahs_opened_offline": False,
         "surahs_opened_offline": 0, "ayahs_rendered_offline": 0,
-        "quran_com_reference_links": 0, "basmala_boundaries": "NOT TESTED",
+        "quran_com_reference_links": 0, "tanzil_notice_cached_offline": False,
+        "navigator_online_after_disconnect": None, "basmala_boundaries": "NOT TESTED",
         "source_sha256": None, "verification_status": "false; offline reading is not human verification"
     }
     try:
@@ -44,14 +45,23 @@ def main():
             page.wait_for_function("() => !!navigator.serviceWorker.controller")
             page.wait_for_function("""async () => {
               const cache = await caches.open('iqra-offline-v1');
-              return !!(await cache.match('./iqra-reader.json'));
+              return !!(await cache.match('./iqra-reader.json')) && !!(await cache.match('./TANZIL-NOTICE.md'));
             }""")
             context.set_offline(True)
             report["offline_mode_enabled"] = True
+            report["navigator_online_after_disconnect"] = page.evaluate("() => navigator.onLine")
+            if report["navigator_online_after_disconnect"] is not False:
+                raise AssertionError("Browser did not report an offline network state")
             page.reload(wait_until="domcontentloaded")
             page.locator("[data-page='iqra']").click()
             page.locator("#iqra-surah-list button[data-surah]").first.wait_for()
             report["service_worker_controlled"] = page.evaluate("() => !!navigator.serviceWorker.controller")
+            report["tanzil_notice_cached_offline"] = page.evaluate("""async () => {
+              const cache = await caches.open("iqra-offline-v1");
+              return !!(await cache.match("./TANZIL-NOTICE.md"));
+            }""")
+            if not report["tanzil_notice_cached_offline"]:
+                raise AssertionError("Tanzil copyright/licence notice was not available offline")
             state = page.evaluate("() => window.__IQRA_OFFLINE_STATE__")
             if not state or state["sourceSha256"] != "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc":
                 raise AssertionError("Offline page did not load the exact pinned Tanzil corpus")

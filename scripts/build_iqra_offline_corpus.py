@@ -42,6 +42,7 @@ def build_corpus(source_path: Path, surah_metadata_path: Path, output_path: Path
             "ayah_number": ayah_number,
             "text_arabic": text,
             "display_text_arabic": text,
+            "verification": {"verified": False},
         })
     if sum(map(len, rows.values())) != EXPECTED_AYAHS:
         raise ValueError(f"BLOCKED: expected 6,236 source ayahs, got {sum(map(len, rows.values()))}")

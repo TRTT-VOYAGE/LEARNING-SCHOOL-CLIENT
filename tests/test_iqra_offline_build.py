@@ -20,6 +20,7 @@ class OfflineCorpusBuildTests(unittest.TestCase):
         self.assertEqual(len(loaded["surahs"]), 114)
         self.assertEqual(sum(s["ayah_count"] for s in loaded["surahs"]), 6236)
         self.assertFalse(loaded["verification"]["verified"])
+        self.assertTrue(all(not verse["verification"]["verified"] for surah in loaded["surahs"] for verse in surah["verses"]))
     def test_basmala_is_separate_except_fatiha_and_tawbah(self):
         with tempfile.TemporaryDirectory() as temp:
             corpus = self.build(Path(temp) / "reader.json")

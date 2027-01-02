@@ -2,6 +2,7 @@
   "use strict";
   const $ = (selector) => document.querySelector(selector);
   const state = { corpus: null, currentSurah: null };
+  let offlineReady = false;
   const status = $("#iqra-offline-status");
   const list = $("#iqra-surah-list");
   const search = $("#iqra-surah-search");
@@ -10,7 +11,7 @@
     status.classList.toggle("offline", offline);
     status.classList.toggle("online", !offline);
     status.textContent = offline ? "অফলাইন মোড · সংরক্ষিত কুরআন থেকে পড়ছেন"
-      : "অনলাইন · সম্পূর্ণ অফলাইন প্যাকেজ এই ডিভাইসে সংরক্ষিত";
+      : (offlineReady ? "অনলাইন · সম্পূর্ণ অফলাইন প্যাকেজ সংরক্ষিত" : "অনলাইন · অফলাইন প্যাকেজ সংরক্ষণ হচ্ছে");
   }
   async function loadCorpus() {
     if (state.corpus) return state.corpus;
@@ -105,7 +106,11 @@
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./service-worker.js")
       .then(() => navigator.serviceWorker.ready)
-      .then(() => { if (navigator.serviceWorker.controller) setStatus(); })
+      .then(async () => {
+        const cache = await caches.open("iqra-offline-v1");
+        offlineReady = !!(await cache.match("./iqra-reader.json"));
+        setStatus();
+      })
       .catch(() => { status.textContent = "এই browser-এ offline caching চালু করা যায়নি।"; });
   }
   setStatus();
