@@ -8,7 +8,7 @@ on:
       - "iqra_translation.py"
       - "tests/test_iqra_translation.py"
       - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
-      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-002.json"
+      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-*.json"
       - ".github/workflows/iqra-headless-validation.yml"
       - "data/iqra-master-register.json"
       - "scripts/validate_iqra_master_register.py"
@@ -23,7 +23,7 @@ on:
       - "iqra_translation.py"
       - "tests/test_iqra_translation.py"
       - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
-      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-002.json"
+      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-*.json"
       - "data/iqra-master-register.json"
       - "scripts/validate_iqra_master_register.py"
       - "tests/test_iqra_master_register.py"
@@ -116,14 +116,29 @@ jobs:
                       print(f"FAIL: new record must start unverified: {path}"); sys.exit(1)
                   if "questions" in record or "question" in record:
                       print(f"FAIL: questions are deferred until human ayah review: {path}"); sys.exit(1)
-          marker = pathlib.Path("docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-002.json")
-          if marker.exists():
-              payload = json.loads(marker.read_text(encoding="utf-8"))
-              marker_files = sorted(payload.get("files", []))
-              if payload.get("batch_id") != "BATCH-002" or payload.get("verification_default") is not False:
-                  print("FAIL: BATCH-002 authorization marker invalid"); sys.exit(1)
-              if marker_files != sorted(added):
-                  print("FAIL: BATCH-002 marker file list does not match exact changed ayah files"); sys.exit(1)
+          marker_dir = pathlib.Path("docs/iqra/quran-corpus")
+          matching_markers = []
+          for candidate in sorted(marker_dir.glob("OWNER-AUTHORIZED-BATCH-*.json")):
+              payload = json.loads(candidate.read_text(encoding="utf-8"))
+              if sorted(payload.get("files", [])) == sorted(added):
+                  matching_markers.append((candidate, payload))
+          if len(matching_markers) != 1:
+              print(f"FAIL: exactly one Owner authorization marker must match the new ayah files; found {len(matching_markers)}"); sys.exit(1)
+          marker, payload = matching_markers[0]
+          expected_batch_id = marker.stem.replace("OWNER-AUTHORIZED-", "")
+          if payload.get("batch_id") != expected_batch_id or payload.get("verification_default") is not False:
+              print("FAIL: matching Owner authorization marker identity/default is invalid"); sys.exit(1)
+          if not isinstance(payload.get("owner_authorization"), str) or not payload["owner_authorization"].strip():
+              print("FAIL: Owner authorization statement missing"); sys.exit(1)
+          if not isinstance(payload.get("quiz_questions"), str) or not payload["quiz_questions"].startswith("NOT_CREATED"):
+              print("FAIL: quiz questions must remain deferred"); sys.exit(1)
+          feature_rows = payload.get("surah_features")
+          if feature_rows is not None:
+              if not isinstance(feature_rows, list) or {int(x.get("surah_number", 0)) for x in feature_rows} != set(groups):
+                  print("FAIL: Surah Feature ID map must cover exactly the new Surahs"); sys.exit(1)
+              for item in feature_rows:
+                  if not all(isinstance(item.get(k), str) and item[k].strip() for k in ("feature_id", "work_package_id", "surah_name")):
+                      print("FAIL: Surah Feature ID / Work Package mapping is incomplete"); sys.exit(1)
           print(f"PASS: {len(groups)} complete Surah(s), {len(added)} ayah records, all unverified, no questions")
           PY
       - name: Validate all ayah records
