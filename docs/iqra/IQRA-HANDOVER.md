@@ -22,7 +22,12 @@
 - Record exact source edition, source URL, canonical `SSS:AAA` key, Arabic text hash and runtime translation metadata. Do not store Bengali translation payloads in the repository. A source URL alone does not establish semantic correctness.
 - Keep ambiguous or unreviewed content out of the verified count.
 - Update the master register only from merged, reviewed ayah records; do not count open PRs or legacy quiz questions as verified ayahs.
-- Growth stages count Surahs, not PRs: 1 → 2 → 4 → 8 → 16. Current authorized ceiling: four complete Surahs. A later stage requires fresh Owner instruction.
+- Growth stages count Surahs, not PRs: 1 → 2 → 4 → 8 → 16. Current authorized ceiling: eight complete Surahs (Stage 8 explicitly authorized by the Human Owner on 2027-01-02). Stage 4 / PR #285 is merged and read back at `f8b610c97375ac164bfcb407cb812f49ef890b94`. Stage 8 covers eight complete Surahs / 57 ayahs; the next 16-Surah stage requires a fresh Owner instruction.
+
+## Current Stage 8 authorization
+- An-Nas (114), Al-Masad (111), Al-Kafirun (109), Al-Ma'un (107), Al-Fil (105), Al-Humazah (104), At-Takathur (102), Al-Qari'ah (101).
+- The runner must hash-check the pinned Tanzil Uthmani 1.1 download against `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before extracting any ayah. Hash mismatch means stop and no records.
+- All 57 records remain unverified; no quiz questions.
 
 ## Truth boundary
 The assistant must not claim to have memorized, read, understood, or verified the entire Quran. Use versioned source data, source hashes, tests and human review. Code validation checks deterministic structure; it cannot certify tafsir, fiqh or theological interpretation.

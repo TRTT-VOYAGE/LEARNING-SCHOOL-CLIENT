@@ -37,8 +37,8 @@
   "mother_policy": "UNTOUCHED_OPEN_DRAFT_UNMERGED",
   "ayah_work": {
     "allowed": true,
-    "current_stage": 2,
-    "next_stage": 4,
+    "current_stage": 4,
+    "next_stage": 8,
     "one_ayah_per_pr": false,
     "growth_stage_caps": [
       1,
@@ -51,8 +51,8 @@
     ],
     "maximum_stage": 64,
     "verified_ayahs": 7,
-    "blocker": "Al-Asr and Al-Kawthar records are source-checked but remain human-review pending; no quiz questions.",
-    "merged_ayahs": 13,
+    "blocker": "Batch 002 (6 ayahs) and Batch 003 (16 ayahs) remain human-review pending; no quiz questions.",
+    "merged_ayahs": 29,
     "pilot_exception": {
       "status": "MERGED_READBACK_PASS",
       "one_time": true,
@@ -70,7 +70,7 @@
       "merge_commit_sha": "c3115c50f71547c365a0494e3fad7e1ac098971b"
     },
     "growth_unit": "surahs",
-    "current_stage_ceiling_surahs": 4,
+    "current_stage_ceiling_surahs": 8,
     "batch_002": {
       "pr": 283,
       "superseded_pr": 282,
@@ -94,7 +94,44 @@
       8,
       16
     ],
-    "maximum_stage_surahs": 16
+    "maximum_stage_surahs": 16,
+    "batch_003": {
+      "pr": 285,
+      "status": "MERGED_READBACK_PASS",
+      "surahs": [
+        "An-Nasr",
+        "Al-Ikhlas",
+        "Quraysh",
+        "Al-Falaq"
+      ],
+      "ayahs": 16,
+      "verified": false,
+      "quiz_questions": "NOT_CREATED",
+      "exact_head_sha": "b6e7139e3da577716c46301368b60fc965b8919f",
+      "merge_commit_sha": "f8b610c97375ac164bfcb407cb812f49ef890b94",
+      "source_branch": "iqra/batch-003-four-complete-surahs-20270102"
+    },
+    "batch_004": {
+      "pr": null,
+      "status": "OWNER_AUTHORIZED_RUNNER_EXTRACTION_PENDING",
+      "stage_surah_count": 8,
+      "surahs": [
+        "An-Nas",
+        "Al-Masad",
+        "Al-Kafirun",
+        "Al-Ma'un",
+        "Al-Fil",
+        "Al-Humazah",
+        "At-Takathur",
+        "Al-Qari'ah"
+      ],
+      "ayahs": 57,
+      "verified": false,
+      "quiz_questions": "NOT_CREATED",
+      "owner_authorized_date": "2027-01-02",
+      "source_artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+      "source_branch": "iqra/stage-008-eight-surahs-runner-20270102"
+    }
   },
   "source_lock": {
     "pr": 273,
@@ -132,5 +169,5 @@
       "verification_date": "2027-01-02"
     }
   },
-  "merge_authority": "Owner-delegated: DIAMOND KING / ChatGPT GPT-6 may merge eligible non-Mother IQRA PRs after exact-head CI, mergeability, scope, provenance, security, and review-thread gates pass."
+  "merge_authority": "Owner instruction 2027-01-02: DIAMOND KING / ChatGPT GPT-6 may merge eligible non-Mother Child/Grandchild PRs after exact-head review, required CI, mergeability, scope, provenance, security, privacy, licence, permission and review gates; Mother #53 is excluded."
 }

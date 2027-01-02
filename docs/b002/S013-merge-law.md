@@ -50,3 +50,8 @@ The PR evidence record must state PASS / FAIL / NOT VERIFIED for every gate and 
 After the Human Owner merges, verify the live PR state, merge actor/time, merge commit SHA and target branch read-back. Record post-merge file/commit evidence. If read-back differs from the expected result, report the discrepancy; do not silently repair it.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## 6. Superseding Owner instruction — 2027-01-02
+
+The Human Owner's newer written instruction on 2027-01-02 supersedes §4's prior blanket AI merge prohibition for eligible non-Mother Child/Grandchild PRs in this repository. DIAMOND KING / ChatGPT GPT-6 may execute such merges only after exact-head review, required CI, review, permission, branch-protection, scope, security, privacy, provenance and licence gates pass. This does not authorize self-approval, bypassing controls, or any action on permanent Mother PR #53, which remains OPEN / DRAFT / UNMERGED.

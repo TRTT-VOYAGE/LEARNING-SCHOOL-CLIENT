@@ -115,3 +115,11 @@ If either source's terms change, conflict with the intended distribution, or can
 - Bengali translation text is not stored. It is fetched on demand from the live QuranEnc verse API, with publisher/translator/version attribution metadata returned to the caller.
 - The API terms still apply to display: preserve translation wording, name QuranEnc.com, show version 1.1.1, notify QuranEnc of remarks, monitor updates, and avoid inappropriate ads.
 - All seven records remain `verification.verified: false` until Human Owner source review. Source comparison and CI do not substitute for that human review.
+
+
+## 8. Owner-authorized Stage 8 extraction — 2027-01-02
+
+- The Human Owner authorized eight complete Surahs (101, 102, 104, 105, 107, 109, 111, 114), exactly 57 ayahs.
+- GitHub Actions downloads only the exact pinned URL from §1 and requires SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before parsing. No ayah extraction or record writing occurs on mismatch.
+- The runner parses `surah|ayah|text` rows from the verified txt-2 bytes, ignores comments and non-numbered opening basmala rows, verifies all eight Surahs are complete against `data/surahs.json`, then writes 57 canonical JSON records. The raw source is not committed; only hash/extraction evidence is uploaded.
+- Every new record starts `verification.verified=false`, with runtime QuranEnc metadata only. No quiz questions are created. Human review remains mandatory.

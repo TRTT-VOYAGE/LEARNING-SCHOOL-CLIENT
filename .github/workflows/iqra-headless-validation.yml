@@ -4,6 +4,12 @@ on:
     paths:
       - "data/iqra-ayahs/**"
       - "scripts/validate_iqra_ayahs.py"
+      - "scripts/extract_iqra_stage_8.py"
+      - "tests/test_iqra_stage_8_extraction.py"
+      - "AGENTS.md"
+      - "docs/iqra/GITOPS.md"
+      - "docs/iqra/IQRA-HANDOVER.md"
+      - "docs/iqra/quran-corpus/01-SOURCE-AND-EDITION.md"
       - "tests/test_iqra_ayah_validator.py"
       - "iqra_translation.py"
       - "tests/test_iqra_translation.py"
@@ -29,7 +35,7 @@ on:
       - "tests/test_iqra_master_register.py"
       - "IQRA-STATE.json"
 permissions:
-  contents: read
+  contents: write
 jobs:
   iqra-headless:
     name: IQRA headless validation
@@ -37,10 +43,44 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Run Stage 8 extractor tests
+        run: python -m unittest discover -s tests -p "test_iqra_stage_8_extraction.py" -v
+      - name: Download, hash-pin and extract Stage 8 from Tanzil on runner
+        if: github.event_name == 'pull_request'
+        run: |
+          python scripts/extract_iqra_stage_8.py --output-dir data/iqra-ayahs --evidence "$RUNNER_TEMP/iqra-stage8-source-evidence.json"
+      - name: Commit only runner-extracted Stage 8 records to the PR branch
+        if: github.event_name == 'pull_request'
+        env:
+          GITHUB_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+          HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPOSITORY: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ "$HEAD_REPOSITORY" != "$BASE_REPOSITORY" ]; then
+            echo "BLOCKED: Stage 8 runner-generated corpus commits require a same-repository PR branch."
+            exit 1
+          fi
+          git add data/iqra-ayahs/
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "IQRA: add Stage 8 ayahs extracted by hash-pinned runner"
+            git push origin "HEAD:$GITHUB_HEAD_REF"
+          else
+            echo "PASS: runner output already matches all committed Stage 8 records"
+          fi
+      - name: Upload Stage 8 extraction evidence
+        if: always() && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-stage8-source-extraction-${{ github.run_id }}
+          path: ${{ runner.temp }}/iqra-stage8-source-evidence.json
+          if-no-files-found: warn
+          retention-days: 90
       - name: Run validator regression tests
         run: python -m unittest discover -s tests -p "test_iqra_ayah_validator.py" -v
       - name: Run runtime translation client tests
@@ -103,8 +143,8 @@ jobs:
                   print(f"FAIL: invalid ayah path: {path}"); sys.exit(1)
               surah, ayah = map(int, match.groups())
               groups.setdefault(surah, set()).add(ayah)
-          if not 1 <= len(groups) <= 4:
-              print(f"FAIL: this growth stage allows 1–4 complete Surahs; found {len(groups)}"); sys.exit(1)
+          if not 1 <= len(groups) <= 8:
+              print(f"FAIL: this growth stage allows 1–8 complete Surahs; found {len(groups)}"); sys.exit(1)
           for surah, ayahs in groups.items():
               expected = set(range(1, totals[surah] + 1))
               if ayahs != expected:

@@ -28,7 +28,7 @@ If a required specification or acceptance criterion is missing, ambiguous or con
 - Abu Taher is the Human Owner and final decision-maker. The AI is an assistant, not an Owner, maintainer by assumption, or substitute approver.
 - This is the independent `TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM` repository. It is not a runtime component or subordinate module of LOOP BOSS CORE.
 - Work only in this repository under its own current law, specifications, permissions and evidence. No other repository or external system is in scope.
-- **Current Owner instruction (2027-01-01): the Human Owner alone merges every PR.** This newer explicit instruction supersedes earlier delegated-merge wording in `OWNER-LAW.md`, `LOOP-STATE.md` and historical ledger entries for current operations. AI may prepare, validate and open PRs; AI MUST NOT merge or enable auto-merge.
+- **Current Owner instruction (2027-01-02): the Human Owner delegates execution of eligible non-Mother Child/Grandchild PR merges in this repository to DIAMOND KING / ChatGPT GPT-6.** This newer explicit instruction supersedes the 2027-01-01 Owner-only merge wording below and in historical records. The AI MAY merge only after every exact-head review, CI, scope, provenance, security, privacy, licence, permission and branch-protection gate passes. The Owner retains final authority over scope and decisions and may narrow or revoke this delegation. Mother PR #53 is permanently excluded.
 - Never claim an action succeeded without live GitHub evidence.
 
 ### Canonical work identity on every PR
@@ -39,7 +39,7 @@ If a required specification or acceptance criterion is missing, ambiguous or con
 
 ## 3. Child and Grandchild PR merge gate
 
-**AI never merges.** The Human Owner personally reviews and merges every PR. AI validates and reports evidence only; passing CI or prior delegation never authorizes AI merge. The Owner's current explicit instruction controls.
+**Owner-delegated merge execution:** DIAMOND KING / ChatGPT GPT-6 may merge eligible non-Mother Child/Grandchild PRs under the Owner's 2027-01-02 written instruction. The AI must not self-approve, impersonate a human reviewer, bypass branch protection, bypass required checks, dismiss required reviews, or merge a Mother PR. If a GitHub-enforced human approval is required and absent, the PR remains BLOCKED for the Owner.
 
 Before merging, verify all of the following against the exact current head:
 1. The exact current head SHA is recorded and matches the SHA tested.
@@ -157,7 +157,7 @@ Before any repository action, an AI MUST STOP and read `AGENTS.md` (this file), 
 - **Reason for this ruling:** the Human Owner explicitly determined on 2027-01-01 that S001–S009 remain historical gaps and that the existing S010–S018 set is sufficient for the current gate. This dated Owner decision supersedes the former S001–S018 prerequisite.
 - If one of S010–S018 is itself missing, contradictory or not understood, record the precise defect and stop only the affected work for Owner direction; do not reinstate S001–S009 as a prerequisite.
 
-- **Owner alone merges:** AI may create branches, commits and PRs only within explicit scope; it never merges any PR or enables auto-merge.
+- **Delegated Child/Grandchild merges:** AI may merge eligible non-Mother PRs only after exact-head checks, required human reviews/conversations, permissions, branch protections, scope, security, privacy, provenance and licence gates pass. Mother #53 remains Owner-only and permanently unmerged.
 - **Mother #53:** permanently OPEN / DRAFT / UNMERGED and unchanged; never alter its branch or metadata.
 - **Truth:** write NOT VERIFIED when direct evidence is absent; never upgrade unknown, stale, pending or inaccessible evidence to PASS.
 - **Mega Batch:** group only real, bounded, independently reviewable work; do not fabricate capacity, work or progress.
