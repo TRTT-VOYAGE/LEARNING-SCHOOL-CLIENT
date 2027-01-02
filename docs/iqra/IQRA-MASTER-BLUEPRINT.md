@@ -518,3 +518,85 @@ These remain undecided until the Owner records a specific decision:
 ### অধ্যয়ন প্রবাহ
 
 `ONE AYAH → 26 DIMENSIONS → SOURCE-BACKED UNDERSTANDING → PERSONAL PRACTICE`
+
+
+---
+
+## 22. IQRA EXECUTION SYSTEM — ONE AYAH, ONE PR, 26 REAL COMMITS
+
+**Owner instruction — system-first operating contract.** This section governs future Ayah work. It does not start, select, analyse, modify or verify any Ayah. The system and its gates must be understood and accepted before the first Ayah work begins.
+
+### 22.1 One Ayah = One dedicated PR
+
+1. Each individual Ayah receives exactly one dedicated Child PR.
+2. That PR must identify the Ayah unambiguously by Surah number/name and Ayah number, and link to this blueprint and Mother #53.
+3. Different Ayahs must not be combined into one Child PR.
+4. A PR must not be opened as an empty placeholder; its first real dimension commit must contain substantive, reviewable work.
+5. The Child PR targets `main` independently. It must not target Mother #53, which remains a permanent OPEN / DRAFT / UNMERGED planning ledger.
+
+### 22.2 Exactly 26 substantive dimension commits per Ayah PR
+
+1. The 26 per-Ayah dimensions in Section 21 are completed in order, with **one distinct commit for each dimension**.
+2. A completed Ayah PR therefore contains **26 substantive dimension commits**—not 26 empty commits, not 26 labels, and not one commit containing all dimensions.
+3. Each dimension commit must change one or more tracked files with real, reviewable content for that specific dimension. It must include its evidence, sources, references or explicit “not applicable / reliable evidence not found” finding as appropriate.
+4. Every commit must have a clear message identifying the Ayah and dimension number/name. The commit-to-dimension mapping must be recorded in the PR body or an auditable PR checklist/ledger.
+5. Empty commits, no-op commits, placeholder-only commits, duplicate commits, artificial file churn and commits made only to reach the count are prohibited.
+6. If a dimension cannot be completed honestly because evidence is unavailable, the dimension must document that limitation and the source search performed. It must not fabricate a result or silently skip the dimension. The Owner's 26-commit requirement remains; a truthful evidence-limited dimension still needs a substantive record of the limitation and method.
+
+### 22.3 Draft gate — all 26 must be complete
+
+1. The Ayah PR remains **OPEN / DRAFT** while any of the 26 dimension commits is missing, incomplete, unverified or under correction.
+2. Do not mark the PR Ready for review before all 26 substantive commits exist and the full PR-level validation is complete.
+3. The completion gate checks: exactly 26 mapped dimension commits; all 26 have substantive diffs; source/citation checks pass; Arabic source text is unchanged; verification flags remain truthful; tests and required reviews pass; and no unresolved blocker remains.
+4. A count of 26 commits alone is not proof of completion. Review the actual commit diffs and dimension evidence.
+
+### 22.4 Merge policy — preserve all 26 commits
+
+1. Only after the completion gate, required reviews/checks and explicit applicable merge authorization may the Child PR be merged.
+2. Merge using GitHub's **merge commit** method only.
+3. **Squash merge is prohibited. Rebase merge is prohibited.** Do not rewrite, squash, flatten or discard the 26 dimension commits.
+4. After merge, read back the target branch history and prove that the merge commit exists and all 26 individual dimension commits remain separately reachable in the merged history.
+5. If GitHub repository settings or platform rules do not permit the required merge-commit method or preservation proof, mark the PR BLOCKED; never silently use another method.
+
+### 22.5 Commit author identity — Owner's verified GitHub email
+
+1. Every one of the 26 dimension commits must have the **Owner's verified GitHub account email** as its commit author email.
+2. Before the first Ayah commit, verify the exact email from an authenticated, authoritative GitHub account source or explicit Owner-provided account evidence. Do not infer it from the Owner's display name, profile name, a prior commit, or an unverified email string.
+3. For each commit, inspect the raw Git commit metadata and verify `author.name`, `author.email`, commit SHA and GitHub attribution/association. The author email must match the verified Owner email exactly.
+4. Record the evidence for the verified email and the 26 commit author checks in the PR evidence ledger. Protect the email as private account information; do not unnecessarily expose it in public documentation, logs or chat.
+5. If the Owner's verified email cannot be authoritatively confirmed, or any commit has a different/unverified author email, mark the identity gate **BLOCKED / NOT VERIFIED**. **Do not count that commit toward the required 26** and do not claim Owner authorship or contribution credit.
+6. Never rewrite another person's authorship, forge identity, or use an email without evidence that GitHub verifies it for the Owner's account.
+
+### 22.6 Mother #53 mirror after every completed Ayah
+
+1. After each Ayah PR completes its 26-dimension work and reaches its authorized final state, update the IQRA mirror/evidence entry in Mother #53.
+2. The Mother entry must link the Ayah PR and record the 26 commit SHAs, final PR head, status, checks, author-email gate result and merge commit SHA if merged.
+3. Where the canonical blueprint or shared IQRA document is mirrored, fetch both copies and compare their Git blob SHA-1 values. Report both exact hashes and the equality result.
+4. Never claim a mirror is synchronized from matching titles or text previews alone; prove the exact blob hashes.
+5. Mother #53 itself remains **OPEN / DRAFT / UNMERGED**. Never merge, close, mark Ready or enable auto-merge on Mother #53.
+
+### 22.7 Ayah verification boundary
+
+1. Every Ayah starts with `verified=false`.
+2. `verified=true` is permitted only after the defined human verification process has actually been completed against reliable Quran sources by an appropriately qualified human reviewer, with evidence recorded.
+3. Software tests, automated comparisons, AI analysis, commit count, PR approval, merge status, recitation playback or offline availability do not independently qualify as human verification.
+4. If human verification has not happened, or its evidence is incomplete, the flag must remain `verified=false`.
+5. Never alter the original Arabic Ayah text, letters, harakat or order to force a match. Stop and record any source discrepancy.
+
+### 22.8 Mandatory per-Ayah evidence report
+
+Every Ayah PR must report, at minimum:
+
+- Ayah identity: Surah and Ayah number.
+- PR URL, branch, exact head SHA and current Draft/Ready/Merged state.
+- A 1–26 dimension-to-commit mapping with each commit SHA and changed-file evidence.
+- Proof that all 26 commits contain substantive changes and none is empty/no-op.
+- Verified Owner-email evidence status and author-email match result for every commit; do not publish the private email unnecessarily.
+- Exact-head CI/check results and required review status.
+- Arabic source integrity and `verified=false` / human-verification evidence.
+- If merged: merge method, merge commit SHA and read-back proof that all 26 commits remain individually reachable.
+- Mother #53 mirror update and exact canonical/mirror blob hashes.
+
+**Fail-closed rule:** Missing evidence, a failed check, an unverified author email, a missing dimension commit, an empty/no-op commit, a source discrepancy or an unavailable required merge method blocks completion. Do not lower the standard, count incomplete work, or report PASS without proof.
+
+**Current instruction boundary:** Update the system documentation only. No Ayah has been selected or started by this change. No Ayah corpus, Arabic source, `verified` flag, application code, runtime, deployment or release is changed.
