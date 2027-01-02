@@ -81,6 +81,7 @@ def run_node_checks() -> bool:
     commands = [
         ["node", "--check", str(ASSETS / "app.js")],
         ["node", "--check", str(ASSETS / "iqra-reader.js")],
+        ["node", "--check", str(ROOT / "service-worker.js")],
         ["node", "--check", str(ASSETS / "workspace-governance.js")],
         ["node", "--check", str(ASSETS / "workspace-governance-ui.js")],
         ["node", "--test", str(ROOT / "tests" / "workspace-governance.test.js")],
@@ -112,6 +113,8 @@ def main() -> int:
         "application stylesheet exists": (ASSETS / "app.css").is_file(),
         "application script exists": (ASSETS / "app.js").is_file(),
         "IQRA offline reader script exists": (ASSETS / "iqra-reader.js").is_file(),
+        "PWA service worker exists": (ROOT / "service-worker.js").is_file(),
+        "PWA manifest exists": (ROOT / "manifest.webmanifest").is_file(),
         "IQRA offline reader stylesheet is bundled in app.css": "IQRA offline reader" in (ASSETS / "app.css").read_text(encoding="utf-8"),
         "workspace governance stylesheet exists": (ASSETS / "workspace-governance.css").is_file(),
         "workspace governance script exists": (ASSETS / "workspace-governance.js").is_file(),
@@ -128,6 +131,7 @@ def main() -> int:
     shutil.copy2(GOVERNANCE_SOURCE, OUTPUT / "workspace-governance.html")
     shutil.copytree(ASSETS, OUTPUT / "assets")
     shutil.copy2(ROOT / "manifest.webmanifest", OUTPUT / "manifest.webmanifest")
+    shutil.copy2(ROOT / "service-worker.js", OUTPUT / "service-worker.js")
     from build_iqra_offline_corpus import build_corpus
     build_corpus(
         ROOT / "docs/iqra/source-evidence/20270102/tanzil-uthmani-v1.1.txt",
