@@ -602,6 +602,8 @@ Every Ayah PR must report, at minimum:
 
 **Current instruction boundary:** Update the system documentation only. No Ayah has been selected or started by this change. No Ayah corpus, Arabic source, `verified` flag, application code, runtime, deployment or release is changed.
 
+---
+
 ## 23. [IQRA GATE] দরজা, কুরআনের ইতিহাস ও সম্মান
 
 **Owner-first, Quran-wide entry gate.** This Gate is the first user-facing destination whenever IQRA opens. It stands above Tier 2 (the 26 per-Ayah dimensions) and must be completed as one coherent Gate work package/PR before any Ayah work begins.
