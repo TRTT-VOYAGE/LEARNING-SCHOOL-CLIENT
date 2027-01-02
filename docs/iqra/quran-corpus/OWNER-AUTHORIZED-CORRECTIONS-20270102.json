@@ -1,0 +1,77 @@
+{
+  "schema": "trtt-iqra-owner-authorized-corrections/v1",
+  "owner_authorization_date": "2027-01-02",
+  "owner_authorization": "Basmala must be stored outside ayah text; 001:001 is the sole exception because it is itself the ayah. Correct the six identified first-ayah records in six separate PRs. 108:001 must use the exact Tanzil Uthmani 1.1 Unicode sequence without normalization.",
+  "source": {
+    "publisher": "Tanzil Project",
+    "edition": "Tanzil Quran Text (Uthmani) Version 1.1",
+    "source_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "source_path": "docs/iqra/source-evidence/20270102/tanzil-uthmani-v1.1.txt",
+    "manifest_path": "docs/iqra/source-evidence/20270102/SOURCE-MANIFEST.json"
+  },
+  "source_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+  "basmala_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
+  "exception_verse_key": "001:001",
+  "corrections": [
+    {
+      "verse_key": "103:001",
+      "path": "data/iqra-ayahs/103-001.json",
+      "previous_text_arabic": "وَٱلْعَصْرِ",
+      "text_arabic": "وَٱلْعَصْرِ",
+      "text_sha256": "78869f0afaa443cf820dc6957322f700d4afb4fe46eba58f6ded73935a0cd51e",
+      "work_package_id": "DAI-0902-WP17",
+      "work_package_path": "docs/work-packages/B019/DAI-0902-WP17-iqra-canonical-basmala-103-001.md",
+      "pr_id": "B019-S020-P001"
+    },
+    {
+      "verse_key": "106:001",
+      "path": "data/iqra-ayahs/106-001.json",
+      "previous_text_arabic": "لِإِيلَـٰفِ قُرَيْشٍ",
+      "text_arabic": "لِإِيلَـٰفِ قُرَيْشٍ",
+      "text_sha256": "81194af7028ddcd29a8b77fddfb8d247f7669ec71df6a2652abd8035557dfd0c",
+      "work_package_id": "DAI-0902-WP18",
+      "work_package_path": "docs/work-packages/B019/DAI-0902-WP18-iqra-canonical-basmala-106-001.md",
+      "pr_id": "B019-S021-P001"
+    },
+    {
+      "verse_key": "108:001",
+      "path": "data/iqra-ayahs/108-001.json",
+      "previous_text_arabic": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+      "text_arabic": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+      "text_sha256": "9877756e7706b4f2feccb9755abffb3c12fbc786ff4c6dc744e26889847471aa",
+      "work_package_id": "DAI-0902-WP19",
+      "work_package_path": "docs/work-packages/B019/DAI-0902-WP19-iqra-canonical-basmala-108-001.md",
+      "pr_id": "B019-S022-P001"
+    },
+    {
+      "verse_key": "110:001",
+      "path": "data/iqra-ayahs/110-001.json",
+      "previous_text_arabic": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "text_arabic": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+      "text_sha256": "63812805e0835e5492000c6ed8e82742fc45574e2bcda0b533a8c853ff407d41",
+      "work_package_id": "DAI-0902-WP20",
+      "work_package_path": "docs/work-packages/B019/DAI-0902-WP20-iqra-canonical-basmala-110-001.md",
+      "pr_id": "B019-S023-P001"
+    },
+    {
+      "verse_key": "112:001",
+      "path": "data/iqra-ayahs/112-001.json",
+      "previous_text_arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "text_arabic": "قُلْ هُوَ ٱللَّهُ أَحَدٌ",
+      "text_sha256": "5479eee85e42dd3315cb339a95115328f2617f0d23214c832cc38f519d6ccd35",
+      "work_package_id": "DAI-0902-WP21",
+      "work_package_path": "docs/work-packages/B019/DAI-0902-WP21-iqra-canonical-basmala-112-001.md",
+      "pr_id": "B019-S024-P001"
+    },
+    {
+      "verse_key": "113:001",
+      "path": "data/iqra-ayahs/113-001.json",
+      "previous_text_arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "text_arabic": "قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ",
+      "text_sha256": "956b86b784e1ca1be40214d7ec88ee1a92e0ab79c91f1878f5c1c6412cae854c",
+      "work_package_id": "DAI-0902-WP22",
+      "work_package_path": "docs/work-packages/B019/DAI-0902-WP22-iqra-canonical-basmala-113-001.md",
+      "pr_id": "B019-S025-P001"
+    }
+  ]
+}
