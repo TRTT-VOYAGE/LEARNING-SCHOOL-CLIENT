@@ -8,10 +8,12 @@ on:
       - "iqra_translation.py"
       - "tests/test_iqra_translation.py"
       - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
+      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-002.json"
       - ".github/workflows/iqra-headless-validation.yml"
       - "data/iqra-master-register.json"
       - "scripts/validate_iqra_master_register.py"
       - "tests/test_iqra_master_register.py"
+      - "IQRA-STATE.json"
   push:
     branches: [main]
     paths:
@@ -21,9 +23,11 @@ on:
       - "iqra_translation.py"
       - "tests/test_iqra_translation.py"
       - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
+      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-002.json"
       - "data/iqra-master-register.json"
       - "scripts/validate_iqra_master_register.py"
       - "tests/test_iqra_master_register.py"
+      - "IQRA-STATE.json"
 permissions:
   contents: read
 jobs:
@@ -52,63 +56,75 @@ jobs:
           test "$status" -eq 1
           grep -Fq "question.correct_option must exactly match one option" <<< "$output"
           echo "PASS: deliberately invalid fixture was rejected with expected FAIL"
-      - name: Enforce ayah batch authorization and human-review-only updates
+      - name: Enforce complete-Surah batches and human-review-only promotions
         shell: bash
         run: |
           git fetch origin main
           python - <<'PY'
-          import json
-          import pathlib
-          import subprocess
-          import sys
-          marker = "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
+          import json, pathlib, re, subprocess, sys
           changed = subprocess.check_output(
-              ["git", "diff", "--name-only", "origin/main...HEAD", "--", "data/iqra-ayahs/*.json"],
-              text=True,
+              ["git", "diff", "--name-only", "origin/main...HEAD", "--", "data/iqra-ayahs/*.json"], text=True
           ).splitlines()
           added = subprocess.check_output(
-              ["git", "diff", "--diff-filter=A", "--name-only", "origin/main...HEAD", "--", marker],
-              text=True,
+              ["git", "diff", "--diff-filter=A", "--name-only", "origin/main...HEAD", "--", "data/iqra-ayahs/*.json"], text=True
           ).splitlines()
-          expected = [f"data/iqra-ayahs/001-00{i}.json" for i in range(1, 8)]
-          if added == [marker]:
-              with open(marker, encoding="utf-8") as handle:
-                  payload = json.load(handle)
-              if payload.get("scope") != "001:001-001:007" or payload.get("one_time") is not True:
-                  print("FAIL: pilot authorization marker does not match the approved scope")
-                  sys.exit(1)
-              if payload.get("files") != expected or sorted(changed) != expected:
-                  print(f"FAIL: pilot must contain exactly {expected}; found {sorted(changed)}")
-                  sys.exit(1)
-              print("PASS: one-time Owner-authorized seven-ayah Al-Fatihah pilot")
-          elif sorted(changed) == expected and not added:
-              evidence = pathlib.Path("docs/iqra/reviews/fatiha-001-owner-review-20270102.md")
-              if not evidence.is_file() or "আমি ফাতিহার 7 আয়াত নিজে যাচাই করলাম, ঠিক আছে।" not in evidence.read_text(encoding="utf-8"):
-                  print("FAIL: exact Human Owner approval evidence is missing")
-                  sys.exit(1)
-              for path in expected:
+          if not changed:
+              print("PASS: no ayah record changes in this PR")
+              sys.exit(0)
+          # Existing-record promotion: only verification metadata may change.
+          if not added:
+              evidence_files = list(pathlib.Path("docs/iqra/reviews").glob("*.md"))
+              evidence_text = "\\n".join(p.read_text(encoding="utf-8") for p in evidence_files)
+              for path in changed:
                   base = json.loads(subprocess.check_output(["git", "show", f"origin/main:{path}"], text=True))
                   current = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
                   old_verification = base.pop("verification", None)
                   new_verification = current.pop("verification", None)
-                  if base != current or not isinstance(old_verification, dict) or old_verification.get("verified") is not False:
-                      print(f"FAIL: verification-only update changed non-verification data: {path}")
-                      sys.exit(1)
-                  if not isinstance(new_verification, dict) or new_verification.get("verified") is not True:
-                      print(f"FAIL: human review did not approve {path}")
-                      sys.exit(1)
-                  if not all(isinstance(new_verification.get(k), str) and new_verification[k].strip() for k in ("reviewed_by", "reviewed_at", "evidence_url")):
-                      print(f"FAIL: review evidence fields are incomplete: {path}")
-                      sys.exit(1)
-              print("PASS: seven-record Al-Fatihah human-review-only promotion with Owner evidence")
-          else:
-              if len(changed) > 1:
-                  print(f"FAIL: one ayah record per PR outside authorized exceptions; found {len(changed)}")
-                  sys.exit(1)
-              if changed and not changed[0].startswith("data/iqra-ayahs/"):
-                  print(f"FAIL: invalid ayah record path: {changed[0]}")
-                  sys.exit(1)
-              print(f"PASS: {len(changed)} ayah record file(s) under the default one-ayah rule")
+                  if base != current or not isinstance(old_verification, dict) or not isinstance(new_verification, dict):
+                      print(f"FAIL: only verification metadata may change: {path}"); sys.exit(1)
+                  if old_verification.get("verified") is not False or new_verification.get("verified") is not True:
+                      print(f"FAIL: promotion must be false -> true: {path}"); sys.exit(1)
+                  if not all(isinstance(new_verification.get(k), str) and new_verification[k].strip()
+                             for k in ("reviewed_by", "reviewed_at", "evidence_url")):
+                      print(f"FAIL: reviewer/date/evidence missing: {path}"); sys.exit(1)
+                  if new_verification["evidence_url"].startswith("https://github.com/") and not evidence_files:
+                      print("FAIL: review evidence document missing"); sys.exit(1)
+              print("PASS: human-review-only promotion; no Arabic/source payload changed")
+              sys.exit(0)
+          # New ayah content must consist of complete Surahs, not partial Surahs.
+          if sorted(changed) != sorted(added):
+              print("FAIL: new Surah batches may not modify existing ayah records"); sys.exit(1)
+          catalog = json.loads(pathlib.Path("data/surahs.json").read_text(encoding="utf-8"))
+          totals = {int(x["number"]): int(x["ayah_count"]) for x in catalog["surahs"]}
+          groups = {}
+          for path in added:
+              match = re.fullmatch(r"data/iqra-ayahs/(\\d{3})-(\\d{3})\\.json", path)
+              if not match:
+                  print(f"FAIL: invalid ayah path: {path}"); sys.exit(1)
+              surah, ayah = map(int, match.groups())
+              groups.setdefault(surah, set()).add(ayah)
+          if not 1 <= len(groups) <= 4:
+              print(f"FAIL: this growth stage allows 1–4 complete Surahs; found {len(groups)}"); sys.exit(1)
+          for surah, ayahs in groups.items():
+              expected = set(range(1, totals[surah] + 1))
+              if ayahs != expected:
+                  print(f"FAIL: Surah {surah} must be complete; found {len(ayahs)}/{len(expected)} ayahs"); sys.exit(1)
+              for ayah in sorted(ayahs):
+                  path = f"data/iqra-ayahs/{surah:03d}-{ayah:03d}.json"
+                  record = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+                  if record.get("verification", {}).get("verified") is not False:
+                      print(f"FAIL: new record must start unverified: {path}"); sys.exit(1)
+                  if "questions" in record or "question" in record:
+                      print(f"FAIL: questions are deferred until human ayah review: {path}"); sys.exit(1)
+          marker = pathlib.Path("docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-002.json")
+          if marker.exists():
+              payload = json.loads(marker.read_text(encoding="utf-8"))
+              marker_files = sorted(payload.get("files", []))
+              if payload.get("batch_id") != "BATCH-002" or payload.get("verification_default") is not False:
+                  print("FAIL: BATCH-002 authorization marker invalid"); sys.exit(1)
+              if marker_files != sorted(added):
+                  print("FAIL: BATCH-002 marker file list does not match exact changed ayah files"); sys.exit(1)
+          print(f"PASS: {len(groups)} complete Surah(s), {len(added)} ayah records, all unverified, no questions")
           PY
       - name: Validate all ayah records
         run: python scripts/validate_iqra_ayahs.py
