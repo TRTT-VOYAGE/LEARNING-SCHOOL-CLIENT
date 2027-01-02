@@ -30,9 +30,9 @@
   "totals": {
     "surahs": 114,
     "ayahs": 6236,
-    "merged_ayahs": 29,
+    "merged_ayahs": 86,
     "verified_ayahs": 7,
-    "remaining_ayahs": 6207,
+    "remaining_ayahs": 6150,
     "ready_ayahs": 0
   },
   "surahs": [
@@ -1835,20 +1835,14 @@
       "number": 101,
       "name": "Al-Qari'ah",
       "total_ayahs": 11,
-      "merged_ayahs": 0,
+      "merged_ayahs": 11,
       "verified_ayahs": 0,
-      "remaining_ayahs": 11,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          11
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -1856,20 +1850,14 @@
       "number": 102,
       "name": "At-Takathur",
       "total_ayahs": 8,
-      "merged_ayahs": 0,
+      "merged_ayahs": 8,
       "verified_ayahs": 0,
-      "remaining_ayahs": 8,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          8
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -1892,20 +1880,14 @@
       "number": 104,
       "name": "Al-Humazah",
       "total_ayahs": 9,
-      "merged_ayahs": 0,
+      "merged_ayahs": 9,
       "verified_ayahs": 0,
-      "remaining_ayahs": 9,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          9
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -1913,20 +1895,14 @@
       "number": 105,
       "name": "Al-Fil",
       "total_ayahs": 5,
-      "merged_ayahs": 0,
+      "merged_ayahs": 5,
       "verified_ayahs": 0,
-      "remaining_ayahs": 5,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          5
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -1949,20 +1925,14 @@
       "number": 107,
       "name": "Al-Ma'un",
       "total_ayahs": 7,
-      "merged_ayahs": 0,
+      "merged_ayahs": 7,
       "verified_ayahs": 0,
-      "remaining_ayahs": 7,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          7
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -1985,20 +1955,14 @@
       "number": 109,
       "name": "Al-Kafirun",
       "total_ayahs": 6,
-      "merged_ayahs": 0,
+      "merged_ayahs": 6,
       "verified_ayahs": 0,
-      "remaining_ayahs": 6,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          6
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -2021,20 +1985,14 @@
       "number": 111,
       "name": "Al-Masad",
       "total_ayahs": 5,
-      "merged_ayahs": 0,
+      "merged_ayahs": 5,
       "verified_ayahs": 0,
-      "remaining_ayahs": 5,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          5
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     },
@@ -2072,20 +2030,14 @@
       "number": 114,
       "name": "An-Nas",
       "total_ayahs": 6,
-      "merged_ayahs": 0,
+      "merged_ayahs": 6,
       "verified_ayahs": 0,
-      "remaining_ayahs": 6,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          6
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "proposed_open_pr",
-      "merged_ayah_prs": [],
-      "open_ayah_prs": [
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
         286
       ]
     }

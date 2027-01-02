@@ -37,8 +37,8 @@
   "mother_policy": "UNTOUCHED_OPEN_DRAFT_UNMERGED",
   "ayah_work": {
     "allowed": true,
-    "current_stage": 4,
-    "next_stage": 8,
+    "current_stage": 8,
+    "next_stage": 16,
     "one_ayah_per_pr": false,
     "growth_stage_caps": [
       1,
@@ -51,8 +51,8 @@
     ],
     "maximum_stage": 64,
     "verified_ayahs": 7,
-    "blocker": "Batch 002 (6 ayahs), Batch 003 (16 ayahs), and Batch 004 (57 ayahs in open PR #286) remain human-review pending; no quiz questions.",
-    "merged_ayahs": 29,
+    "blocker": "Batch 002 (6 ayahs), Batch 003 (16 ayahs), and Batch 004 (57 ayahs) are merged but remain human-review pending; no quiz questions.",
+    "merged_ayahs": 86,
     "pilot_exception": {
       "status": "MERGED_READBACK_PASS",
       "one_time": true,
@@ -113,7 +113,7 @@
     },
     "batch_004": {
       "pr": 286,
-      "status": "RUNNER_EXTRACTION_VERIFIED_PR_OPEN",
+      "status": "MERGED_READBACK_PASS",
       "stage_surah_count": 8,
       "surahs": [
         "An-Nas",
@@ -137,7 +137,12 @@
       "runner_artifact_digest": "sha256:9b7eea444c3dd211929fdd10774419166eacc46c6b41fd09457b3f86c65fdf0",
       "actual_source_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
       "source_byte_size": 1396684,
-      "records_generated": 57
+      "records_generated": 57,
+      "exact_head_sha": "246549daedde12f60e9cae5cc6b571ff304c5f40",
+      "merge_commit_sha": "207bd72f6e14cf34aeebf2aa13209dd9ddf446d9",
+      "merged_at": "2027-01-02T09:10:21Z",
+      "main_readback_sha": "207bd72f6e14cf34aeebf2aa13209dd9ddf446d9",
+      "records_written": 57
     }
   },
   "source_lock": {
@@ -146,7 +151,7 @@
     "merged_at": "2027-01-02T00:40:30Z",
     "merge_commit_sha": "6aee434cc7d919527f42bdf714bc4b8085a23f17",
     "integrity_status": "VERIFIED",
-    "note": "Pinned Tanzil Uthmani 1.1 and QuranEnc Bengali Abu Bakr Zakaria 1.1.1 source downloads passed repeated byte/hash checks; no source payloads or ayah records were imported.",
+    "note": "Tanzil Uthmani 1.1 and QuranEnc Bengali Abu Bakr Zakaria 1.1.1 source gates passed. The pinned Tanzil artifact SHA-256 22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc was verified by the Stage 8 GitHub Actions runner; 57 verbatim ayah records were imported through PR #286. The raw source payload is not committed; attribution/licence notice remains.",
     "quranenc_api_pilot": {
       "translation_key": "bengali_zakaria",
       "version": "1.1.1",

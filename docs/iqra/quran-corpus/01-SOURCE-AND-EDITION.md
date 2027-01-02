@@ -123,3 +123,8 @@ If either source's terms change, conflict with the intended distribution, or can
 - GitHub Actions downloads only the exact pinned URL from §1 and requires SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before parsing. No ayah extraction or record writing occurs on mismatch.
 - The runner parses `surah|ayah|text` rows from the verified txt-2 bytes, ignores comments and non-numbered opening basmala rows, verifies all eight Surahs are complete against `data/surahs.json`, then writes 57 canonical JSON records. The raw source is not committed; only hash/extraction evidence is uploaded.
 - Every new record starts `verification.verified=false`, with runtime QuranEnc metadata only. No quiz questions are created. Human review remains mandatory.
+
+
+### Stage 8 runner and merge result
+
+The Owner-authorized Stage 8 extraction matched the pinned source SHA-256 exactly (`22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc`; 1,396,684 bytes). GitHub Actions run `53276333369` generated and wrote 57 complete ayah records. PR #286 merged at `207bd72f6e14cf34aeebf2aa13209dd9ddf446d9`; `main` read-back confirms all 57 records. The raw source download was not committed. All 57 records remain `verified=false`; no quiz questions were created.
