@@ -57,7 +57,7 @@ QuranEnc states that translation content may be downloaded and re-published subj
 ### Handling rule
 
 - Preserve the translation wording exactly; do not edit, normalize, paraphrase, or silently correct it.
-- The runner queries QuranEnc's official Bengali translation list endpoint `https://quranenc.com/api/v1/translations/list/bn?localization=bn`, selects only key `bengali_zakaria`, and requires publisher-reported version `1.1.1`. It records the publisher-provided `database_url`, last-update metadata, retrieval timestamp, exact URL, byte size, and SHA-256. The runner downloads the same official database URL twice and requires identical bytes. If the version is not exactly `1.1.1`, the database URL is absent, or the two downloads differ, the result is **BLOCKED**. This API exposes a dynamic database URL; the runtime evidence records its exact resolved value.
+- The official QuranEnc dashboard `https://quranenc.com/dashboard/` records `bengali_zakaria` as version `1.1.1`, release/update date `2021-05-22`. The runner downloads the dashboard twice and requires identical bytes, then confirms the exact key/version/date row. It downloads all 114 official per-Surah API URLs using the pinned template `https://quranenc.com/api/v1/translation/sura/bengali_zakaria/{sura_number}` twice each; every response is hashed as raw bytes. The evidence records each exact URL, byte size, SHA-256, comparison, and an ordered manifest hash. The current translations-list API omits this inactive legacy key, so the runner uses the publisher's dashboard for version identity and the publisher's documented per-Surah API for source bytes. Any missing row, version/date mismatch, unavailable Surah, or differing download yields **BLOCKED**.
 - Maintain an update-check procedure. Any later publisher version must be reviewed and versioned; do not silently replace the pinned version. The runner intentionally fails closed if the API no longer reports V1.1.1.
 - Treat this as a translation of the meanings, not as the Arabic Quran itself. Keep it separate from the Arabic master text.
 - The publisher itself cautions that a translation cannot fully convey the meanings of the Quran and cannot be assumed error-free. Human review remains necessary.
@@ -82,8 +82,8 @@ If either source's terms change, conflict with the intended distribution, or can
 
 - Owner approval: Arabic Tanzil Uthmani v1.1 — APPROVED (2027-01-02).
 - Owner approval: QuranEnc Bengali Translation — Abu Bakr Zakaria v1.1.1 — APPROVED (2027-01-02).
-- Browser extraction is explicitly excluded. `.github/workflows/iqra-source-integrity.yml` invokes `scripts/verify_iqra_source_integrity.py` on GitHub-hosted runners and performs two independent downloads per publisher, then compares SHA-256 and byte size.
-- Tanzil exact URL and query parameters are pinned above. QuranEnc's official translations-list API is used to resolve the publisher's exact V1.1.1 `database_url`; the resolved URL is recorded in run evidence. No third-party mirror is permitted.
+- Browser extraction is explicitly excluded. The existing base-registered `.github/workflows/iqra-validation.yml` invokes `scripts/verify_iqra_source_integrity.py` on GitHub-hosted runners, then uploads evidence without source text.
+- Tanzil exact URL and query parameters are pinned above. QuranEnc's dashboard row pins V1.1.1 / 2021-05-22; the documented per-Surah API URL template is pinned above and each of 114 Surahs is downloaded twice. No third-party mirror is permitted.
 - Runner evidence is an Actions artifact, not committed Quran text. A mismatch, missing file, unavailable URL, or version mismatch yields BLOCKED and a failing check.
 - No Quran ayah records, parsed corpus, or translation content have been imported.
 
@@ -99,6 +99,8 @@ If either source's terms change, conflict with the intended distribution, or can
 - Tanzil download and version page: https://tanzil.net/download/
 - Tanzil text licence and terms: https://tanzil.net/docs/Text_License
 - QuranEnc Bengali translation page: https://quranenc.com/bn/browse/bengali_zakaria
+- QuranEnc official translation dashboard: https://quranenc.com/dashboard/
 - QuranEnc re-publication terms and API notes: https://quranenc.com/en/home/about/terms-and-conditions
+- QuranEnc official API documentation: https://quranenc.com/bn/home/api
 
 **Current status:** source editions and terms approved; Tanzil options pinned (all four ON); runner workflow implemented; runtime source hashes remain NOT VERIFIED until the new exact-head Actions run succeeds; no raw source payload committed; no ayah content imported; corpus import BLOCKED until both source checks report VERIFIED.
