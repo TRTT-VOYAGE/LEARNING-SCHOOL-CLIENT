@@ -21,3 +21,6 @@
 | `IQRA-0013` | `IQRA-0013-WP01` | An-Nas (114:001–114:006) complete ayah corpus | BATCH-004 | Merged #286; unverified |
 
 PR-pending means records are proposed in an open review and are not merged, read, understood, or human-verified by that status. New ayah records start with `verified=false`; quiz questions remain deferred until human review.
+
+
+| `IQRA-OFFLINE-001` | `IQRA-OFFLINE-001-WP01` | Free PWA reader: 114 Surahs / 6,236 Tanzil ayahs available offline | Offline Mode | PR pending; unverified |

@@ -1,0 +1,11 @@
+{
+  "name": "IQRA — Free Offline Quran Reader",
+  "short_name": "IQRA",
+  "description": "Read all 114 Surahs and 6,236 ayahs offline from the pinned Tanzil Uthmani 1.1 source.",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b51f32"
+}
