@@ -422,6 +422,7 @@ These remain undecided until the Owner records a specific decision:
 - **2027-01-02 — Blueprint name updated by Owner:** `IQRA — THE QURAN (4) + ONE AYAH (26)`. The framework has two tiers: four Quran-wide dimensions and 26 unchanged per-Ayah dimensions.
 - **2027-01-02 — Draft PR authorized:** create as Draft; do not merge.
 - **2027-01-02 — Mother mirror authorized:** preserve all previous Mother content and protected status; add the complete byte-identical IQRA blueprint mirror.
+- **2027-01-02 — Later Owner instruction supersedes the earlier mirror authorization:** for the subsequent System Update 7 / Sections 29–30 work, Mother #53 and its branch must remain untouched. No read, write, comment, retarget or status change is authorized in that work. The earlier mirror operation is therefore deferred; the canonical/mirror mismatch must be reported as NOT SYNCHRONIZED, never silently treated as complete.
 - **Verification boundary:** current corpus remains `verified=false`; this blueprint does not promote any Ayah.
 
 ---
