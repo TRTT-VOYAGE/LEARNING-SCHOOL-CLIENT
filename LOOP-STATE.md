@@ -2543,3 +2543,6 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - Added the explicit non-ownership/non-representation boundary beside the exact Owner attribution.
 - No Ayah corpus, Arabic text, source data or verification flag was changed.
 - Exact-head CI is pending for the resulting head; keep PR #300 DRAFT.
+
+
+- **Additional route guard:** plural `bookmarks` and `notifications` query keys are cleared as well; regression tests assert that no localStorage/sessionStorage completion flag exists. Chromium now attempts all supported direct-route keys together.
