@@ -1385,6 +1385,41 @@ The night loop is a finite, auditable cycle, not an infinite agent or an assumpt
 
 No later stage inherits an earlier stage's approval if its inputs, code, sources or exact head change. No automatic promotion from one green CI run.
 
+
+### 31.8 Continuity — persistent state, checkpoints and next-chat handover
+
+**Canonical continuity record:**
+- The repository-root `LOOP-STATE.md` is the canonical human-readable resume checkpoint for this IQRA workstream. It must record the latest verified stopping point and must be updated on the authorized work branch/PR; do not write directly to `main` unless a separate policy explicitly authorizes that path.
+- `IQRA-STATE.json` remains the machine-readable IQRA corpus/stage register. It supplements, but does not replace, `LOOP-STATE.md`. `IQRA-HANDOVER.md` may explain the reading order and operating context, but must not contradict the exact checkpoint in `LOOP-STATE.md`.
+- Every checkpoint must include an ISO-8601 UTC timestamp, repository, branch, PR number/state, exact base SHA and head SHA, changed paths, latest exact-head CI summary with run URLs, review/mergeability state, blockers, work completed, work not completed, next bounded action, and the authority/approval status. List every open PR with its number, URL, branch, exact head SHA and current check state; use `UNKNOWN` or `NOT VERIFIED` when live evidence is unavailable.
+- Keep a clear distinction between last verified facts and proposed next actions. Never copy a stale status forward as current, infer a merge from a green check, or claim a task completed without live read-back.
+
+**Mandatory checkpoint events:**
+1. After every PR merge: immediately read back the merged PR, actual merge commit and UTC `merged_at`; verify the merged files on the target branch; then update `LOOP-STATE.md` with the merge evidence, remaining open PRs and next permitted task. Update `IQRA-STATE.json` too when its corpus/stage facts actually change.
+2. At the end of every nightly work cycle: write a final checkpoint even if no PR merged. Record the exact stopping point, all open/blocked PRs, current exact SHAs and CI states, completed and incomplete work, next action, and whether the loop stopped normally or was revoked/blocked.
+3. If a cycle is interrupted, context is exhausted, a tool fails, or an agent hands work over, checkpoint before stopping whenever repository access permits. If a write is impossible, report that the checkpoint was not saved; never imply persistence.
+
+**New-chat resume protocol — mandatory order:**
+1. Read the current repository `OWNER-LAW.md`.
+2. Read the repository `AGENTS.md` and the complete current `LOOP-STATE.md`; then read the linked IQRA-specific contracts/handover documents named there.
+3. Reconcile every recorded PR, branch, exact head SHA, open/merged state, review and CI result against live GitHub. The checkpoint is the starting map, not permission to trust stale data.
+4. Only after reconciliation, identify the next bounded action and proceed under the current Owner authorization. Do not ask the Owner to repeat facts already accurately recorded; ask only about a genuine missing or conflicting decision.
+5. If the state file is missing, unreadable, contradictory or stale beyond safe reconciliation, stop the affected work and ask the Owner rather than reconstructing state from chat memory.
+
+**Owner availability and overnight authority:**
+- When the Owner is actively present and gives a decision, follow that explicit decision within repository law and platform protections. The Owner personally decides whether a PR should merge.
+- When the Owner is unavailable, has not given a live merge decision, or may be asleep, the default Night Loop is **CHECK + REPORT ONLY**: inspect exact-head CI, reviews, diffs and blockers; prepare an evidence report and update the checkpoint; do not merge, enable auto-merge, or take an equivalent merge action.
+- Do not infer that the Owner is awake/asleep from local time, online indicators, silence or elapsed time. Treat absence of an explicit live decision as unavailable.
+- The only overnight exception is a separate prior written Owner authorization naming the exact PR, exact head SHA, permitted merge method, scope, validity window/UTC expiry and revocation method. A general merge delegation, prior green CI, an earlier approval or this Section 31.8 is not that exception. Any new head, changed scope, expired/revoked lease or changed mandatory review/check invalidates it. The Section 31.4 kill switch and fail-closed rules remain controlling.
+
+**AI-1 / AI-2 handover record:**
+- For every handover, record each AI's role and identity label, exact task/scope, branch and candidate SHA reviewed, files changed or reviewed, actions actually performed, evidence links, findings and unresolved objections.
+- Record separately: **completed**, **not completed**, **blocked**, **not tested**, and **next action**. Identify who owns the next action and which exact SHA it applies to.
+- AI-2 must state whether its review covers the current exact head. Any commit after its reviewed SHA invalidates that review until AI-2 rechecks the new head. Neither AI may claim the other's work, invent a review, or convert an unresolved finding into PASS.
+- Handover is not approval, merge permission, Quran verification or permission to bypass any earlier gate.
+
+**Continuity invariant:** no context reset may reset project evidence or authority. The next session resumes from the latest saved, live-reconciled `LOOP-STATE.md`, preserves all open PRs and blockers, and follows the required order: **State → live open-PR/CI checks → next authorized work**.
+
 ### 31.7 Operational invariants
 
 - Owner authority is human authority; AI roles are assistants and cannot approve themselves.
