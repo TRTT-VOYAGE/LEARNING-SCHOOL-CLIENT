@@ -1,5 +1,5 @@
 🔥🦅👑💎🤖🦅🔥
-# [IQRA MASTER BLUEPRINT] IQRA — THE SECOND WORLD
+# IQRA — THE QURAN (4) + ONE AYAH (26)
 
 **Subtitle:** The Living Architecture of IQRA  
 **Owner:** ABU TAHER  
@@ -17,7 +17,7 @@
 
 ## 1. Executive vision
 
-**IQRA — THE SECOND WORLD** is the long-term vision for a trustworthy, accessible, free-to-read Quran learning environment: a complete digital world organised around reading, learning, careful source handling, human understanding and honest evidence.
+**IQRA — THE QURAN (4) + ONE AYAH (26)** is the long-term vision for a trustworthy, accessible, free-to-read Quran learning environment: a complete digital world organised around reading, learning, careful source handling, human understanding and honest evidence.
 
 “Second World” is a product vision metaphor. It does not claim religious authority, replace the Mushaf, replace qualified scholars, or create a new religious source. The Qur'an remains the source; IQRA is a technology and learning environment intended to help people access and study it responsibly.
 
@@ -380,7 +380,7 @@ A test that was not run must be marked **NOT TESTED**. A human review that has n
 
 ### Source of truth
 
-The IQRA Master Blueprint file in the IQRA Draft PR is the canonical source document for this blueprint.
+The `IQRA — THE QURAN (4) + ONE AYAH (26)` file in Draft PR #299 is the canonical source document for this blueprint.
 
 ### Mother #53 mirror
 
@@ -420,7 +420,7 @@ These remain undecided until the Owner records a specific decision:
 
 ## 19. Decision and evidence log
 
-- **2027-01-02 — Blueprint name approved:** `[IQRA MASTER BLUEPRINT] IQRA — THE SECOND WORLD`.
+- **2027-01-02 — Blueprint name updated by Owner:** `IQRA — THE QURAN (4) + ONE AYAH (26)`. The framework has two tiers: four Quran-wide dimensions and 26 unchanged per-Ayah dimensions.
 - **2027-01-02 — Draft PR authorized:** create as Draft; do not merge.
 - **2027-01-02 — Mother mirror authorized:** preserve all previous Mother content and protected status; add the complete byte-identical IQRA blueprint mirror.
 - **Verification boundary:** current corpus remains `verified=false`; this blueprint does not promote any Ayah.
@@ -431,7 +431,24 @@ These remain undecided until the Owner records a specific decision:
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-## 20. ONE AYAH, 30 DIMENSIONS OF STUDY
+## 20. IQRA — THE QURAN: 4 GLOBAL DIMENSIONS
+
+**তলা ১ — পুরো কুরআনের জন্য একক গবেষণা স্তর।** এই চারটি মাত্রা সম্পূর্ণ কুরআন, সূরা বা কুরআন-ব্যাপী গবেষণার জন্য প্রযোজ্য। এগুলো প্রতি আয়াতের ২৬টি মাত্রার মধ্যে পুনরাবৃত্তি করা যাবে না। কোনো নির্দিষ্ট আয়াতের ক্ষেত্রে প্রাসঙ্গিক ফলাফল উল্লেখ করা যেতে পারে, কিন্তু একই গবেষণা প্রতিটি আয়াতে আলাদা করে কপি করা যাবে না.
+
+1. **ওহীর ইতিহাস ও অবতরণের স্থান:** ওহী অবতরণের ধারাবাহিক ইতিহাস, মক্কি/মাদানি শ্রেণিবিন্যাস, অবতরণের স্থান এবং কুরআন সংকলনের ইতিহাস—নির্ভরযোগ্য সূত্র, মতভেদ ও অনিশ্চয়তা স্পষ্ট করে।
+2. **নাসিখ-মানসুখ:** কুরআন-ব্যাপী নাসিখ-মানসুখ সম্পর্কিত গবেষণা; সংজ্ঞা, পদ্ধতি, দলিলের মান এবং আলেমদের মতভেদ নিরপেক্ষভাবে উপস্থাপন করতে হবে। কোনো বিতর্কিত মতকে সর্বসম্মত বা চূড়ান্ত বলা যাবে না।
+3. **আয়াত-আয়াত সংযোগ জাল:** পুরো কুরআনের আয়াতগুলোর পারস্পরিক সম্পর্কের যাচাইকৃত নেটওয়ার্ক; প্রতিটি সংযোগের ধরন (শব্দগত, বিষয়গত, প্রসঙ্গগত বা তাফসির-সমর্থিত), দিক, সূত্র ও যাচাই-অবস্থা নথিবদ্ধ করতে হবে।
+4. **বিজ্ঞান ও বাস্তব ব্যবহার:** কুরআন-ব্যাপী প্রাসঙ্গিক বৈজ্ঞানিক ও বাস্তব প্রয়োগের গবেষণা; কেবল নির্ভরযোগ্য প্রমাণসহ। জোর করে বৈজ্ঞানিক মিল তৈরি করা, পর্যবেক্ষণকে আয়াতের নিশ্চিত অর্থ বা নিশ্চিত বৈজ্ঞানিক পূর্বাভাস বলা নিষিদ্ধ.
+
+### Global-layer বাধ্যতামূলক নীতি
+
+- চারটি Global Dimension-এর গবেষণা কুরআন-স্তরে একবার সংগঠিত হবে; একই বিষয় ১–২৬ আয়াত-স্তরের তালিকায় যোগ করা বা প্রতিটি আয়াতে পুনরাবৃত্তি করা যাবে না।
+- কোনো আয়াতের ২৬ Dimensions-এ ১৬ নম্বর **কুরআনের সঙ্গে সম্পর্ক** প্রাসঙ্গিক আন্তঃআয়াত রেফারেন্স দিতে পারে; সেটি Global আয়াত-আয়াত সংযোগ জালের পূর্ণ গবেষণা পুনরাবৃত্তি করবে না।
+- Global research-এর প্রতিটি দাবি নির্ভরযোগ্য সূত্র, প্রমাণের মান, মতভেদ এবং যাচাই-অবস্থা সহ দেখাতে হবে।
+- নির্ভরযোগ্য প্রমাণ না থাকলে স্পষ্টভাবে লিখতে হবে: **“নির্ভরযোগ্য প্রমাণ পাওয়া যায়নি।”**
+
+## 21. ONE AYAH, 26 DIMENSIONS OF STUDY
+
 
 **মূল লক্ষ্য:** পবিত্র কুরআনের প্রতিটি আয়াতকে বিশুদ্ধভাবে সংরক্ষণ, যাচাই, বিশ্লেষণ, বোঝা এবং জীবনে প্রয়োগ করার জন্য একটি প্রমাণভিত্তিক অধ্যয়ন-পদ্ধতি তৈরি করা।
 
@@ -500,21 +517,4 @@ These remain undecided until the Owner records a specific decision:
 
 ### অধ্যয়ন প্রবাহ
 
-`ONE AYAH → 30 DIMENSIONS → SOURCE-BACKED UNDERSTANDING → PERSONAL PRACTICE`
-
-
-### সপ্তম অংশ: ওহীর ইতিহাস, বিধান ও সংযোগ
-
-27. **ওহীর ইতিহাস ও অবতরণের স্থান:** মক্কি/মাদানি পরিচিতি, নাযিলের স্থান, কুরআন সংকলনের ইতিহাস—নির্ভরযোগ্য সূত্রসহ। পরিভাষা ব্যবহারে নির্ভুলতা বজায় রাখতে হবে; নিষিদ্ধ/বিভ্রান্তিকর শব্দবন্ধ ব্যবহার করা যাবে না।
-28. **নাসিখ-মানসুখ:** সংশ্লিষ্ট আলেমদের মতভেদ, দলিল ও পদ্ধতি নিরপেক্ষভাবে উপস্থাপন; কোনো এক পক্ষকে চূড়ান্ত বলে দাবি করা যাবে না।
-29. **আয়াত-আয়াত সংযোগ:** অন্য সূরার সম্পর্কিত আয়াতের সরাসরি লিংক, সংযোগের ধরন এবং সম্পর্কের সত্যতা যাচাইসহ।
-30. **বিজ্ঞান ও বাস্তব ব্যবহার:** প্রাসঙ্গিক বৈজ্ঞানিক বা বাস্তব প্রয়োগের দাবি কেবল নির্ভরযোগ্য প্রমাণসহ; জোর করে বৈজ্ঞানিক মিল তৈরি করা নিষিদ্ধ।
-
-### 27–30 মাত্রার অতিরিক্ত সতর্কতা
-
-- মক্কি/মাদানি শ্রেণিবিন্যাস, নির্দিষ্ট অবতরণস্থল ও সংকলনের ইতিহাসে সূত্রের মান ও মতভেদ উল্লেখ করতে হবে; অনিশ্চিত তথ্যকে নিশ্চিত বলা যাবে না।
-- নাসিখ-মানসুখের ক্ষেত্রে সংজ্ঞা, প্রমাণের মানদণ্ড ও মতভেদ স্পষ্ট করতে হবে; বিতর্কিত দাবিকে সর্বসম্মত সিদ্ধান্ত হিসেবে দেখানো যাবে না।
-- আন্তঃআয়াত লিংক কেবল বিষয়গত মিল দেখলেই যথেষ্ট নয়; সংযোগের ধরন (শব্দগত, বিষয়গত, প্রসঙ্গগত বা তাফসির-সমর্থিত) চিহ্নিত করে উৎস দিতে হবে।
-- বিজ্ঞান-সম্পর্কিত পর্যবেক্ষণকে আয়াতের নিশ্চিত অর্থ বা অলৌকিক বৈজ্ঞানিক পূর্বাভাস হিসেবে উপস্থাপন করা যাবে না, যদি নির্ভরযোগ্য দলিল তা সমর্থন না করে। জোরপূর্বক মিল নিষিদ্ধ।
-- ২৭–৩০ মাত্রার কোনো বিষয়ে নির্ভরযোগ্য তথ্য না থাকলে তা স্পষ্টভাবে "নির্ভরযোগ্য প্রমাণ পাওয়া যায়নি" বলে চিহ্নিত করতে হবে।
-
+`ONE AYAH → 26 DIMENSIONS → SOURCE-BACKED UNDERSTANDING → PERSONAL PRACTICE`
