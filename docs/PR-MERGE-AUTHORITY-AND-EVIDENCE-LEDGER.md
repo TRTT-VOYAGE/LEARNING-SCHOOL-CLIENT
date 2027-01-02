@@ -132,3 +132,21 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 - **Verification:** all seven remain `verification.verified=false`; human source review is still required. No semantic verification is claimed.
 - **Commit identity:** author `TRTT-VOYAGE`; committer `web-flow`; co-author trailer `Abu Taher <engrtaher2017@gmail.com>` present.
 - **Mother #53:** verified OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge.
+
+
+## IQRA-OFFLINE-001 — PR #298 — 2027-01-02
+
+- **Identity:** Feature `IQRA-OFFLINE-001` / Work Package `IQRA-OFFLINE-001-WP01`.
+- **PR:** https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/pull/298 — `[IQRA Offline] Free Quran PWA — 114 Surahs / 6,236 Ayahs`.
+- **Branch / target:** `iqra/offline-mode-pwa-20270102` → `main`.
+- **Base SHA:** `a0c23c5b8832092e50c4ee873261663414a2cbc9`.
+- **Exact implementation head with successful CI and browser evidence:** `8bada69fa8f8fb9caf77c05b4423e8f70e142fe1`.
+- **Scope:** Free static PWA reader generated from the already-committed Tanzil Uthmani 1.1 source. Build requires 1,396,684 bytes and SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc`; generates 114 Surahs / 6,236 ayahs; service worker precaches app shell, full reader package and Tanzil notice; each Surah has a Quran.com reference link. Source ayah strings remain verbatim; Basmala is a display-only split, preserving source-specific spelling.
+- **Changed paths at the tested head:** `.github/workflows/build.yml`; `assets/app.css`; `assets/app.js`; `assets/iqra-reader.js`; `docs/iqra/FEATURE-REGISTER.md`; `docs/iqra/IQRA-OFFLINE-MODE.md`; `index.html`; `manifest.webmanifest`; `scripts/build_iqra_offline_corpus.py`; `scripts/build_site.py`; `service-worker.js`; `tests/test_iqra_offline_browser.py`; `tests/test_iqra_offline_build.py`.
+- **Review:** AI implementation review completed; Owner review pending. PR remains DRAFT. No self-approval or merge eligibility claimed.
+- **Exact-head CI:** workflow run `53292682431`, all 8/8 workflow checks completed SUCCESS on head `8bada69fa8f8fb9caf77c05b4423e8f70e142fe1`: Build and Validate Static Site; BONDU Quiz Data Validation; TRTT-BONDU FAQ Validation; Vault and Challenge Engine Validation; CHAIN Ledger Validation; Site-wide Internal Link Validation; IQRA Learning Validation; B001-S012 loop-check.
+- **Offline browser evidence:** Chromium browser context switched offline after the service worker and full dataset were cached. Report confirms `offline_mode_enabled=true`, `service_worker_controlled=true`, all 114 Surahs opened, 6,236 ayahs rendered, 114 Quran.com reference links, and Basmala boundary checks PASS. Artifact `iqra-offline-browser-report`, ID `18462673654`, SHA-256 `353ac6f17403846d50203095af38d4e12e878472a62f76df6f2c82b4b29d19f9`, expires 2027-04-02.
+- **Verification boundary:** generated offline reader declares `verification.verified=false`; existing ayah files and master-register counters are unchanged. Offline reading is not human verification.
+- **Gist:** NOT VERIFIED for this one Owner-authorized cycle. No Gist verification claim is made.
+- **Lifecycle:** OPEN / DRAFT / UNMERGED. Merge commit: none. Deployment/release: none.
+- **Mother #53:** re-read live as OPEN / DRAFT / UNMERGED; no edits, comments, retargeting or merge actions performed.
