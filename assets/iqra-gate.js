@@ -50,14 +50,18 @@
   function showGate() {
     openRequested = true;
     if (!loaded || !gate) return;
+    startButton.disabled = true;
     if (gatedContent) gatedContent.hidden = true;
     gate.hidden = false;
-    scrollArea.scrollTop = 0;
     clearDeepLink();
     updateEndState();
-    window.requestAnimationFrame(() => window.requestAnimationFrame(updateEndState));
     window.dispatchEvent(new Event("iqra:reset"));
     gate.querySelector("#iqra-gate-title")?.focus({ preventScroll: true });
+    window.requestAnimationFrame(() => {
+      scrollArea.scrollTop = 0;
+      updateEndState();
+      window.requestAnimationFrame(updateEndState);
+    });
   }
 
   function startJourney() {
