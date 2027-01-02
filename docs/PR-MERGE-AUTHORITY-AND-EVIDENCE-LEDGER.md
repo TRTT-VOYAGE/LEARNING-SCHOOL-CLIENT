@@ -212,3 +212,16 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
 - Chromium exposed a stale scroll position during Gate re-entry after a hash-route attempt. The action now locks immediately, resets to the top after layout, and the browser proof waits for that locked reset state.
 - The failed run is retained as a failure; a new exact-head offline browser proof is required.
+
+
+## IQRA-MASTER-001 — PR #300 — EXACT-HEAD VALIDATION PASS — 2027-01-02
+
+- **Validated SHA:** `d4e109c61dc4d22dda26514a9511e1f5e95e8980`.
+- **GitHub Actions workflow runs:** 10/10 completed SUCCESS on this exact head.
+- **Check Run records:** 13/13 completed SUCCESS; duplicate `loop-check` is one workflow with multiple check records, not an extra workflow.
+- **Build:** static site and PWA icon checks passed; site artifact was packaged/uploaded for inspection. No deploy/publish/release action occurred.
+- **IQRA:** Stage 8 extraction, headless validation, learning/source integrity, GitOps contract and internal-link validation all SUCCESS.
+- **Browser proof:** Chromium confirmed Gate before index, action disabled until end, Gate reappears after reload, offline Gate assets cached, direct query/hash route blocked, and all 114 Surahs / 6,236 Ayahs render offline.
+- **Quran boundary:** report's `verification_status` remains `false`. This is not human Ayah verification; no verification flag was promoted.
+- **Lifecycle:** PR #300 OPEN / DRAFT / UNMERGED. Independent implementation review still pending. Any new head requires fresh exact-head checks.
+- **Next head:** this append-only evidence commit is documentation-only; rerun checks against the resulting new head before treating the PR as fully validated.
