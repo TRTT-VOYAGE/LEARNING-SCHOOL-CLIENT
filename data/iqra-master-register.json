@@ -7,7 +7,7 @@
     "metadata_source": "Quran.com — Surah List",
     "metadata_url": "https://quran.com/surahs",
     "metadata_verified_at": "2027-01-01",
-    "note": "Counts mirror the repository's existing catalogue. Confirm source edition/count convention before first ayah content PR."
+    "note": "Ayah counts mirror the repository's 114-Surah catalogue. Arabic source edition is Tanzil Uthmani 1.1, pinned with its publisher URL, licence and artifact SHA-256 in docs/iqra/quran-corpus/01-SOURCE-AND-EDITION.md."
   },
   "policy": {
     "one_ayah_per_pr": false,
