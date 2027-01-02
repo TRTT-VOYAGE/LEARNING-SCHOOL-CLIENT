@@ -200,3 +200,9 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
 
 - **Additional route guard evidence:** plural bookmark/notification query keys are included; static tests reject localStorage/sessionStorage completion state, and Chromium exercises direct route-key clearing.
+
+
+### PR #300 — Chromium scroll-lock correction — 2027-01-02
+
+- The first Chromium offline proof failed because the IQRA page was hidden while the Gate computed scroll position; the zero-height container incorrectly enabled the start action.
+- The Gate now fails closed while hidden and rechecks after the page becomes visible. A new exact-head Chromium proof is required; the earlier failure is not counted as success.
