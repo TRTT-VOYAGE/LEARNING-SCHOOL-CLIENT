@@ -6,6 +6,22 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 REPORT = ROOT / "reports" / "iqra-offline-browser-report.json"
 
+
+def pass_iqra_gate(page):
+    page.locator("[data-page='iqra']").click()
+    page.locator("[data-iqra-gate]").wait_for(state="visible")
+    if not page.locator("#iqra-reader-workspace").is_hidden():
+        raise AssertionError("Reader/index became visible before the Gate was completed")
+    button = page.locator("[data-iqra-gate-start]")
+    if not button.is_disabled():
+        raise AssertionError("Gate start action was enabled before the end was reached")
+    page.locator("[data-iqra-gate-scroll]").evaluate("(el) => { el.scrollTop = el.scrollHeight; }")
+    page.wait_for_function("() => { const b = document.querySelector('[data-iqra-gate-start]'); return !!b && !b.disabled; }")
+    button.click()
+    page.locator("#iqra-surah-list button[data-surah='1']").wait_for()
+    if not page.locator("[data-iqra-gate]").is_hidden():
+        raise AssertionError("Gate remained visible after the user activated the final action")
+
 def free_port():
     with socket.socket() as sock:
         sock.bind(("127.0.0.1", 0))
@@ -21,6 +37,8 @@ def main():
         "test": "IQRA offline PWA browser proof", "browser": "Chromium",
         "server": "local static HTTP", "offline_mode_enabled": False,
         "service_worker_controlled": False, "all_114_surahs_opened_offline": False,
+        "gate_shown_before_index": False, "gate_locked_until_end": False,
+        "gate_reopens_after_reload": False, "gate_available_offline": False,
         "surahs_opened_offline": 0, "ayahs_rendered_offline": 0,
         "quran_com_reference_links": 0, "tanzil_notice_cached_offline": False,
         "pwa_icons_cached_offline": False,
@@ -40,7 +58,10 @@ def main():
             page.evaluate("() => navigator.serviceWorker.ready")
             page.reload(wait_until="networkidle")
             page.locator("[data-page='iqra']").click()
-            page.locator("#iqra-surah-list button[data-surah='1']").wait_for()
+            page.locator("[data-iqra-gate]").wait_for(state="visible")
+            report["gate_shown_before_index"] = page.locator("#iqra-reader-workspace").is_hidden()
+            report["gate_locked_until_end"] = page.locator("[data-iqra-gate-start]").is_disabled()
+            pass_iqra_gate(page)
             page.locator("#iqra-surah-list button[data-surah='1']").click()
             page.locator("#iqra-reader-content").wait_for(state="visible")
             page.wait_for_function("() => !!navigator.serviceWorker.controller")
@@ -57,6 +78,10 @@ def main():
                 raise AssertionError("Browser did not report an offline network state")
             page.reload(wait_until="domcontentloaded")
             page.locator("[data-page='iqra']").click()
+            page.locator("[data-iqra-gate]").wait_for(state="visible")
+            report["gate_reopens_after_reload"] = True
+            report["gate_available_offline"] = page.locator("[data-iqra-gate]").is_visible()
+            pass_iqra_gate(page)
             page.locator("#iqra-surah-list button[data-surah]").first.wait_for()
             report["service_worker_controlled"] = page.evaluate("() => !!navigator.serviceWorker.controller")
             report["tanzil_notice_cached_offline"] = page.evaluate("""async () => {
