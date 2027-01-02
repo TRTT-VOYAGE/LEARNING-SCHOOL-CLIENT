@@ -2546,3 +2546,10 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 
 
 - **Additional route guard:** plural `bookmarks` and `notifications` query keys are cleared as well; regression tests assert that no localStorage/sessionStorage completion flag exists. Chromium now attempts all supported direct-route keys together.
+
+
+### PR #300 — Chromium scroll-lock correction — 2027-01-02
+
+- The offline browser proof exposed that the hidden IQRA page reported a zero-height scroll container, causing the start action to enable before the user reached the Gate end.
+- Corrected the Gate to remain disabled while its scroll container is not laid out, then re-evaluate after the IQRA page becomes visible using animation frames.
+- Added a static regression assertion for the hidden-page fail-closed state. The previous browser failure remains a failed historical run; a new exact-head browser proof is required.
