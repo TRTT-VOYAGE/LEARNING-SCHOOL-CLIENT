@@ -1,0 +1,54 @@
+name: IQRA Source Byte Integrity
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/iqra-source-integrity.yml"
+      - "scripts/verify_iqra_source_integrity.py"
+      - "docs/iqra/quran-corpus/01-SOURCE-AND-EDITION.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: iqra-source-integrity-\${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-official-source-bytes:
+    name: Verify official source bytes (double download)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout PR revision
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download twice and compare SHA-256
+        id: verify
+        continue-on-error: true
+        run: python scripts/verify_iqra_source_integrity.py
+
+      - name: Upload source integrity evidence (no source text)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-source-integrity-evidence
+          path: iqra-source-evidence/source-integrity.json
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Fail unless both publishers are VERIFIED
+        if: always()
+        env:
+          VERIFY_OUTCOME: \${{ steps.verify.outcome }}
+        run: |
+          if [ "$VERIFY_OUTCOME" != "success" ]; then
+            echo "BLOCKED: official source download/version/hash verification did not pass."
+            exit 1
+          fi

@@ -20,11 +20,11 @@
 
 ### Handling rule
 
-- Owner approval recorded: Tanzil Project, Uthmani Version 1.1. The export options still need to be recorded as part of the artifact identity before capture.
+- Owner approval recorded: Tanzil Project, Uthmani Version 1.1. Owner-selected export options (all ON): pause marks, sajdah signs, rub-el-hizb signs, and tatweel below superscript alefs. Exact pinned GET URL: `https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true`. Parameter map: `quranType=uthmani`; `outType=txt-2`; `marks=true` (pause marks ON); `sajdah=true` (sajdah signs ON); `rub=true` (rub-el-hizb ON); `tatweel=true` (tatweel ON); `agree=true` (terms accepted).
 - Preserve the downloaded source text byte-for-byte; do not normalize Unicode, punctuation, diacritics, verse markers, whitespace, or orthography in the redistributed source artifact.
 - Keep any parsed index, Surah/Ayah mapping, validation report, and application-specific metadata in separate files. Never rewrite the source text to fit an internal schema.
-- Record the exact download date, selected download options, original filename, byte length, and SHA-256 of the downloaded artifact. The checksum is **NOT VERIFIED**. A browser-rendered extraction of the official download endpoint was inspected, but it is not accepted as a byte-exact downloaded artifact; it was not committed.
-- Before download, Owner must confirm the desired Uthmani export options (pause marks, sajdah signs, rub-el-hizb signs, and tatweel options). These options are part of the source-edition identity.
+- The GitHub Actions runner downloads this exact pinned URL twice per run, computes SHA-256 and byte size independently, and requires identical hashes and sizes. Runtime evidence (source URL, all parameters, version, UTC timestamp, filenames, byte sizes, hashes, and comparison result) is uploaded as `iqra-source-integrity-evidence`. Until a successful runner result is read back on this PR head, the checksum remains **NOT VERIFIED**.
+- The raw Tanzil payload is never normalized or transformed. Tanzil terms permit verbatim copies/distribution only; any later repository copy must preserve the full copyright/licence notice and attribution/link. This PR stores no raw source artifact.
 - A future validator may inspect a read-only in-memory representation, but it must not emit a modified replacement of the Tanzil text.
 
 ## 2. Bengali meaning translation — recommended candidate
@@ -57,27 +57,20 @@ QuranEnc states that translation content may be downloaded and re-published subj
 ### Handling rule
 
 - Preserve the translation wording exactly; do not edit, normalize, paraphrase, or silently correct it.
-- Store the translator, publisher, translation key, version, source URL, retrieval date, and SHA-256 alongside the source artifact.
-- Maintain an update-check procedure. Any later publisher version must be reviewed and versioned; do not silently replace the pinned version.
+- The runner queries QuranEnc's official Bengali translation list endpoint `https://quranenc.com/api/v1/translations/list/bn?localization=bn`, selects only key `bengali_zakaria`, and requires publisher-reported version `1.1.1`. It records the publisher-provided `database_url`, last-update metadata, retrieval timestamp, exact URL, byte size, and SHA-256. The runner downloads the same official database URL twice and requires identical bytes. If the version is not exactly `1.1.1`, the database URL is absent, or the two downloads differ, the result is **BLOCKED**. This API exposes a dynamic database URL; the runtime evidence records its exact resolved value.
+- Maintain an update-check procedure. Any later publisher version must be reviewed and versioned; do not silently replace the pinned version. The runner intentionally fails closed if the API no longer reports V1.1.1.
 - Treat this as a translation of the meanings, not as the Arabic Quran itself. Keep it separate from the Arabic master text.
 - The publisher itself cautions that a translation cannot fully convey the meanings of the Quran and cannot be assumed error-free. Human review remains necessary.
 
 ## 3. Proposed corpus layout
 
-The source artifacts must remain separate and unmodified:
-
-- `data/quran/source/tanzil-uthmani-v1.1.txt` — only after exact official download and Owner approval.
-- `data/quran/source/quranenc-bengali-zakaria-v1.1.1.json` (or the publisher's exact original export filename/format) — only after exact download and Owner approval.
-- `data/quran/source-manifest.json` — provenance, versions, retrieval metadata, options, byte lengths, and SHA-256 values.
-- Parsed indexes and validator outputs belong in separate derived files and must never overwrite either source artifact.
-
-The proposed filenames are placeholders, not evidence that these files exist or that the source payloads have been retrieved.
+Source artifacts are downloaded only into the ephemeral GitHub Actions runner workspace for byte-integrity verification. No source text or translation payload is committed to this repository by this PR. The workflow uploads only the JSON evidence file; the raw downloads are discarded with the runner. Any future derived/clean text must live in a separate derived layer, cite the immutable source artifact hash, and must never overwrite or be represented as the original source.
 
 ## 4. Owner approval gate
 
 Before corpus import, the Owner must approve:
 
-- [x] Tanzil Uthmani Version 1.1 approved by Owner; exact export options remain to be pinned before capture.
+- [x] Tanzil Uthmani Version 1.1 approved by Owner; exact export URL and all four selected options (ON) pinned above.
 - [x] QuranEnc Bengali Translation — Abu Bakr Zakaria, V1.1.1 approved by Owner.
 - [x] Acceptance of Tanzil's no-modification requirement and attribution notice.
 - [x] Acceptance of QuranEnc's no-modification, attribution, versioning, notification, and update conditions.
@@ -89,8 +82,9 @@ If either source's terms change, conflict with the intended distribution, or can
 
 - Owner approval: Arabic Tanzil Uthmani v1.1 — APPROVED (2027-01-02).
 - Owner approval: QuranEnc Bengali Translation — Abu Bakr Zakaria v1.1.1 — APPROVED (2027-01-02).
-- Tanzil official download endpoint was reachable through a browser extraction, but that representation is not accepted as the original byte stream. No source artifact or checksum is committed on this evidence.
-- QuranEnc official API documentation exposes per-Surah/per-ayah endpoints; a byte-exact V1.1.1 bulk artifact and checksum have not yet been captured. Do not substitute a third-party mirror or a newer/different Bengali translation.
+- Browser extraction is explicitly excluded. `.github/workflows/iqra-source-integrity.yml` invokes `scripts/verify_iqra_source_integrity.py` on GitHub-hosted runners and performs two independent downloads per publisher, then compares SHA-256 and byte size.
+- Tanzil exact URL and query parameters are pinned above. QuranEnc's official translations-list API is used to resolve the publisher's exact V1.1.1 `database_url`; the resolved URL is recorded in run evidence. No third-party mirror is permitted.
+- Runner evidence is an Actions artifact, not committed Quran text. A mismatch, missing file, unavailable URL, or version mismatch yields BLOCKED and a failing check.
 - No Quran ayah records, parsed corpus, or translation content have been imported.
 
 ## 6. Verification boundary
@@ -98,7 +92,7 @@ If either source's terms change, conflict with the intended distribution, or can
 - Source-page facts and publisher terms are provenance evidence, not proof that a downloaded file matches the source.
 - A SHA-256 checksum proves identity of the captured bytes, not Quranic correctness.
 - Structural checks can detect missing, duplicate, or malformed records; they cannot certify semantic correctness, translation quality, tafsir, fiqh, or theological interpretation.
-- No source is marked Owner-approved, and no ayah is marked `verified=true`, until the required human review is completed.
+- `VERIFIED` in the workflow means only that the official publisher version matched the pinned version and two independent downloads of each exact URL produced identical SHA-256 hashes and byte sizes. It does not certify Quranic correctness or grant any new republication permission. No ayah is marked `verified=true` by this workflow.
 
 ## 7. References reviewed
 
@@ -107,4 +101,4 @@ If either source's terms change, conflict with the intended distribution, or can
 - QuranEnc Bengali translation page: https://quranenc.com/bn/browse/bengali_zakaria
 - QuranEnc re-publication terms and API notes: https://quranenc.com/en/home/about/terms-and-conditions
 
-**Current status:** both source editions and publisher terms approved by Owner; byte-exact Arabic and Bengali source artifacts NOT YET CAPTURED; SHA-256 NOT VERIFIED; no ayah content imported; corpus import BLOCKED.
+**Current status:** source editions and terms approved; Tanzil options pinned (all four ON); runner workflow implemented; runtime source hashes remain NOT VERIFIED until the new exact-head Actions run succeeds; no raw source payload committed; no ayah content imported; corpus import BLOCKED until both source checks report VERIFIED.
