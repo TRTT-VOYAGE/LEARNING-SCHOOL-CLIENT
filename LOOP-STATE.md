@@ -2527,3 +2527,10 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - No Quran data, Arabic Ayah text or verification state was changed by this correction.
 - The previous head's failed link check remains a historical result; it is not being re-labelled as success. All exact-head workflows must rerun on the new final head.
 - **State:** PR #300 remains OPEN / DRAFT / UNMERGED; exact-head revalidation pending.
+
+
+### PR #300 — Gate regression-test correction — 2027-01-02
+
+- The first static-site build reached the new Gate regression suite and exposed two incorrect test expectations (a literal status token and a path-string assertion); the Gate implementation and JavaScript syntax checks passed.
+- Corrected the assertions to match the actual source-register wording and build-script path expression.
+- The failed run remains recorded as failed; it is not counted as a pass. A fresh exact-head build and offline Chromium proof are required.
