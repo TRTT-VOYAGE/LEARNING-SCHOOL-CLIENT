@@ -52,7 +52,7 @@ jobs:
           output="$(python scripts/validate_iqra_ayahs.py --records tests/fixtures/iqra-invalid-answer-key)"
           status=$?
           set -e
-          printf '%s\\n' "$output"
+          printf '%s\n' "$output"
           test "$status" -eq 1
           grep -Fq "question.correct_option must exactly match one option" <<< "$output"
           echo "PASS: deliberately invalid fixture was rejected with expected FAIL"
@@ -74,7 +74,7 @@ jobs:
           # Existing-record promotion: only verification metadata may change.
           if not added:
               evidence_files = list(pathlib.Path("docs/iqra/reviews").glob("*.md"))
-              evidence_text = "\\n".join(p.read_text(encoding="utf-8") for p in evidence_files)
+              evidence_text = "\n".join(p.read_text(encoding="utf-8") for p in evidence_files)
               for path in changed:
                   base = json.loads(subprocess.check_output(["git", "show", f"origin/main:{path}"], text=True))
                   current = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
@@ -98,7 +98,7 @@ jobs:
           totals = {int(x["number"]): int(x["ayah_count"]) for x in catalog["surahs"]}
           groups = {}
           for path in added:
-              match = re.fullmatch(r"data/iqra-ayahs/(\\d{3})-(\\d{3})\\.json", path)
+              match = re.fullmatch(r"data/iqra-ayahs/(\d{3})-(\d{3})\\.json", path)
               if not match:
                   print(f"FAIL: invalid ayah path: {path}"); sys.exit(1)
               surah, ayah = map(int, match.groups())
