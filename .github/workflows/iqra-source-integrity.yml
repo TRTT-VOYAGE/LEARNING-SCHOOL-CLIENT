@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: iqra-source-integrity-\${{ github.ref }}
+  group: iqra-source-integrity-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -46,7 +46,7 @@ jobs:
       - name: Fail unless both publishers are VERIFIED
         if: always()
         env:
-          VERIFY_OUTCOME: \${{ steps.verify.outcome }}
+          VERIFY_OUTCOME: ${{ steps.verify.outcome }}
         run: |
           if [ "$VERIFY_OUTCOME" != "success" ]; then
             echo "BLOCKED: official source download/version/hash verification did not pass."
