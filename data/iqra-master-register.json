@@ -29,9 +29,9 @@
   "totals": {
     "surahs": 114,
     "ayahs": 6236,
-    "merged_ayahs": 0,
-    "verified_ayahs": 0,
-    "remaining_ayahs": 6236,
+    "merged_ayahs": 7,
+    "verified_ayahs": 7,
+    "remaining_ayahs": 6229,
     "ready_ayahs": 0
   },
   "surahs": [
@@ -39,18 +39,13 @@
       "number": 1,
       "name": "Al-Fatihah",
       "total_ayahs": 7,
-      "merged_ayahs": 0,
-      "verified_ayahs": 0,
-      "remaining_ayahs": 7,
+      "merged_ayahs": 7,
+      "verified_ayahs": 7,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          7
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "complete",
       "merged_ayah_prs": []
     },
     {
