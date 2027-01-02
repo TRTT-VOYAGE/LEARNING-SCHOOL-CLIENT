@@ -600,3 +600,74 @@ Every Ayah PR must report, at minimum:
 **Fail-closed rule:** Missing evidence, a failed check, an unverified author email, a missing dimension commit, an empty/no-op commit, a source discrepancy or an unavailable required merge method blocks completion. Do not lower the standard, count incomplete work, or report PASS without proof.
 
 **Current instruction boundary:** Update the system documentation only. No Ayah has been selected or started by this change. No Ayah corpus, Arabic source, `verified` flag, application code, runtime, deployment or release is changed.
+
+---
+
+## 23. [IQRA GATE] দরজা, কুরআনের ইতিহাস ও সম্মান
+
+**Owner-first, Quran-wide entry gate.** This Gate is the first user-facing destination whenever IQRA opens. It stands above Tier 2 (the 26 per-Ayah dimensions) and must be completed as one coherent Gate work package/PR before any Ayah work begins.
+
+### 23.1 First screen and navigation lock
+
+1. On every fresh IQRA app/site opening, show the **[IQRA GATE] দরজা, কুরআনের ইতিহাস ও সম্মান** screen first.
+2. Do not open a Surah, Ayah, search result, bookmark, notification target or restored deep link directly before the Gate. Route all such entry paths to the Gate first.
+3. Do not provide a Skip button, hidden bypass, automatic redirect to an Ayah, or persisted “Gate completed” state that bypasses the Gate on a later fresh opening.
+4. The Gate must present its complete content before the final action. The action becomes available at the end of the Gate content; reaching the end is a navigation condition, not proof that the user understood or actually read it.
+5. The exact final button label is: **“বিসমিল্লাহ, পড়া শুরু করি”**.
+6. Only after the user activates that button may IQRA navigate to the ordered index of all **114 Surahs**. The first destination is the Surah index, not a direct Ayah.
+7. Keep the 114-Surah index and all subsequent Ayah navigation behind the Gate. Do not count the Gate as a Surah or as an Ayah.
+
+### 23.2 The four Owner Global Dimensions — one Gate, one PR, first
+
+All four Global Dimensions from Section 20 belong together in this single Quran-wide Gate. They are Owner-priority work, precede every per-Ayah task, and must not be split into four separate Global-Dimension PRs or repeated as four new dimensions inside each Ayah.
+
+1. **ওহীর ইতিহাস ও অবতরণের স্থান:** Present the history and chronology of revelation, Makki/Madani context, places of revelation and compilation history with reliable references. Distinguish established evidence, scholarly differences and uncertainty.
+2. **নাসিখ-মানসুখ:** Explain the subject, terminology, evidence standards and recognised scholarly differences neutrally. Do not present a disputed classification as unanimous or certain without strong evidence.
+3. **আয়াত-আয়াত সংযোগ জাল:** Present the Quran-wide inter-Ayah relationship network with the type of connection, direction where applicable, source and verification status. Do not label an inferred or unreviewed relationship as confirmed.
+4. **বিজ্ঞান ও বাস্তব ব্যবহার:** Present only evidence-grounded research and careful practical reflection. Never force a modern scientific match, turn an interpretation into a scientific fact, or claim a verse is a scientific prediction without reliable evidence.
+
+The Gate must contain all four topics as one integrated entry experience. If a claim cannot be supported, say **“নির্ভরযোগ্য প্রমাণ পাওয়া যায়নি”** or clearly mark the uncertainty; do not fabricate content to fill a section.
+
+### 23.3 Allah-এর প্রতি সম্মান ও আদব
+
+The Gate must include a visible, respectful introduction on reverence and adab when approaching the Qur'an, including:
+
+- Begin with humility, sincerity and **Bismillah**; approach the Qur'an with respect and care.
+- Preserve the Qur'anic Arabic text exactly. Keep Arabic source text distinct from translation, tafsir, research notes and personal reflection.
+- Do not use the Qur'an to make unsupported claims, sensationalise disagreements, mock any person or school, or present AI output as divine authority.
+- Make clear that IQRA is a learning and reference aid, not a replacement for the Qur'an, qualified scholars, teachers or responsible human judgement.
+- Present differences of scholarly interpretation with fairness and humility; state uncertainty honestly.
+
+### 23.4 TRTTVOYAGE attribution — humble wording
+
+The Gate must visibly credit the source of this introductory respect-and-history experience, without boasting or claiming religious authority. Use this wording, or a meaning-preserving respectful equivalent approved in the same Gate PR:
+
+> “কুরআনের ইতিহাস, সম্মান ও আদবের এই দরজাটি TRTTVOYAGE-এর পক্ষ থেকে বিনয়ের সঙ্গে উপস্থাপন করা হয়েছে। এটি কোনো ধর্মীয় কর্তৃত্ব বা আলেমদের বিকল্প দাবি করে না; কুরআনের প্রতি সম্মান রেখে শেখার একটি সহায়ক প্রবেশপথ মাত্র।”
+
+Do not claim that TRTTVOYAGE owns, controls or speaks on behalf of the Qur'an, revelation, Allah, Islam or the scholarly tradition.
+
+### 23.5 Gate PR and release lock
+
+1. The four Global Dimensions and the Gate experience must be delivered together as **one first Gate PR**. The current Gate specification is recorded in PR #299; the Gate implementation must remain a single coherent PR and must include all four Global Dimensions, the adab/attribution content, the first-screen navigation lock and the exact start button.
+2. **No Ayah Child PR may be created, started or submitted before the Gate PR is merged.** Do not open placeholder Ayah PRs while the Gate is Draft, open, blocked or unmerged.
+3. **IQRA must not be published or released before the Gate PR is merged.** This is a hard prerequisite, not a suggestion.
+4. A documentation/specification merge alone does not prove that the user-facing Gate has been implemented. Before any actual publication/release, the first-screen behavior, all four Global Dimension sections, the adab/attribution wording, the no-bypass navigation and the 114-Surah transition must have implementation and exact-head test evidence. No release is implied by a PR merge.
+5. The Gate PR must remain Draft until its complete scope is implemented, reviewed and tested. Use the repository's permitted merge method and all required GitHub protections; never bypass checks or human review.
+6. The Gate is the prerequisite parent for the later one-Ayah/one-PR sequence in Section 22. The 26 dimension commits apply to each subsequent Ayah PR, not to the single four-Global-Dimension Gate PR.
+
+### 23.6 Acceptance evidence
+
+The Gate PR must provide evidence for all of the following:
+
+- First-open and fresh-reopen behavior displays the Gate before any Surah/Ayah content.
+- Direct Ayah URLs, search, bookmarks, notifications and restored navigation cannot bypass the Gate.
+- The four Global Dimensions are present together in the same Gate PR and have source/evidence and uncertainty labels.
+- Adab and the humble TRTTVOYAGE attribution are visible and accurately worded.
+- The exact **“বিসমিল্লাহ, পড়া শুরু করি”** action is available only after the Gate content's end and opens the 114-Surah index.
+- All 114 Surahs are reachable from that index; no Ayah is the initial post-Gate destination.
+- No Ayah PR has been started before the Gate merge.
+- No public publication/release occurs before the Gate merge and implementation acceptance checks.
+
+**Fail-closed rule:** If any required Global Dimension, respectful content, attribution, navigation lock, transition, source evidence or acceptance test is missing or unverified, the Gate is incomplete. Keep the Gate PR Draft and keep Ayah work and IQRA publication blocked.
+
+**Current instruction boundary for System Update 2:** This update adds the Gate system specification only. It does not implement the user interface, publish IQRA, start any Ayah PR, change Quran Arabic source text or change any Ayah verification flag. All Ayah verification flags remain false.
