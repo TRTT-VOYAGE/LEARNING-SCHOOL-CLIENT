@@ -128,8 +128,17 @@ def main():
         "exact_matches": len(results) - len(mismatches),
         "mismatch_count": len(mismatches),
         "mismatches": [
-            {"path": row["path"], "verse_key": row["verse_key"],
-             "text_match": row["text_match"], "basmala_match": row["basmala_match"]}
+            {
+                "path": row["path"],
+                "verse_key": row["verse_key"],
+                "storage_form": row["storage_form"],
+                "actual_text_arabic": row["actual_text_arabic"],
+                "actual_basmala_arabic": row["actual_basmala_arabic"],
+                "reconstructed_source_line": row["reconstructed_source_line"],
+                "canonical_source_line": row["canonical_source_line"],
+                "reconstructed_codepoints": row["reconstructed_codepoints"],
+                "canonical_codepoints": row["canonical_codepoints"]
+            }
             for row in mismatches
         ],
         "all_results": results,
