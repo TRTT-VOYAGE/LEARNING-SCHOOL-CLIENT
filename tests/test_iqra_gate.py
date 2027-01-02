@@ -57,6 +57,10 @@ class IqraGateTests(unittest.TestCase):
         self.assertIn("popstate", self.script)
         self.assertIn("bookmark", self.script)
         self.assertIn("notification", self.script)
+        self.assertIn("bookmarks", self.script)
+        self.assertIn("notifications", self.script)
+        self.assertNotIn("localStorage", self.script)
+        self.assertNotIn("sessionStorage", self.script)
         self.assertNotIn("if(name==='iqra')window.dispatchEvent(new Event('iqra:open'))", self.app)
 
     def test_reader_cannot_auto_open_and_resets_to_surah_index(self):
