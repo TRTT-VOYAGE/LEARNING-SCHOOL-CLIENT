@@ -17,6 +17,7 @@
     "cross_check": "EXACT_MATCH"
   },
   "text_arabic": "وَٱلْعَصْرِ",
+  "basmala_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
   "translation": {
     "mode": "runtime",
     "language": "bn",
