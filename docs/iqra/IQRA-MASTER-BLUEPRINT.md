@@ -1209,3 +1209,159 @@ The future ledger operation must prove:
 
 **Current instruction boundary for this System Update 7 addendum:** Documentation only. Add Section 30 and this Section 28.9 exception record to the existing PR #299 branch. Do not read or modify Mother #53 or the Gist; do not create any Mother ledger commit; do not alter any Ayah content, dimension commit, source hash or verification flag; do not create test-repository files/workflows; do not merge, publish or release.
 
+
+
+## 31. KUN MIZAAN BRIDGE + AUTOMATION DESIGN — GOLDEN TEMPLATE, COMPOUNDING PRs AND FAIL-CLOSED NIGHT LOOP
+
+**Status:** Design specification only. This section defines the intended bridge and automation architecture. It does NOT create runtime automation, authorize workflow dispatch, grant GitHub permissions, approve promotion, or authorize any merge. Every implementation requires its own bounded PR, tests, security review and applicable Owner authorization. Human Owner authority and GitHub-enforced controls remain superior to automation.
+
+### 31.1 Bridge staircase — mandatory order and trust boundaries
+
+The canonical bridge order is:
+
+`IQRA Gate → Human Owner → AI-1 + AI-2 → IQRA → 4 Global Dimensions (promotion) → 114 Surahs`
+
+1. **IQRA Gate:** first-entry trust and safety gate. No Ayah, search result, bookmark, notification, deep link or offline shortcut may bypass it.
+2. **Human Owner:** owns scope, priorities, source policy, promotion decisions and final approvals. AI agents cannot impersonate or replace the Owner.
+3. **Two AI roles:** AI-1 is the design/implementation assistant; AI-2 is an independent critic/verifier. They must have separate task records and evidence. AI-2 must not merely repeat AI-1's assertions. Neither AI may self-approve its own work or satisfy a mandatory human review.
+4. **IQRA core:** the canonical content, source, reading, verification and ledger rules are implemented and tested here before promotion.
+5. **Four Global Dimensions:** the four cross-Quran dimensions are promoted as global capabilities, not copied into every Ayah:
+   - G01 — ওহীর ইতিহাস ও অবতরণের স্থান
+   - G02 — নাসিখ-মানসুখ
+   - G03 — আয়াত-আয়াত সংযোগ জাল
+   - G04 — বিজ্ঞান ও বাস্তব ব্যবহার
+6. **114 Surahs:** only after the Gate, Owner decision, dual-AI review, IQRA core and four-global-dimension promotion gates are satisfied may the Surah rollout proceed in canonical Mushaf order, 1 through 114.
+
+Every transition requires a recorded predecessor state, exact commit/PR references, evidence, decision owner and timestamp. A later stage cannot be used to bypass an earlier failed or missing gate. A diagram or successful CI run alone is not proof of human approval or religious verification.
+
+### 31.2 Golden Template — one proven pattern, then controlled reuse
+
+The Golden Template is a reusable **structure and validation contract**, not a source of copied Quran content.
+
+**Promotion sequence:**
+1. Build and review the four Global Dimensions as four distinct, substantive promotion commits (G01–G04), each with its own evidence, tests, provenance and review trail. No empty, duplicate or cosmetic commits.
+2. Build Surah Al-Fatihah (Surah 001) through all seven Ayahs and all applicable layers/dimensions using the canonical source and review process. Resolve every known defect; record every unavailable or disputed field explicitly rather than filling it by guess.
+3. Obtain independent source/content review, technical validation, accessibility/offline validation, provenance checks and explicit Owner approval for the exact proposed Golden Template head.
+4. Merge the promotion work and Al-Fatihah template only through their authorized PRs after every required gate passes. The Owner retains final approval wherever policy or GitHub protection requires it.
+5. Freeze the accepted template version by immutable commit SHA and schema/version identifier. Every later Surah rollout records the exact template SHA it inherits.
+
+**Meaning of “100% correct”:** all required fields and checks are accounted for, all available claims have source evidence, all defects are resolved, and no unresolved blocker is concealed. It does not mean that every theological interpretation is universally settled or that a machine can certify divine meaning. Where scholarly disagreement or unavailable evidence exists, preserve the disagreement/unknown state and require qualified human review; do not label it universally settled.
+
+**The remaining 113 Surahs:** instantiate the approved structural template, validation rules, metadata schema, UI/reading flow and workflow contract. Do NOT copy Al-Fatihah's Ayah text, translations, tafsir, causes of revelation, question answers, source evidence or verification flags into another Surah. Every Surah has its own canonical source data, Ayah count, evidence, 26-dimension work, review and verification state. Template reuse is not content reuse and does not confer `verified=true`.
+
+### 31.3 Compounding PR system — bounded parallelism, naming, ownership and PR contract
+
+**Parallelism policy (initial conservative operating target):**
+- Maximum **4 active implementation Child PRs** at once across the IQRA lane, plus at most **1 integration/design PR**. These are caps, not quotas; fewer or zero is correct when gates or reviewer capacity require it.
+- Maximum **2 active PRs per Surah** only when they modify disjoint, independently reviewable paths and have an explicit dependency plan. Prefer one Ayah Child PR per Ayah where the 26-dimension contract applies.
+- Never run two writers against the same file/path concurrently. Shared schemas, Golden Template, source manifests and global-dimension contracts are serialized behind one integration owner/branch.
+- A failed PR does not justify opening duplicates. Fix the original branch/PR where safe; otherwise close it transparently and link the replacement to its predecessor.
+
+**Branch naming:**
+- Golden Template: `iqra/golden-template-v<MAJOR>-<MINOR>-<YYYYMMDD>`
+- Global dimension: `iqra/global-g<NN>-<short-scope>-<YYYYMMDD>`
+- Surah: `iqra/surah-<SSS>-<slug>-<YYYYMMDD>`
+- Ayah: `iqra/ayah-<SSS>-<AAA>-<short-scope>-<YYYYMMDD>`
+- Automation: `automation/iqra-<loop-id>-<short-scope>-<YYYYMMDD>`
+Branch names are unique per task; never reuse a branch for unrelated work or force-push over reviewed evidence.
+
+**PR title convention:**
+- `[IQRA][GOLDEN] <scope>`
+- `[IQRA][GLOBAL GNN] <dimension>`
+- `[IQRA][SURAH SSS] <Surah name>`
+- `[IQRA][AYAH SSS:AAA] <bounded scope>`
+- `[IQRA][AUTOMATION] <loop-id> <scope>`
+
+**Required PR template fields:**
+1. Parent/Mother and Child lineage; task ID; repository; branch; base SHA and proposed head SHA.
+2. Exact scope, changed paths, additions/deletions and explicit out-of-scope list.
+3. Stage in the bridge staircase and prerequisite PRs/commits.
+4. Source manifest: source name, edition/version, URL or stable reference, retrieval date, checksum where applicable, licensing/permission status.
+5. Ayah coordinate and dimension IDs D01–D26 or global IDs G01–G04; explain any not-applicable field.
+6. Evidence table mapping each substantive claim/change to source, reviewer and result.
+7. Test plan with RED evidence where applicable, GREEN result, exact command/workflow run and exact tested SHA.
+8. AI-1 contribution summary; AI-2 independent challenge findings; human review/approval record. Never claim AI-2 review if it did not occur.
+9. Commit provenance: actual Author, actual Committer, automation identity and any permitted co-author trailer evidence; disclose tool limitations.
+10. Privacy, security, licensing, data-loss, offline/accessibility and external-side-effect assessment.
+11. CI/check summary, review-thread status, mergeability, known blockers and rollback/recovery plan.
+12. Explicit statement: no Quran verification flag is promoted by CI, merge, template inheritance or commit count.
+
+**Role separation:**
+- Human Owner: sets scope, approves source/promotion decisions and performs mandatory human approvals.
+- AI-1: proposes design, implements the bounded change and supplies reproducible evidence.
+- AI-2: independently checks sources, diff, tests, edge cases and unsupported claims; reports PASS/FAIL/BLOCKED with evidence.
+- CI/automation: deterministic checks only; it cannot grant religious verification, Owner approval or human review.
+- Merge operator: performs merge only when authorized and all platform/repository gates pass; no self-approval or bypass.
+
+### 31.4 Night Loop — scheduled design, exact-head checks and fail-closed merge gate
+
+The night loop is a finite, auditable cycle, not an infinite agent or an assumption that background execution exists. A scheduled workflow may be implemented only in a separate authorized PR and only after its permissions, triggers, secrets and side effects are reviewed.
+
+**Preflight and checks, in order:**
+1. Read Owner Law, current Loop State, repository instructions, current Mother/Parent contract and task-specific rules.
+2. Reconcile live GitHub state: repository visibility, branch protection/rulesets, PR state, base/head SHAs, changed paths, dependencies and authorization.
+3. Confirm bridge-stage prerequisites and the Owner's approval for the exact scope.
+4. Validate canonical Surah/Ayah coordinates, source manifest, source version/checksum and licensing/permission evidence.
+5. Validate content structure, required layers, D01–D26/G01–G04 mapping, no missing/duplicate coordinates and no copied Ayah content across Surahs.
+6. Run Arabic/text integrity checks, Unicode/normalization checks and approved corpus consistency checks; automated checks are aids, not scholarly verification.
+7. Run MCQ validation: exact question counts and category mapping; every answer/explanation has eligible evidence; private notebook/error-book data is excluded; unverified dimensions do not produce asserted answers.
+8. Run ledger validation: one eligible row per merged/read-back Ayah; all 26 direct commit links resolve; Child PR and actual UTC `merged_at` match; verification state is read from the canonical record and never inferred.
+9. Run provenance validation: actual Author/Committer, automation identity, commit sequence, no forged/backdated/empty/no-op/duplicate commits, and dimension-specific Owner co-authorship evidence where applicable.
+10. Run privacy, security, dependency, license, secret-scanning, offline-package and accessibility checks required by the repository.
+11. Run the complete required CI suite; capture run IDs and ensure every required check is SUCCESS on the exact current head SHA. Pending, skipped, cancelled, stale or missing required checks are not PASS.
+12. Re-read the final diff, reviews and conversations; ensure all required human approvals are present, all blocking threads are resolved, mergeability is true and no new commit has made evidence stale.
+13. Produce a concise evidence report: PASS/FAIL/BLOCKED/NOT TESTED per gate, exact SHAs, check URLs/run IDs, reviewers, changed paths and next action.
+14. Merge is permitted only if every required gate passes, platform protection permits it, and the Owner's applicable approval/delegation is valid. Otherwise leave the PR OPEN and report.
+
+**Fail-closed rule:** any failed, skipped, pending, stale, unavailable, contradictory or unverifiable mandatory check stops the merge path. Do not retry endlessly, suppress the error, mark it successful, lower a threshold, bypass protection or silently change scope. If an in-scope repair is safe and authorized, fix it on the same task branch and rerun the complete affected checks; otherwise stop and report the exact blocker. No merge on partial green.
+
+**Post-merge:** verify the actual merge commit and UTC timestamp, fetch the merged files from the base branch, compare them to the approved head, rerun relevant post-merge checks, then update the appropriate append-only ledger/Loop State. A merge is not a release, deployment, publication or runtime activation.
+
+### 31.5 GitHub platform limits, PR sizing and conflict prevention
+
+**API rate limits:**
+- Never hard-code a presumed universal request quota. Limits vary by authentication, endpoint, resource and GitHub policy.
+- Respect response headers such as `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset`, `Retry-After` and relevant secondary-rate-limit responses.
+- On primary exhaustion, stop requests until the supplied reset time. On secondary limits/abuse detection, stop and apply bounded exponential backoff with jitter only where permitted; honour `Retry-After`. Do not parallel-retry a throttled endpoint.
+- Cache read-only results within the same work cycle, use conditional requests/ETags where supported, request only needed fields, paginate completely when correctness requires it, and serialize writes to a given path.
+- Keep a request budget per loop; if the budget is exhausted before evidence is complete, report NOT VERIFIED and resume later. Never infer success from a partial API response.
+
+**PR size policy (reviewability target, not a GitHub hard limit):**
+- One PR = one coherent, independently testable objective.
+- Prefer no more than **10 changed files** and **300 substantive added/changed lines** for routine documentation or code PRs. Larger work must be split along safe boundaries or explicitly justified in the PR with reviewer/Owner agreement.
+- A single Ayah PR may exceed the routine line target only where its required 26 substantive dimensions and source evidence genuinely require it; explain the size and keep one Ayah's work isolated.
+- Never split a logically atomic safety/schema migration in a way that leaves the base branch invalid. Use a staged compatibility plan and explicit dependency links.
+- Avoid generated bulk diffs unless the generator, inputs, deterministic output and validation report are included.
+
+**Conflict prevention and recovery:**
+- One active writer per branch and per shared file. Use separate branches and disjoint paths for parallel work.
+- Rebase/merge the latest base only after checking that the branch has no unreviewed changes and the repository's merge policy permits the operation. Do not rewrite reviewed history without explicit authorization.
+- Prefer small, sequential commits with clear scope; do not have AI-1 and AI-2 both editing the same file. AI-2 reviews a fixed candidate SHA and records findings; any subsequent change invalidates that review until rechecked.
+- Before resolving a conflict, preserve both sides, identify semantic differences and source-of-truth ownership, then ask for Owner direction where content, policy, source, verification or ledger meaning conflicts.
+- Never choose “ours” or “theirs” automatically for Quran text, translations, evidence, verification flags, source manifests or append-only ledgers.
+- After conflict resolution, inspect the complete diff, run relevant tests and all required CI again on the new exact head. Previous green checks/reviews do not transfer to a changed SHA.
+
+### 31.6 Promotion and merge matrix — no implied approval
+
+| Stage | Required evidence | Decision gate |
+|---|---|---|
+| IQRA Gate | entry-path, safety, privacy and bypass tests | Owner + required review |
+| Owner | explicit scope/source/promotion decision | Human Owner |
+| AI-1 + AI-2 | implementation evidence and independent review | AI-2 findings plus human review |
+| IQRA core | source, schema, reading, MCQ, provenance and ledger checks | required CI + human approval |
+| G01–G04 promotion | four distinct reviewed commits and global-scope validation | explicit Owner promotion approval |
+| Al-Fatihah Golden Template | seven Ayahs, applicable layers/dimensions, independent review, no hidden blockers | explicit Owner approval of exact SHA |
+| Surahs 002–114 | template SHA, independent Surah sources, canonical coordinates and per-Surah validation | staged Owner-approved rollout |
+
+No later stage inherits an earlier stage's approval if its inputs, code, sources or exact head change. No automatic promotion from one green CI run.
+
+### 31.7 Operational invariants
+
+- Owner authority is human authority; AI roles are assistants and cannot approve themselves.
+- Four Global Dimensions are global capabilities, not 4 extra per-Ayah commits and not repeated 114 times.
+- Al-Fatihah is the structural Golden Template only; its Quran content is never copied into other Surahs.
+- Each Surah and Ayah retains its own source provenance, evidence, review and verification state.
+- MCQ eligibility follows verified evidence, not convenience or completion pressure.
+- Ledger entries follow actual merged/read-back facts, never planned or inferred facts.
+- API throttling, oversized diffs, conflicts, missing reviews and uncertain provenance cause a pause/report, not a bypass.
+- This section is design documentation; implementation, workflow activation, promotions and merges each require their own authorization and evidence.
