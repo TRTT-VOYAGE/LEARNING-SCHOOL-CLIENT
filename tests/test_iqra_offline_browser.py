@@ -38,7 +38,7 @@ def main():
         "service_worker_controlled": False, "all_114_surahs_opened_offline": False,
         "gate_shown_before_index": False, "gate_locked_until_end": False,
         "gate_reopens_after_reload": False, "gate_available_offline": False,
-        "gate_assets_cached_offline": False,
+        "gate_assets_cached_offline": False, "direct_deep_link_blocked": False,
         "surahs_opened_offline": 0, "ayahs_rendered_offline": 0,
         "quran_com_reference_links": 0, "tanzil_notice_cached_offline": False,
         "pwa_icons_cached_offline": False,
@@ -54,13 +54,19 @@ def main():
             browser = playwright.chromium.launch(headless=True)
             context = browser.new_context(service_workers="allow")
             page = context.new_page()
-            page.goto("http://127.0.0.1:" + str(port) + "/index.html", wait_until="networkidle")
+            page.goto("http://127.0.0.1:" + str(port) + "/index.html?surah=1&ayah=1", wait_until="networkidle")
             page.evaluate("() => navigator.serviceWorker.ready")
             page.reload(wait_until="networkidle")
             page.locator("[data-page='iqra']").click()
             page.locator("[data-iqra-gate]").wait_for(state="visible")
             report["gate_shown_before_index"] = page.locator("#iqra-reader-workspace").is_hidden()
             report["gate_locked_until_end"] = page.locator("[data-iqra-gate-start]").is_disabled()
+            page.wait_for_function("() => !location.search.includes('surah') && !location.search.includes('ayah')")
+            pass_iqra_gate(page)
+            page.evaluate("() => { location.hash = 'surah=1&ayah=1'; }")
+            page.locator("[data-iqra-gate]").wait_for(state="visible")
+            page.wait_for_function("() => location.hash === ''")
+            report["direct_deep_link_blocked"] = page.locator("#iqra-reader-workspace").is_hidden()
             pass_iqra_gate(page)
             page.locator("#iqra-surah-list button[data-surah='1']").click()
             page.locator("#iqra-reader-content").wait_for(state="visible")
@@ -139,7 +145,7 @@ def main():
     if (not report["all_114_surahs_opened_offline"] or not report["service_worker_controlled"]
             or not report["gate_shown_before_index"] or not report["gate_locked_until_end"]
             or not report["gate_reopens_after_reload"] or not report["gate_available_offline"]
-            or not report["gate_assets_cached_offline"]):
+            or not report["gate_assets_cached_offline"] or not report["direct_deep_link_blocked"]):
         raise SystemExit("FAIL: offline browser proof incomplete")
 
 if __name__ == "__main__": main()
