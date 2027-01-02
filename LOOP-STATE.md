@@ -2560,3 +2560,17 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - The next Chromium run showed the Gate could retain a prior scroll position when re-opened after a hash-route attempt; the start button was not immediately re-locked before the next animation frame.
 - The Gate now disables the action synchronously on every open, resets scroll to the top after layout, and rechecks the end condition. The browser test waits for this reset state before simulating a full scroll.
 - The prior browser run remains failed; rerun the full exact-head build and offline proof.
+
+
+## PR #300 — exact-head validation PASS — 2027-01-02
+
+- **Validated head:** `d4e109c61dc4d22dda26514a9511e1f5e95e8980`.
+- **Workflow runs:** 10/10 completed SUCCESS on this exact SHA.
+- **Check Run records:** 13/13 completed SUCCESS on this exact SHA (includes the duplicate loop-check record; not counted as an additional workflow).
+- **Build:** static site build and PWA icon validation SUCCESS; build artifacts uploaded for inspection only. No deployment, publication or release.
+- **IQRA validations:** GitOps contract, Stage 8 extraction, headless Ayah validation and IQRA learning/source validation SUCCESS.
+- **Internal links:** site-wide internal documentation link validation SUCCESS.
+- **Chromium offline proof:** `gate_shown_before_index=true`; `gate_locked_until_end=true`; `gate_reopens_after_reload=true`; `gate_available_offline=true`; `gate_assets_cached_offline=true`; `direct_deep_link_blocked=true`; all 114 Surahs opened offline; 6,236 Ayahs rendered offline.
+- **Verification boundary:** report explicitly returns `verification_status=false`; offline display, CI and source-byte checks are not human Quran verification.
+- **Current PR disposition at validated head:** OPEN / DRAFT / UNMERGED; independent implementation review remains outstanding.
+- **Next:** revalidate the new documentation-only evidence head after this checkpoint commit; keep Draft until fresh exact-head checks and independent review are complete.
