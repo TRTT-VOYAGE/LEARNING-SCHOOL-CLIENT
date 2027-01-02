@@ -9,10 +9,10 @@ class Stage8ExtractorTests(unittest.TestCase):
   self.assertEqual(parse_tanzil_rows(raw,{101:("Al-Qari'ah",2)})[101],{1:"ARABIC_ONE",2:"ARABIC_TWO"})
  def test_catalogue_must_match_requested_surah_identity_and_count(self):
   with tempfile.TemporaryDirectory() as tmp:
-   p=Path(tmp)/'surahs.json';p.write_text(json.dumps({'surahs':[{'number':101,'name':\"Al-Qari'ah\",'ayah_count':11}]}),encoding='utf-8')
-   validate_catalogue(p,{101:(\"Al-Qari'ah\",11)})
-   p.write_text(json.dumps({'surahs':[{'number':101,'name':\"Al-Qari'ah\",'ayah_count':10}]}),encoding='utf-8')
-   with self.assertRaisesRegex(ValueError,'catalogue mismatch'):validate_catalogue(p,{101:(\"Al-Qari'ah\",11)})
+   p=Path(tmp)/'surahs.json';p.write_text(json.dumps({'surahs':[{'number':101,'name':"Al-Qari'ah",'ayah_count':11}]}),encoding='utf-8')
+   validate_catalogue(p,{101:("Al-Qari'ah",11)})
+   p.write_text(json.dumps({'surahs':[{'number':101,'name':"Al-Qari'ah",'ayah_count':10}]}),encoding='utf-8')
+   with self.assertRaisesRegex(ValueError,'catalogue mismatch'):validate_catalogue(p,{101:("Al-Qari'ah",11)})
  def test_parser_rejects_duplicate_rows(self):
   with self.assertRaisesRegex(ValueError,"Duplicate Tanzil row"):parse_tanzil_rows(b"101|1|FIRST\n101|1|DUPLICATE\n",{101:("Al-Qari'ah",1)})
  def test_build_records_requires_complete_surah(self):
