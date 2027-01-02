@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "iqra-114-005",
+  "verse_key": "114:005",
+  "surah_number": 114,
+  "ayah_number": 5,
+  "source": {
+    "publisher": "Tanzil Project",
+    "edition": "Tanzil Quran Text — Uthmani",
+    "version": "1.1",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
+    "reference": "114:005",
+    "text_sha256": "f8578dc798a33711fa495cb49159b90a9267111f19f5aaa3189c3c184bcd14dd",
+    "artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "cross_check_publisher": "Quran.com",
+    "cross_check_url": "https://quran.com/en/an-nas",
+    "cross_check": "Quran.com Uthmani reference recorded; human review pending."
+  },
+  "text_arabic": "ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ",
+  "translation": {
+    "mode": "runtime",
+    "language": "bn",
+    "publisher": "QuranEnc.com",
+    "translator": "Abu Bakr Zakaria",
+    "version": "1.1.1",
+    "translation_key": "bengali_zakaria",
+    "api_url_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"
+  },
+  "verification": {
+    "verified": false,
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "evidence_url": ""
+  },
+  "evidence_ledger_paths": [
+    "LOOP-STATE.md",
+    "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
+  ]
+}
