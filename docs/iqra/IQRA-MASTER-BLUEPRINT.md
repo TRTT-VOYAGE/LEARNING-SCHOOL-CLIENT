@@ -671,3 +671,73 @@ The Gate PR must provide evidence for all of the following:
 **Fail-closed rule:** If any required Global Dimension, respectful content, attribution, navigation lock, transition, source evidence or acceptance test is missing or unverified, the Gate is incomplete. Keep the Gate PR Draft and keep Ayah work and IQRA publication blocked.
 
 **Current instruction boundary for System Update 2:** This update adds the Gate system specification only. It does not implement the user interface, publish IQRA, start any Ayah PR, change Quran Arabic source text or change any Ayah verification flag. All Ayah verification flags remain false.
+
+---
+
+## 24. FREE, LAYERED QURAN TEXT — EVERY SURAH, EVERY AYAH
+
+**Owner requirement:** Every Surah and every Ayah is available to every reader free of charge, in the same fixed reading order, both online and offline. This is a system/display/data contract only; this section does not create, import or verify any new transliteration or translation content.
+
+### 24.1 Mandatory display order
+
+For every Ayah in every Surah, display the following five layers in this exact order:
+
+1. **Arabic original text** — first and visually primary, in a large, highly readable Arabic font. Preserve the authoritative source text byte-for-byte/codepoint-for-codepoint as stored by the approved Quran source; never rewrite, normalize, retype, autocorrect, join, split, reorder, omit or substitute letters, marks, words or punctuation. Arabic is mandatory and must always remain visible.
+2. **বাংলা উচ্চারণ** — Bengali pronunciation/transliteration aid, directly below the Arabic.
+3. **English pronunciation** — English/Latin-script pronunciation/transliteration aid, directly below the Bengali aid.
+4. **বাংলা অর্থ** — Bengali meaning/translation, below the English aid.
+5. **English meaning** — English meaning/translation, last.
+
+The five-layer order is fixed for every Surah and Ayah. Do not move a translation above the Arabic or place pronunciation aids in place of the Arabic original.
+
+### 24.2 Pronunciation is only an aid
+
+Display a clear reader-facing notice wherever pronunciation aids are available:
+
+> “উচ্চারণ-সহায়িকা শুধু পড়তে ও উচ্চারণ বুঝতে সাহায্য করে; এটি আরবি মূল পাঠের বিকল্প নয়। কুরআনের মূল পাঠ আরবিই।”
+
+The notice must remain accessible when pronunciation layers are hidden. Pronunciation aids are not the Qur'anic Arabic text and must never be labelled or styled as a replacement for it.
+
+### 24.3 Sources, per-Surah attribution and verification gate
+
+1. Bengali pronunciation, English pronunciation and both meanings must each have an identifiable, recorded source and a completed source/content review before being displayed as verified content.
+2. Do not invent, machine-fill, infer, silently repair or publish any pronunciation or translation when its source or verification is missing. Keep the affected layer unavailable or clearly marked **“যাচাই বাকি”** until its own review is complete.
+3. Show the source name visibly for **each Surah** for every available pronunciation/meaning layer. A reader must be able to identify which source supports the Bengali pronunciation, English pronunciation, Bengali meaning and English meaning. If one source covers multiple layers, still identify the covered layers explicitly.
+4. Maintain source metadata at minimum: Surah number/name, layer type, source title/provider, source edition/version, source URL or stable reference, source language, retrieval/version date where available, content checksum or immutable revision identifier where available, reviewer/status, and notes on differences or uncertainty.
+5. Verification is layer-specific. Verification of one language/layer does not verify another. A source name alone is attribution, not proof of content accuracy.
+6. Do not silently combine multiple translators/transliterators or editions. If an edition-specific wording or transliteration convention is selected, identify it and preserve its identity consistently. Record material variants and uncertainty transparently.
+7. Arabic source integrity remains governed by the approved Quran corpus/source pin and its separate verification rules. Transliteration and translation reviews must never mutate Arabic source data or set an Ayah's Arabic verification flag to true.
+
+### 24.4 Reader-controlled visibility — Arabic cannot be hidden
+
+- Readers may independently show or hide: Bengali pronunciation, English pronunciation, Bengali meaning and English meaning.
+- These preferences may be stored locally and applied consistently to reading views.
+- **Arabic original text is always shown.** There must be no toggle, setting, CSS state, accessibility preference, compact mode or other route that hides, collapses to zero visibility, replaces or removes the Arabic text.
+- The pronunciation-aid notice must remain reachable even if both pronunciation layers are hidden.
+- User preferences change visibility only; they never alter text, source attribution, layer order, verification status or access rights.
+
+### 24.5 Free access and offline availability
+
+1. Every one of the 114 Surahs and every Ayah, including all available layers and their per-Surah source attributions, must be available to all readers without payment, subscription, account tier, premium unlock, advertising gate or usage-based content restriction.
+2. The same available content must work offline after the approved content package has been installed/cached. Reading, layer visibility preferences and source attribution must not require a live network connection.
+3. Package the approved Arabic corpus, reviewed pronunciation/meaning layers, source metadata, fonts and required reader assets for offline use. Make offline completeness measurable by Surah and Ayah counts and content checksums.
+4. Do not claim a layer is offline-ready if it is only fetched from a live API. Missing or incomplete offline layers must be reported honestly and must not be filled with fabricated text.
+5. Free/offline access does not waive source licensing, attribution, integrity or verification requirements. Only content whose use and redistribution are permitted by its source licence may be packaged.
+
+### 24.6 Acceptance tests and evidence
+
+The implementation PR for this reading contract must prove:
+
+- For every Surah and every Ayah, the five layers render in the exact mandatory order whenever the relevant layers are available.
+- Arabic is large, first, exact against the approved source and cannot be hidden by any reader control or navigation state.
+- The Bengali pronunciation-aid notice is visible/reachable and explicitly says pronunciation is not a substitute for Arabic.
+- Each pronunciation and meaning layer has its own source/review status, and every Surah visibly shows source names for its available layers.
+- Unverified or source-missing layers are not presented as verified; no generated placeholder is mistaken for authentic content.
+- Each of the four optional layers can be independently shown/hidden, while Arabic remains visible in every state.
+- All 114 Surahs and all Ayahs are free of paywall/subscription/account-tier restrictions.
+- Offline tests verify the available Arabic, reviewed layers, source labels and reader assets across all 114 Surahs; report exact counts, missing items and checksums.
+- Arabic corpus bytes/codepoints and all existing Ayah verification flags are unchanged by this display-system work.
+
+**Fail-closed rule:** A layer without an identified permitted source and its own verification remains unavailable or explicitly marked pending. Arabic is never hidden. No payment gate may restrict any Surah or Ayah. If offline completeness or exact Arabic integrity is not proven, do not claim full offline or text-integrity acceptance.
+
+**Current instruction boundary for System Update 3:** Add this system/display specification only. Do not generate, translate, transliterate, import, normalize, edit or publish any Ayah content in this task. Do not change any Arabic source data or any Ayah verification flag. No UI implementation, publication or release is included.
