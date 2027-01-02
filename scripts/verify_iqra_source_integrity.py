@@ -1,16 +1,20 @@
 #!/usr/bin/env python3
-"""Download official Quran source artifacts twice and compare byte-level SHA-256.
+"""Verify official Quran sources through repeated byte-exact runner downloads.
 
-No source payload is committed. Only a JSON evidence report is emitted.
+Raw publisher payloads are held only in a temporary directory. The only
+persisted output is a provenance/hash evidence JSON file.
 """
 from __future__ import annotations
 
 import hashlib
 import json
 import pathlib
+import re
 import tempfile
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
+from html.parser import HTMLParser
 from urllib.parse import urlparse
 
 TANZIL_URL = (
@@ -18,13 +22,42 @@ TANZIL_URL = (
     "?quranType=uthmani&outType=txt-2&marks=true&sajdah=true"
     "&rub=true&tatweel=true&agree=true"
 )
-QURANENC_LIST_URL = (
-    "https://quranenc.com/api/v1/translations/list?localization=bn"
+QURANENC_DASHBOARD_URL = "https://quranenc.com/dashboard/"
+QURANENC_API_TEMPLATE = (
+    "https://quranenc.com/api/v1/translation/sura/bengali_zakaria/{sura}"
 )
 QURANENC_KEY = "bengali_zakaria"
 QURANENC_VERSION = "1.1.1"
+QURANENC_RELEASE_DATE = "2021-05-22"
 EVIDENCE_PATH = pathlib.Path("iqra-source-evidence/source-integrity.json")
 HEADERS = {"User-Agent": "TRTT-IQRA-Source-Integrity/1.0"}
+
+class DashboardRows(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.rows = []
+        self.row = None
+        self.cell = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag.lower() == "tr":
+            self.row = []
+        elif tag.lower() in ("td", "th") and self.row is not None:
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in ("td", "th") and self.cell is not None:
+            self.row.append(" ".join(" ".join(self.cell).split()))
+            self.cell = None
+        elif tag == "tr" and self.row is not None:
+            self.rows.append(self.row)
+            self.row = None
+            self.cell = None
 
 def utc_now() -> str:
     return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -36,7 +69,7 @@ def fetch(url: str, destination: pathlib.Path) -> dict:
         if status != 200:
             raise RuntimeError(f"HTTP {status} for {url}")
         final_url = response.geturl()
-        content_disposition_name = response.headers.get_filename()
+        filename = response.headers.get_filename()
         data = response.read()
     if not data:
         raise RuntimeError(f"Empty download from {url}")
@@ -44,55 +77,50 @@ def fetch(url: str, destination: pathlib.Path) -> dict:
     return {
         "requested_url": url,
         "final_url": final_url,
-        "filename": content_disposition_name or pathlib.Path(urlparse(final_url).path).name or destination.name,
+        "filename": filename or pathlib.Path(urlparse(final_url).path).name or destination.name,
         "byte_size": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
     }
 
-def fetch_json(url: str) -> dict:
-    request = urllib.request.Request(url, headers={**HEADERS, "Accept": "application/json"})
-    with urllib.request.urlopen(request, timeout=45) as response:
-        if getattr(response, "status", 200) != 200:
-            raise RuntimeError(f"HTTP {response.status} for metadata URL {url}")
-        return json.loads(response.read().decode("utf-8"))
+def parse_dashboard_row(raw: bytes) -> list[str]:
+    parser = DashboardRows()
+    parser.feed(raw.decode("utf-8", errors="replace"))
+    for row in parser.rows:
+        joined = " | ".join(row)
+        if QURANENC_KEY in joined:
+            return row
+    # Fail-closed fallback for a markup layout change; keep the exact row context.
+    html = raw.decode("utf-8", errors="replace")
+    at = html.find(QURANENC_KEY)
+    if at >= 0:
+        context = re.sub(r"\s+", " ", html[max(0, at - 1500):at + 3500])
+        if QURANENC_VERSION in context and QURANENC_RELEASE_DATE in context:
+            return [context]
+    raise RuntimeError(f"QuranEnc dashboard has no row for {QURANENC_KEY}")
 
-def quranenc_metadata() -> dict:
-    payload = fetch_json(QURANENC_LIST_URL)
-    translations = payload.get("translations", payload.get("data", []))
-    if isinstance(translations, dict):
-        translations = list(translations.values())
-    if not isinstance(translations, list):
-        raise RuntimeError(f"Unexpected QuranEnc list response shape: keys={list(payload)[:20]}")
-    matches = [
-        item for item in translations
-        if isinstance(item, dict)
-        and item.get("key", item.get("translation_key")) == QURANENC_KEY
-    ]
-    if len(matches) != 1:
-        sample = [
-            {k: item.get(k) for k in ("key", "translation_key", "version", "title")}
-            for item in translations[:8] if isinstance(item, dict)
-        ]
+def quranenc_metadata(directory: pathlib.Path) -> dict:
+    first = fetch(QURANENC_DASHBOARD_URL, directory / "quranenc-dashboard-1.html")
+    second = fetch(QURANENC_DASHBOARD_URL, directory / "quranenc-dashboard-2.html")
+    if first["sha256"] != second["sha256"] or first["byte_size"] != second["byte_size"]:
+        raise RuntimeError("QuranEnc dashboard changed between metadata downloads")
+    raw = (directory / "quranenc-dashboard-1.html").read_bytes()
+    row = parse_dashboard_row(raw)
+    row_text = " | ".join(row)
+    if QURANENC_VERSION not in row_text or QURANENC_RELEASE_DATE not in row_text:
         raise RuntimeError(
-            f"Expected exactly one {QURANENC_KEY} record; found {len(matches)}; "
-            f"response_keys={list(payload)[:20]}; sample={sample}"
+            f"QuranEnc dashboard row does not confirm {QURANENC_VERSION}/{QURANENC_RELEASE_DATE}: {row_text}"
         )
-    item = matches[0]
-    version = str(item.get("version", "")).strip()
-    if version != QURANENC_VERSION:
-        raise RuntimeError(
-            f"QuranEnc version mismatch: expected {QURANENC_VERSION}, got {version or 'missing'}"
-        )
-    database_url = item.get("database_url")
-    if not isinstance(database_url, str) or not database_url.startswith("https://"):
-        raise RuntimeError("QuranEnc did not provide an HTTPS database_url for this version")
     return {
-        "metadata_url": QURANENC_LIST_URL,
+        "publisher": "QuranEnc.com",
+        "translator": "Abu Bakr Zakaria",
         "translation_key": QURANENC_KEY,
-        "version": version,
-        "last_update": item.get("last_update"),
-        "title": item.get("title"),
-        "database_url": database_url,
+        "version": QURANENC_VERSION,
+        "release_date": QURANENC_RELEASE_DATE,
+        "metadata_url": QURANENC_DASHBOARD_URL,
+        "metadata_row": row,
+        "metadata_download_1": first,
+        "metadata_download_2": second,
+        "metadata_sha256_match": True,
     }
 
 def compare_downloads(url: str, directory: pathlib.Path, stem: str) -> dict:
@@ -108,12 +136,20 @@ def compare_downloads(url: str, directory: pathlib.Path, stem: str) -> dict:
         "status": "VERIFIED" if same_hash and same_size else "BLOCKED",
     }
 
+def verify_quranenc_surah(sura: int, directory: pathlib.Path) -> dict:
+    url = QURANENC_API_TEMPLATE.format(sura=sura)
+    return {
+        "sura": sura,
+        "url": url,
+        **compare_downloads(url, directory, f"quranenc-bengali-zakaria-sura-{sura:03d}"),
+    }
+
 def main() -> int:
     EVIDENCE_PATH.parent.mkdir(parents=True, exist_ok=True)
     evidence = {
         "schema": "trtt-iqra-source-integrity/v1",
         "run_timestamp_utc": utc_now(),
-        "verification_method": "two independent direct HTTPS downloads per pinned publisher URL; byte-level SHA-256 and size comparison",
+        "verification_method": "two independent direct HTTPS downloads per pinned source URL; byte-level SHA-256 and size comparison",
         "browser_extraction_used": False,
         "raw_source_artifacts_committed": False,
         "derived_text_generated": False,
@@ -140,48 +176,35 @@ def main() -> int:
                 **compare_downloads(TANZIL_URL, work, "tanzil-uthmani-v1.1"),
             }
 
-            try:
-                qmeta_first = quranenc_metadata()
-                qmeta_second = quranenc_metadata()
-                if qmeta_first["version"] != qmeta_second["version"]:
-                    raise RuntimeError("QuranEnc version changed between metadata reads")
-                if qmeta_first["database_url"] != qmeta_second["database_url"]:
-                    raise RuntimeError("QuranEnc database_url changed between metadata reads")
-                qurl = qmeta_first["database_url"]
-                evidence["sources"]["quranenc_bengali_zakaria"] = {
-                    "publisher": "QuranEnc.com",
-                    "translator": "Abu Bakr Zakaria",
-                    "version": qmeta_first["version"],
-                    "translation_key": QURANENC_KEY,
-                    "metadata_url": QURANENC_LIST_URL,
-                    "metadata_last_update": qmeta_first.get("last_update"),
-                    "title": qmeta_first.get("title"),
-                    "url": qurl,
-                    **compare_downloads(qurl, work, "quranenc-bengali-zakaria-v1.1.1"),
-                }
-            except Exception as metadata_error:
-                probe_url = (
-                    f"https://quranenc.com/api/v1/translation/sura/{QURANENC_KEY}/1"
-                )
-                blocked = {
-                    "publisher": "QuranEnc.com",
-                    "translator": "Abu Bakr Zakaria",
-                    "translation_key": QURANENC_KEY,
-                    "expected_version": QURANENC_VERSION,
-                    "metadata_url": QURANENC_LIST_URL,
-                    "version": "NOT CONFIRMED",
-                    "url": probe_url,
-                    "status": "BLOCKED",
-                    "reason": str(metadata_error),
-                }
-                try:
-                    blocked["api_probe_downloads"] = compare_downloads(
-                        probe_url, work, "quranenc-bengali-zakaria-sura-001-probe"
-                    )
-                    blocked["api_probe_status"] = blocked["api_probe_downloads"]["status"]
-                except Exception as probe_error:
-                    blocked["api_probe_error"] = f"{type(probe_error).__name__}: {probe_error}"
-                evidence["sources"]["quranenc_bengali_zakaria"] = blocked
+            quranenc = quranenc_metadata(work)
+            quranenc["api_endpoint_template"] = QURANENC_API_TEMPLATE
+            quranenc["surah_count_expected"] = 114
+            quranenc["surah_downloads"] = []
+            evidence["sources"]["quranenc_bengali_zakaria"] = quranenc
+
+            # Each official API response is retained byte-for-byte in the
+            # ephemeral runner only; all 114 surah URLs are fetched twice.
+            with ThreadPoolExecutor(max_workers=6) as pool:
+                results = list(pool.map(
+                    lambda sura: verify_quranenc_surah(sura, work),
+                    range(1, 115),
+                ))
+            quranenc["surah_downloads"] = results
+            quranenc["surah_count_verified"] = len(results)
+            quranenc["total_download_bytes_per_pass"] = sum(
+                item["download_1"]["byte_size"] for item in results
+            )
+            manifest = "".join(
+                f'{item["sura"]}:{item["download_1"]["byte_size"]}:'
+                f'{item["download_1"]["sha256"]}\n'
+                for item in results
+            ).encode("utf-8")
+            quranenc["ordered_surah_hash_manifest_sha256"] = hashlib.sha256(manifest).hexdigest()
+            quranenc["status"] = (
+                "VERIFIED"
+                if len(results) == 114 and all(item["status"] == "VERIFIED" for item in results)
+                else "BLOCKED"
+            )
 
         statuses = [item["status"] for item in evidence["sources"].values()]
         evidence["overall_status"] = (
