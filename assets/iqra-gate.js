@@ -33,6 +33,11 @@
 
   function updateEndState() {
     if (!scrollArea || !startButton) return;
+    if (scrollArea.clientHeight === 0) {
+      startButton.disabled = true;
+      if (status) status.textContent = "সম্পূর্ণ বিষয়বস্তুর শেষ পর্যন্ত স্ক্রল করলে শুরু করার বোতাম সক্রিয় হবে।";
+      return;
+    }
     const atEnd = scrollArea.scrollTop + scrollArea.clientHeight >= scrollArea.scrollHeight - 3;
     startButton.disabled = !atEnd;
     if (status) {
@@ -50,6 +55,7 @@
     scrollArea.scrollTop = 0;
     clearDeepLink();
     updateEndState();
+    window.requestAnimationFrame(() => window.requestAnimationFrame(updateEndState));
     window.dispatchEvent(new Event("iqra:reset"));
     gate.querySelector("#iqra-gate-title")?.focus({ preventScroll: true });
   }
