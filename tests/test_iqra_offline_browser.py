@@ -8,7 +8,6 @@ REPORT = ROOT / "reports" / "iqra-offline-browser-report.json"
 
 
 def pass_iqra_gate(page):
-    page.locator("[data-page='iqra']").click()
     page.locator("[data-iqra-gate]").wait_for(state="visible")
     if not page.locator("#iqra-reader-workspace").is_hidden():
         raise AssertionError("Reader/index became visible before the Gate was completed")
@@ -39,6 +38,7 @@ def main():
         "service_worker_controlled": False, "all_114_surahs_opened_offline": False,
         "gate_shown_before_index": False, "gate_locked_until_end": False,
         "gate_reopens_after_reload": False, "gate_available_offline": False,
+        "gate_assets_cached_offline": False,
         "surahs_opened_offline": 0, "ayahs_rendered_offline": 0,
         "quran_com_reference_links": 0, "tanzil_notice_cached_offline": False,
         "pwa_icons_cached_offline": False,
@@ -68,6 +68,8 @@ def main():
             page.wait_for_function("""async () => {
               const cache = await caches.open('iqra-offline-v1');
               return !!(await cache.match('./iqra-reader.json')) && !!(await cache.match('./TANZIL-NOTICE.md')) &&
+                !!(await cache.match('./assets/iqra-gate.js')) && !!(await cache.match('./assets/iqra-gate.css')) &&
+                !!(await cache.match('./assets/iqra-gate-content.html')) &&
                 !!(await cache.match('./assets/icons/iqra-icon-192.svg')) &&
                 !!(await cache.match('./assets/icons/iqra-icon-512.svg'));
             }""")
@@ -81,6 +83,11 @@ def main():
             page.locator("[data-iqra-gate]").wait_for(state="visible")
             report["gate_reopens_after_reload"] = True
             report["gate_available_offline"] = page.locator("[data-iqra-gate]").is_visible()
+            report["gate_assets_cached_offline"] = page.evaluate("""async () => {
+              const cache = await caches.open("iqra-offline-v1");
+              return !!(await cache.match("./assets/iqra-gate.js")) && !!(await cache.match("./assets/iqra-gate.css")) &&
+                !!(await cache.match("./assets/iqra-gate-content.html"));
+            }""")
             pass_iqra_gate(page)
             page.locator("#iqra-surah-list button[data-surah]").first.wait_for()
             report["service_worker_controlled"] = page.evaluate("() => !!navigator.serviceWorker.controller")
@@ -129,7 +136,10 @@ def main():
         REPORT.parent.mkdir(parents=True, exist_ok=True)
         REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
-    if not report["all_114_surahs_opened_offline"] or not report["service_worker_controlled"]:
+    if (not report["all_114_surahs_opened_offline"] or not report["service_worker_controlled"]
+            or not report["gate_shown_before_index"] or not report["gate_locked_until_end"]
+            or not report["gate_reopens_after_reload"] or not report["gate_available_offline"]
+            or not report["gate_assets_cached_offline"]):
         raise SystemExit("FAIL: offline browser proof incomplete")
 
 if __name__ == "__main__": main()
