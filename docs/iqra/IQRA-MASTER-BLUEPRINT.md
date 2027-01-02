@@ -380,33 +380,32 @@ A test that was not run must be marked **NOT TESTED**. A human review that has n
 
 ### Source of truth
 
-The `IQRA — THE QURAN (4) + ONE AYAH (26)` file in Draft PR #299 is the canonical source document for this blueprint.
+The `IQRA — THE QURAN (4) + ONE AYAH (26)` file in PR #299 is the canonical source document for this blueprint.
 
-### Mother #53 mirror
+### Mother #53 mirror — deferred and protected
 
-Mother #53 receives a complete byte-identical copy of the blueprint file as a planning mirror. The mirror:
-- Must contain the full document, not only a link or summary.
-- Must preserve all pre-existing Mother files and text.
-- Must remain OPEN / DRAFT / UNMERGED.
-- Must never be merged by AI.
-- Must not be marked ready, closed, retargeted or auto-merged.
-- Must carry a reference to the canonical IQRA PR once its number is known.
+Mother PR #53 is the permanent planning ledger and must remain **OPEN / DRAFT / UNMERGED**. It must not be merged, closed, marked ready, enabled for auto-merge, retargeted or modified by AI.
 
-The canonical and mirror files must have the same Git blob SHA. Any later edit must be copied to both locations in the same bounded update and the two blob SHAs rechecked. A matching SHA proves byte-identical file content, not semantic correctness or approval.
+The earlier mirror authorization recorded in this document's Section 19 was superseded by the Human Owner's later 2027-01-02 instructions for System Update 7 / Sections 29 and 30: Mother #53 and its branch must remain untouched, including no read, write, comment, retarget or status change during this work. The later, narrower instruction controls.
 
-This Owner-authorized mirror operation is a narrow exception to the earlier “do not edit Mother #53” instruction. It authorizes adding/updating only the IQRA Master Blueprint mirror and its directly required IQRA feature-register entry; it does not authorize changing Mother's status, title, base, review state or unrelated existing files.
+Therefore:
+- No byte-identical Mother mirror update is authorized in this PR's current scope.
+- The previous exact comparison at PR #299 head `1f8fc577afde0cefc5079f5daf9eb4a727c538d9` found different Git blob SHAs: canonical `35834d0c7fcbf4918c5f2005e3a405118d51783b`; Mother copy `324ece573d76feba986ad35aa14d2d97c2dd91e0`. The mirror is **NOT SYNCHRONIZED**. No later Mother read is implied by this record.
+- Do not claim that Mother #53 contains the complete current blueprint or that the mirror is synchronized.
+- Any future Mother mirror or ledger write requires Gist read-back/reconciliation, a separate explicit Owner instruction naming the exact permitted file/path/action, a fresh check of Mother protection, and all applicable repository gates. Until then, leave Mother #53 untouched and report the mirror as **DEFERRED / BLOCKED**.
+
+A matching Git blob SHA, if a future operation is separately authorized, proves byte-identical file content only; it does not prove semantic correctness, review or approval.
 
 ## 17. Definition of done for this blueprint work package
 
 - The canonical document exists at `docs/iqra/IQRA-MASTER-BLUEPRINT.md` in a Draft PR targeting `main`.
-- The complete document is mirrored in Mother #53.
-- Canonical and mirror Git blob SHAs match exactly.
-- The IQRA feature register identifies this work package without changing existing IDs.
-- The Draft PR remains OPEN / DRAFT / UNMERGED.
-- Mother #53 remains OPEN / DRAFT / UNMERGED.
+- The IQRA feature register identifies this work package without changing existing IDs and reports live PR states accurately.
+- Mother #53 remains OPEN / DRAFT / UNMERGED and untouched.
+- The Mother mirror status is explicitly **NOT SYNCHRONIZED / DEFERRED** under the later Owner no-touch instruction; it is not represented as a completed deliverable of this PR.
+- Any future mirror write is a separate Owner-authorized task after the Gist and protection gates in Section 16 are satisfied.
 - CI results are reported against the exact final Draft PR head.
-- Existing Mother content is verified unchanged.
-- No product code, runtime, Quran text, verification flags, deployment, release or production service is changed by this documentation-only work.
+- Review comments, GitHub review states and any approval evidence are described accurately; COMMENTED is not labelled APPROVED.
+- No product code, runtime, Quran text, verification flags, deployment, release or production service is changed by this documentation-only work package.
 
 ## 18. Open decisions for the Owner
 
@@ -567,13 +566,14 @@ These remain undecided until the Owner records a specific decision:
 5. If the Owner's verified email cannot be authoritatively confirmed, or any commit has a different/unverified author email, mark the identity gate **BLOCKED / NOT VERIFIED**. **Do not count that commit toward the required 26** and do not claim Owner authorship or contribution credit.
 6. Never rewrite another person's authorship, forge identity, or use an email without evidence that GitHub verifies it for the Owner's account.
 
-### 22.6 Mother #53 mirror after every completed Ayah
+### 22.6 Mother #53 index/ledger after every completed Ayah
 
-1. After each Ayah PR completes its 26-dimension work and reaches its authorized final state, update the IQRA mirror/evidence entry in Mother #53.
-2. The Mother entry must link the Ayah PR and record the 26 commit SHAs, final PR head, status, checks, author-email gate result and merge commit SHA if merged.
-3. Where the canonical blueprint or shared IQRA document is mirrored, fetch both copies and compare their Git blob SHA-1 values. Report both exact hashes and the equality result.
-4. Never claim a mirror is synchronized from matching titles or text previews alone; prove the exact blob hashes.
-5. Mother #53 itself remains **OPEN / DRAFT / UNMERGED**. Never merge, close, mark Ready or enable auto-merge on Mother #53.
+1. After an Ayah PR completes its 26-dimension work and reaches its authorized final state, a Mother #53 index/ledger update may occur only after the Gist-first reconciliation and separate Owner authorization required by Section 30.6.
+2. If separately authorized, the Mother entry is an index only: link the Ayah PR and record the 26 commit SHAs, final PR head, status, checks, author-email gate result and merge commit SHA if merged. Do not copy Ayah text or dimension content.
+3. Before any authorized write, re-check Mother #53's protected state, exact permitted branch/path/scope and all repository gates. Preserve all existing Mother content and status.
+4. Never claim a mirror is synchronized from matching titles or text previews alone; prove exact Git blob hashes when a mirror comparison is actually authorized.
+5. Mother #53 itself remains **OPEN / DRAFT / UNMERGED**. Never merge, close, mark Ready, enable auto-merge or retarget it.
+6. Until the Gist and separate authorization gates pass, report the Mother action as **NOT PERFORMED / DEFERRED / BLOCKED**. Do not access or modify Mother #53 under an instruction that requires it to remain untouched.
 
 ### 22.7 Ayah verification boundary
 
@@ -595,13 +595,11 @@ Every Ayah PR must report, at minimum:
 - Exact-head CI/check results and required review status.
 - Arabic source integrity and `verified=false` / human-verification evidence.
 - If merged: merge method, merge commit SHA and read-back proof that all 26 commits remain individually reachable.
-- Mother #53 mirror update and exact canonical/mirror blob hashes.
+- Mother #53 index/ledger status. If a separately authorized Mother update occurred, include the exact authorized path and blob-hash evidence; otherwise state **NOT PERFORMED / DEFERRED / BLOCKED** without claiming synchronization.
 
 **Fail-closed rule:** Missing evidence, a failed check, an unverified author email, a missing dimension commit, an empty/no-op commit, a source discrepancy or an unavailable required merge method blocks completion. Do not lower the standard, count incomplete work, or report PASS without proof.
 
 **Current instruction boundary:** Update the system documentation only. No Ayah has been selected or started by this change. No Ayah corpus, Arabic source, `verified` flag, application code, runtime, deployment or release is changed.
-
----
 
 ## 23. [IQRA GATE] দরজা, কুরআনের ইতিহাস ও সম্মান
 
