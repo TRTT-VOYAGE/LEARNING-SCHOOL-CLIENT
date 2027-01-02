@@ -36,11 +36,11 @@
 A new Chat must read, in order: `IQRA.md`, this contract, `docs/iqra/IQRA-HANDOVER.md`, `data/iqra-master-register.json`, `data/surahs.json`, the validator and its tests, then inspect live PRs and exact-head CI. Never infer status from an old chat or stale register.
 
 ## Current Stage 8 Owner authorization — 2027-01-02
-- Stage 4 is complete after Batch 003 / PR #285 merged and was read back from `main` at `f8b610c97375ac164bfcb407cb812f49ef890b94`.
+- Stage 4 completed after Batch 003 / PR #285 merged and was read back at `f8b610c97375ac164bfcb407cb812f49ef890b94`. Stage 8 / Batch 004 is now merged and read back at `207bd72f6e14cf34aeebf2aa13209dd9ddf446d9`; the next 16-Surah stage still requires fresh Owner instruction.
 - The Human Owner explicitly authorized eight complete Surahs, 57 ayahs total: An-Nas (114), Al-Masad (111), Al-Kafirun (109), Al-Ma'un (107), Al-Fil (105), Al-Humazah (104), At-Takathur (102), and Al-Qari'ah (101).
 - GitHub Actions must download the exact pinned Tanzil URL and match SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before parsing. A mismatch or download failure must stop extraction and fail CI.
 - New records start `verification.verified=false`; no quiz questions are created.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
 
-- **Stage 8 runner evidence:** PR #286, runner workflow run `53276333369`, source SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc`, byte size `1,396,684`, exactly 57 records generated. Evidence artifact ID `18456314987`. Records are proposed in an open PR, not merged or human-verified.
+- **Stage 8 merge read-back:** PR #286 merged at `207bd72f6e14cf34aeebf2aa13209dd9ddf446d9` (exact head `246549daedde12f60e9cae5cc6b571ff304c5f40`). Main contains exactly 57 Stage 8 ayah records. Runner run `53276333369` matched the pinned SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` at 1,396,684 bytes; evidence artifact `18456314987`. All records remain unverified; no quiz questions.

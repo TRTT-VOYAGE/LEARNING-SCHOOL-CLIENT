@@ -27,7 +27,8 @@
 ## Current Stage 8 authorization
 - An-Nas (114), Al-Masad (111), Al-Kafirun (109), Al-Ma'un (107), Al-Fil (105), Al-Humazah (104), At-Takathur (102), Al-Qari'ah (101).
 - The runner must hash-check the pinned Tanzil Uthmani 1.1 download against `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before extracting any ayah. Hash mismatch means stop and no records.
-- All 57 records remain unverified; no quiz questions.
+- PR #286 is MERGED and read back from main at `207bd72f6e14cf34aeebf2aa13209dd9ddf446d9`; exact head `246549daedde12f60e9cae5cc6b571ff304c5f40`.
+- Exactly 57 Stage 8 records are in main, all `verified=false`; no quiz questions. Next 16-Surah stage requires fresh Owner instruction.
 
 ## Truth boundary
 The assistant must not claim to have memorized, read, understood, or verified the entire Quran. Use versioned source data, source hashes, tests and human review. Code validation checks deterministic structure; it cannot certify tafsir, fiqh or theological interpretation.
@@ -35,4 +36,4 @@ The assistant must not claim to have memorized, read, understood, or verified th
 ## Permanent exclusion
 Mother PR #53 remains untouched and Owner-controlled. Do not comment, edit, retarget, close, ready or merge it.
 
-- **Stage 8 runner result:** verified hash match and 57 records generated on GitHub Actions run `53276333369`; artifact `18456314987`. PR #286 is open. The 57 ayahs remain unverified and are not counted as merged.
+- **Stage 8 runner and merge result:** run `53276333369` verified the exact pinned Tanzil hash and generated 57 records; artifact `18456314987`. PR #286 merged at `207bd72f6e14cf34aeebf2aa13209dd9ddf446d9` and all 57 files were read back from main. They remain unverified.
