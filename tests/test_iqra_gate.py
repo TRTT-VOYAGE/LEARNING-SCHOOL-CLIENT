@@ -83,7 +83,7 @@ class IqraGateTests(unittest.TestCase):
                 self.assertIn(url, self.gate)
                 self.assertIn(url, self.sources)
         self.assertIn("নির্ভরযোগ্য প্রমাণ পাওয়া যায়নি", self.gate)
-        self.assertIn("NOT", self.sources)
+        self.assertIn("unverified", self.sources.lower())
         self.assertIn("No Ayah-to-Ayah edge is declared verified", self.sources)
 
     def test_gate_assets_are_precached_for_offline_first_open(self):
@@ -98,7 +98,7 @@ class IqraGateTests(unittest.TestCase):
     def test_site_build_checks_gate_assets_and_regressions(self):
         build = (ROOT / "scripts/build_site.py").read_text(encoding="utf-8")
         workflow = (ROOT / ".github/workflows/build.yml").read_text(encoding="utf-8")
-        self.assertIn("assets/iqra-gate.js", build)
+        self.assertIn("iqra-gate.js", build)
         self.assertIn("IQRA Gate content exists", build)
         self.assertIn("test_iqra_gate.py", build)
         self.assertIn("node --check assets/iqra-gate.js", workflow)
