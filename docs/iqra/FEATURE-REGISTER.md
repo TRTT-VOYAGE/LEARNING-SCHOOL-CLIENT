@@ -25,4 +25,4 @@ PR-pending means records are proposed in an open review and are not merged, read
 
 | `IQRA-OFFLINE-001` | `IQRA-OFFLINE-001-WP01` | Free PWA reader: 114 Surahs / 6,236 Tanzil ayahs available offline | Offline Mode | PR #298 OPEN / DRAFT; verification false |
 
-| `IQRA-0014` | `IQRA-0014-WP01` | IQRA Master Blueprint — IQRA — THE SECOND WORLD (vision, architecture, verification and roadmap) | `IQRA-MASTER-001` | Draft PR #299; complete Mother #53 mirror present and hash-verified |
+| `IQRA-0014` | `IQRA-0014-WP01` | IQRA — THE QURAN (4) + ONE AYAH (26): two-tier Quran-wide and per-Ayah study framework | `IQRA-MASTER-001` | Draft PR #299; Mother #53 mirror synchronized |
