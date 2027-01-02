@@ -73,7 +73,7 @@
     "current_stage_ceiling_surahs": 4,
     "batch_002": {
       "pr": 282,
-      "status": "READY_FOR_EXACT_HEAD_CI_AND_MERGE",
+      "status": "EXACT_HEAD_CI_RECHECK",
       "surahs": [
         "Al-Asr",
         "Al-Kawthar"
