@@ -12,17 +12,17 @@
 - A — GitOps contract and this handover.
 - B — fail-closed ayah validator and negative fixture proof.
 - C — 114-Surah Master Register and consistency tests.
-- Owner merges A → B → C. AI does not merge.
+- Foundations A → B → C are already merged. The Owner delegated eligible non-Mother IQRA PR merges to DIAMOND KING / ChatGPT GPT-6, subject to exact-head CI, mergeability, scope, provenance, security, and review-thread gates.
 - No ayah PR before all three are merged and read back from main.
 
 ## Ayah PR protocol
-- Default: one PR = exactly one ayah. One-time Owner-authorized pilot exception: exactly seven Al-Fatihah records `001:001`–`001:007` in one PR, gated by the newly added pilot-authorization marker. After this pilot, one ayah per PR resumes.
+- Default: one PR = one complete Surah; short Surahs may be grouped in one PR when each Surah is complete. Partial-Surah imports are not allowed.
 - Path: `data/iqra-ayahs/SSS-AAA.json`.
 - Initial status is `verified=false`; never promote it automatically.
 - Record exact source edition, source URL, canonical `SSS:AAA` key, Arabic text hash and runtime translation metadata. Do not store Bengali translation payloads in the repository. A source URL alone does not establish semantic correctness.
 - Keep ambiguous or unreviewed content out of the verified count.
 - Update the master register only from merged, reviewed ayah records; do not count open PRs or legacy quiz questions as verified ayahs.
-- Growth caps: 1 → 2 → 4 → 8 → 16 → 32 → 64. Do not exceed the current stage.
+- Growth stages count Surahs, not PRs: 1 → 2 → 4 → 8 → 16. Current authorized ceiling: four complete Surahs. A later stage requires fresh Owner instruction.
 
 ## Truth boundary
 The assistant must not claim to have memorized, read, understood, or verified the entire Quran. Use versioned source data, source hashes, tests and human review. Code validation checks deterministic structure; it cannot certify tafsir, fiqh or theological interpretation.

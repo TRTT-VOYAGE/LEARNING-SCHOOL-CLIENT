@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "initiative": "IQRA-001",
+  "batch_id": "BATCH-002",
+  "one_time": true,
+  "owner_authorized_date": "2027-01-02",
+  "owner_authorization": "Explicit Owner instruction in ChatGPT: Al-Asr + Al-Kawthar together in one PR, six ayahs total; per-ayah PRs cancelled.",
+  "scope": [
+    "103:001-103:003",
+    "108:001-108:003"
+  ],
+  "files": [
+    "data/iqra-ayahs/103-001.json",
+    "data/iqra-ayahs/103-002.json",
+    "data/iqra-ayahs/103-003.json",
+    "data/iqra-ayahs/108-001.json",
+    "data/iqra-ayahs/108-002.json",
+    "data/iqra-ayahs/108-003.json"
+  ],
+  "quiz_questions": "NOT_CREATED — ayah review must happen first",
+  "verification_default": false
+}

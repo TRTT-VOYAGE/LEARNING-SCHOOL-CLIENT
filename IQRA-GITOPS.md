@@ -2,6 +2,10 @@
 
 Canonical operating contract: [docs/iqra/GITOPS.md](docs/iqra/GITOPS.md).
 
-**Human Owner reviews and merges every IQRA PR. AI prepares changes and evidence but never merges or self-approves.** Mother PR #53 is permanently excluded and must remain untouched. No ayah PR begins until Foundation A, B and C are Owner-merged and read back from `main` with green exact-head CI.
+**Owner delegation:** DIAMOND KING / ChatGPT GPT-6 may merge eligible non-Mother IQRA PRs after exact-head CI is fully successful, GitHub reports mergeable, changed-file scope and provenance are clean, and review threads/security checks are clear. Never self-approve, bypass protections, or merge skipped, pending, stale, failed or conflicted work.
 
-Default: one ayah per PR. One-time Owner-authorized pilot exception: one PR may contain exactly seven records for Surah Al-Fatihah (001:001–001:007) only. This exception is not reusable; after the pilot, one ayah per PR resumes. Growth stages remain 1, 2, 4, 8, 16, 32, 64. The stage is a ceiling, not a quota; do not exceed 64 without a new Owner instruction. `verified=true` requires human source review. Open PRs and legacy quiz questions never count as verified.
+**Mother PR #53:** permanently excluded; keep OPEN / DRAFT / UNMERGED and untouched.
+
+**Ayah unit:** one PR per complete Surah by default. Multiple short Surahs may share a PR only when each included Surah is complete. New records start `verified=false`; no quiz questions before human ayah review.
+
+**Growth:** stages count Surahs, not PRs: 1 → 2 → 4 → 8 → 16. Current ceiling: four complete Surahs. A later stage requires new Owner instruction. The Owner remains the final authority; delegation does not authorize deployment, release, publication, workflow dispatch or settings changes.

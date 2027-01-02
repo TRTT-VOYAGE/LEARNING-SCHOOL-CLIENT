@@ -7,8 +7,11 @@ def validate(register_path=REG,catalogue_path=CAT):
  r=json.loads(register_path.read_text(encoding="utf-8")); c=json.loads(catalogue_path.read_text(encoding="utf-8")); rows=c["surahs"]; errors=[]
  if r.get("initiative")!="IQRA-001":errors.append("initiative must be IQRA-001")
  p=r.get("policy",{})
- if p.get("one_ayah_per_pr") is not True:errors.append("one_ayah_per_pr must be true")
- if p.get("growth_stages")!=[1,2,4,8,16,32,64]:errors.append("growth stages must be 1,2,4,8,16,32,64")
+ if p.get("one_ayah_per_pr") is not False:errors.append("one_ayah_per_pr must be false")
+ if p.get("unit_of_work")!="complete_surah":errors.append("unit_of_work must be complete_surah")
+ if p.get("growth_unit")!="surahs":errors.append("growth_unit must be surahs")
+ if p.get("growth_stages")!=[1,2,4,8,16]:errors.append("growth stages must be 1,2,4,8,16 Surahs")
+ if p.get("current_stage_ceiling_surahs")!=4:errors.append("current stage ceiling must be four Surahs")
  actual=r.get("surahs")
  if not isinstance(actual,list) or len(actual)!=114:return errors+["register must contain exactly 114 Surahs"]
  if [x.get("number") for x in actual]!=list(range(1,115)):errors.append("Surah numbers must be contiguous 1..114")
@@ -20,7 +23,6 @@ def validate(register_path=REG,catalogue_path=CAT):
   if any(type(x)is not int for x in (merged,verified,remaining)):errors.append(f"Surah {n}: counters must be integers");continue
   if not 0<=verified<=merged<=expected["ayah_count"]:errors.append(f"Surah {n}: invalid merged/verified counters")
   if remaining!=expected["ayah_count"]-merged:errors.append(f"Surah {n}: remaining_ayahs arithmetic mismatch")
-  if verified>merged:errors.append(f"Surah {n}: verified cannot exceed merged")
   ready=item.get("ready_ayahs")
   if not isinstance(ready,list) or any(type(a)is not int or not 1<=a<=expected["ayah_count"] for a in ready):errors.append(f"Surah {n}: ready_ayahs must be valid ayah numbers")
   ranges=item.get("remaining_ayah_ranges")
