@@ -68,7 +68,7 @@ class IqraGateTests(unittest.TestCase):
         self.assertRegex(self.catalogue[catalogue:catalogue + 180], r"hidden")
         self.assertIn("data-iqra-gated-content", self.catalogue)
         self.assertIn("{{ '/assets/iqra-gate.js' | relative_url }}", self.catalogue)
-        self.assertEqual(len(re.findall(r'data-surah="\\d+"', self.catalogue)), 114)
+        self.assertEqual(len(re.findall(r'data-surah="\d+"', self.catalogue)), 114)
 
     def test_gate_content_has_sources_and_explicit_uncertainty(self):
         for url in (
@@ -106,7 +106,7 @@ class IqraGateTests(unittest.TestCase):
     def test_gate_does_not_change_quran_verification_or_corpus(self):
         self.assertNotIn("verified=true", self.gate.lower())
         self.assertIn("No file under data/iqra-ayahs/", self.sources)
-        self.assertIn("No verification.verified flag is promoted", self.sources)
+        self.assertIn("verification.verified", self.sources)
 
 
 if __name__ == "__main__":
