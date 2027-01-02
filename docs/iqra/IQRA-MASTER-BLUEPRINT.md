@@ -1251,11 +1251,31 @@ The Golden Template is a reusable **structure and validation contract**, not a s
 
 ### 31.3 Compounding PR system — bounded parallelism, naming, ownership and PR contract
 
+**Relationship to Section 27 — engineering parallelism is not reading-order parallelism:**
+- Section 27 governs the learner-facing canonical journey and remains strict: Surah 1–114, Ayah 1–final Ayah within each Surah, with no forward skip. Section 31.3 governs engineering work queues, branches, review and PR concurrency; it does not amend Section 27.
+- Multiple Child PRs may be prepared/reviewed in parallel only when they have disjoint paths, explicit dependencies and the applicable source/review gates. This is engineering throughput, not permission to expose, unlock, publish or mark later Surahs/Ayahs as sequentially available.
+- A later Surah's draft/content work may be prepared ahead in an isolated branch where authorized, but learner-facing forward progression, completion registers and release activation must continue to obey Section 27.3–27.7. No parallel PR, merge, cache, search, bookmark or notification may bypass the next permitted coordinate.
+- If parallel engineering creates a dependency or shared-file conflict, serialize that work; Section 27's canonical coordinates and Owner-only written exception rule prevail. Any genuine exception to Section 27 requires the prior written Owner authorization specified in Section 27.5, not a PR-cap decision or AI recommendation.
+
 **Parallelism policy (initial conservative operating target):**
 - Maximum **4 active implementation Child PRs** at once across the IQRA lane, plus at most **1 integration/design PR**. These are caps, not quotas; fewer or zero is correct when gates or reviewer capacity require it.
 - Maximum **2 active PRs per Surah** only when they modify disjoint, independently reviewable paths and have an explicit dependency plan. Prefer one Ayah Child PR per Ayah where the 26-dimension contract applies.
 - Never run two writers against the same file/path concurrently. Shared schemas, Golden Template, source manifests and global-dimension contracts are serialized behind one integration owner/branch.
 - A failed PR does not justify opening duplicates. Fix the original branch/PR where safe; otherwise close it transparently and link the replacement to its predecessor.
+
+**Throughput model for the 6,236-Ayah corpus (planning estimate, not a delivery promise):**
+- Planning baseline: 6,236 Ayahs. If the required unit is one Ayah Child PR and each such PR contains 26 substantive dimension commits, the full baseline represents up to **6,236 Ayah PRs** and **162,136 dimension commits**. This arithmetic excludes the separate four Global Dimension promotions, Golden Template work, fixes, re-reviews and any already completed work; subtract only work proven complete by ledger/read-back evidence.
+- At a hard cap of 4 active Child PRs, the theoretical minimum is **1,559 sequential PR waves** (6,236 ÷ 4), assuming every slot is continuously occupied and every PR is accepted first time. The cap alone cannot tell us calendar duration: actual cycle time, reviewer capacity, source readiness, failed checks and rework are unknown.
+- Let **T** be the measured average end-to-end calendar days from opening a ready Ayah PR to merge (including review, CI and rework), and **U** be average slot utilization from 0 to 1. Estimated calendar duration is **1,559 × T ÷ U days**. Illustrations at full utilization only: T=1 day → 1,559 days (~4.3 years); T=3 days → 4,677 days (~12.8 years); T=7 days → 10,913 days (~29.9 years). These are scenarios, not forecasts; no date may be promised until a representative pilot measures T and U.
+- A PR counts toward throughput only after its exact head passes all required checks, independent review and applicable Owner gate, then is merged and read back. Opened, drafted, blocked, failed or merely generated PRs do not count as completed Ayahs. Never trade away the 26-commit contract, evidence quality or canonical order to improve the rate.
+
+**Conditions for raising the active Child PR cap (4 → 6 → 8; no automatic scaling):**
+1. Start at 4. Keep each increase as a separately recorded, reversible operating decision; never exceed 8 without a new explicit Owner decision and evidence.
+2. Run at least four consecutive weekly review windows at the current cap with 100% required-check success on exact heads before merge, no unresolved critical security/privacy/licensing issue, no lost provenance, no duplicate/shared-path writer, no unresolved merge conflict, and no overdue mandatory review.
+3. Demonstrate reviewer capacity: AI-2 independent review is genuinely performed for every candidate, human approvals are not bottlenecked or rubber-stamped, and queue age/rework remain within Owner-set thresholds recorded before the trial.
+4. Demonstrate API headroom from observed rate-limit headers and no secondary-rate-limit incidents; CI capacity and runner queue time must remain healthy. If any metric degrades, freeze new intake and reduce to the last stable cap.
+5. Increase only after a written Owner approval states the new cap, scope, start/end time, success metrics and rollback trigger. The cap is a maximum, never a quota or target to fill.
+
 
 **Branch naming:**
 - Golden Template: `iqra/golden-template-v<MAJOR>-<MINOR>-<YYYYMMDD>`
@@ -1296,6 +1316,16 @@ Branch names are unique per task; never reuse a branch for unrelated work or for
 ### 31.4 Night Loop — scheduled design, exact-head checks and fail-closed merge gate
 
 The night loop is a finite, auditable cycle, not an infinite agent or an assumption that background execution exists. A scheduled workflow may be implemented only in a separate authorized PR and only after its permissions, triggers, secrets and side effects are reviewed.
+
+**Owner authorization lease, expiry and kill switch (fail-closed):**
+- A Night Loop run may act only under a prior, explicit, written Owner authorization record. The record must bind the exact repository, workflow/version, permitted branch/PR and paths, allowed operations, maximum run count, start time and UTC expiry. Broad or implied permission is invalid.
+- Default lease: **one run, maximum 12 hours**, whichever ends first. The Owner may specify a shorter window; a longer or recurring lease requires a separate explicit written approval that states its reason, scope and end time. No authorization silently renews.
+- The lease expires automatically at its UTC expiry, when the authorized run completes, when the named head/branch changes, or when the scope/dependencies change—whichever happens first. Expiry means stop: no new jobs, writes, retries, PR updates or merge actions under that lease.
+- **Owner kill switch:** the Human Owner may revoke authorization at any time, without giving a reason. A clear written revocation in the designated PR/control record is sufficient; where the workflow is running, the operator must also disable/cancel the workflow run and revoke or suspend its granted write permissions/token where technically available. If revocation cannot be confirmed, assume the loop is stopped and do not resume.
+- On revocation: stop scheduling immediately, cancel queued/in-progress jobs, prevent new writes, preserve logs and partial outputs for audit, report the exact stopped state and outstanding side effects, and leave all PRs unmerged. Do not auto-restart or transfer the authorization to another agent/operator.
+- The Night Loop has **no standing merge permission**. Merge requires a separate, PR-specific Owner approval/delegation for the exact current head SHA and the repository's required human/platform gates. A Night Loop lease, green CI, prior PR approval or silence never substitutes for that approval.
+- Every run records authorization reference, approver, scope, issued/expiry/revocation timestamps, workflow/run IDs and final action. Missing, ambiguous, expired or revoked authorization is BLOCKED.
+
 
 **Preflight and checks, in order:**
 1. Read Owner Law, current Loop State, repository instructions, current Mother/Parent contract and task-specific rules.
