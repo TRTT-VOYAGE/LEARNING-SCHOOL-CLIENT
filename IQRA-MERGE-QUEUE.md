@@ -1,13 +1,12 @@
-# IQRA Foundation Merge Queue
+# IQRA Merge Authority and Foundation Record
 
-**Owner-only merge.** Do not merge automatically or by the AI.
+Foundations A, B and C are already merged and read back from `main`:
+- A — GitOps, PR #270
+- B — Validator, PR #271
+- C — Master Register, PR #272
 
-| Order | Foundation | PR | Branch | Required before next |
-|---:|---|---:|---|---|
-| 1 | A — GitOps | #270 | `iqra/foundation-a-gitops` | Owner review + exact-head CI green |
-| 2 | B — Validator | #271 | `iqra/foundation-b-validator` | A merged; validator and negative fixture CI green |
-| 3 | C — Master Register | #272 | `iqra/foundation-c-master-register` | B merged; 114-Surah register CI green |
+**Merge delegation:** The Owner delegated eligible non-Mother IQRA PR merges to DIAMOND KING / ChatGPT GPT-6. Before each merge, verify exact current head SHA, all required CI SUCCESS, mergeability, changed-file scope, provenance/licensing, security/privacy, and review-thread state. Never self-approve or bypass protections.
 
-After all three are merged, read back their files from `main` and verify CI on the resulting main head. The Owner-authorized first pilot is exactly seven Al-Fatihah ayahs (`001:001`–`001:007`) in one PR, with a one-time authorization marker and exact seven-file CI gate. After this pilot, the default one-ayah-per-PR rule resumes. Subsequent stage ceilings remain 1 → 2 → 4 → 8 → 16 → 32 → 64; no stage above 64 without a new Owner instruction.
+**Growth law:** one PR per complete Surah by default; short complete Surahs may be grouped. Growth stages count Surahs: 1 → 2 → 4 → 8 → 16. Current ceiling: four Surahs. New records remain `verified=false` and no quiz questions are created before human ayah review.
 
-Mother PR #53 is not part of this queue and must remain untouched.
+Mother PR #53 is not part of this queue and must remain OPEN / DRAFT / UNMERGED and untouched.
