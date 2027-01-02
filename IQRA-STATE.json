@@ -61,7 +61,12 @@
       "record_count": 7,
       "rule": "This single Surah Al-Fatihah pilot is the only multi-ayah PR exception; after it, one ayah per PR resumes.",
       "human_source_review_required": true,
-      "verified_default": false
+      "verified_default": false,
+      "implementation_head_sha": "e5f666a3374369db8d0a8d3a4bdc13ba6fb02216",
+      "evidence_ledger_paths": [
+        "LOOP-STATE.md",
+        "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
+      ]
     }
   },
   "source_lock": {

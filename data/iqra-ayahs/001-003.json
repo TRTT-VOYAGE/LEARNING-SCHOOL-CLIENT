@@ -31,5 +31,9 @@
     "reviewed_by": "",
     "reviewed_at": "",
     "evidence_url": ""
-  }
+  },
+  "evidence_ledger_paths": [
+    "LOOP-STATE.md",
+    "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
+  ]
 }

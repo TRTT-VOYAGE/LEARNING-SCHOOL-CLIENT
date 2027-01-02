@@ -41,3 +41,8 @@
 - Human Owner must review the source records before any `verified=true` transition.
 - The one-time seven-record pilot does not authorize any other bundled ayah PR.
 - Mother PR #53 remains untouched, OPEN / DRAFT / UNMERGED.
+
+
+## Append-only project evidence
+
+The PR lifecycle record is appended to `LOOP-STATE.md` and `docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md`. This is documentation-only evidence; the Arabic source strings and their per-verse SHA-256 values are unchanged. Implementation head before the ledger checkpoint: `e5f666a3374369db8d0a8d3a4bdc13ba6fb02216`.
