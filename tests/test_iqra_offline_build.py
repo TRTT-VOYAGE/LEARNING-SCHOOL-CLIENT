@@ -29,6 +29,8 @@ class OfflineCorpusBuildTests(unittest.TestCase):
         self.assertEqual(surahs[2]["basmala_arabic"], BASMALA)
         self.assertNotIn(BASMALA, surahs[2]["verses"][0]["display_text_arabic"])
         self.assertIsNone(surahs[9]["basmala_arabic"])
+        self.assertEqual(surahs[95]["basmala_arabic"], "بِّسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ")
+        self.assertEqual(surahs[95]["verses"][0]["display_text_arabic"], "وَٱلتِّينِ وَٱلزَّيْتُونِ")
         self.assertEqual(surahs[114]["basmala_arabic"], BASMALA)
     def test_raw_tanzil_verse_text_is_preserved_verbatim(self):
         raw = {}

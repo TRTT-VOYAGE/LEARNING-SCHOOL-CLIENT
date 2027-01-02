@@ -10,6 +10,8 @@ EXPECTED_BYTES = 1_396_684
 EXPECTED_SURAHS = 114
 EXPECTED_AYAHS = 6_236
 BASMALA = "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ"
+BASMALA_FIRST_WORDS = {"بِسْمِ", "بِّسْمِ"}
+BASMALA_REMAINING_WORDS = ("ٱللَّهِ", "ٱلرَّحْمَـٰنِ", "ٱلرَّحِيمِ")
 SOURCE_URL = ("https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2"
               "&marks=true&sajdah=true&rub=true&tatweel=true&agree=true")
 
@@ -51,12 +53,13 @@ def build_corpus(source_path: Path, surah_metadata_path: Path, output_path: Path
             raise ValueError(f"BLOCKED: Surah {number} count {len(verses)} != metadata {expected_counts[number]}")
         basmala = None
         if number not in (1, 9):
-            prefix = BASMALA + " "
             first_text = verses[0]["text_arabic"]
-            if not first_text.startswith(prefix):
-                raise ValueError(f"BLOCKED: Surah {number} missing expected Basmala prefix")
-            basmala = BASMALA
-            verses[0]["display_text_arabic"] = first_text[len(prefix):]
+            parts = first_text.split(" ", 4)
+            if (len(parts) != 5 or parts[0] not in BASMALA_FIRST_WORDS
+                    or tuple(parts[1:4]) != BASMALA_REMAINING_WORDS or not parts[4]):
+                raise ValueError(f"BLOCKED: Surah {number} missing a recognized verbatim Basmala prefix")
+            basmala = " ".join(parts[:4])
+            verses[0]["display_text_arabic"] = parts[4]
             if not verses[0]["display_text_arabic"]:
                 raise ValueError(f"BLOCKED: Surah {number} first ayah became empty after display split")
         result_surahs.append({
