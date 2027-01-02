@@ -1007,3 +1007,113 @@ The future implementation must prove:
 7. This exception does not authorize merge, Ready conversion, close, retarget, publication, release, runtime changes, MCQ content creation or Ayah implementation.
 
 **Current state at authoring:** Sections 26–28 are documentation-only additions to PR #299's existing feature branch. Public Gist read-back, ledger entries and Mother mirror remain pending. Mother #53 has not been modified by this update.
+
+### 28.8 Owner-authorized exception — System Update 7 / Section 29
+
+**Dated Owner instruction: 2027-01-02.** The Human Owner explicitly authorizes adding Section 29 to the existing PR #299 branch while public Gist read-back remains NOT VERIFIED, under these conditions:
+
+1. This exception is limited to the documentation-only addition of Section 29 in this PR #299 branch. It does not generally waive or rewrite S010.
+2. Mother PR #53 and its branch remain completely untouched and OPEN / DRAFT / UNMERGED.
+3. Do not modify the public Gist or any other repository.
+4. Record this exception and its exact commit/PR/head/check evidence in the public ledger later, after Gist read-back becomes available and reconciliation is performed.
+5. The later Gist ledger entry and any subsequent Mother #53 mirror are separate steps. Do not mirror Section 29 to Mother #53 until the applicable Gist reconciliation and separate authorization/gates are satisfied.
+6. This exception does not authorize merge, Ready conversion, close, retarget, publication, release, runtime implementation, or test-repository work. Test-repository work requires separate Owner authorization.
+
+---
+
+## 29. COMMIT PROVENANCE, OWNER CO-AUTHORSHIP AND APPROVAL EVIDENCE
+
+**Purpose:** Ensure that every IQRA dimension commit truthfully identifies its actual author and committer, and that TRTTVOYAGE co-authorship is recorded only when the Human Owner's contribution to that exact dimension is evidenced. This is a governance specification; it does not authorize bulk commits or create any Ayah/dimension implementation.
+
+### 29.1 Actual Author — identify the real work creator
+
+- The Git commit Author MUST identify the person or automation that actually authored the substantive change.
+- If an AI/automation system generated or materially authored the change, identify that AI/automation truthfully using its approved, stable author identity. Never substitute the Human Owner's identity merely to create profile contributions.
+- If a human materially authored the change, use that human's verified GitHub-associated author identity, subject to repository policy and consent.
+- Do not use a shared Owner identity as a proxy for an AI, agent, bot or other human author.
+- Do not rewrite or falsify author metadata after the fact to obtain contribution credit.
+
+### 29.2 Conditional TRTTVOYAGE Co-authored-by
+
+The exact trailer below MAY be added to a dimension commit only when all three conditions are independently evidenced for that specific dimension:
+
+`Co-authored-by: TRTTVOYAGE <verified-owner-associated-email>`
+
+1. **Owner direction:** the Human Owner gave a specific instruction for that dimension's work.
+2. **Owner review:** the Human Owner reviewed the actual dimension change/diff and its supporting evidence.
+3. **Owner approval:** the Human Owner explicitly approved that exact dimension change before the commit is finalized or attributed.
+
+- All three conditions are conjunctive. Direction alone, general project ownership, a broad instruction, review without approval, or approval of a different dimension is insufficient.
+- The email in the trailer MUST be a verified, Owner-authorized address associated with the TRTTVOYAGE GitHub identity. Do not guess, scrape, expose or invent an email. If no approved address is available, omit the trailer and record the reason.
+- No approval means no `Co-authored-by` trailer. Absence of the trailer is the correct outcome, not a failure to decorate the commit.
+- Co-authorship is not a substitute for the actual Author field and MUST NOT be used to misrepresent who created the change.
+- The PR evidence must identify the exact dimension, Owner direction reference, reviewed diff/commit, explicit approval reference and resulting commit SHA. Evidence must be retrievable from the PR conversation/review record or an explicitly linked, access-controlled Owner record.
+
+### 29.3 Committer — identify the actual committing actor
+
+- The Git commit Committer MUST identify the person or automation that actually created/recorded the commit object.
+- When a workflow or bot creates the commit, use that workflow/bot's real configured committer identity; do not set the Owner as Committer unless the Owner actually created the commit.
+- Preserve the platform's authentic commit metadata and workflow run provenance.
+- Author and Committer may be the same only when the same actor actually performed both roles. Never force them to match for appearance.
+
+### 29.4 Owner approval record in every dimension PR
+
+Before a dimension PR can pass its provenance gate, its PR conversation/evidence must contain an Owner approval record that includes:
+
+- Canonical Surah/Ayah and dimension number/name.
+- Exact scope and changed path(s).
+- Owner direction reference.
+- Exact diff or commit SHA reviewed.
+- Explicit approval statement tied to that dimension.
+- Approval timestamp and GitHub review/comment reference.
+- Whether the conditional TRTTVOYAGE co-author trailer is authorized; if yes, the verified approved identity used.
+- Actual Author, actual Committer, commit SHA and workflow/run reference where applicable.
+
+A general PR approval does not automatically approve all 26 dimensions. Each dimension needs its own traceable Owner direction, review and approval evidence before receiving Owner co-author attribution. Required GitHub human review remains governed by repository rules; automation MUST NOT impersonate or self-approve as the Owner.
+
+### 29.5 Prohibited attribution and artificial contribution
+
+The following are prohibited:
+
+- Claiming the Owner authored work actually created by AI/automation or another person.
+- Adding TRTTVOYAGE as co-author without all three dimension-specific Owner conditions and verified identity.
+- Fabricating, guessing, borrowing or exposing an email address.
+- Empty, no-op, placeholder, duplicate, artificial-churn or otherwise non-substantive commits.
+- Splitting or multiplying commits solely to inflate contribution counts.
+- Backdating commits, falsifying timestamps, rewriting metadata or manipulating branches to manufacture contribution graph activity.
+- Claiming that every commit will necessarily appear as a GitHub profile contribution; GitHub's contribution rules and repository settings determine graph eligibility.
+
+Every dimension commit MUST represent one real, bounded, substantive change under the existing Section 22/25 one-dimension/one-commit contract. A failed or incomplete dimension remains incomplete; never create a commit merely to fill a count.
+
+### 29.6 Fail-closed provenance validation
+
+For each dimension commit, validate and retain evidence for:
+
+1. Commit object Author name/email and GitHub identity association where applicable.
+2. Commit object Committer name/email and actual committing workflow/person.
+3. Exact commit SHA, parent, changed path and substantive diff.
+4. Owner direction, review and explicit approval for that exact dimension.
+5. Presence of the TRTTVOYAGE co-author trailer only if all three Owner conditions and verified email are proven.
+6. PR approval/comment/review references and workflow run identity.
+7. No empty/no-op/duplicate/artificial-churn commit.
+8. Exact-head CI and required review gates.
+
+If any identity, approval, email association, diff, or provenance evidence is missing or uncertain, mark the dimension **BLOCKED / NOT VERIFIED**. Omit the co-author trailer. Do not claim contribution attribution or completion.
+
+### 29.7 Acceptance tests
+
+The implementation/test repository (which requires a separate Owner authorization) must later prove:
+
+1. AI-authored changes retain the approved AI/automation Author identity.
+2. Committer matches the actual committing actor/workflow.
+3. Owner co-author trailer is present only when direction, review and approval all exist for that exact dimension.
+4. Missing any one of the three Owner conditions prevents co-author attribution.
+5. An unverified or unavailable Owner email prevents the trailer.
+6. Each dimension PR contains its dimension-specific Owner approval record.
+7. A general PR approval cannot authorize co-authorship for unreviewed dimensions.
+8. Empty, no-op, duplicate and artificial-churn commits fail validation.
+9. Metadata and PR evidence reconcile to the same exact commit SHA.
+10. No test or automation can impersonate the Owner or manufacture a contribution claim.
+
+**Current instruction boundary for System Update 7:** Documentation only. Add this Section 29 and the Section 28.8 exception record to the existing PR #299 branch. Do not create test-repository files or workflows, alter existing commits, generate any dimension commits, change Quran content or verification flags, touch Mother #53, modify the Gist or any other repository, merge, publish or release.
+
