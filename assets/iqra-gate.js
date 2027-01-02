@@ -18,7 +18,7 @@
     const url = new URL(window.location.href);
     let changed = Boolean(url.hash);
     url.hash = "";
-    ["surah", "ayah", "bookmark", "notification", "restore", "restored", "search", "q"].forEach((key) => {
+    ["surah", "ayah", "bookmark", "bookmarks", "notification", "notifications", "restore", "restored", "search", "q"].forEach((key) => {
       if (url.searchParams.has(key)) {
         url.searchParams.delete(key);
         changed = true;
