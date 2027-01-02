@@ -1,0 +1,60 @@
+{
+  "schema": "trtt-iqra-source-integrity-summary/v1",
+  "proof_status": "VERIFIED",
+  "proof_head_sha": "7eee4d4bd0d8fa34adebf2dc548a9314fb559107",
+  "workflow_run_id": 53223216688,
+  "workflow_run_url": "https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/53223216688",
+  "artifact_id": 18435380545,
+  "artifact_url": "https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/actions/runs/53223216688/artifacts/18435380545",
+  "artifact_zip_sha256": "13c78127ccc8253be5a0029f9090c910909cefc78422cf579a992f4059ba437c",
+  "run_started_at_utc": "2027-01-02T00:30:35Z",
+  "completed_at_utc": "2027-01-02T00:30:48Z",
+  "browser_extraction_used": false,
+  "raw_source_artifacts_committed": false,
+  "derived_text_generated": false,
+  "sources": {
+    "tanzil_uthmani": {
+      "publisher": "Tanzil Project",
+      "version": "1.1",
+      "source_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
+      "parameters": {
+        "quranType": "uthmani",
+        "outType": "txt-2",
+        "marks": "true",
+        "sajdah": "true",
+        "rub": "true",
+        "tatweel": "true",
+        "agree": "true"
+      },
+      "options": {
+        "pause_marks": "ON",
+        "sajdah_signs": "ON",
+        "rub_el_hizb": "ON",
+        "tatweel": "ON"
+      },
+      "download_count": 2,
+      "byte_size_each": 1396684,
+      "sha256_each": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+      "sha256_match": true,
+      "byte_size_match": true,
+      "status": "VERIFIED"
+    },
+    "quranenc_bengali_zakaria": {
+      "publisher": "QuranEnc.com",
+      "translator": "Abu Bakr Zakaria",
+      "translation_key": "bengali_zakaria",
+      "version": "1.1.1",
+      "release_date": "2021-05-22",
+      "dashboard_url": "https://quranenc.com/dashboard/",
+      "surah_api_url_template": "https://quranenc.com/api/v1/translation/sura/bengali_zakaria/{sura_number}",
+      "surah_count": 114,
+      "downloads_per_surah": 2,
+      "total_download_bytes_per_pass": 30607538,
+      "ordered_surah_hash_manifest_sha256": "a532b251aec1fbe8e0201bc96e35df356de9e673fb99079e3d95868a3a2cc458",
+      "all_surah_hashes_and_sizes_match": true,
+      "status": "VERIFIED"
+    }
+  },
+  "verification_boundary": "VERIFIED means publisher version identity was confirmed and the two direct downloads of each exact source URL matched byte-for-byte by SHA-256 and size. It does not certify semantic correctness or grant permissions beyond the publishers' terms.",
+  "next_steps": "No raw source payload or derived clean text is committed. Keep source immutable; any later derived text must be a separate layer tied to these hashes. Each PR head reruns verification."
+}
