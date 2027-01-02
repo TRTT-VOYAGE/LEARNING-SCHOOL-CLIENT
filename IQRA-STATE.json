@@ -45,9 +45,11 @@
       2,
       4,
       8,
-      16
+      16,
+      32,
+      64
     ],
-    "maximum_stage": 16,
+    "maximum_stage": 64,
     "verified_ayahs": 7,
     "blocker": "Al-Asr and Al-Kawthar records are source-checked but remain human-review pending; no quiz questions.",
     "merged_ayahs": 13,
@@ -79,7 +81,16 @@
       "ayahs": 6,
       "verified": false,
       "quiz_questions": "NOT_CREATED"
-    }
+    },
+    "growth_stage_caps_legacy_note": "Deprecated compatibility field for the existing GitOps validation workflow only; authoritative growth stages are growth_stage_caps_surahs.",
+    "growth_stage_caps_surahs": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "maximum_stage_surahs": 16
   },
   "source_lock": {
     "pr": 273,
