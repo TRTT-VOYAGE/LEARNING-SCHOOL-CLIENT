@@ -15,6 +15,45 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  pwa-install-icons:
+    name: Validate PWA 192px and 512px install icons
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate manifest icon declarations and source assets
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const manifest = JSON.parse(fs.readFileSync('manifest.webmanifest', 'utf8'));
+          const required = new Map([
+            ['192x192', 'assets/icons/iqra-icon-192.svg'],
+            ['512x512', 'assets/icons/iqra-icon-512.svg']
+          ]);
+          for (const [size, expectedPath] of required) {
+            const icon = (manifest.icons || []).find(item =>
+              item.sizes.split(/\s+/).includes(size) &&
+              item.src.replace(/^\.\//, '') === expectedPath &&
+              item.type === 'image/svg+xml' &&
+              item.purpose.split(/\s+/).includes('maskable')
+            );
+            if (!icon) throw new Error(`Missing manifest icon declaration: ${size}`);
+            const svg = fs.readFileSync(expectedPath, 'utf8');
+            const dimension = Number(size.split('x')[0]);
+            if (!new RegExp(`<svg[^>]*width=["']${dimension}["'][^>]*height=["']${dimension}["']`).test(svg)) {
+              throw new Error(`SVG dimensions do not match ${size}: ${expectedPath}`);
+            }
+            if (!/viewBox=["']0 0 512 512["']/.test(svg)) {
+              throw new Error(`Expected scalable 512 viewBox: ${expectedPath}`);
+            }
+            console.log(`PASS: ${size} manifest icon -> ${expectedPath}`);
+          }
+          NODE
+
   build:
     name: Validate and build static site
     runs-on: ubuntu-latest
@@ -29,6 +68,8 @@ jobs:
       - name: Check application JavaScript syntax
         run: |
           node --check assets/app.js
+          node --check assets/iqra-reader.js
+          node --check service-worker.js
           node --check assets/workflow-engine.js
           node --check assets/workflow-studio.js
       - name: Test workflow engine
@@ -37,6 +78,16 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Install Chromium for offline PWA browser proof
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Test IQRA offline corpus builder
+        env:
+          PYTHONPATH: scripts
+        run: python -m unittest discover -s tests -p "test_iqra_offline_build.py" -v
 
       - name: Test IQRA progress tracker
         run: python -m unittest -v test_iqra
@@ -49,6 +100,17 @@ jobs:
 
       - name: Validate and build
         run: python scripts/build_site.py
+
+      - name: Prove every Surah opens with the browser offline
+        run: python tests/test_iqra_offline_browser.py
+
+      - name: Upload offline browser evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-offline-browser-report
+          path: reports/iqra-offline-browser-report.json
+          if-no-files-found: error
+          retention-days: 90
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4

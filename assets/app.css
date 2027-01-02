@@ -2,3 +2,24 @@
 /* PR-28: TRTT Diamond identity in the website masthead. */
 .topbar{background:#090909f2;border-bottom-color:#493a1b;color:#f0c75e}.brand{color:#f0c75e}.brand small{color:#c6a64f}.brand-logo{display:block;width:48px;height:48px;flex:0 0 48px;object-fit:contain;background:#090909;border-radius:10px}
 @media(max-width:620px){.brand-logo{width:36px;height:36px;flex-basis:36px}.brand{gap:8px}.brand small{font-size:.54rem;letter-spacing:.1em}}
+
+/* IQRA offline reader */
+.iqra-status{border:1px solid var(--line);border-radius:11px;padding:10px 13px;margin:12px 0;background:var(--soft);font-size:.82rem;font-weight:750}
+.iqra-status.online{border-color:#b9ddc7;background:#effaf2;color:#176b37}
+.iqra-status.offline{border-color:#e8b6bd;background:#fff0f2;color:#8f1728}
+.iqra-layout{display:grid;grid-template-columns:minmax(230px,310px) minmax(0,1fr);gap:15px;align-items:start}
+.iqra-surah-panel,.iqra-reader-panel{border:1px solid var(--line);border-radius:15px;padding:13px;background:#fff;min-width:0}
+.iqra-surah-list{display:grid;gap:6px;max-height:68vh;overflow:auto}
+.iqra-surah-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:7px}
+.iqra-surah-open{border:0;background:transparent;text-align:left;color:var(--ink);padding:5px;min-width:0}
+.iqra-surah-open strong,.iqra-surah-open small{display:block}
+.iqra-surah-open small{color:var(--muted);font-size:.7rem}
+.iqra-quran-ref{font-size:.66rem;white-space:nowrap;color:var(--red);text-decoration:none;padding:5px}
+.iqra-surah-row.active{border-color:var(--red);background:var(--pale)}
+.iqra-reader-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:13px}
+.iqra-basmala{font-family:"Noto Naskh Arabic","Amiri",serif;font-size:2rem;text-align:center;padding:25px 8px 12px;line-height:2;color:#8f1728}
+.iqra-ayahs{display:grid;gap:10px;padding-top:12px}
+.iqra-ayah{border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:right;font-family:"Noto Naskh Arabic","Amiri",serif;font-size:1.75rem;line-height:2.1;overflow-wrap:anywhere}
+.iqra-ayah-number{display:inline-grid;place-items:center;min-width:28px;height:28px;border:1px solid #d9b8a0;border-radius:50%;font-family:system-ui,sans-serif;font-size:.75rem;color:#8f1728;margin-inline-start:8px;vertical-align:middle}
+@media(max-width:760px){.iqra-layout{grid-template-columns:1fr}.iqra-surah-list{grid-template-columns:repeat(2,minmax(0,1fr));max-height:40vh}.iqra-ayah{font-size:1.55rem;padding:12px}}
+@media(max-width:420px){.iqra-surah-list{grid-template-columns:1fr}.iqra-reader-heading{align-items:flex-start}}

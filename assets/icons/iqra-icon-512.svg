@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#b51f32"/>
+  <circle cx="256" cy="214" r="132" fill="#fff" opacity=".12"/>
+  <path d="M92 176c55-24 112-18 164 18v174c-52-36-109-42-164-18z" fill="#fff"/>
+  <path d="M420 176c-55-24-112-18-164 18v174c52-36 109-42 164-18z" fill="#f7e9e9"/>
+  <path d="M256 194v174" stroke="#b51f32" stroke-width="12" stroke-linecap="round"/>
+  <path d="M126 222c37-11 72-7 104 10M126 260c37-11 72-7 104 10M386 222c-37-11-72-7-104 10M386 260c-37-11-72-7-104 10" fill="none" stroke="#b51f32" stroke-width="10" stroke-linecap="round"/>
+  <text x="256" y="426" text-anchor="middle" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="8" fill="#fff">IQRA</text>
+</svg>
