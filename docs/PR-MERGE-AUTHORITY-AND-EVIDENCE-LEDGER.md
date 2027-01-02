@@ -197,3 +197,6 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 - Added query-key clearing for direct Surah/Ayah, bookmark, notification, search and restore routes; hash/popstate while the IQRA app is active reopens the Gate and resets the reader.
 - Added Chromium regression coverage for direct query and hash navigation attempts and made the non-ownership disclaimer explicit.
 - No Quran corpus or verification state changed. New exact-head CI remains pending.
+
+
+- **Additional route guard evidence:** plural bookmark/notification query keys are included; static tests reject localStorage/sessionStorage completion state, and Chromium exercises direct route-key clearing.
