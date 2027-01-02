@@ -15,6 +15,7 @@ on:
       - "tests/test_iqra_translation.py"
       - "docs/iqra/quran-corpus/PILOT-001-AUTHORIZATION.json"
       - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-*.json"
+      - "docs/iqra/quran-corpus/OWNER-AUTHORIZED-CORRECTIONS-*.json"
       - ".github/workflows/iqra-headless-validation.yml"
       - "data/iqra-master-register.json"
       - "scripts/validate_iqra_master_register.py"
@@ -88,6 +89,65 @@ jobs:
           if not changed:
               print("PASS: no ayah record changes in this PR")
               sys.exit(0)
+          # Owner-authorized, exact-value Arabic correction exception.
+          # The allowlist is read from the already-merged base branch; a PR cannot authorize itself.
+          if not added and changed:
+              import copy, hashlib
+              registry_path = "docs/iqra/quran-corpus/OWNER-AUTHORIZED-CORRECTIONS-20270102.json"
+              try:
+                  registry = json.loads(subprocess.check_output(
+                      ["git", "show", f"origin/main:{registry_path}"], text=True
+                  ))
+              except (subprocess.CalledProcessError, json.JSONDecodeError):
+                  registry = {}
+              entries = {item.get("path"): item for item in registry.get("corrections", [])}
+              if len(changed) == 1 and changed[0] in entries:
+                  path = changed[0]
+                  spec = entries[path]
+                  expected_changed = sorted([path, spec["work_package_path"]])
+                  if sorted(all_changed) != expected_changed:
+                      print("FAIL: authorized correction PR may change only its one ayah record and named work-package contract")
+                      sys.exit(1)
+                  base = json.loads(subprocess.check_output(["git", "show", f"origin/main:{path}"], text=True))
+                  current = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+                  if base.get("text_arabic") != spec["previous_text_arabic"]:
+                      print(f"FAIL: correction base text does not match the authorized prior value: {path}"); sys.exit(1)
+                  if current.get("text_arabic") != spec["text_arabic"]:
+                      print(f"FAIL: correction text does not match the exact authorized Tanzil value: {path}"); sys.exit(1)
+                  if current.get("basmala_arabic") != registry.get("basmala_arabic"):
+                      print(f"FAIL: basmala_arabic does not match the exact authorized source prefix: {path}"); sys.exit(1)
+                  source = current.get("source", {})
+                  if source.get("artifact_sha256") != registry.get("source_sha256"):
+                      print(f"FAIL: correction source artifact hash is not the pinned Tanzil hash: {path}"); sys.exit(1)
+                  if source.get("text_sha256") != spec["text_sha256"]:
+                      print(f"FAIL: source.text_sha256 does not match the authorized ayah-only text hash: {path}"); sys.exit(1)
+                  actual_text_hash = hashlib.sha256(current["text_arabic"].encode("utf-8")).hexdigest()
+                  if actual_text_hash != spec["text_sha256"]:
+                      print(f"FAIL: source.text_sha256 does not hash the exact UTF-8 ayah text: {path}"); sys.exit(1)
+                  if current.get("verification") != base.get("verification") or current.get("verification", {}).get("verified") is not False:
+                      print(f"FAIL: correction must preserve the existing human verification state as false: {path}"); sys.exit(1)
+                  if "question" in current or "questions" in current:
+                      print(f"FAIL: correction PR must not add quiz questions: {path}"); sys.exit(1)
+                  base_compare = copy.deepcopy(base)
+                  current_compare = copy.deepcopy(current)
+                  base_compare.pop("text_arabic", None)
+                  current_compare.pop("text_arabic", None)
+                  base_compare.pop("basmala_arabic", None)
+                  current_compare.pop("basmala_arabic", None)
+                  base_compare.get("source", {}).pop("text_sha256", None)
+                  current_compare.get("source", {}).pop("text_sha256", None)
+                  if base_compare != current_compare:
+                      print(f"FAIL: unauthorized fields changed in correction record: {path}"); sys.exit(1)
+                  wp_path = spec["work_package_path"]
+                  wp = pathlib.Path(wp_path)
+                  if not wp.is_file():
+                      print(f"FAIL: named work-package contract is missing: {wp_path}"); sys.exit(1)
+                  wp_text = wp.read_text(encoding="utf-8")
+                  for required_text in (spec["work_package_id"], spec["verse_key"], registry.get("source_sha256")):
+                      if required_text not in wp_text:
+                          print(f"FAIL: work-package contract lacks required correction evidence: {required_text}"); sys.exit(1)
+                  print(f"PASS: Owner-authorized exact-source correction for {spec['verse_key']}; basmala separated; Unicode preserved; no other fields changed")
+                  sys.exit(0)
           # Existing-record promotion: only verification metadata may change.
           if not added:
               evidence_files = list(pathlib.Path("docs/iqra/reviews").glob("*.md"))
