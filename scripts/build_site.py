@@ -132,6 +132,7 @@ def main() -> int:
     shutil.copytree(ASSETS, OUTPUT / "assets")
     shutil.copy2(ROOT / "manifest.webmanifest", OUTPUT / "manifest.webmanifest")
     shutil.copy2(ROOT / "service-worker.js", OUTPUT / "service-worker.js")
+    shutil.copy2(ROOT / "data/iqra-ayahs/TANZIL-NOTICE.md", OUTPUT / "TANZIL-NOTICE.md")
     from build_iqra_offline_corpus import build_corpus
     build_corpus(
         ROOT / "docs/iqra/source-evidence/20270102/tanzil-uthmani-v1.1.txt",

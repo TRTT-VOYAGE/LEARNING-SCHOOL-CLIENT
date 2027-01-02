@@ -6,7 +6,7 @@ const PRECACHE_URLS = [
   "./assets/workflow-studio.css", "./assets/ecosystem-portal.css",
   "./assets/workflow-engine.js", "./assets/workflow-studio.js",
   "./assets/iqra-reader.js", "./assets/TRTT-DIAMOND-LOGO-01.png",
-  "./iqra-reader.json"
+  "./iqra-reader.json", "./TANZIL-NOTICE.md"
 ];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE_NAME)
