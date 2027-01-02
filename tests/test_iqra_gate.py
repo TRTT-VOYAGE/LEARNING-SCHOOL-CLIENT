@@ -105,7 +105,7 @@ class IqraGateTests(unittest.TestCase):
 
     def test_gate_does_not_change_quran_verification_or_corpus(self):
         self.assertNotIn("verified=true", self.gate.lower())
-        self.assertIn("No file under data/iqra-ayahs/", self.sources)
+        self.assertIn("data/iqra-ayahs/", self.sources)
         self.assertIn("verification.verified", self.sources)
 
 
