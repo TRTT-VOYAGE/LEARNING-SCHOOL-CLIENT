@@ -24,3 +24,5 @@ Correct exactly one Quran ayah record: `data/iqra-ayahs/112-001.json`.
 - IQRA validator and all exact-head CI checks pass; merge prohibited unless CI is 10/10 SUCCESS and all other gates pass.
 
 BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
+
+Correction gate prerequisite: policy PR #296 is merged at `58175bf7489a002a3b070c7d4adf1273a302e3bf`; re-run all exact-head checks against the updated base policy.
