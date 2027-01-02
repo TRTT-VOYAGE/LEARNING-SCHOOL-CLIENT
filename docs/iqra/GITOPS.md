@@ -26,6 +26,12 @@
 - Verification promotion may change only the `verification` object and must include a human reviewer, date, and evidence document. AI/CI/source retrieval cannot substitute for human review.
 - Merge delegation applies only to eligible non-Mother IQRA PRs. The AI must report exact-head CI evidence and post-merge main read-back evidence.
 
+## IQRA feature identity and batch authorization
+- IQRA Feature IDs use the independent `IQRA` namespace documented in `IQRA.md`; never map an IQRA Feature ID to a DAI slot.
+- Each Surah corpus work has its own Feature ID and Work Package ID in `docs/iqra/FEATURE-REGISTER.md`.
+- Every new ayah-content batch must include exactly one matching `docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-NNN.json` marker. Its exact file list must equal the newly added ayah-record paths; it must declare `verification_default=false` and quiz questions not created.
+- The headless workflow rejects a new ayah batch without one exact matching authorization marker. All new records remain unverified until separately promoted through human-review evidence.
+
 ## Handover
 A new Chat must read, in order: `IQRA.md`, this contract, `docs/iqra/IQRA-HANDOVER.md`, `data/iqra-master-register.json`, `data/surahs.json`, the validator and its tests, then inspect live PRs and exact-head CI. Never infer status from an old chat or stale register.
 

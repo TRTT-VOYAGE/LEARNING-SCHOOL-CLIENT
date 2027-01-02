@@ -25,6 +25,7 @@
 - **Feature ID:** `IQRA-0001`
 - **Work Package:** `IQRA-0001-WP01`
 - **Namespace:** `IQRA` — DAI Slot namespace থেকে স্বতন্ত্র।
+- **Feature register:** [`docs/iqra/FEATURE-REGISTER.md`](docs/iqra/FEATURE-REGISTER.md) — Surah-ভিত্তিক Feature ID ও Work Package mapping।
 - **পরিধি:** ১১৪ সূরার তালিকা ও অগ্রগতি হিসাবের প্রাথমিক ব্যবস্থা।
 
 প্রতিটি সূরার কাজ ভবিষ্যতে IQRA namespace-এর নিজস্ব Feature ID পাবে। কোনো IQRA ID-কে DAI Slot, Batch বা Origin Batch হিসেবে গণ্য করা হবে না।

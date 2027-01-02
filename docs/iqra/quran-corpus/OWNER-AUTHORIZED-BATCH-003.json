@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "initiative": "IQRA-001",
+  "batch_id": "BATCH-003",
+  "one_time": true,
+  "owner_authorized_date": "2027-01-02",
+  "owner_authorization": "Explicit Owner instruction in ChatGPT on 2027-01-02: proceed with the four listed complete Surahs together in one batch — An-Nasr (110:001-003), Al-Ikhlas (112:001-004), Quraysh (106:001-004), and Al-Falaq (113:001-005).",
+  "surah_features": [
+    {
+      "surah_number": 110,
+      "surah_name": "An-Nasr",
+      "feature_id": "IQRA-0002",
+      "work_package_id": "IQRA-0002-WP01"
+    },
+    {
+      "surah_number": 112,
+      "surah_name": "Al-Ikhlas",
+      "feature_id": "IQRA-0003",
+      "work_package_id": "IQRA-0003-WP01"
+    },
+    {
+      "surah_number": 106,
+      "surah_name": "Quraysh",
+      "feature_id": "IQRA-0004",
+      "work_package_id": "IQRA-0004-WP01"
+    },
+    {
+      "surah_number": 113,
+      "surah_name": "Al-Falaq",
+      "feature_id": "IQRA-0005",
+      "work_package_id": "IQRA-0005-WP01"
+    }
+  ],
+  "scope": [
+    "110:001-110:003",
+    "112:001-112:004",
+    "106:001-106:004",
+    "113:001-113:005"
+  ],
+  "files": [
+    "data/iqra-ayahs/110-001.json",
+    "data/iqra-ayahs/110-002.json",
+    "data/iqra-ayahs/110-003.json",
+    "data/iqra-ayahs/112-001.json",
+    "data/iqra-ayahs/112-002.json",
+    "data/iqra-ayahs/112-003.json",
+    "data/iqra-ayahs/112-004.json",
+    "data/iqra-ayahs/106-001.json",
+    "data/iqra-ayahs/106-002.json",
+    "data/iqra-ayahs/106-003.json",
+    "data/iqra-ayahs/106-004.json",
+    "data/iqra-ayahs/113-001.json",
+    "data/iqra-ayahs/113-002.json",
+    "data/iqra-ayahs/113-003.json",
+    "data/iqra-ayahs/113-004.json",
+    "data/iqra-ayahs/113-005.json"
+  ],
+  "source_edition": "Tanzil Quran Text — Uthmani 1.1",
+  "source_artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+  "extraction_note": "The non-numbered opening basmala is excluded from the first ayah record of each Surah other than Al-Fatihah, matching the existing IQRA canonical record convention; the remaining Arabic ayah text is preserved verbatim.",
+  "quiz_questions": "NOT_CREATED — ayah review must happen first",
+  "verification_default": false
+}
