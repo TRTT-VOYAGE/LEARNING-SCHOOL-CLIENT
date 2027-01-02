@@ -51,10 +51,10 @@
     ],
     "maximum_stage": 64,
     "verified_ayahs": 0,
-    "blocker": "Pilot PR is open for Owner review. No ayah is merged or verified; all seven records remain verified=false until Human Owner source review.",
-    "merged_ayahs": 0,
+    "blocker": "Pilot PR #279 merged at c3115c50f71547c365a0494e3fad7e1ac098971b; seven records read back from main with verified=false. Human source review remains required before any verified=true transition.",
+    "merged_ayahs": 7,
     "pilot_exception": {
-      "status": "AUTHORIZED_PENDING_MERGE",
+      "status": "MERGED_READBACK_PASS",
       "one_time": true,
       "owner_authorized_date": "2027-01-02",
       "scope": "001:001-001:007",
@@ -66,7 +66,8 @@
       "evidence_ledger_paths": [
         "LOOP-STATE.md",
         "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
-      ]
+      ],
+      "merge_commit_sha": "c3115c50f71547c365a0494e3fad7e1ac098971b"
     }
   },
   "source_lock": {
