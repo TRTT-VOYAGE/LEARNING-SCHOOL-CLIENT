@@ -190,3 +190,10 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 
 - The first static-site build's Gate regression suite failed two assertions because the test expected a literal `NOT` token and a different build-script path spelling. The implementation and JavaScript syntax checks passed.
 - Corrected the assertions; rerun the full build and offline browser proof on the new exact head.
+
+
+### PR #300 — Section 23.6 route-guard hardening — 2027-01-02
+
+- Added query-key clearing for direct Surah/Ayah, bookmark, notification, search and restore routes; hash/popstate while the IQRA app is active reopens the Gate and resets the reader.
+- Added Chromium regression coverage for direct query and hash navigation attempts and made the non-ownership disclaimer explicit.
+- No Quran corpus or verification state changed. New exact-head CI remains pending.
