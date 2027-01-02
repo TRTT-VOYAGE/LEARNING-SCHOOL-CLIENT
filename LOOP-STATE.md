@@ -2534,3 +2534,12 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - The first static-site build reached the new Gate regression suite and exposed two incorrect test expectations (a literal status token and a path-string assertion); the Gate implementation and JavaScript syntax checks passed.
 - Corrected the assertions to match the actual source-register wording and build-script path expression.
 - The failed run remains recorded as failed; it is not counted as a pass. A fresh exact-head build and offline Chromium proof are required.
+
+
+### PR #300 — Section 23.6 route-guard hardening — 2027-01-02
+
+- Added fail-closed handling for direct Surah/Ayah, bookmark, notification, search and restore query keys; app hash/popstate navigation while IQRA is open reopens the Gate and resets the reader.
+- Extended Chromium coverage to begin with a direct `?surah=1&ayah=1` URL and attempt a `#surah=1&ayah=1` route; the Gate must reappear before the index is exposed.
+- Added the explicit non-ownership/non-representation boundary beside the exact Owner attribution.
+- No Ayah corpus, Arabic text, source data or verification flag was changed.
+- Exact-head CI is pending for the resulting head; keep PR #300 DRAFT.
