@@ -10,28 +10,29 @@
     "note": "Counts mirror the repository's existing catalogue. Confirm source edition/count convention before first ayah content PR."
   },
   "policy": {
-    "one_ayah_per_pr": true,
+    "one_ayah_per_pr": false,
     "growth_stages": [
       1,
       2,
       4,
       8,
-      16,
-      32,
-      64
+      16
     ],
-    "max_stage": 64,
+    "max_stage": 16,
     "next_stage_requires_owner_instruction": true,
     "verified_requires_human_source_review": true,
     "open_prs_count_as_verified": false,
-    "legacy_quiz_counted_as_verified": false
+    "legacy_quiz_counted_as_verified": false,
+    "unit_of_work": "complete_surah",
+    "growth_unit": "surahs",
+    "current_stage_ceiling_surahs": 4
   },
   "totals": {
     "surahs": 114,
     "ayahs": 6236,
-    "merged_ayahs": 7,
+    "merged_ayahs": 13,
     "verified_ayahs": 7,
-    "remaining_ayahs": 6229,
+    "remaining_ayahs": 6223,
     "ready_ayahs": 0
   },
   "surahs": [
@@ -1870,19 +1871,16 @@
       "number": 103,
       "name": "Al-'Asr",
       "total_ayahs": 3,
-      "merged_ayahs": 0,
+      "merged_ayahs": 3,
       "verified_ayahs": 0,
-      "remaining_ayahs": 3,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          3
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
+        282
+      ]
     },
     {
       "number": 104,
@@ -1960,19 +1958,16 @@
       "number": 108,
       "name": "Al-Kawthar",
       "total_ayahs": 3,
-      "merged_ayahs": 0,
+      "merged_ayahs": 3,
       "verified_ayahs": 0,
-      "remaining_ayahs": 3,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          3
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
+        282
+      ]
     },
     {
       "number": 109,
