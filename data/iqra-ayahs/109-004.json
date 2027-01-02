@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "iqra-109-004",
+  "verse_key": "109:004",
+  "surah_number": 109,
+  "ayah_number": 4,
+  "source": {
+    "publisher": "Tanzil Project",
+    "edition": "Tanzil Quran Text — Uthmani",
+    "version": "1.1",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
+    "reference": "109:004",
+    "text_sha256": "163a348e4433fe8ae8536f136b48c057439a45c9d5b42e19af9b6f553d0fac4a",
+    "artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "cross_check_publisher": "Quran.com",
+    "cross_check_url": "https://quran.com/en/al-kafirun",
+    "cross_check": "Quran.com Uthmani reference recorded; human review pending."
+  },
+  "text_arabic": "وَلَآ أَنَا۠ عَابِدٌ مَّا عَبَدتُّمْ",
+  "translation": {
+    "mode": "runtime",
+    "language": "bn",
+    "publisher": "QuranEnc.com",
+    "translator": "Abu Bakr Zakaria",
+    "version": "1.1.1",
+    "translation_key": "bengali_zakaria",
+    "api_url_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"
+  },
+  "verification": {
+    "verified": false,
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "evidence_url": ""
+  },
+  "evidence_ledger_paths": [
+    "LOOP-STATE.md",
+    "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
+  ]
+}

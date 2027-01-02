@@ -4,6 +4,12 @@ on:
     paths:
       - "data/iqra-ayahs/**"
       - "scripts/validate_iqra_ayahs.py"
+      - "scripts/extract_iqra_stage_8.py"
+      - "tests/test_iqra_stage_8_extraction.py"
+      - "AGENTS.md"
+      - "docs/iqra/GITOPS.md"
+      - "docs/iqra/IQRA-HANDOVER.md"
+      - "docs/iqra/quran-corpus/01-SOURCE-AND-EDITION.md"
       - "tests/test_iqra_ayah_validator.py"
       - "iqra_translation.py"
       - "tests/test_iqra_translation.py"
@@ -37,6 +43,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -68,6 +75,16 @@ jobs:
           added = subprocess.check_output(
               ["git", "diff", "--diff-filter=A", "--name-only", "origin/main...HEAD", "--", "data/iqra-ayahs/*.json"], text=True
           ).splitlines()
+          all_changed = subprocess.check_output(
+              ["git", "diff", "--name-only", "origin/main...HEAD"], text=True
+          ).splitlines()
+          stage8_marker = "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-004.json"
+          if stage8_marker in all_changed:
+              marker_payload = json.loads(pathlib.Path(stage8_marker).read_text(encoding="utf-8"))
+              expected_stage8_files = sorted(marker_payload.get("files", []))
+              if marker_payload.get("batch_id") != "BATCH-004" or sorted(added) != expected_stage8_files:
+                  print("FAIL: Stage 8 PR must contain exactly the 57 runner-generated files authorized by BATCH-004")
+                  sys.exit(1)
           if not changed:
               print("PASS: no ayah record changes in this PR")
               sys.exit(0)
@@ -103,8 +120,8 @@ jobs:
                   print(f"FAIL: invalid ayah path: {path}"); sys.exit(1)
               surah, ayah = map(int, match.groups())
               groups.setdefault(surah, set()).add(ayah)
-          if not 1 <= len(groups) <= 4:
-              print(f"FAIL: this growth stage allows 1–4 complete Surahs; found {len(groups)}"); sys.exit(1)
+          if not 1 <= len(groups) <= 8:
+              print(f"FAIL: this growth stage allows 1–8 complete Surahs; found {len(groups)}"); sys.exit(1)
           for surah, ayahs in groups.items():
               expected = set(range(1, totals[surah] + 1))
               if ayahs != expected:
@@ -143,3 +160,57 @@ jobs:
           PY
       - name: Validate all ayah records
         run: python scripts/validate_iqra_ayahs.py
+
+  iqra-stage8-runner:
+    name: IQRA Stage 8 Tanzil runner extraction
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - name: Determine whether this PR contains the authorized Stage 8 marker
+        id: stage8_scope
+        shell: bash
+        run: |
+          git fetch origin main
+          if git diff --name-only origin/main...HEAD | grep -Fxq "docs/iqra/quran-corpus/OWNER-AUTHORIZED-BATCH-004.json"; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.stage8_scope.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+      - name: Run Stage 8 extractor regression tests
+        if: steps.stage8_scope.outputs.run == 'true'
+        run: python -m unittest discover -s tests -p "test_iqra_stage_8_extraction.py" -v
+      - name: Download Tanzil, verify pinned SHA-256, then extract 57 ayahs
+        if: steps.stage8_scope.outputs.run == 'true'
+        run: |
+          python scripts/extract_iqra_stage_8.py --output-dir data/iqra-ayahs --evidence "$RUNNER_TEMP/iqra-stage8-source-evidence.json"
+      - name: Commit only verified runner output to the PR branch
+        if: steps.stage8_scope.outputs.run == 'true'
+        env:
+          GITHUB_HEAD_REF: ${{ github.event.pull_request.head.ref }}
+        run: |
+          set -euo pipefail
+          git add data/iqra-ayahs/
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "IQRA: add Stage 8 ayahs extracted by hash-pinned runner"
+            git push origin "HEAD:$GITHUB_HEAD_REF"
+          else
+            echo "PASS: runner output already matches all committed Stage 8 records"
+          fi
+      - name: Upload Stage 8 extraction evidence
+        if: always() && steps.stage8_scope.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-stage8-source-extraction-${{ github.run_id }}
+          path: ${{ runner.temp }}/iqra-stage8-source-evidence.json
+          if-no-files-found: warn
+          retention-days: 90

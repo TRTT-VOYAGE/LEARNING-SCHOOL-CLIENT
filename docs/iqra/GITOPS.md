@@ -13,7 +13,7 @@
 ## Branch and PR contract
 - Each ayah record remains a separate canonical file: `data/iqra-ayahs/SSS-AAA.json`.
 - Default: one PR contains one complete Surah. Short Surahs may be grouped in one PR when each included Surah is complete. Partial-Surah imports are not allowed.
-- Growth stages are measured in Surahs, not PR count: **1 → 2 → 4 → 8 → 16**. The current authorized stage ceiling is **4 Surahs**. A later stage requires a fresh Owner instruction.
+- Growth stages are measured in Surahs, not PR count: **1 → 2 → 4 → 8 → 16**. The current authorized stage ceiling is **8 Surahs**, explicitly authorized by the Human Owner on 2027-01-02. The next stage (16 Surahs) requires a fresh Owner instruction.
 - New ayah records always start with `verification.verified=false`; no quiz questions are created until the relevant ayahs have been human-reviewed and approved.
 - Every PR states its parent/stage, complete Surah scope, source edition, changed paths, tests, exact head SHA and evidence.
 - Each record must include canonical coordinates, unchanged Arabic source text, source edition/version, text hash, cross-check reference, and runtime translation metadata.
@@ -21,7 +21,7 @@
 
 ## CI and promotion
 - Every PR must have successful checks on its exact current head SHA. Pending, skipped, cancelled, stale, failed or unavailable checks are not green.
-- CI verifies that new content consists of complete Surah(s), with a maximum of four Surahs at this stage; all new records are unverified and contain no quiz questions.
+- CI verifies that new content consists of complete Surah(s), with a maximum of eight Surahs at this stage; all new records are unverified and contain no quiz questions.
 - CI validates structure, canonical verse keys, source hashes, Surah/Ayah bounds, unique IDs, runtime translation metadata and optional quiz answer keys when present.
 - Verification promotion may change only the `verification` object and must include a human reviewer, date, and evidence document. AI/CI/source retrieval cannot substitute for human review.
 - Merge delegation applies only to eligible non-Mother IQRA PRs. The AI must report exact-head CI evidence and post-merge main read-back evidence.
@@ -35,4 +35,12 @@
 ## Handover
 A new Chat must read, in order: `IQRA.md`, this contract, `docs/iqra/IQRA-HANDOVER.md`, `data/iqra-master-register.json`, `data/surahs.json`, the validator and its tests, then inspect live PRs and exact-head CI. Never infer status from an old chat or stale register.
 
+## Current Stage 8 Owner authorization — 2027-01-02
+- Stage 4 is complete after Batch 003 / PR #285 merged and was read back from `main` at `f8b610c97375ac164bfcb407cb812f49ef890b94`.
+- The Human Owner explicitly authorized eight complete Surahs, 57 ayahs total: An-Nas (114), Al-Masad (111), Al-Kafirun (109), Al-Ma'un (107), Al-Fil (105), Al-Humazah (104), At-Takathur (102), and Al-Qari'ah (101).
+- GitHub Actions must download the exact pinned Tanzil URL and match SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before parsing. A mismatch or download failure must stop extraction and fail CI.
+- New records start `verification.verified=false`; no quiz questions are created.
+
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+- **Stage 8 runner evidence:** PR #286, runner workflow run `53276333369`, source SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc`, byte size `1,396,684`, exactly 57 records generated. Evidence artifact ID `18456314987`. Records are proposed in an open PR, not merged or human-verified.

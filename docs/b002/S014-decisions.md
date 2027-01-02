@@ -56,3 +56,14 @@ Append new decisions with stable IDs, date, decision-maker, exact wording, scope
 - **Gist verification boundary:** Public Kun-Mizan Gist content/synchronization remain **NOT VERIFIED**. Follow-up remains a direct public Gist read-back and reconciliation against live GitHub. Do not mark PASS until independently verified.
 - **Authority:** The Human Owner personally reviews and merges Child PRs under the current instruction. The AI must not merge this PR or start IQRA without the separate Owner authorization above.
 
+
+
+### DEC-B002-005 — Delegated merge execution and Stage 8 authorization
+
+- **Date:** 2027-01-02.
+- **Decision-maker:** Human Owner.
+- **Decision:** DIAMOND KING / ChatGPT GPT-6 is authorized to merge eligible non-Mother Child/Grandchild PRs in this repository after every exact-head review, CI, scope, provenance, security, privacy, licensing, permission and branch-protection gate passes. The AI must not self-approve or bypass controls. Mother #53 remains OPEN / DRAFT / UNMERGED and outside delegation.
+- **IQRA Stage 8 scope:** eight complete Surahs — An-Nas (114), Al-Masad (111), Al-Kafirun (109), Al-Ma'un (107), Al-Fil (105), Al-Humazah (104), At-Takathur (102), and Al-Qari'ah (101), totaling 57 ayahs.
+- **Source gate:** GitHub Actions runner must download the exact pinned Tanzil Uthmani 1.1 URL and match SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc` before extraction; mismatch means STOP and no records.
+- **Verification boundary:** all 57 records start `verified=false`; no quiz questions until human review. This authorization is not proof of semantic correctness or personal reading.
+- **Evidence:** PR #285 merged at `f8b610c97375ac164bfcb407cb812f49ef890b94`; Stage 8 runner evidence will be recorded on its own PR and Actions run.

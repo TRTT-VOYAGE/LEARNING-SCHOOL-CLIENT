@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "iqra-111-005",
+  "verse_key": "111:005",
+  "surah_number": 111,
+  "ayah_number": 5,
+  "source": {
+    "publisher": "Tanzil Project",
+    "edition": "Tanzil Quran Text — Uthmani",
+    "version": "1.1",
+    "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
+    "reference": "111:005",
+    "text_sha256": "920ee39db7975d629fbf318a85f5e26eed469461f6fb114070447250bd1d302a",
+    "artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "cross_check_publisher": "Quran.com",
+    "cross_check_url": "https://quran.com/en/al-masad",
+    "cross_check": "Quran.com Uthmani reference recorded; human review pending."
+  },
+  "text_arabic": "فِى جِيدِهَا حَبْلٌ مِّن مَّسَدٍۭ",
+  "translation": {
+    "mode": "runtime",
+    "language": "bn",
+    "publisher": "QuranEnc.com",
+    "translator": "Abu Bakr Zakaria",
+    "version": "1.1.1",
+    "translation_key": "bengali_zakaria",
+    "api_url_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"
+  },
+  "verification": {
+    "verified": false,
+    "reviewed_by": "",
+    "reviewed_at": "",
+    "evidence_url": ""
+  },
+  "evidence_ledger_paths": [
+    "LOOP-STATE.md",
+    "docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"
+  ]
+}

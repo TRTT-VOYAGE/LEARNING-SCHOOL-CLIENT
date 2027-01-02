@@ -7,7 +7,7 @@
     "metadata_source": "Quran.com — Surah List",
     "metadata_url": "https://quran.com/surahs",
     "metadata_verified_at": "2027-01-01",
-    "note": "Counts mirror the repository's existing catalogue. Confirm source edition/count convention before first ayah content PR."
+    "note": "Ayah counts mirror the repository's 114-Surah catalogue. Arabic source edition is Tanzil Uthmani 1.1, pinned with its publisher URL, licence and artifact SHA-256 in docs/iqra/quran-corpus/01-SOURCE-AND-EDITION.md."
   },
   "policy": {
     "one_ayah_per_pr": false,
@@ -25,14 +25,14 @@
     "legacy_quiz_counted_as_verified": false,
     "unit_of_work": "complete_surah",
     "growth_unit": "surahs",
-    "current_stage_ceiling_surahs": 4
+    "current_stage_ceiling_surahs": 8
   },
   "totals": {
     "surahs": 114,
     "ayahs": 6236,
-    "merged_ayahs": 13,
+    "merged_ayahs": 29,
     "verified_ayahs": 7,
-    "remaining_ayahs": 6223,
+    "remaining_ayahs": 6207,
     "ready_ayahs": 0
   },
   "surahs": [
@@ -1846,8 +1846,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 102,
@@ -1864,8 +1867,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 103,
@@ -1897,8 +1903,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 105,
@@ -1915,26 +1924,26 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 106,
       "name": "Quraysh",
       "total_ayahs": 4,
-      "merged_ayahs": 0,
+      "merged_ayahs": 4,
       "verified_ayahs": 0,
-      "remaining_ayahs": 4,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          4
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
+        285
+      ]
     },
     {
       "number": 107,
@@ -1951,8 +1960,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 108,
@@ -1984,26 +1996,26 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 110,
       "name": "An-Nasr",
       "total_ayahs": 3,
-      "merged_ayahs": 0,
+      "merged_ayahs": 3,
       "verified_ayahs": 0,
-      "remaining_ayahs": 3,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          3
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
+        285
+      ]
     },
     {
       "number": 111,
@@ -2020,44 +2032,41 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 112,
       "name": "Al-Ikhlas",
       "total_ayahs": 4,
-      "merged_ayahs": 0,
+      "merged_ayahs": 4,
       "verified_ayahs": 0,
-      "remaining_ayahs": 4,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          4
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
+        285
+      ]
     },
     {
       "number": 113,
       "name": "Al-Falaq",
       "total_ayahs": 5,
-      "merged_ayahs": 0,
+      "merged_ayahs": 5,
       "verified_ayahs": 0,
-      "remaining_ayahs": 5,
+      "remaining_ayahs": 0,
       "ready_ayahs": [],
-      "remaining_ayah_ranges": [
-        [
-          1,
-          5
-        ]
-      ],
-      "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "remaining_ayah_ranges": [],
+      "next_ayah_number": null,
+      "status": "merged_unverified",
+      "merged_ayah_prs": [
+        285
+      ]
     },
     {
       "number": 114,
@@ -2074,8 +2083,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     }
   ]
 }

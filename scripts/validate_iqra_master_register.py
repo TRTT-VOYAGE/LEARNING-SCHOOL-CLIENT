@@ -11,7 +11,7 @@ def validate(register_path=REG,catalogue_path=CAT):
  if p.get("unit_of_work")!="complete_surah":errors.append("unit_of_work must be complete_surah")
  if p.get("growth_unit")!="surahs":errors.append("growth_unit must be surahs")
  if p.get("growth_stages")!=[1,2,4,8,16]:errors.append("growth stages must be 1,2,4,8,16 Surahs")
- if p.get("current_stage_ceiling_surahs")!=4:errors.append("current stage ceiling must be four Surahs")
+ if p.get("current_stage_ceiling_surahs") not in p.get("growth_stages",[]):errors.append("current stage ceiling must be one of the declared growth stages")
  actual=r.get("surahs")
  if not isinstance(actual,list) or len(actual)!=114:return errors+["register must contain exactly 114 Surahs"]
  if [x.get("number") for x in actual]!=list(range(1,115)):errors.append("Surah numbers must be contiguous 1..114")
