@@ -184,3 +184,9 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 - Initial exact-head link validation failed on three root-relative asset URLs in `docs/iqra/IQRA-114.html`.
 - Corrected the three paths to `../../assets/...`, matching the documentation link validator's source-tree resolution, and updated the static regression assertion.
 - The failed run remains recorded as failed; it is not counted as a passing check. Revalidation is required on the resulting new head.
+
+
+### PR #300 — Gate regression-test correction — 2027-01-02
+
+- The first static-site build's Gate regression suite failed two assertions because the test expected a literal `NOT` token and a different build-script path spelling. The implementation and JavaScript syntax checks passed.
+- Corrected the assertions; rerun the full build and offline browser proof on the new exact head.
