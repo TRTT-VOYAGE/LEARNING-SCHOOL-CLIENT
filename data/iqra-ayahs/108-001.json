@@ -10,13 +10,14 @@
     "version": "1.1",
     "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
     "reference": "108:001",
-    "text_sha256": "c78b16ffcf218d7cf5cd2093cd767b378f1ff47e1e7d12a7114d9e20c8446f97",
+    "text_sha256": "9877756e7706b4f2feccb9755abffb3c12fbc786ff4c6dc744e26889847471aa",
     "artifact_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
     "cross_check_publisher": "Quran.com",
     "cross_check_url": "https://quran.com/al-kawthar",
     "cross_check": "EXACT_MATCH"
   },
-  "text_arabic": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+  "text_arabic": "إِنَّآ أَعْطَيْنَـٰكَ ٱلْكَوْثَرَ",
+  "basmala_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
   "translation": {
     "mode": "runtime",
     "language": "bn",
