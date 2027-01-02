@@ -98,7 +98,7 @@ jobs:
           totals = {int(x["number"]): int(x["ayah_count"]) for x in catalog["surahs"]}
           groups = {}
           for path in added:
-              match = re.fullmatch(r"data/iqra-ayahs/(\d{3})-(\d{3})\\.json", path)
+              match = re.fullmatch(r"data/iqra-ayahs/(\d{3})-(\d{3})\.json", path)
               if not match:
                   print(f"FAIL: invalid ayah path: {path}"); sys.exit(1)
               surah, ayah = map(int, match.groups())
