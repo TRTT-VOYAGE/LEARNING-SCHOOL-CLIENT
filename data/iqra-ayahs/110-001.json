@@ -17,6 +17,7 @@
     "cross_check": "Quran.com Uthmani reference recorded; human review pending."
   },
   "text_arabic": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ",
+  "basmala_arabic": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ",
   "translation": {
     "mode": "runtime",
     "language": "bn",
