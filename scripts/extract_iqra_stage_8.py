@@ -9,6 +9,7 @@ EXPECTED_SHA256="22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0c
 EDITION="Tanzil Quran Text — Uthmani";VERSION="1.1"
 TRANSLATION={"mode":"runtime","language":"bn","publisher":"QuranEnc.com","translator":"Abu Bakr Zakaria","version":"1.1.1","translation_key":"bengali_zakaria","api_url_template":"https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"}
 TARGETS={101:("Al-Qari'ah",11),102:("At-Takathur",8),104:("Al-Humazah",9),105:("Al-Fil",5),107:("Al-Ma'un",7),109:("Al-Kafirun",6),111:("Al-Masad",5),114:("An-Nas",6)}
+SLUGS={101:"al-qariah",102:"at-takathur",104:"al-humazah",105:"al-fil",107:"al-maun",109:"al-kafirun",111:"al-masad",114:"an-nas"}
 class SourceHashMismatch(RuntimeError):pass
 def utc_now():return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
 def download_source():
@@ -62,7 +63,7 @@ def build_records(raw,targets=TARGETS):
   for ayah in range(1,count+1):
    arabic=parsed[surah][ayah];key=f"{surah:03d}:{ayah:03d}"
    record={"schema_version":1,"id":f"iqra-{surah:03d}-{ayah:03d}","verse_key":key,"surah_number":surah,"ayah_number":ayah,
-   "source":{"publisher":"Tanzil Project","edition":EDITION,"version":VERSION,"url":TANZIL_URL,"reference":key,"text_sha256":hashlib.sha256(arabic.encode("utf-8")).hexdigest(),"artifact_sha256":EXPECTED_SHA256,"cross_check_publisher":"Quran.com","cross_check_url":f"https://quran.com/en/{surah}","cross_check":"Quran.com Uthmani reference recorded; human review pending."},
+   "source":{"publisher":"Tanzil Project","edition":EDITION,"version":VERSION,"url":TANZIL_URL,"reference":key,"text_sha256":hashlib.sha256(arabic.encode("utf-8")).hexdigest(),"artifact_sha256":EXPECTED_SHA256,"cross_check_publisher":"Quran.com","cross_check_url":f"https://quran.com/en/{SLUGS[surah]}","cross_check":"Quran.com Uthmani reference recorded; human review pending."},
    "text_arabic":arabic,"translation":TRANSLATION,"verification":{"verified":False,"reviewed_by":"","reviewed_at":"","evidence_url":""},"evidence_ledger_paths":["LOOP-STATE.md","docs/PR-MERGE-AUTHORITY-AND-EVIDENCE-LEDGER.md"]}
    records[f"{surah:03d}-{ayah:03d}.json"]=json.dumps(record,ensure_ascii=False,indent=2)+"\n"
  if len(records)!=57:raise ValueError(f"Expected 57 ayah records, built {len(records)}")
