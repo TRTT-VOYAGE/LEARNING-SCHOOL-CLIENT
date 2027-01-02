@@ -2553,3 +2553,10 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - The offline browser proof exposed that the hidden IQRA page reported a zero-height scroll container, causing the start action to enable before the user reached the Gate end.
 - Corrected the Gate to remain disabled while its scroll container is not laid out, then re-evaluate after the IQRA page becomes visible using animation frames.
 - Added a static regression assertion for the hidden-page fail-closed state. The previous browser failure remains a failed historical run; a new exact-head browser proof is required.
+
+
+### PR #300 — Gate re-entry reset correction — 2027-01-02
+
+- The next Chromium run showed the Gate could retain a prior scroll position when re-opened after a hash-route attempt; the start button was not immediately re-locked before the next animation frame.
+- The Gate now disables the action synchronously on every open, resets scroll to the top after layout, and rechecks the end condition. The browser test waits for this reset state before simulating a full scroll.
+- The prior browser run remains failed; rerun the full exact-head build and offline proof.
