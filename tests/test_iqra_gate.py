@@ -67,7 +67,7 @@ class IqraGateTests(unittest.TestCase):
         self.assertLess(mount, catalogue)
         self.assertRegex(self.catalogue[catalogue:catalogue + 180], r"hidden")
         self.assertIn("data-iqra-gated-content", self.catalogue)
-        self.assertIn("{{ '/assets/iqra-gate.js' | relative_url }}", self.catalogue)
+        self.assertIn("../../assets/iqra-gate.js", self.catalogue)
         self.assertEqual(len(re.findall(r'data-surah="\d+"', self.catalogue)), 114)
 
     def test_gate_content_has_sources_and_explicit_uncertainty(self):
