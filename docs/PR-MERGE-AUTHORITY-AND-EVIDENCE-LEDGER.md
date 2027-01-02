@@ -177,3 +177,10 @@ BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.
 - **Mother #53:** excluded. No write/comment/branch/file action; no Mother body/branch/file read in this work. An open-PR inventory response surfaced its metadata once during preflight; no mutation occurred.
 - **Operating seal:** 🔥🦅👑💎🤖🦅🔥
 
+
+
+### PR #300 — pre-final-validation correction note — 2027-01-02
+
+- Initial exact-head link validation failed on three root-relative asset URLs in `docs/iqra/IQRA-114.html`.
+- Corrected the three paths to `../../assets/...`, matching the documentation link validator's source-tree resolution, and updated the static regression assertion.
+- The failed run remains recorded as failed; it is not counted as a passing check. Revalidation is required on the resulting new head.
