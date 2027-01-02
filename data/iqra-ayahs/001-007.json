@@ -27,10 +27,10 @@
     "api_url_template": "https://quranenc.com/api/v1/translation/aya/bengali_zakaria/{surah_number}/{ayah_number}"
   },
   "verification": {
-    "verified": false,
-    "reviewed_by": "",
-    "reviewed_at": "",
-    "evidence_url": ""
+    "verified": true,
+    "reviewed_by": "Abu Taher — Human Owner (TRTT-VOYAGE)",
+    "reviewed_at": "2027-01-02",
+    "evidence_url": "https://github.com/TRTT-VOYAGE/TRTT-DIAMOND-AI-PLATFORM/blob/main/docs/iqra/reviews/fatiha-001-owner-review-20270102.md"
   },
   "evidence_ledger_paths": [
     "LOOP-STATE.md",
