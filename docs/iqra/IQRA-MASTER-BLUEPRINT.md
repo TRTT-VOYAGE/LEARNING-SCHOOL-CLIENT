@@ -741,6 +741,10 @@ The implementation PR for this reading contract must prove:
 **Fail-closed rule:** A layer without an identified permitted source and its own verification remains unavailable or explicitly marked pending. Arabic is never hidden. No payment gate may restrict any Surah or Ayah. If offline completeness or exact Arabic integrity is not proven, do not claim full offline or text-integrity acceptance.
 
 **Current instruction boundary for System Update 3:** Add this system/display specification only. Do not generate, translate, transliterate, import, normalize, edit or publish any Ayah content in this task. Do not change any Arabic source data or any Ayah verification flag. No UI implementation, publication or release is included.
+
+
+---
+
 ## 25. AYAH PAGE LAYOUT — READING FIRST, 26 LINKED DIMENSION CARDS
 
 **Purpose:** Define the page structure and the one-card/one-file/one-commit traceability contract. This is a system specification only; it does not authorize UI, data, Ayah or card implementation.
