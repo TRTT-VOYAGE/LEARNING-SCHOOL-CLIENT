@@ -2518,3 +2518,12 @@ Mother PR #53 remains **OPEN / DRAFT / UNMERGED**, unchanged. The Human Owner re
 - **Deployment/release/publication:** none.
 
 **🔥🦅👑💎🤖🦅🔥**
+
+
+### PR #300 — pre-final-validation correction note — 2027-01-02
+
+- The first exact-head CI attempt found three broken local asset links from `docs/iqra/IQRA-114.html`; the documentation-link validator resolves links from the docs source tree.
+- Corrected the catalogue's Gate CSS, JS and content references to repository-relative `../../assets/...` paths, and aligned the regression assertion.
+- No Quran data, Arabic Ayah text or verification state was changed by this correction.
+- The previous head's failed link check remains a historical result; it is not being re-labelled as success. All exact-head workflows must rerun on the new final head.
+- **State:** PR #300 remains OPEN / DRAFT / UNMERGED; exact-head revalidation pending.
