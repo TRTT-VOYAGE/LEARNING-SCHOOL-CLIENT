@@ -1019,6 +1019,20 @@ The future implementation must prove:
 5. The later Gist ledger entry and any subsequent Mother #53 mirror are separate steps. Do not mirror Section 29 to Mother #53 until the applicable Gist reconciliation and separate authorization/gates are satisfied.
 6. This exception does not authorize merge, Ready conversion, close, retarget, publication, release, runtime implementation, or test-repository work. Test-repository work requires separate Owner authorization.
 
+### 28.9 Owner-authorized exception — System Update 7 addendum / Section 30
+
+**Dated Owner instruction: 2027-01-02.** The Human Owner explicitly authorizes adding the Mother #53 index/ledger architecture as Section 30 to the existing PR #299 branch while public Gist read-back remains NOT VERIFIED, under these conditions:
+
+1. This exception is limited to the documentation-only addition of Section 30 and this record to the existing PR #299 branch.
+2. Mother PR #53 and its branch remain untouched during this work and remain OPEN / DRAFT / UNMERGED. Do not read, write, comment on, retarget or otherwise operate on Mother #53 as part of this exception.
+3. Do not read or modify the public Gist as part of this exception; its read-back/reconciliation remains NOT VERIFIED.
+4. The future #53 index/ledger write is deferred until the public Gist is readable and reconciled against live GitHub outcomes. At that later point, re-check Mother #53's protected state and obtain/confirm the separate authorization and applicable repository gates before any ledger commit. This Section does not authorize an immediate #53 write.
+5. The future ledger is an index only: original Ayah content remains in each Ayah's own Child PR; no source-content mirroring is authorized.
+6. Record this exception and its exact commit/PR/head/check evidence in the public ledger only after Gist read-back and reconciliation. The later Gist reconciliation and any #53 ledger operation are separate auditable steps.
+7. This exception does not authorize merge, Ready conversion, close, retarget, publication, release, runtime implementation, test-repository work, Quran-content changes or verification-flag changes.
+
+---
+
 ---
 
 ## 29. COMMIT PROVENANCE, OWNER CO-AUTHORSHIP AND APPROVAL EVIDENCE
@@ -1116,4 +1130,84 @@ The implementation/test repository (which requires a separate Owner authorizatio
 10. No test or automation can impersonate the Owner or manufacture a contribution claim.
 
 **Current instruction boundary for System Update 7:** Documentation only. Add this Section 29 and the Section 28.8 exception record to the existing PR #299 branch. Do not create test-repository files or workflows, alter existing commits, generate any dimension commits, change Quran content or verification flags, touch Mother #53, modify the Gist or any other repository, merge, publish or release.
+
+## 30. MOTHER #53 — AYAH NAVIGATION INDEX AND APPEND-ONLY COMPLETION LEDGER
+
+**Purpose:** Define Mother PR #53 as a compact navigation index and completion ledger for the IQRA Ayah Child PRs. The Ayah Child PR is the sole source location for its original Ayah content and 26 substantive dimension commits. Mother #53 stores references and status only; it is not a second copy of the Ayah work.
+
+### 30.1 Source-of-truth boundary — original work stays in its Ayah PR
+
+- The original Arabic text, translations, transliterations, tafsir, evidence, dimension files and all other substantive Ayah material MUST remain in that Ayah's own Child PR and its resulting repository paths.
+- Do not copy complete Ayah text, translations, dimension content, evidence narratives or the 26 dimension commits into Mother #53.
+- Mother #53 contains only the canonical Surah:Ayah coordinate, navigation links, commit hashes, Child PR link, verified merge date and verification status, plus the 114-Surah progress summary.
+- Each Ayah remains governed by the existing one-Ayah/one-Child-PR and exactly 26 substantive dimension-commit contract. Mother #53 does not replace, combine or weaken those PRs.
+
+### 30.2 Exactly one ledger line for each completed Ayah
+
+After an Ayah Child PR has actually merged and its post-merge read-back has been verified, add exactly one ledger line for that Ayah. The line MUST contain:
+
+1. Canonical Surah:Ayah coordinate (SSS:AAA).
+2. The 26 actual dimension commit hashes, labelled D01–D26 in the exact Section 21 order. Each hash MUST be a direct GitHub commit link so one click opens the corresponding dimension commit/diff.
+3. The Ayah Child PR number and direct PR URL.
+4. The actual PR merge date in UTC, taken from GitHub's verified merged_at value (not an assumed date or the date of an earlier commit).
+5. The Ayah verification state read from the canonical Ayah record, explicitly verified: true or verified: false. A merged PR, 26 commits, a ledger entry or CI success MUST NOT by itself set this flag to true.
+
+- Do not add a partial row, placeholder hash, guessed merge date, guessed PR, or inferred verification state. If any required field is missing or cannot be read back, keep that Ayah out of the completed ledger and report the exact blocker.
+- A single row may be wide; preserve all 26 separately labelled direct links rather than replacing them with an opaque summary that prevents dimension-level navigation.
+- The canonical coordinate and the 26 dimension links must be unique and must resolve to the matching Ayah and dimension. Never link to another Ayah's commit.
+
+### 30.3 Exactly one Mother ledger commit per Ayah
+
+- For each completed Ayah, Mother #53 receives exactly one substantive ledger commit that adds that Ayah's single line and updates the required top-of-ledger progress summary.
+- Do NOT create 26 mirror/copy commits in Mother #53. The 26 dimension commits remain only in the Ayah Child PR.
+- Do not create separate routine commits for the row, the progress counter, or each dimension link. The one Ayah ledger commit carries the row and its corresponding summary update together.
+- Do not write a ledger commit before the Child PR is merged and post-merge read-back confirms all 26 dimension commits and the required metadata.
+- A ledger row is append-only evidence. Never silently erase, rewrite, reorder or overwrite an earlier Ayah entry. If a genuine post-entry correction is necessary, stop and require a separately documented Owner-approved correction procedure; do not manufacture a second routine ledger commit for the same Ayah.
+
+### 30.4 One-click navigation from Mother to every dimension
+
+- Every D01–D26 hash in the Ayah's ledger line MUST be a direct link to its exact GitHub commit. Selecting any dimension hash must open that dimension's own commit/diff in one click.
+- The Ayah Child PR link must open the full Ayah PR, including its files, reviews, commits and evidence.
+- Keep canonical Surah/Ayah coordinates visible beside the links. Do not require the reader to search manually, infer a commit from a hash fragment or open a copied content mirror.
+- A broken, mismatched, inaccessible or non-specific link blocks that Ayah's ledger entry until corrected before the single ledger commit is made.
+
+### 30.5 114-Surah progress summary at the top of Mother #53
+
+The first section of Mother #53 MUST show a concise, live-evidence-based project completion summary for all 114 Surahs, in canonical Mushaf order:
+
+- Overall completed Surah count out of 114.
+- Current Surah in the sequential project work queue, if one is in progress.
+- Remaining Surahs.
+- A 114-row register, each row showing the Surah number/name, the number of Ayah Child PRs with verified merged ledger entries versus that Surah's actual Ayah total, and a clear state: NOT STARTED, IN PROGRESS or COMPLETE.
+- Surah order is fixed from 1 Al-Fatihah through 114 An-Nas. Use the actual pinned corpus count for each Surah; never assume equal Ayah counts or invent totals.
+- A Surah is COMPLETE for this project ledger only when every one of its actual Ayah Child PRs has merged, every Ayah has exactly one valid ledger line, and the required post-merge read-back is verified. A partial Surah remains IN PROGRESS; a Surah with no completed Ayah ledger entries is NOT STARTED.
+- Update the top summary in the same single ledger commit that adds the just-completed Ayah line. Never create a summary-only commit for an Ayah.
+- This is project delivery progress, not an individual reader's reading progress, religious completion, source verification or claim that all dimensions are human-verified. Keep these states distinct.
+
+### 30.6 Gist-first reconciliation and Mother protection
+
+- No Mother #53 ledger write is permitted while the public Gist read-back/reconciliation remains NOT VERIFIED.
+- First read the public Gist without exposing or requesting any secret; reconcile its recorded outcomes with live GitHub PR state, merge commits, exact 26-commit lists, merge dates and verification flags. Record discrepancies as NOT VERIFIED and resolve them transparently.
+- After Gist reconciliation, re-check that Mother #53 is OPEN / DRAFT / UNMERGED and unchanged. Confirm the exact authorized branch, write scope and applicable repository gates before the first ledger commit.
+- Never merge, close, mark ready, retarget, enable auto-merge or otherwise change the protected Mother PR state. A ledger commit does not authorize a merge, publication, release or runtime activation.
+- Gist reconciliation, the first Mother ledger commit and each later per-Ayah ledger commit are separate auditable events. Never claim one proves another.
+
+### 30.7 Acceptance criteria and fail-closed rules
+
+The future ledger operation must prove:
+
+1. No original Ayah text or substantive dimension content is copied into Mother #53.
+2. Every completed Ayah has exactly one ledger line and exactly one routine Mother ledger commit.
+3. Every line contains the canonical coordinate, 26 distinct D01–D26 commit links, the correct Ayah Child PR link, verified UTC merge date and actual verified state.
+4. Every dimension link opens the exact matching dimension commit in one click.
+5. No Ayah ledger line is written before its Child PR is merged and its post-merge read-back is verified.
+6. The top summary lists all 114 Surahs in canonical order and its counts reconcile exactly to the individual ledger lines and actual Ayah totals.
+7. The current Surah and remaining Surahs are derived from the canonical sequential work state, not guessed or inferred from unrelated reading analytics.
+8. Ledger commit count is one per completed Ayah; no 26-commit mirror, row-only/progress-only split or artificial commit exists.
+9. Gist reconciliation is completed first and Mother #53 remains OPEN / DRAFT / UNMERGED.
+10. No ledger action changes Quran content, source hashes, dimension evidence or any Ayah verification flag.
+
+**Fail-closed:** Missing commit hash, wrong dimension link, absent Child PR, unverified merge date, unknown verification state, duplicate coordinate, incomplete 26-commit set, mismatch in the 114-Surah count, unresolved Gist discrepancy or uncertain authorization means BLOCKED / NOT VERIFIED. Do not create or update the Mother ledger entry until the defect is resolved.
+
+**Current instruction boundary for this System Update 7 addendum:** Documentation only. Add Section 30 and this Section 28.9 exception record to the existing PR #299 branch. Do not read or modify Mother #53 or the Gist; do not create any Mother ledger commit; do not alter any Ayah content, dimension commit, source hash or verification flag; do not create test-repository files/workflows; do not merge, publish or release.
 
