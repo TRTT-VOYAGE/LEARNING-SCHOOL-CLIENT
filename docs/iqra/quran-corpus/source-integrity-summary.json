@@ -56,5 +56,24 @@
     }
   },
   "verification_boundary": "VERIFIED means publisher version identity was confirmed and the two direct downloads of each exact source URL matched byte-for-byte by SHA-256 and size. It does not certify semantic correctness or grant permissions beyond the publishers' terms.",
-  "next_steps": "No raw source payload or derived clean text is committed. Keep source immutable; any later derived text must be a separate layer tied to these hashes. Each PR head reruns verification."
+  "next_steps": "No raw source payload or derived clean text is committed. Keep source immutable; any later derived text must be a separate layer tied to these hashes. Each PR head reruns verification.",
+  "stage_8_runner_extraction": {
+    "status": "VERIFIED",
+    "run_id": 53276333369,
+    "artifact_id": 18456314987,
+    "artifact_digest": "sha256:9b7eea444c3dd211929fdd10774419166eacc46c6b41fd09457b3f86c65fdf0",
+    "source_url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=txt-2&marks=true&sajdah=true&rub=true&tatweel=true&agree=true",
+    "source_edition": "Tanzil Quran Text — Uthmani 1.1",
+    "expected_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "actual_sha256": "22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc",
+    "byte_size": 1396684,
+    "expected_ayah_count": 57,
+    "records_generated": 57,
+    "records_written": 57,
+    "raw_source_committed": false,
+    "verification_default": false,
+    "quiz_questions": "NOT_CREATED",
+    "pull_request": 286,
+    "runner_generation_commit_sha": "127db4f52c01b20ddef40702eee62ecec9bf0992"
+  }
 }

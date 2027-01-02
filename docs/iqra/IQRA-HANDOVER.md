@@ -34,3 +34,5 @@ The assistant must not claim to have memorized, read, understood, or verified th
 
 ## Permanent exclusion
 Mother PR #53 remains untouched and Owner-controlled. Do not comment, edit, retarget, close, ready or merge it.
+
+- **Stage 8 runner result:** verified hash match and 57 records generated on GitHub Actions run `53276333369`; artifact `18456314987`. PR #286 is open. The 57 ayahs remain unverified and are not counted as merged.

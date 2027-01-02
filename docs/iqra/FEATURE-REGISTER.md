@@ -11,13 +11,13 @@
 | `IQRA-0004` | `IQRA-0004-WP01` | Quraysh (106:001–004) complete ayah corpus | BATCH-003 | Merged #285; unverified |
 | `IQRA-0005` | `IQRA-0005-WP01` | Al-Falaq (113:001–005) complete ayah corpus | BATCH-003 | Merged #285; unverified |
 
-| `IQRA-0006` | `IQRA-0006-WP01` | Al-Qari'ah (101:001–101:011) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0007` | `IQRA-0007-WP01` | At-Takathur (102:001–102:008) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0008` | `IQRA-0008-WP01` | Al-Humazah (104:001–104:009) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0009` | `IQRA-0009-WP01` | Al-Fil (105:001–105:005) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0010` | `IQRA-0010-WP01` | Al-Ma'un (107:001–107:007) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0011` | `IQRA-0011-WP01` | Al-Kafirun (109:001–109:006) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0012` | `IQRA-0012-WP01` | Al-Masad (111:001–111:005) complete ayah corpus | BATCH-004 | Runner extraction pending |
-| `IQRA-0013` | `IQRA-0013-WP01` | An-Nas (114:001–114:006) complete ayah corpus | BATCH-004 | Runner extraction pending |
+| `IQRA-0006` | `IQRA-0006-WP01` | Al-Qari'ah (101:001–101:011) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0007` | `IQRA-0007-WP01` | At-Takathur (102:001–102:008) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0008` | `IQRA-0008-WP01` | Al-Humazah (104:001–104:009) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0009` | `IQRA-0009-WP01` | Al-Fil (105:001–105:005) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0010` | `IQRA-0010-WP01` | Al-Ma'un (107:001–107:007) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0011` | `IQRA-0011-WP01` | Al-Kafirun (109:001–109:006) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0012` | `IQRA-0012-WP01` | Al-Masad (111:001–111:005) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
+| `IQRA-0013` | `IQRA-0013-WP01` | An-Nas (114:001–114:006) complete ayah corpus | BATCH-004 | PR #286 open; runner extracted; unverified |
 
 PR-pending means records are proposed in an open review and are not merged, read, understood, or human-verified by that status. New ayah records start with `verified=false`; quiz questions remain deferred until human review.

@@ -1846,8 +1846,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 102,
@@ -1864,8 +1867,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 103,
@@ -1897,8 +1903,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 105,
@@ -1915,8 +1924,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 106,
@@ -1948,8 +1960,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 108,
@@ -1981,8 +1996,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 110,
@@ -2014,8 +2032,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     },
     {
       "number": 112,
@@ -2062,8 +2083,11 @@
         ]
       ],
       "next_ayah_number": 1,
-      "status": "not_started",
-      "merged_ayah_prs": []
+      "status": "proposed_open_pr",
+      "merged_ayah_prs": [],
+      "open_ayah_prs": [
+        286
+      ]
     }
   ]
 }

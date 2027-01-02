@@ -42,3 +42,5 @@ A new Chat must read, in order: `IQRA.md`, this contract, `docs/iqra/IQRA-HANDOV
 - New records start `verification.verified=false`; no quiz questions are created.
 
 **BISMILLAH FIRST. TRUTH ALWAYS. HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+- **Stage 8 runner evidence:** PR #286, runner workflow run `53276333369`, source SHA-256 `22e4ab59334856c97546b71bb4fd21ef614b58acadf036c1e62fe2bac67ad0cc`, byte size `1,396,684`, exactly 57 records generated. Evidence artifact ID `18456314987`. Records are proposed in an open PR, not merged or human-verified.
