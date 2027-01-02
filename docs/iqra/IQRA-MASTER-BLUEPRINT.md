@@ -741,3 +741,108 @@ The implementation PR for this reading contract must prove:
 **Fail-closed rule:** A layer without an identified permitted source and its own verification remains unavailable or explicitly marked pending. Arabic is never hidden. No payment gate may restrict any Surah or Ayah. If offline completeness or exact Arabic integrity is not proven, do not claim full offline or text-integrity acceptance.
 
 **Current instruction boundary for System Update 3:** Add this system/display specification only. Do not generate, translate, transliterate, import, normalize, edit or publish any Ayah content in this task. Do not change any Arabic source data or any Ayah verification flag. No UI implementation, publication or release is included.
+## 25. AYAH PAGE LAYOUT — READING FIRST, 26 LINKED DIMENSION CARDS
+
+**Purpose:** Define the page structure and the one-card/one-file/one-commit traceability contract. This is a system specification only; it does not authorize UI, data, Ayah or card implementation.
+
+### 25.1 Page order — reading area first
+
+Every Ayah page MUST present the reading area at the top, in the exact Section 24 sequence:
+
+1. Large, exact, immutable Arabic original.
+2. Bengali pronunciation aid.
+3. English pronunciation aid.
+4. Bengali meaning.
+5. English meaning.
+
+Section 24 source, licensing, independent verification, visibility, free-access and offline rules remain fully applicable. Arabic is always visible. Pronunciation remains an aid, never an Arabic substitute. The 26 dimension cards appear only BELOW the reading area; they must not displace, interleave with, or precede the reading layers.
+
+### 25.2 Five card groups — all 26 dimensions
+
+Render exactly 26 distinct dimension cards, grouped in this order:
+
+**Group 1 — সত্যতা (Dimensions 1–5)**
+1. মূল আরবি পাঠ
+2. উৎস যাচাই
+3. আয়াত নম্বর
+4. কিরাআত
+5. পাঠের নির্ভুলতা
+
+**Group 2 — ভাষা (Dimensions 6–12)**
+6. শব্দে শব্দে অর্থ
+7. শব্দের মূল
+8. সরফ
+9. নাহু
+10. বালাগাহ
+11. অনুবাদ তুলনা
+12. মূল বক্তব্য
+
+**Group 3 — প্রমাণ (Dimensions 13–17)**
+13. শানে নুযুল
+14. তাফসির
+15. হাদিসের সম্পর্ক
+16. কুরআনের সঙ্গে সম্পর্ক
+17. মতপার্থক্য
+
+**Group 4 — জীবন (Dimensions 18–20)**
+18. জীবনের শিক্ষা
+19. কাজে প্রয়োগ
+20. প্রমাণভিত্তিক শিক্ষা
+
+**Group 5 — আমার পড়া (Dimensions 21–26)**
+21. মুখস্থ ও পুনরাবৃত্তি
+22. শোনা ও অনুসরণ
+23. দোয়া ও আল্লাহর নাম
+24. স্থান-কাল-ব্যক্তি
+25. আমার খাতা
+26. ভুলের খাতা
+
+The labels and numbering above preserve Section 21's original 26 dimensions. These five display groups reorganize the presentation only; they do not delete, merge, rewrite or change the meaning of any dimension. The four Quran-wide Global Dimensions in Sections 19/23 remain separate and must not be duplicated as per-Ayah cards.
+
+### 25.3 Card expansion defaults
+
+- All 26 cards are collapsed by default on initial page entry.
+- The one and only default-open exception is Dimension 18, **“জীবনের শিক্ষা”**, which starts expanded.
+- Every other card opens only after the reader deliberately taps/selects it.
+- Opening one card must not silently mark it complete, verified, read or understood.
+- The reader can close the open card again. The default state is deterministic on a fresh page entry; user interaction must not cause another card to become automatically expanded.
+- Card state must not hide, alter, reorder or replace the five-layer reading area or Arabic original.
+
+### 25.4 Twenty-six progress dots
+
+- At the top of the Ayah page, show exactly 26 individually identifiable progress dots, ordered 1–26 and mapped one-to-one to the 26 cards.
+- Show a clear numeric completion summary, **completed dimensions / 26**.
+- Each dot's visual state and accessible label must match its own dimension's persisted status; provide a legend or equivalent accessible status text.
+- Define states distinctly: NOT STARTED, IN PROGRESS, and COMPLETE. A dot becomes COMPLETE only after that dimension's required content, source/evidence where applicable, validation and review criteria are satisfied and recorded. Opening a card, creating a file, making a commit, or adding a link is not completion.
+- “Not applicable” or “reliable evidence unavailable” must be recorded explicitly inside that dimension; it must not be silently counted as complete or used to fabricate content.
+- The progress counter is a workflow indicator, not Quranic verification. It MUST NOT change any Ayah's `verified=false` flag. Only the separate approved human-verification process may change that flag to true.
+
+### 25.5 One card = one dedicated file = one dimension commit
+
+- Each Ayah has exactly 26 distinct card-content files: one unique, tracked file per dimension, with no shared file representing multiple cards.
+- Canonical path pattern for each Ayah's dimension file:
+  `docs/iqra/ayahs/{surah-###}/{ayah-###}/dimensions/{dimension-##}-{stable-slug}.md`
+  The Surah/Ayah numbers are zero-padded to three digits; the dimension number is two digits. The slug is stable and derived from the exact Section 21 dimension identity. A path must identify exactly one Ayah and one dimension.
+- Each dimension's one substantive commit changes its own corresponding card file and records the dimension ID, Ayah ID, source/evidence status and review status. One commit must not represent multiple cards; one card must not be split across multiple dimension commits. No empty, placeholder, duplicate or artificial-churn commit is allowed. Section 22's 26-commit, author-email, Draft, merge-commit and evidence gates remain mandatory.
+- Each card must display a direct, permanent GitHub link to the exact commit that changed its own file. The link must resolve to that commit and file (not merely the branch, PR, latest commit or a guessed URL). Missing or unverified commit links are shown as unavailable, never invented.
+- A commit link proves traceability only; it does not by itself prove the card is complete, factually correct, human-verified or approved.
+- The final PR evidence must map all 26 dimension IDs to their unique file paths, commit SHAs/permalinks, progress states and review evidence. The 26 files, 26 substantive commits and 26 cards must reconcile one-to-one.
+
+### 25.6 Acceptance tests for the future implementation
+
+The implementation PR must demonstrate, on its exact tested head:
+
+1. Reading area is first and follows the exact five-layer Section 24 order; all five dimension groups/cards are below it.
+2. Exactly 26 cards appear once each, in the five groups and numbering defined above.
+3. All cards start collapsed except Dimension 18 “জীবনের শিক্ষা”, which starts expanded.
+4. Each card can be deliberately opened/closed without hiding or changing Arabic or the reading area.
+5. Exactly 26 progress dots map to the 26 dimensions; labels, persisted states and completed/26 count agree.
+6. Opening, file creation, commit creation or linking alone does not mark a dimension complete.
+7. The 26 card files, dimension commits and card commit links reconcile one-to-one; every link opens the exact matching commit/file.
+8. No duplicate/missing dimension, shared card file, cross-card commit, empty commit or fabricated link exists.
+9. Existing source, licensing, offline, free-access and layer-verification requirements in Section 24 remain satisfied.
+10. No page/card/progress action changes Arabic source bytes/codepoints or changes any Ayah's `verified=false` status.
+
+**Fail-closed rule:** If a dimension file, substantive commit, exact commit permalink, evidence, review or progress-state proof is missing or mismatched, that card remains incomplete and its dot cannot be COMPLETE. Never fabricate a source, commit link, dimension result or verification status.
+
+**Current instruction boundary for System Update 4:** Add this page-layout and traceability specification only. Do not create the 26 files, cards, commits, progress dots, UI, Ayah content, translations, transliterations or research. Do not start any Ayah PR, change Arabic corpus/source data, change any verification flag, implement runtime behavior, publish or release.
