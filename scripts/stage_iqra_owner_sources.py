@@ -148,6 +148,12 @@ def main():
             )
         staged_files = sorted(OUT.glob("*.json"))
         staged_numbers = [int(path.stem) for path in staged_files]
+        all_staged_verified_false = all(
+            json.loads(path.read_text(encoding="utf-8"))["verification"]["verified"] is False
+            for path in staged_files
+        )
+        if not all_staged_verified_false:
+            raise RuntimeError("one or more staged Surahs has verified != false")
         if len(staged_files) != 99 or set(staged_numbers) != remaining:
             raise RuntimeError("staging must contain exactly the 99 remaining Surah JSON files")
         if set(staged_numbers) & old:
@@ -166,12 +172,13 @@ def main():
                 "pinned_manifest_match": True, "total_bytes": sum(row[3] for row in qrows)
             },
             "previous_surahs_excluded_from_staging": sorted(old),
+            "previous_ayahs_checked": len(checked),
             "previous_ayahs_compared": len(checked),
             "previous_ayah_keys": checked,
             "staged_surah_numbers": sorted(remaining),
             "staged_surah_files": len(staged_files),
             "staged_ayahs": sum(counts[n] for n in remaining),
-            "verified_flags_all_false": True,
+            "verified_flags_all_false": all_staged_verified_false,
             "main_modified": False,
             "mother_53_modified": False
         })
