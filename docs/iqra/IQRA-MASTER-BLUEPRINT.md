@@ -1033,8 +1033,6 @@ The future implementation must prove:
 
 ---
 
----
-
 ## 29. COMMIT PROVENANCE, OWNER CO-AUTHORSHIP AND APPROVAL EVIDENCE
 
 **Purpose:** Ensure that every IQRA dimension commit truthfully identifies its actual author and committer, and that TRTTVOYAGE co-authorship is recorded only when the Human Owner's contribution to that exact dimension is evidenced. This is a governance specification; it does not authorize bulk commits or create any Ayah/dimension implementation.
@@ -1178,7 +1176,7 @@ The first section of Mother #53 MUST show a concise, live-evidence-based project
 - Overall completed Surah count out of 114.
 - Current Surah in the sequential project work queue, if one is in progress.
 - Remaining Surahs.
-- A 114-row register, each row showing the Surah number/name, the number of Ayah Child PRs with verified merged ledger entries versus that Surah's actual Ayah total, and a clear state: NOT STARTED, IN PROGRESS or COMPLETE.
+- A 114-row register, each row showing the Surah number/name, the number of Ayah Child PRs with confirmed merged and post-merge-read-back ledger entries versus that Surah's actual Ayah total, and a clear state: NOT STARTED, IN PROGRESS or COMPLETE.
 - Surah order is fixed from 1 Al-Fatihah through 114 An-Nas. Use the actual pinned corpus count for each Surah; never assume equal Ayah counts or invent totals.
 - A Surah is COMPLETE for this project ledger only when every one of its actual Ayah Child PRs has merged, every Ayah has exactly one valid ledger line, and the required post-merge read-back is verified. A partial Surah remains IN PROGRESS; a Surah with no completed Ayah ledger entries is NOT STARTED.
 - Update the top summary in the same single ledger commit that adds the just-completed Ayah line. Never create a summary-only commit for an Ayah.
