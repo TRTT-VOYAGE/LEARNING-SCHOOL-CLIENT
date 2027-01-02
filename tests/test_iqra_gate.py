@@ -53,6 +53,10 @@ class IqraGateTests(unittest.TestCase):
         self.assertIn("assets/iqra-gate.js", self.index)
         self.assertIn("assets/iqra-gate.css", self.index)
         self.assertIn("iqra:gate:open", self.app)
+        self.assertIn("hashchange", self.script)
+        self.assertIn("popstate", self.script)
+        self.assertIn("bookmark", self.script)
+        self.assertIn("notification", self.script)
         self.assertNotIn("if(name==='iqra')window.dispatchEvent(new Event('iqra:open'))", self.app)
 
     def test_reader_cannot_auto_open_and_resets_to_surah_index(self):
