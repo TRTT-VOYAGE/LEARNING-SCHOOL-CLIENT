@@ -1,0 +1,33 @@
+name: IQRA Owner Source Staging (single pass)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "scripts/stage_iqra_owner_sources.py"
+      - "docs/iqra/quran-corpus/previous-quranenc-hash-manifest.json"
+      - ".github/workflows/iqra-owner-source-staging.yml"
+      - ".github/workflows/iqra-validation.yml"
+      - "data/iqra-master-register.json"
+      - "data/iqra-ayahs/**"
+permissions:
+  contents: read
+jobs:
+  source-staging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run one-pass source download, hash gate, 86-Ayah reconciliation and 99-Surah staging
+        run: python scripts/stage_iqra_owner_sources.py
+      - name: Upload staging and proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: iqra-owner-staging-99
+          path: |
+            iqra-source-staging/
+            iqra-source-staging-evidence.json
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,10 @@
+{
+  "schema":"trtt-quranenc-pinned-manifest/v1",
+  "publisher":"QuranEnc.com",
+  "translation_key":"bengali_zakaria",
+  "version":"1.1.1",
+  "release_date":"2021-05-22",
+  "surah_count":114,
+  "ordered_manifest_sha256":"a532b251aec1fbe8e0201bc96e35df356de9e673fb99079e3d95868a3a2cc458",
+  "provenance":"Derived from prior successful source-integrity artifact 18435380545; ordered manifest encodes surah_number:byte_size:sha256 for each of 114 endpoint responses. This aggregate digest is the pinned expected value."
+}
