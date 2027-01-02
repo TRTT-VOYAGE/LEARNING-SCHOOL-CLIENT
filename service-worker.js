@@ -2,6 +2,7 @@
 const CACHE_NAME = "iqra-offline-v1";
 const PRECACHE_URLS = [
   "./", "./index.html", "./manifest.webmanifest",
+  "./assets/icons/iqra-icon-192.svg", "./assets/icons/iqra-icon-512.svg",
   "./assets/app.css", "./assets/app.js",
   "./assets/workflow-studio.css", "./assets/ecosystem-portal.css",
   "./assets/workflow-engine.js", "./assets/workflow-studio.js",
