@@ -64,7 +64,7 @@ QuranEnc states that translation content may be downloaded and re-published subj
 
 ## 3. Proposed corpus layout
 
-Source artifacts are downloaded only into the ephemeral GitHub Actions runner workspace for byte-integrity verification. No source text or translation payload is committed to this repository by this PR. The workflow uploads only the JSON evidence file; the raw downloads are discarded with the runner. Any future derived/clean text must live in a separate derived layer, cite the immutable source artifact hash, and must never overwrite or be represented as the original source.
+The full raw Tanzil source artifact and any Bengali translation payload are not committed. The seven exact Arabic verse strings are stored as separate per-ayah records in `data/iqra-ayahs/`, each linked to the immutable source artifact hash and its own UTF-8 text hash; the required notice is stored alongside them. The workflow downloads the full publisher artifacts only in the ephemeral GitHub Actions runner, uploads hash evidence, and discards the raw downloads. No Arabic string is normalized or rewritten.
 
 ## 4. Owner approval gate
 
@@ -86,7 +86,7 @@ If either source's terms change, conflict with the intended distribution, or can
 - Browser extraction is explicitly excluded. The existing base-registered `.github/workflows/iqra-validation.yml` invokes `scripts/verify_iqra_source_integrity.py` on GitHub-hosted runners, then uploads evidence without source text.
 - Tanzil exact URL and query parameters are pinned above. QuranEnc's dashboard row pins V1.1.1 / 2021-05-22; the documented per-Surah API URL template is pinned above and each of 114 Surahs is downloaded twice. No third-party mirror is permitted.
 - Runner evidence is an Actions artifact, not committed Quran text. First successful proof: run `53223216688`, timestamp `2027-01-02T00:30:48Z`; artifact ID `18435380545`. Hash-only summary is committed as `source-integrity-summary.json`. A mismatch, missing file, unavailable URL, or version mismatch yields BLOCKED and a failing check.
-- No Quran ayah records, parsed corpus, or translation content have been imported.
+- At the source-lock checkpoint, no Quran ayah records or translation payloads had been imported. The later one-time pilot stores only seven unchanged Arabic records; no Bengali translation text is stored.
 
 ## 6. Verification boundary
 

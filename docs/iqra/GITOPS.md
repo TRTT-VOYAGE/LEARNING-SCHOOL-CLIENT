@@ -20,7 +20,7 @@
 
 ## CI and promotion
 - Every PR must have successful checks on its exact current head SHA. Pending, skipped, cancelled, stale, failed or unavailable checks are not green.
-- CI validates structure, source references, Surah/ayah bounds, unique IDs, unique options, and that the correct answer exactly matches one option.
+- CI validates structure, canonical verse keys, source hashes, Surah/Ayah bounds, unique IDs, runtime translation metadata and optional quiz answer keys when present.
 - Negative fixtures must prove malformed data is rejected. A passing test that asserts rejection is evidence of a working fail-closed validator; it does not mean the invalid fixture passed validation.
 - CI cannot prove semantic correctness of an interpretation. Each ayah stays `verified=false` until a human reviewer checks the cited source and answer.
 - The Owner alone decides whether to merge. No automatic merge, deployment, release, publication, workflow dispatch, or repository-settings change is authorized.
