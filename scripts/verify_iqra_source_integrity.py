@@ -19,7 +19,7 @@ TANZIL_URL = (
     "&rub=true&tatweel=true&agree=true"
 )
 QURANENC_LIST_URL = (
-    "https://quranenc.com/api/v1/translations/list/bn?localization=bn"
+    "https://quranenc.com/api/v1/translations/list?localization=bn"
 )
 QURANENC_KEY = "bengali_zakaria"
 QURANENC_VERSION = "1.1.1"
@@ -36,6 +36,7 @@ def fetch(url: str, destination: pathlib.Path) -> dict:
         if status != 200:
             raise RuntimeError(f"HTTP {status} for {url}")
         final_url = response.geturl()
+        content_disposition_name = response.headers.get_filename()
         data = response.read()
     if not data:
         raise RuntimeError(f"Empty download from {url}")
@@ -43,7 +44,7 @@ def fetch(url: str, destination: pathlib.Path) -> dict:
     return {
         "requested_url": url,
         "final_url": final_url,
-        "filename": pathlib.Path(urlparse(final_url).path).name or destination.name,
+        "filename": content_disposition_name or pathlib.Path(urlparse(final_url).path).name or destination.name,
         "byte_size": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
     }
