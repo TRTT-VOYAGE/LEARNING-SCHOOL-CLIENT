@@ -6,10 +6,10 @@
 | Feature ID | Work Package | Surah / outcome | Batch | State |
 |---|---|---|---|---|
 | `IQRA-0001` | `IQRA-0001-WP01` | 114-Surah Journey inventory and progress accounting | Foundation | Existing |
-| `IQRA-0002` | `IQRA-0002-WP01` | An-Nasr (110:001–003) complete ayah corpus | BATCH-003 | PR pending |
-| `IQRA-0003` | `IQRA-0003-WP01` | Al-Ikhlas (112:001–004) complete ayah corpus | BATCH-003 | PR pending |
-| `IQRA-0004` | `IQRA-0004-WP01` | Quraysh (106:001–004) complete ayah corpus | BATCH-003 | PR pending |
-| `IQRA-0005` | `IQRA-0005-WP01` | Al-Falaq (113:001–005) complete ayah corpus | BATCH-003 | PR pending |
+| `IQRA-0002` | `IQRA-0002-WP01` | An-Nasr (110:001–003) complete ayah corpus | BATCH-003 | Merged #285; unverified |
+| `IQRA-0003` | `IQRA-0003-WP01` | Al-Ikhlas (112:001–004) complete ayah corpus | BATCH-003 | Merged #285; unverified |
+| `IQRA-0004` | `IQRA-0004-WP01` | Quraysh (106:001–004) complete ayah corpus | BATCH-003 | Merged #285; unverified |
+| `IQRA-0005` | `IQRA-0005-WP01` | Al-Falaq (113:001–005) complete ayah corpus | BATCH-003 | Merged #285; unverified |
 
 | `IQRA-0006` | `IQRA-0006-WP01` | Al-Qari'ah (101:001–101:011) complete ayah corpus | BATCH-004 | Runner extraction pending |
 | `IQRA-0007` | `IQRA-0007-WP01` | At-Takathur (102:001–102:008) complete ayah corpus | BATCH-004 | Runner extraction pending |
